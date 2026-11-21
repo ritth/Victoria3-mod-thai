@@ -1,0 +1,126 @@
+﻿l_english: 
+
+ ##### MOROCCO MAKHZEN #####
+
+# JE
+ je_lands_of_anarchy: "Bilaad al-Siba"
+ je_lands_of_anarchy_reason: "ตลอดหลายศตวรรษที่ผ่านมา มัคเซน (Makhzen) อันศักดิ์สิทธิ์และเผ่าชนป่าเถื่อนที่กระจัดกระจายอยู่ทั่วดินแดนของเราได้อยู่ร่วมกันด้วยความสัมพันธ์ทางการทูตแบบต่างคนต่างอยู่โดยไม่มีความกังวลมากนัก\n\nด้วยความทะเยอทะยานอันยิ่งใหญ่ที่จะเป็น #b $dyn_c_ottoman_empire$#! แห่งตะวันตก ประเทศของเรากำลังตระหนักถึงความสำคัญของรัฐบาลส่วนกลางที่เข้มแข็ง ซึ่งมีหนทางที่จะเข้าถึงทุกส่วนของดินแดนของตน\n\nเมื่อไม่นานมานี้ [Concept('concept_lands_of_anarchy_control','$concept_lands_of_anarchy_control_short$')] ของเราเหนือเผ่าชนที่ตั้งรกรากในทะเลทรายและที่ราบสูงเหล่านี้เริ่มอ่อนแอลง เราต้องสถาปนาความเชื่อมโยงและเหตุผลระหว่างดินแดนทั้งสอง และดึงพวกเขาออกจากกระโจมเข้าสู่ชีวิตในเมือง"
+ je_lands_of_anarchy_complete_tt: "แถบ [Concept('concept_lands_of_anarchy_control','$concept_lands_of_anarchy_control_short$')] ทั้งหมดของ [Concept('concept_state','$concept_states$')] ในครอบครองสูงกว่า #bold 400#! "
+ je_lands_of_anarchy_fail_tt: "แถบ [Concept('concept_lands_of_anarchy_control','$concept_lands_of_anarchy_control_short$')] ทั้งหมดของ [Concept('concept_state','$concept_states$')] ในครอบครองต่ำกว่า #bold 100#! "
+
+# Scripted Buttons
+ je_lands_of_anarchy_harka_activate_button: "ระดมพลฮาร์กา"
+ je_lands_of_anarchy_harka_activate_button_desc: "ออกเดินทางกรีฑาทัพหลวงไปยังรัฐอนาธิปไตย เพื่อแสดงแสนยานุภาพของประเทศที่มีการบริหารจัดการที่ดี ด้วยการนำทัพหลวงเหล่านี้ด้วยตนเอง เป้าหมายคือการเปลี่ยน [ROOT.GetCountry.GetGovernment.GetName] ให้เป็นสัญลักษณ์แห่งอำนาจที่มีวินัยและครอบคลุมทั่วถึง\n\n #italic - บัลลังก์ของจักรพรรดิแห่งโมร็อกโกคืออาชาของพระองค์ และฉัตรของพระองค์คือแผ่นฟ้า#! "
+ je_lands_of_anarchy_harka_deactivate_button: "สลายพลฮาร์กา"
+ je_lands_of_anarchy_harka_deactivate_button_desc: "กลับจากการกรีฑาทัพหลวงสู่ Bilaad al-Makhzen ดินแดนแห่งรัฐบาล"
+ je_lands_of_anarchy_colonize_sahara_button: "ขยายขอบเขตอำนาจของเรา"
+ je_lands_of_anarchy_colonize_sahara_button_desc: "นับแต่เผ่าชนแห่งเทคนากระทั่งถึงตาฟิลาลท์ จากโอเอซิสแห่งตูอัตจวบจนถึงเหมืองแห่งมาลี ครั้งหนึ่งโมร็อกโกเคยควบคุมการเคลื่อนย้ายของการค้าและผู้คนทั่วทั้งภูมิภาค และบัดนี้ถึงเวลาแล้วที่จะเหลียวมองออกไปภายนอกอีกครา"
+
+# Progress bar
+ lands_of_anarchy_tribes_of_marrakech_bar: "[Concept('concept_lands_of_anarchy_control','$concept_lands_of_anarchy_control_short$')] เหนือเผ่าชนแห่ง [GetStateRegion('STATE_MARRAKECH').GetName]"
+ lands_of_anarchy_tribes_of_marrakech_bar_desc: "[Concept('concept_lands_of_anarchy_control','$concept_lands_of_anarchy_control_short$')] เหนือเผ่าชนแห่ง [GetStateRegion('STATE_MARRAKECH').GetName]: ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|0]/500)"
+
+ lands_of_anarchy_tribes_of_al_rif_bar: "[Concept('concept_lands_of_anarchy_control','$concept_lands_of_anarchy_control_short$')] เหนือเผ่าชนแห่ง [GetStateRegion('STATE_AL_RIF').GetName]"
+ lands_of_anarchy_tribes_of_al_rif_bar_desc: "[Concept('concept_lands_of_anarchy_control','$concept_lands_of_anarchy_control_short$')] เหนือเผ่าชนแห่ง [GetStateRegion('STATE_AL_RIF').GetName]: ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|0]/500)"
+
+ lands_of_anarchy_tribes_of_inner_morocco_bar: "[Concept('concept_lands_of_anarchy_control','$concept_lands_of_anarchy_control_short$')] เหนือเผ่าชนแห่ง [GetStateRegion('STATE_INNER_MOROCCO').GetName]"
+ lands_of_anarchy_tribes_of_inner_morocco_bar_desc: "[Concept('concept_lands_of_anarchy_control','$concept_lands_of_anarchy_control_short$')] เหนือเผ่าชนแห่ง [GetStateRegion('STATE_INNER_MOROCCO').GetName]: ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|0]/500)"
+
+# Events
+#1 Initial Event
+ lands_of_anarchy.1.t: "ดินแดนอนาธิปไตย"
+ lands_of_anarchy.1.d: "เผ่าชนโบราณตามชายขอบของประเทศเราเริ่มควบคุมได้ยากยิ่งขึ้น หากเราไม่แสดงอำนาจของเรา พวกเขาอาจหลุดพ้นจากเงื้อมมือเราไปได้"
+ lands_of_anarchy.1.f: ""...ประการที่สอง การเรียกมะฮัร (สินสอด) มากถึงเพียงนั้นนับว่าผิดประเพณีและค่อนข้างหยาบคายยิ่ง หลานชายของข้าพเจ้ากำลังคิดจะถอนตัวหากนางยังยืนกรานเช่นนั้น\n\n"ไอย์รัด เพื่อนเก่าของข้า ตั้งแต่เมื่อใดกันที่เจ้านำธรรมเนียมของชาวเมืองมาตัดสินสัญญาแต่งงานของเรา? ในวัยขนาดข้า ข้ายังไม่เคยได้ยินชีคคนใดบรรยายฟิกฮ์ (นิติศาสตร์อิสลาม) เกี่ยวกับขีดจำกัดในการเรียกร้องของเจ้าสาวจากเจ้าบ่าวเลย"\n\nเมื่อเห็นว่าความพยายามของตนล้มเหลว ผู้อาวุโสไอย์รัดจึงทบทวนทางเลือกของตนใหม่""
+ lands_of_anarchy.1.a: "พวกเขาจะได้เผชิญกับแสนยานุภาพแห่งมัคเซน"
+ lands_of_anarchy.1_tt: "[SCOPE.sState('al_rif_state_scope').GetName], [SCOPE.sState('marrakech_state_scope').GetName] และ [SCOPE.sState('inner_morocco_state_scope').GetName] ได้รับตัวดัดแปลงชื่อ #bold รัฐอนาธิปไตย#! พร้อมบทลงโทษตามสัดส่วนโดยขึ้นอยู่กับค่า [Concept('concept_lands_of_anarchy_control','$concept_lands_of_anarchy_control_short$')] ของพวกเขาที่แสดงใน [concept_journal_entry] #bold $je_lands_of_anarchy$#!"
+
+#2 Complete Event
+ lands_of_anarchy.2.t: "ดินแดนแห่งความสมานฉันท์"
+ lands_of_anarchy.2.d: "เผ่าชนที่ไร้กฎหมายทั้งหมดได้ยอมสยบต่ออำนาจของเรา ไม่ว่าจะด้วยความเต็มใจหรือไม่ การปกครองของเราเหนือแผ่นดินใหญ่ยังคงไร้ข้อกังขา เปิดโอกาสให้เราสามารถลงทุนในดินแดนเหล่านี้ได้มากขึ้น"
+ lands_of_anarchy.2.f: "มัคเซนไม่ใช่ผู้ได้รับผลประโยชน์เพียงหนึ่งเดียวจากการเปลี่ยนแปลงในสังคมโมร็อกโกเมื่อเร็ว ๆ นี้ ความเกลียดชังเก่าก่อนและช่องว่างทางวัฒนธรรมส่วนใหญ่ได้ปลาสนาการไป หลีกทางให้เพื่อนบ้านกลุ่มใหม่ ประเพณีที่ใช้ร่วมกัน และผู้เชี่ยวชาญในทุกสาขาอาชีพ ซึ่งมีส่วนช่วยปรับเปลี่ยนวิถีชีวิตเข้าสู่สังคมเมืองโดยธรรมชาติ\n\nส่วนผู้ที่ปฏิเสธจะเข้าร่วมกับกลุ่มส่วนกลางและยังคงอยู่ในชนบท ก็ได้พบกับความผาสุกในชุมชนผ่านวิธีการสื่อสารสมัยใหม่ที่จัดหาให้โดยรัฐบาล พ่อค้า พนักงานเก็บภาษี และกองทัพ รวมถึงผู้อื่น ต่างสามารถสัญจรผ่านดินแดนเพื่อปฏิบัติหน้าที่ได้อย่างปลอดภัยยิ่งขึ้น"
+ lands_of_anarchy.2.a: "นี่เป็นบทเรียนที่ดีเกี่ยวกับการคลังและวิธีเติมเงินเข้าท้องพระคลัง"
+ lands_of_anarchy.2.b: "อารยธรรมนิยามด้วยวิถีทางของมันเอง"
+ lands_of_anarchy.2.c: "ขอแสงสว่างแห่งปัญญาจงส่องไสวมาสู่ประชาราษฎร์ของเรา"
+ lands_of_anarchy.2_tt: "[SCOPE.sState('al_rif_state_scope').GetName], [SCOPE.sState('marrakech_state_scope').GetName] และ [SCOPE.sState('inner_morocco_state_scope').GetName] จะได้รับตัวดัดแปลงดังต่อไปนี้:"
+
+#3 Fail Event
+ lands_of_anarchy.3.t: "ความโกลาหลที่ฝังรากลึก"
+ lands_of_anarchy.3.d: "เนื่องจากเราล้มเหลวในการรักษาการควบคุม เผ่าชนหลายเผ่าจึงแข็งเมือง ทำให้เกือบพ้นจากเงื้อมมืออำนาจของเรา"
+ lands_of_anarchy.3.f: ""...รัฐไม่ได้มีอำนาจควบคุมพื้นที่อาณาเขตของตนอย่างเบ็ดเสร็จ ส่งผลให้การบริหารจัดการพื้นที่ชายขอบเป็นไปอย่างยากลำบากยิ่ง โดยเฉพาะพื้นที่ชนบทที่มีปัญหาเฉพาะตัว คำกล่าวที่คุ้นหูเกี่ยวกับ "ภาพโมเสกของเผ่าชน" นั้นมีความจริงอยู่ไม่น้อย\n\nโลกชนบทถูกแบ่งแยกออกเป็นส่วน ๆ ด้วยความแตกต่างอย่างมหาศาลของภูมิภาค ทั้งในด้านสภาพภูมิอากาศ ภาษา ชาติพันธุ์ และภูมิศาสตร์ จนทำให้โลกชนบทกลายเป็นจักรวาลเฉพาะตัวของพวกเขาเอง"\n\n— ศ. ซูซาน กิลสัน มิลเลอร์, มหาวิทยาลัยเคมบริดจ์"
+ lands_of_anarchy.3.a: "มุ่งเน้นทรัพยากรที่เหลืออยู่ไปกับการศึกษา"
+ lands_of_anarchy.3.b: "ไม่ว่าจะเกิดอะไรขึ้น เราต้องสร้างสรรค์สิ่งต่าง ๆ ต่อไปเสมอ"
+ lands_of_anarchy.3.c: "อย่างน้อยที่สุดก็ขอให้คุ้มกันพนักงานเก็บภาษีของเรา"
+ lands_of_anarchy.3_tt: "[SCOPE.sState('al_rif_state_scope').GetName], [SCOPE.sState('marrakech_state_scope').GetName] และ [SCOPE.sState('inner_morocco_state_scope').GetName] จะได้รับตัวดัดแปลงดังต่อไปนี้:"
+
+#4 Tribal Gesture
+ lands_of_anarchy.4.t: "ท่าทีของเผ่าชน"
+ lands_of_anarchy.4.d: "ภายในไม่กี่สัปดาห์ที่ผ่านมา เหล่าที่ปรึกษาได้รวบรวมรายงานเกี่ยวกับความเชื่อมโยงระหว่างกลุ่มผลประโยชน์หลายกลุ่มกับตระกูลเผ่าชนที่มีชื่อเสียงบางตระกูล"
+ lands_of_anarchy.4.f: "คู่สามีภรรยาที่แยกตัวจากบทสนทนาในโถงใหญ่มีความกังวลใจอย่างแท้จริง เนื่องจากเติบโตมาในหมู่ผู้ #italic ไร้อารยธรรม#!\n\nท่ามกลางการรับฟังเสียงบรรเลงเครื่องสายอูดที่น่าเบื่อหน่าย กลิ่นหอมของชาสะระแหน่และเครื่องหอมของราชสำนักช่วยปลุกประสาทสัมผัสของพวกเขาให้ตื่นตัวในขณะที่รอคอยการติดต่อจากสายลับผู้น่าสงสัย พวกเขาไม่เคยถูกซุบซิบกระซิบกระซาบมากขนาดนี้มาก่อนเลยเมื่อเทียบกับชีวิตในเมืองในช่วงไม่กี่เดือนที่ผ่านมา"
+ lands_of_anarchy.4.a: "เป็นที่รู้กันดีว่าเผ่าชนแห่ง [SCOPE.sState('marrakech_state_scope').GetName] นั้นเชี่ยวชาญการศึกยิ่ง"
+ lands_of_anarchy.4.a_tt: "นักรบที่เหมาะสมจาก [SCOPE.sState('marrakech_state_scope').GetName] จะได้รับการเสนอชื่อเป็นผู้นำคนใหม่ของ [SCOPE.gsInterestGroup('armed_forces_scope').GetName] ซึ่งจะสร้าง [Concept('concept_lands_of_anarchy_control','$concept_lands_of_anarchy_control_short$')] #bold 1.5#! ต่อเดือนเหนือรัฐดังกล่าว ตราบเท่าที่ตัวละครนี้ยังคงดำรงตำแหน่งผู้นำ"
+ lands_of_anarchy.4.b: "ใครคือผู้ทรงความรู้ (อาลิม) ที่แตกฉานที่สุดใน [SCOPE.sState('al_rif_state_scope').GetName]?"
+ lands_of_anarchy.4.b_tt: "นักวิชาการที่เหมาะสมจาก [SCOPE.sState('al_rif_state_scope').GetName] จะได้รับการเสนอชื่อเป็นผู้นำคนใหม่ของ [SCOPE.gsInterestGroup('devout_scope').GetName] ซึ่ง will สร้าง [Concept('concept_lands_of_anarchy_control','$concept_lands_of_anarchy_control_short$')] #bold 1.5#! ต่อเดือนเหนือรัฐดังกล่าว ตราบเท่าที่ตัวละครนี้ยังคงดำรงตำแหน่งผู้นำ"
+ lands_of_anarchy.4.c: "ไม่มีใครรู้จักดินแดนเหล่านี้ดีไปกว่าชนพื้นเมืองแห่ง [SCOPE.sState('inner_morocco_state_scope').GetName] อีกแล้ว"
+ lands_of_anarchy.4.c_tt: "ผู้นำชนเผ่า (อัมฆาร์) ที่เหมาะสมจาก [SCOPE.sState('inner_morocco_state_scope').GetName] จะได้รับการเสนอชื่อเป็นผู้นำคนใหม่ของ [SCOPE.gsInterestGroup('rural_folk_scope').GetName] ซึ่งจะสร้าง [Concept('concept_lands_of_anarchy_control','$concept_lands_of_anarchy_control_short$')] #bold 1.5#! ต่อเดือนเหนือรัฐดังกล่าว ตราบเท่าที่ตัวละครนี้ยังคงดำรงตำแหน่งผู้นำ"
+ lands_of_anarchy.4.e: "เรามาที่นี่เพื่อปกครองพวกเขา ไม่ใช่ให้พวกเขามาปกครองเรา"
+ lands_of_anarchy.4.e_tt: "#bold -0.3#! [Concept('concept_lands_of_anarchy_control','$concept_lands_of_anarchy_control_short$')] แก่รัฐอนาธิปไตยทั้งหมดเป็นเวลา #bold 5 ปี#! "
+
+#5 Urban Medi
+ lands_of_anarchy.5.t: "โอสถจากเมืองหลวง"
+ lands_of_anarchy.5.d: "คำร้องขอความช่วยเหลือเกี่ยวกับการแพร่ระบาดของโรคที่เกินกว่ากำลังความสามารถของพวกเขาจะรักษาได้ ถูกส่งมาจากเผ่าชนหนึ่งใน [SCOPE.sState('anarchy_state_scope').GetName]"
+ lands_of_anarchy.5.f: "ควันแห่งความสิ้นหวังลอยพวยพุ่งขึ้นจากกองไฟส่งสัญญาณความเดือดร้อนส่วนกลาง เพื่อพยายามดึงดูดคนภายนอกให้เข้ามาช่วยเหลือ\n\nเสียงสวดอ้อนวอน (ดูอา) ที่เชื่อว่าจะช่วยบรรเทาความเจ็บปวดของคนไข้จากครอบครัวที่ทนทุกข์ต่าง ๆ แว่วมาให้ได้ยินท่ามกลางเสียงไอของผู้ผู้อ่อนแรง ในขณะที่พวกเขาวิงวอนต่อพระผู้สร้างเพื่อหาทางออกจากบททดสอบแห่งศรัทธาครั้งนี้\n\nชายหนุ่มที่ไม่ได้รับผลกระทบเป็นบางคนปีนขึ้นไปบนสันทรายใกล้ ๆ เพื่อดูว่าขบวนเสด็จของหลวงจะมาถึงเพื่อนำข่าวดีมาให้หรือไม่ ทว่าจนถึงตอนนี้ ก็ยังไม่มีวี่แววความสำเร็จใด ๆ"
+ lands_of_anarchy.5.a: "อย่าได้ลังเลใจ"
+ lands_of_anarchy.5.a_tt: "นักเคมีหลวงจะจัดเตรียมหีบห่อโอสถสำหรับ [SCOPE.sState('anarchy_state_scope').GetName] ซึ่งจะสร้าง [Concept('concept_lands_of_anarchy_control','$concept_lands_of_anarchy_control_short$')] #bold 1#! ต่อเดือนเหนือรัฐดังกล่าวจากท่าทีอันเปี่ยมด้วยเมตตาของเรา"
+ lands_of_anarchy.5.b: "จงให้ผู้มีเอกสิทธิ์เป็นผู้รับภาระนี้"
+ lands_of_anarchy.5.b_tt: "ผู้มั่งคั่งใน [SCOPE.sState('fez_scope').GetName] จะต้องเป็นผู้สนับสนุนความช่วยเหลือแก่ [SCOPE.sState('anarchy_state_scope').GetName] ซึ่งจะสร้าง [Concept('concept_lands_of_anarchy_control','$concept_lands_of_anarchy_control_short$')] #bold 1#! ต่อเดือนเหนือรัฐดังกล่าวจากการช่วยชีวิตพวกเขา"
+ lands_of_anarchy.5.c: "อย่างไรเสีย พวกเขาก็มีวิถีการแพทย์ทางเลือกของตนเองอยู่แล้ว"
+ lands_of_anarchy.5.c_tt: "การปฏิเสธไม่ยอมเสียทรัพยากรของเราให้แก่เผ่าชนที่ดื้อดึงจะทำให้ประชากรส่วนหนึ่งใน [SCOPE.sState('fez_scope').GetName] พึงพอใจ ทว่าชาวเผ่าเหล่านั้นจะไม่ลืมเรื่องนี้ไปอีกนาน ซึ่งจะลด [Concept('concept_lands_of_anarchy_control','$concept_lands_of_anarchy_control_short$')] สำหรับ [SCOPE.sState('anarchy_state_scope').GetName] ลง #bold 0.5#! ต่อเดือน"
+
+# Modifiers
+ state_of_anarchy_scaled_mod: "รัฐอนาธิปไตย"
+ state_of_graft_mod: "รัฐแห่งการฉ้อราษฎร์บังหลวง"
+ state_of_destitution_mod: "รัฐแห่งความยากไร้"
+ state_of_neglect_mod: "รัฐที่ถูกละเลย"
+ state_of_harmony_tax_focus_mod: "รัฐแห่งความสมานฉันท์ทางภาษี"
+ state_of_harmony_infrastructure_focus_mod: "รัฐแห่งความสมานฉันท์ทางโครงสร้างพื้นฐาน"
+ state_of_harmony_education_focus_mod: "รัฐแห่งความสมานฉันท์ทางการศึกษา"
+ lands_of_anarchy_failed_nation_mod: "ดินแดนแห่งความโกลาหล"
+ lands_of_anarchy_harka_mod: "ฮาร์กา"
+ lands_of_anarchy_harka_popularity_mod: "ระหว่างการทัพฮาร์กาหลวง"
+ lands_of_anarchy_tribal_marrakech_leader_mod: "ผู้นำเผ่าชนมาร์ราคิช"
+ lands_of_anarchy_tribal_al_rif_leader_mod: "ผู้นำเผ่าชนอัลรีฟ"
+ lands_of_anarchy_tribal_inner_morocco_leader_mod: "ผู้นำเผ่าชนโมร็อกโกตอนใน"
+ lands_of_anarchy_tribal_leader_appointed_mod: "ผู้นำกลุ่มผลประโยชน์เผ่าชน"
+ lands_of_anarchy_armed_forces_tribal_leader_mod: "ผู้นำกองทัพเผ่าชน"
+ lands_of_anarchy_devout_tribal_leader_mod: "ผู้นำกลุ่มศาสนาเผ่าชน"
+ lands_of_anarchy_rural_folk_tribal_leader_mod: "ผู้นำกลุ่มประชากรชนบทเผ่าชน"
+ lands_of_anarchy_sent_medicine_to_tribes_mod: "ความช่วยเหลือแก่เผ่าชน"
+ lands_of_anarchy_made_the_rich_send_medicine_to_tribes_mod: "การบังคับเกณฑ์ความช่วยเหลือจากผู้มั่งคั่ง"
+ lands_of_anarchy_refused_medicine_mod: "มัคเซนปฏิเสธความช่วยเหลือ"
+ lands_of_anarchy_tribe_recieved_medicine_mod: "ได้รับโอสถแล้ว"
+ lands_of_anarchy_incorporation_mod: "$state_of_anarchy_scaled_mod$"
+ lands_of_anarchy_colonize_sahara_mod: "สยบทะเลทราย"
+ lands_of_harmony_mod: "ดินแดนแห่งความสมานฉันท์"
+ fzn_mountain_tribes_mobilized: "การระดมพลเผ่าชนภูเขา"
+
+# TTs
+ lands_of_anarchy_ruler_popularity_tt: "[concept_ruler] [concept_popularity]"
+ lands_of_anarchy_barracks_level_tt: "ค่ายทหาร [concept_building_level]"
+ lands_of_anarchy_government_administration_level_tt: "ที่ว่าการรัฐบาล [concept_building_level]"
+ lands_of_anarchy_urbanization_rate_tt: "อัตรา [concept_urbanization] ของ [concept_state]"
+ lands_of_anarchy_average_sol_tt: "[concept_state] [concept_sol]"
+ lands_of_anarchy_negative_authority_tt: "[concept_authority] ติดลบ"
+ lands_of_anarchy_legitimacy_tt: "[concept_government] [concept_legitimacy]"
+ lands_of_anarchy_fez_education_access_tt: "[concept_capital_state] [concept_literacy]"
+ lands_of_anarchy_fez_infrastructure_tt: "[concept_capital_state] [concept_infrastructure]"
+ lands_of_anarchy_state_radicals_tt: "[Concept('concept_radical','$concept_radicals$')] ใน [concept_state]"
+ lands_of_anarchy_on_harka_tt: "อยู่ระหว่างการทัพฮาร์กา"
+ lands_of_anarchy_on_harka_button_tt: "#bold +1#! ต่อเดือนแก่แถบ [Concept('concept_lands_of_anarchy_control','$concept_lands_of_anarchy_control_short$')] ทั้งหมดในขณะที่ระดมพล"
+ harka_cooldown_tt: "ยังไม่ได้สลายพล #bold ฮาร์กา#! ภายใน #bold 2 ปี#! "
+ lands_of_anarchy_tribe_leader_tt: "[concept_interest_group] มีผู้นำเผ่าชน"
+ lands_of_anarchy_tribe_leader_rejected_tt: "การปฏิเสธที่จะแต่งตั้งผู้นำเผ่าชนของ [concept_interest_group]"
+ lands_of_anarchy_sent_medicine_to_tribes_tt: "การส่งโอสถให้แก่เผ่าชน"
+ lands_of_anarchy_refused_medicine_tt: "การปฏิเสธที่จะส่งโอสถให้แก่เผ่าชน"
+ lands_of_anarchy_lost_state_tt: "ไม่ได้เป็นเจ้าของ [concept_state] ที่เกี่ยวข้อง"
+ lands_of_anarchy_colonize_sahara_reduce_progress_tt: "#bold ลด#! ความคืบหน้าของแถบทั้งหมดลง #n 20#! "
+

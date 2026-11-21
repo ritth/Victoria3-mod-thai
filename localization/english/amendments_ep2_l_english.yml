@@ -1,0 +1,18 @@
+﻿l_english: 
+amendment_frugal_ordinance: "กฤษฎีกาประหยัดมัธยัสถ์"
+amendment_frugal_ordinance_desc: "การเข้าถึงสินค้าฟุ่มเฟือย ความบันเทิง และวรรณกรรมของสามัญชน ถูกจำกัดและควบคุมอย่างเข้มงวดโดยรัฐบาล"
+
+amendment_zaibatsu_oligopoly: "การผูกขาดโดยกลุ่มไซบัตสึ"
+amendment_zaibatsu_oligopoly_desc: "เศรษฐกิจเริ่มถูกครอบงำโดยกลุ่มไซบัตสึทางทหารและอุตสาหกรรมที่มั่งคั่งซึ่งมีความสัมพันธ์แบบพึ่งพาอาศัยกันกับรัฐ"
+
+amendment_zaibatsu_oligopoly_1: "$amendment_zaibatsu_oligopoly$"
+amendment_zaibatsu_oligopoly_1_desc: "$amendment_zaibatsu_oligopoly_desc$"
+
+amendment_zaibatsu_oligopoly_2: "$amendment_zaibatsu_oligopoly$"
+amendment_zaibatsu_oligopoly_2_desc: "$amendment_zaibatsu_oligopoly_desc$"
+
+amendment_taikunate: "ระบอบไทคุน"
+amendment_taikunate_desc: "ตระกูลโทกูงาวะยังคงรักษาเอกสิทธิ์พิเศษไว้ภายในระบบรัฐสภานี้ โดยผู้นำตระกูลจะดำรงตำแหน่งประมุขแห่งรัฐบาลเป็นการถาวร"
+
+amendment_reformed_shinsengumi: "สายโลหิตชินเซ็งงูมิ"
+amendment_reformed_shinsengumi_desc: "หน่วยงานตำรวจลับของรัฐมีรากฐานมาจากชินเซ็งงูมิ ซึ่งเป็นหน่วยดาบฝีมือเยี่ยมที่ได้รับมอบหมายจากบาคุฟุเพื่อรักษาความสงบเรียบร้อยในเกียวโต"

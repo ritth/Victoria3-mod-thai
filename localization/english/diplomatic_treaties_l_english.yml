@@ -1,0 +1,80 @@
+﻿l_english: 
+# Fallback treaty name is found in interfaces_l_english
+
+### Historical Treaties
+treaty_name_hunkar_iskelesi: "สนธิสัญญาอึนคิอาร์ อิสเคเลสซี"
+treaty_name_holy_alliance: "สนธิสัญญาพันธมิตรอันศักดิ์สิทธิ์"
+treaty_name_quadruple_alliance: "สนธิสัญญาพันธมิตรจตุรภาคี"
+treaty_name_twenty_four_articles: "สนธิสัญญา 24 ข้อ"
+treaty_name_french_military_mission_to_egypt: "คณะผู้แทนฝรั่งเศสในอียิปต์"
+treaty_name_us_military_mission_to_texas: "ความช่วยเหลือทางทหารอเมริกัน-เท็กซัส"
+treaty_name_dejima_trade: "การค้าเดจิมะ"
+treaty_name_nagasaki_trade: "การค้านางาซากิ-จีน"
+treaty_name_china_ryukyu_agreement: "ภารกิจทูตจีน-ริวกิว"
+treaty_name_firman_of_1793: "พระราชกฤษฎีกาปี 1793"
+treaty_name_singapore_treaty: "สนธิสัญญาสิงคโปร์"
+treaty_name_luso_chinese_agreement: "ข้อตกลงลูโซ-จีน"
+treaty_name_swi_transit_rights: "ข้อตกลงสิทธิ์การผ่านแดนสวิส-ฝรั่งเศส"
+treaty_name_lux_transit_rights: "ข้อตกลงสิทธิ์การผ่านแดนลักเซมเบิร์ก-ปรัสเซีย"
+treaty_name_ham_pru_trade: "ข้อตกลงการค้าฮัมบวร์ค-ปรัสเซีย"
+treaty_name_swe_pru_trade: "ข้อตกลงการค้าสวีเดน-ปรัสเซีย"
+treaty_name_prussian_military_mission_to_turkey: "คณะผู้แทนปรัสเซียในจักรวรรดิออตโตมัน"
+treaty_name_treaty_of_adrianople: "สนธิสัญญาเอเดรียโนเปิล"
+anglo_american_convention_of_1818: "อนุสัญญาอังกฤษ-อเมริกา ค.ศ. 1818"
+
+### Dynamic Treaties
+# Generic
+treaty_name_treaty_of_city: "สนธิสัญญา $SIGNING_LOCATION$"
+treaty_name_city_protocol: "พิธีสาร $SIGNING_LOCATION$"
+treaty_name_city_convention: "อนุสัญญา $SIGNING_LOCATION$"
+treaty_name_convention_of_city: "อนุสัญญา $SIGNING_LOCATION$"
+treaty_name_september_convention: "อนุสัญญา $SIGNING_MONTH$"
+treaty_name_city_declaration: "ปฏิญญา $SIGNING_LOCATION$"
+treaty_name_declaration_of_captial: "ปฏิญญา $SIGNING_LOCATION$"
+treaty_name_country_adj_country_adj_treaty: "สนธิสัญญา[FIRST_COUNTRY.GetAdjectiveNoFormatting]-[SECOND_COUNTRY.GetAdjectiveNoFormatting]"
+treaty_name_treaty_between_country_and_country: "สนธิสัญญาระหว่าง [FIRST_COUNTRY.GetNameNoFormatting] และ [SECOND_COUNTRY.GetNameNoFormatting]"
+treaty_name_city_agreement: "ข้อตกลง $SIGNING_LOCATION$"
+treaty_name_agreement_between_country_and_country: "ข้อตกลงระหว่าง [FIRST_COUNTRY.GetNameNoFormatting] และ [SECOND_COUNTRY.GetNameNoFormatting]"
+
+# Commercial Treaties
+treaty_name_country_country_treaty_of_peace_and_amity: "สนธิสัญญาสันติภาพและไมตรี [FIRST_COUNTRY.GetNameNoFormatting]-[SECOND_COUNTRY.GetNameNoFormatting]"
+treaty_name_country_adj_country_adj_treaty_of_amity_and_commerce: "สนธิสัญญาทางไมตรีและการพาณิชย์ [FIRST_COUNTRY.GetAdjectiveNoFormatting]-[SECOND_COUNTRY.GetAdjectiveNoFormatting]"
+treaty_name_country_adj_country_adj_friendship_and_peace_treaty: "สนธิสัญญามิตรภาพและการค้า [FIRST_COUNTRY.GetAdjectiveNoFormatting]-[SECOND_COUNTRY.GetAdjectiveNoFormatting]"
+treaty_name_country_country_treaty_of_peace_amity_and_commerce_between_king_and_country: "สนธิสัญญาสันติภาพ ไมตรี และการพาณิชย์ระหว่าง [FIRST_COUNTRY.GetRuler.GetPrimaryRoleTitle] แห่ง [FIRST_COUNTRY.GetNameNoFormatting] และ [SECOND_COUNTRY.GetNameNoFormatting]"
+treaty_name_treaty_of_peace_and_friendship_between_country_and_country: "สนธิสัญญาสันติภาพและมิตรภาพระหว่าง [FIRST_COUNTRY.GetNameNoFormatting] และ [SECOND_COUNTRY.GetNameNoFormatting]"
+treaty_name_country_adj_country_adj_treaty_of_commerce_and_navigation: "สนธิสัญญาการพาณิชย์และการเดินเรือ [FIRST_COUNTRY.GetAdjectiveNoFormatting]-[SECOND_COUNTRY.GetAdjectiveNoFormatting]"
+treaty_name_treaty_of_amity_and_commerce_between_country_and_country: "สนธิสัญญาทางไมตรีและการพาณิชย์ระหว่าง [FIRST_COUNTRY.GetNameNoFormatting] และ [SECOND_COUNTRY.GetNameNoFormatting]"
+treaty_name_country_country_treaty_of_peace_friendship_commerce_and_navigation: "สนธิสัญญาสันติภาพ มิตรภาพ การพาณิชย์ และการเดินเรือ [FIRST_COUNTRY.GetNameNoFormatting]-[SECOND_COUNTRY.GetNameNoFormatting]"
+
+# Military Access
+treaty_name_country_adj_country_adj_treaty_of_transit_and_commerce: "สนธิสัญญาการผ่านแดนและการพาณิชย์ [FIRST_COUNTRY.GetAdjectiveNoFormatting]-[SECOND_COUNTRY.GetAdjectiveNoFormatting]"
+treaty_name_country_adj_country_adj_treaty_of_transit_and_friendship: "สนธิสัญญาการผ่านแดนและมิตรภาพ [FIRST_COUNTRY.GetAdjectiveNoFormatting]-[SECOND_COUNTRY.GetAdjectiveNoFormatting]"
+treaty_name_country_adj_country_adj_treaty_of_transit_commerce_and_friendship: "สนธิสัญญาการผ่านแดน การพาณิชย์ และมิตรภาพ [FIRST_COUNTRY.GetAdjectiveNoFormatting]-[SECOND_COUNTRY.GetAdjectiveNoFormatting]"
+
+# Mutual Free Trade
+treaty_name_treaty_of_reciprocity_between_country_and_country: "สนธิสัญญาต่างตอบแทนระหว่าง [FIRST_COUNTRY.GetNameNoFormatting] และ [SECOND_COUNTRY.GetNameNoFormatting]"
+treaty_name_treaty_of_reciprocity: "สนธิสัญญาต่างตอบแทน"
+
+# Investment Rights
+treaty_name_name_concession: "สัมปทาน $SIGNING_LOCATION$"
+
+# Offer Protectorate
+treaty_name_perpetual_truce_of_peace_and_friendship: "สัญญาหยุดยิงถาวรเพื่อสันติภาพและมิตรภาพ"
+
+# Alliances
+treaty_name_country_adj_country_adj_alliance: "พันธมิตร[FIRST_COUNTRY.GetAdjectiveNoFormatting]-[SECOND_COUNTRY.GetAdjectiveNoFormatting]"
+treaty_name_country_adj_country_adj_joint_defense_agreement: "ข้อตกลงป้องกันร่วม [FIRST_COUNTRY.GetAdjectiveNoFormatting]-[SECOND_COUNTRY.GetAdjectiveNoFormatting]"
+treaty_name_treaty_of_defensive_alliance: "สนธิสัญญาพันธมิตรป้องกัน"
+treaty_name_dual_alliance: "พันธมิตรทวิภาคี"
+treaty_name_dual_entente: "ข้อตกลงทวิภาคี"
+treaty_name_two_power_treaty: "สนธิสัญญาสองอำนาจ"
+treaty_name_pact_of_city: "กติกาสัญญา $SIGNING_LOCATION$"
+
+# Peace Treaties
+treaty_name_treaty_of_peace_friendship_limits_and_settlement_between_country_and_country: "สนธิสัญญาสันติภาพ มิตรภาพ การปักปันเขตแดน และการตั้งถิ่นฐานระหว่าง [FIRST_COUNTRY.GetNameNoFormatting] และ [SECOND_COUNTRY.GetNameNoFormatting]"
+treaty_name_treaty_of_peace_between_country_and_country: "สนธิสัญญาสันติภาพระหว่าง [FIRST_COUNTRY.GetNameNoFormatting] และ [SECOND_COUNTRY.GetNameNoFormatting]"
+treaty_name_convention_for_the_perfect_restoration_of_friendly_relations_between_country_and_country: "อนุสัญญาว่าด้วยการฟื้นฟูความสัมพันธ์ฉันมิตรอย่างสมบูรณ์ระหว่าง [FIRST_COUNTRY.GetNameNoFormatting] และ [SECOND_COUNTRY.GetNameNoFormatting]"
+
+# Papal Treaties
+treaty_name_concordat_between_the_holy_see_and_country_first: "ความตกลงระหว่างสันตะสำนักกับ [SECOND_COUNTRY.GetNameNoFormatting]"
+treaty_name_concordat_between_the_holy_see_and_country_second: "ความตกลงระหว่างสันตะสำนักกับ [FIRST_COUNTRY.GetNameNoFormatting]"

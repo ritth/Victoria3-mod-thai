@@ -1,0 +1,190 @@
+﻿l_english: 
+
+ ##### PORTUGUESE COLONIALISM #####
+
+ # JE
+ je_portuguese_colonialism: "Além-mar Africano"
+ je_portuguese_colonialism_reason: "มันจะเป็นความอับอายและความไม่ยุติธรรมอย่างยิ่งสำหรับจักรวรรดิเก่าแก่นับร้อยปีของเรา หากต้องล้าหลังกว่าประเทศมหาอำนาจอื่น ๆ\n\nเมื่อมีที่มั่นบนชายฝั่งแอฟริกาอยู่แล้ว เราจึงมุ่งมั่นที่จะคว้าโอกาสนี้เพื่อขยายอิทธิพลทางวัฒนธรรมของเราออกไป\n\nการรณรงค์ครั้งแรกของเรามีเป้าหมายเพื่อจัดตั้งอาณานิคมที่ปลายทางทิศใต้ของภูมิภาคยุทธศาสตร์ [SCOPE.sStrategicRegion('congo_scope').GetName] และ [SCOPE.sStrategicRegion('zanj_scope').GetName] เพื่อเราจะได้พิจารณาประกาศให้ภูมิภาคเหล่านั้นเป็นผลประโยชน์เชิงยุทธศาสตร์ของเรา หากเรายังไม่ได้ดำเนินการ หลังจากนั้น เราจะมุ่งเน้นไปที่การเชื่อมต่อชายฝั่งทั้งสองเข้าด้วยกันตรงกลาง ผู้เชี่ยวชาญด้านอาณานิคมของเรากำลังดำเนินการทำแผนที่พื้นที่นี้อยู่ แต่ก่อนอื่น เราควรสร้างผลกระทบต่อภูมิภาคนี้ด้วยอาณานิคมที่ก่อตั้งขึ้นใหม่ของเรา"
+
+ je_the_pink_map: "แผนที่สีชมพู"
+ je_the_pink_map_reason: "เมื่อจัดตั้งอาณานิคมหลายแห่งบนชายฝั่งตะวันออกและตะวันตกของแอฟริกาสำเร็จแล้ว เราสามารถใช้โอกาสนี้ในการเชื่อมโยงดินแดนเหล่านั้นด้วยระเบียงทางเดินในบริเวณใจกลางของทวีป\n\nเราได้พัฒนาข้อเสนอที่เรียกว่า #bold แผนที่สีชมพู#! ซึ่งกำหนดเป้าหมายของเราในการเข้ายึดครองพื้นที่อาณานิคม การบรรลุเป้าหมายดังกล่าวจะทำให้เราพัฒนาไปสู่มหาอำนาจที่ไร้เทียมทานในเวทีแข่งขันอาณานิคม"
+
+ owned_by_root_or_a_colonial_subject_tt: "เป็นกรรมสิทธิ์ของ [ROOT.GetCountry.GetName] หรือประเทศในปกครองประเภท #v $colonial$#! หรือ #v $company$#! [Concept('concept_subject', '$concept_subjects$')] ใด ๆ ของตน"
+ does_not_own_any_state_in_angola_or_mozambique_tt: "[ROOT.GetCountry.GetName] หรือประเทศในปกครองประเภท #v $colonial$#! หรือ #v $company$#! [Concept('concept_subject', '$concept_subjects$')] ของตน ทำ #b ไม่ได้#! เป็นเจ้าของ [Concept('concept_state', '$concept_states$')] ใด ๆ ใน #v $geographic_region_angola$#! หรือ #v $geographic_region_mozambique$#!"
+ does_not_own_any_state_in_angola_mozambique_or_zambezi_basin_tt: "[ROOT.GetCountry.GetName] หรือประเทศในปกครองประเภท #v $colonial$#! หรือ #v $company$#! [Concept('concept_subject', '$concept_subjects$')] ของตน ทำ #b ไม่ได้#! เป็นเจ้าของ [Concept('concept_state', '$concept_states$')] ใด ๆ ใน #v $geographic_region_angola$#!, #v $geographic_region_mozambique$#! หรือ #v $geographic_region_zambezi_basin$#!"
+ three_states_or_more_tt: "อย่างน้อย #v 3#! [Concept('concept_state', '$concept_states$')]:"
+
+ # Decisions
+ # The Pink Map
+ pink_map: "เสนอแผนที่สีชมพู"
+ pink_map_desc: "ส่งคณะผู้แทนทางการทูตไปยังสหราชอาณาจักรเพื่อเจรจาเกี่ยวกับความทะเยอทะยานของเราในแผนที่สีชมพู การรณรงค์นี้ยังมีชื่อเรียกอีกอย่างว่า #bold แผนที่สีดอกกุหลาบ#! โดยมุ่งมั่นที่จะสถาปนาการเชื่อมต่อทางบกระหว่างดินแดนอาณานิคมของเราใน [GetGeographicRegion('geographic_region_angola').GetNameNoFormatting] และ [GetGeographicRegion('geographic_region_mozambique').GetNameNoFormatting]"
+ pink_map_tt2:1 "หากเราตัดสินใจที่จะดำเนินตามความพยายามนี้ นักการทูตของเราจะจัดเตรียมการนำเสนอและเดินทางไปยัง #bold สหราชอาณาจักร#! เพื่อขอความเห็นชอบจากพวกเขา พวกเขาอาจจะให้การอนุมัติเฉย ๆ ขอสิ่งตอบแทนต่างตอบแทน หรือปฏิเสธข้อเสนอของเรา ทว่าเราจะยังคงรักษาทางเลือกในการดำเนินโครงการนี้ต่อไป ไม่ว่าการตอบสนองของพวกเขาจะเป็นเช่นไร"
+
+ # Goa
+ goa_decision: "ผนวกกัว"
+ goa_decision_desc: "การมีเหตุผลเพียงพอที่จะถือว่าเป็นรัฐโปรตุเกสที่แท้จริง กัวสมควรได้รับการประกาศอย่างเป็นทางการในการผนวกเข้าเป็นส่วนหนึ่งของประเทศ"
+
+ # Macao
+ macao_decision: "ลงทุนในมาเก๊า"
+ macao_decision_desc: "เมืองท่าตามสนธิสัญญามาเก๊ามีศักยภาพอันยิ่งใหญ่ และมีความสำคัญต่อเครือข่ายการค้าของเรามากขึ้นเรื่อย ๆ เราควรพิจารณาแผนการลงทุนเพื่อใช้ประโยชน์จากการพัฒนาของเมืองนี้"
+ macao_decision_tt: "เราจะต้องเลือกแผนการชำระเงิน"
+
+ # Events
+ #1 Initiation
+ portuguese_colonialism.1.t: "ฐานที่มั่นชายฝั่ง"
+ portuguese_colonialism.1.d: "การจัดตั้งอาณานิคมใน [SCOPE.sState('colony_state_scope').GetName] สำเร็จได้จุดประกายความเชี่ยวชาญและความทะเยอทะยานนับศตวรรษขึ้นมาอีกครั้ง รัฐบาลมองว่าการสร้างรากฐานที่เข้มแข็งตามแนวชายฝั่งแอฟริกาเป็นโอกาสที่ยอดเยี่ยมยิ่ง"
+ portuguese_colonialism.1.f: "เป็นเวลาเกือบหนึ่งเดือนแล้วนับตั้งแต่ บาทหลวงดูอาร์ต เดินทางจากไป การเดินทางค่อนข้างราบรื่น ทว่าวันเวลาผ่านไปเร็วกว่าที่เขาคาดคิดในขณะที่เขาทำงานเพื่อจัดระเบียบบันทึกต่าง ๆ เกี่ยวกับศาสนสถานนอกรีต ศิลปะบนฝาผนังหิน และหินใหญ่ที่มีการสลักรูปพิธีกรรม\n\เขาแทบรอไม่ไหวที่จะแสดงเอกสารของตนให้บรรดาพี่น้องร่วมคณะได้เห็น และเริ่มวางแผนกำหนดการทำงานสำหรับมิชชันนารีที่มีศักยภาพซึ่งกำลังจะมุ่งหน้าไปยังอาณานิคมแห่งใหม่"
+ portuguese_colonialism.1.a: "ใช่แล้ว นี่คือแนวทางปฏิบัติที่เราควรดำเนินการ"
+ portuguese_colonialism.1.b: "เรามีปัญหาอื่น ๆ ที่ต้องการความสนใจจากเรามากกว่า"
+ portuguese_colonialism.1.b_tt: "ถอนข้อเขียน #bold Além-mar Africano#! ออกจากบันทึกประจำวันของ [ROOT.GetCountry.GetName]"
+
+ #2 Complete
+ portuguese_colonialism.2.t: "ชัยชนะที่สะท้อนเงาซึ่งกันและกัน"
+ portuguese_colonialism.2.d: "เราได้สถาปนาอาณานิคมหลายแห่งตามแนวชายฝั่งตะวันออกและตะวันตกของแอฟริกา และในปัจจุบันกำลังมีการจัดตั้งภารกิจสำรวจหลายครั้งเพื่อสำรวจภูมิภาคส่วนกลาง"
+ portuguese_colonialism.2.f: ""ทำไมเราถึงมีเพิ่มขึ้นอีกหลายสิบคนเมื่อเทียบกับเมื่อวาน?"\n\n"เผ่าใหม่ทั้งหมดเลยขอรับท่าน พวกเขาถูกพบอยู่เบื้องหลังหุบเหวสูงชันทางทิศตะวันตกโดยหน่วยลาดตระเวนภาคสนาม ใกล้กับถ้ำที่สลักด้วยมือ"\n\n"แปลกจริง... ข้าต้องการให้พวกเขามารายงานตัวที่หน้ากระโจมของข้าในบ่ายวันนี้ จงรวมพวกผู้เฒ่าผู้แก่มาด้วย""
+ portuguese_colonialism.2.a: "เราต้องเพิ่มประชากรในอาณานิคมเหล่านี้อย่างรวดเร็ว"
+ portuguese_colonialism.2.b: "จงให้บรรดาผู้คัดค้านได้รับรู้ว่า [SCOPE.sCountry('por_scope').GetName] ร่างเก่าได้กลับมาแล้ว"
+ portuguese_colonialism.2.c: "โลกทั้งใบจะได้ประจักษ์ถึงความยิ่งใหญ่ของเรา"
+ portuguese_colonialism.2.the_pink_map_tt:1 "[concept_decision] #b $pink_map$#! เปิดให้ใช้งานแล้วในปัจจุบัน"
+
+ #3 Fail
+ portuguese_colonialism.3.t: "การตั้งถิ่นฐานที่ไร้ผล"
+ portuguese_colonialism.3.d: "ความพยายามของเราในการจัดตั้งอาณานิคมบนชายฝั่งแอฟริกาได้สิ้นสุดลงด้วยความผิดพลาดอันน่าเสียใจ เราล้มเหลวในการจัดตั้งหรือรักษาอาณานิคมแม้แต่แห่งเดียวรอบผืนดินที่เราตั้งเป้าหมายไว้ในตอนแรก"
+ portuguese_colonialism.3.f: ""อึนวานันกา พวกสุนัขล่ล่าได้จากไปแล้วในที่สุด พวกมันถูกสิงโตไล่กวดจนเตลิดหนีไปโดยไม่เหลียวหลังกลับมา"\n\nนางยกมือขึ้นเพื่อบดบังแสงแดด พลางหรี่ตามองหน้าสามีแล้วเอ่ยว่า:\n\n"แล้วพวกมันจะกลับมาอีกไหม อึมวานาปเวซี?"\n\n"ตราบใดที่ปฐพีนี้เป็นพยานถึงความขลาดเขลาของพวกมัน และหมู่ไม้เหล่านี้เป็นพยานถึงความโลภของพวกมัน บุตรชายของข้า—บุตรชายของเรา—จะแสดงให้พวกมันเห็นถึงพลังแห่งความทระนง หากพวกมันบังอาจกลับมาอีก""
+ portuguese_colonialism.3.a: "ช่างโชคร้ายยิ่งนัก"
+ portuguese_colonialism.3.b: "เราประเมินขีดความสามารถของตนเองผิดไป"
+
+ #4 Pink Map GBR: A stance has to be made
+ portuguese_colonialism.4.t: "แผนที่สีชมพู"
+ portuguese_colonialism.4.d: "ด้วยความระแวงในความทะเยอทะยานที่เป็นไปได้ของเราในแอฟริกาตอนใต้ คณะทูตจาก [SCOPE.sCountry('por_scope').GetName] จึงได้เดินทางมาถึงเพื่อแสวงหาข้อตกลงเกี่ยวกับเอกสารที่เรียกว่า "แผนที่สีชมพู" พวกเขามีเป้าหมายที่จะเชื่อมต่ออาณานิคมชายฝั่งของตนใน [GetStateRegion('STATE_SOUTH_ANGOLA').GetName] และ [GetStateRegion('STATE_MOCAMBIQUE').GetName] ด้วยระเบียงทางเดินในแผ่นดินตอนใน"
+ portuguese_colonialism.4.f: ""และท่านจะนำสิ่งนี้... ไปส่งให้ลอร์ด ซอลส์บรี ด้วยตนเองรึ?"\n\n"แน่นอนขอรับท่าน หากฝ่าย [SCOPE.sCountry('gbr_scope').GetAdjectiveNoFormatting] โต้แย้ง ข้าพเจ้าจะเตือนพวกเขาว่าเราไม่เพียงแต่นำการค้ามาให้เท่านั้น ทว่ายังนำอารยธรรมและการปกป้องประวัติศาสตร์มาสู่ดินแดนเหล่านั้นด้วย"\n\n"พวกเขาฟังแต่เรื่องเรือปืนและทองคำเท่านั้นแหละ เปเรย์รา เชื่อข้าสิ""
+ portuguese_colonialism.4.a: "เรื่องนี้ไม่ได้ส่งผลเสียใด ๆ ต่อเรา"
+ portuguese_colonialism.4.a_tt: "[SCOPE.sCountry('por_scope').GetName] จะได้รับคำอวยพรและการสนับสนุนของเราสำหรับ #bold แผนที่สีชมพู#! "
+ portuguese_colonialism.4.b: "เราอาจจะทำเช่นนั้น แต่มีข้อแม้"
+ portuguese_colonialism.4.b_tt: "[SCOPE.sCountry('por_scope').GetName] จะได้รับเหตุการณ์เกี่ยวกับข้อเรียกร้องของเรา และเมื่อตอบรับ พวกเขาจะติดค้าง [concept_obligation] ต่อเรา พวกเขาอาจเลือกที่จะถอยกลับ หรือเพิกเฉยต่อข้อเรียกร้องของเราก็ได้"
+ portuguese_colonialism.4.c: "นี่เป็นคำขอที่ไม่อาจยอมรับได้"
+ portuguese_colonialism.4.c_tt: "[SCOPE.sCountry('por_scope').GetName] จะได้รับเหตุการณ์เกี่ยวกับการปฏิเสธของเรา พวกเขาอาจยังคงเลือกที่จะดำเนินการต่อ ซึ่งจะสร้างความเสียหายต่อ [concept_relations] ของเรา"
+
+ might_get_additional_rewards_tt: "[SCOPE.sCountry('por_scope').GetName] อาจส่งเครื่องหมายแสดงความขอบคุณเพิ่มเติม ซึ่งจะช่วยเพิ่ม [concept_prestige] และ [concept_relations] ให้แก่เรากับ #v $POR$#!"
+
+ #5 Pink Map POR: GBR Accepted, Pink Map JE starts
+ portuguese_colonialism.5.t: "[SCOPE.sCountry('gbr_scope').GetName] ยอมรับแผนที่สีชมพู"
+ portuguese_colonialism.5.d: "[SCOPE.sCountry('gbr_scope').GetName] ได้ให้การสนับสนุนสำหรับการรณรงค์แผนที่สีชมพูแก่เราแล้ว เราจะเริ่มดำเนินการเตรียมการ"
+ portuguese_colonialism.5.f: "เปเรย์ราปรับแต่งเครื่องแต่งกายของตนเป็นครั้งสุดท้ายก่อนที่จะเข้าไปในห้องของวิสคอนเด ดูอาร์ต เขาข้ารู้ดีว่าข่าวความสำเร็จของเขาได้แพร่กระจายไปเร็วกว่าตัวเขาจะมาถึงโถงแห่งนี้ ทว่าเขาก็ยังคงตื่นเต้นที่จะแบ่งปันความสำเร็จของตน โดยคาดหวังแววตาอันภาคภูมิใจของบิดาที่มีต่อบุตรชาย\n\nและนั่นคือสิ่งที่เกิดขึ้นอย่างแม่นยำ ดูอาร์ตตื่นเต้นยินดียิ่งนักที่ในที่สุดศิษย์ของเขาได้สัมผัสกับชัยชนะทางการทูต หลังจากปฏิบัติหน้าที่เรียบง่ายมานานหลายปี"
+ portuguese_colonialism.5.a: "พวกเขาได้รับความขอบคุณจากเรา"
+ portuguese_colonialism.5.b: "ส่งสิ่งมีค่ากลับไปเพื่อตอบแทนไมตรีจิตของพวกเขา"
+ portuguese_colonialism.5.b_tt: "งานศิลปะอันประณีตงดงามจะได้รับการจัดทำขึ้นและส่งไปยัง [SCOPE.sCountry('gbr_scope').GetName] เป็นของขวัญ พวกเขาจะได้รับการเพิ่มพูน [concept_prestige] และเพิ่ม [concept_relations] กับเราขึ้น #bold 30#! "
+
+ #6 Pink Map POR: GBR Rejected, what is our response?
+ portuguese_colonialism.6.t: "[SCOPE.sCountry('gbr_scope').GetName] ปฏิเสธแผนที่สีชมพู"
+ portuguese_colonialism.6.d: "[SCOPE.sCountry('gbr_scope').GetName] ได้ปฏิเสธที่จะให้การสนับสนุนแก่เราสำหรับการรณรงค์แผนที่สีชมพู การตอบสนองของเราจะเป็นเช่นไร?"
+ portuguese_colonialism.6.f: "เจ้าของสำนักพิมพ์ราชกิจจานุเบกษารอคอยอย่างกระวนกระวาย โดยยังคงนิ่งเฉยในเวลาที่กำหนดการมาถึงของเจ้าหน้าที่และบุคลากรของเขา\n\nหลังจากออกคำเตือน เขาตระหนักว่าการอธิบายเหตุการณ์ในสหราชอาณาจักรว่าเป็น "ความล้มเหลว" ในหนังสือพิมพ์วันพรุ่งนี้อาจก่อให้เกิดปัญหาได้ ทว่าเขาก็พร้อมที่จะตอบโต้ความพยายามของพวกฉวยโอกาสในการใช้ตำแหน่งหน้าที่อันมีอำนาจของเขา"
+ portuguese_colonialism.6.a: "เราไม่ควรไปแหย่เสือหลับ"
+ portuguese_colonialism.6.a_tt: "สิ่งนี้จะทำให้เราไม่สามารถเพิ่มข้อเขียน #bold แผนที่สีชมพู#! ลงใน [concept_journal_entry] ของเราได้ตลอดกาล"
+ portuguese_colonialism.6.b: "เอาเถอะ อย่างน้อยเราก็ได้ลองพยายามแล้ว"
+ portuguese_colonialism.6.b_tt: "ความก้าวร้าวของ [SCOPE.sCountry('gbr_scope').GetName] ที่มีต่อเราจะเพิ่มขึ้น"
+
+ #7 Pink Map GBR: POR pursues no matter what
+ #portuguese_colonialism.7.f: "With the arrival of the last participant, the meeting began without delay.\n\nThis was the third day of consecutive negotiations to divide the riches of a foreign country's colonial holdings in Africa. The rose-colored map was rolled out on the table.\n\nAfter hours of discussion, except for a few, everyone was pleased with the piece of pie they were promised: stretches of land, precise locations of untouched reserves, and most importantly, capable men who would #italic voluntarily#! carry the load to the ships. And of course, bribing the local authorities was the easiest part of the plan."
+
+ #8 Pink Map JE Complete
+ portuguese_colonialism.8.t: "ความฝันที่เป็นจริง"
+ portuguese_colonialism.8.d: "บัดนี้แผนที่สีชมพูได้กลายเป็นความจริงแล้ว เราได้ย้ำเตือนให้โลกรับรู้ถึงแสนยานุภาพของ [SCOPE.sCountry('por_scope').GetName]"
+ portuguese_colonialism.8.f: "“เป็นโปรตุเกส ประเทศเล็ก ๆ ท่ามกลางนานาประเทศในยุโรป ที่ได้นำแนวคิดเรื่องอารยธรรมสากลมาสู่โลกเป็นครั้งแรก โดยเชื่อมโยงผู้คนและทวีปต่าง ๆ ผ่านการพาณิชย์ ศรัทธาในคริสต์ศาสนา และความสอดรู้สอดเห็นทางวิทยาศาสตร์ ไม่ใช่ด้วยดาบที่ทำลายล้าง ทว่าด้วยไม้กางเขน ภาษา และความเฉลียวฉลาด ชาวโปรตุเกสได้เปิดเส้นทางข้ามทะเลที่ไม่รู้จัก ค้นพบผู้คนที่ไม่มีใครรู้จัก และขยายอิทธิพลของยุโรปไปยังดินแดนที่ห่างไกลที่สุดของโลก”\n\n— โอลิเวียรา มาร์ตินส์, #italic บันทึกประวัติศาสตร์แห่งอารยธรรมไอบีเรีย, บทที่ X#!"
+ portuguese_colonialism.8.a: "[SCOPE.sCountry('por_scope').GetName], ชาติแห่งวีรบุรุษ!"
+ portuguese_colonialism.8.b: "ข้าคือจอมมหากษัตริย์ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] แห่งแอฟริกา!"
+
+ #9 Pink Map JE Failed
+ portuguese_colonialism.9.t: "แผนที่สีชมพูที่ถูกปฏิเสธ"
+ portuguese_colonialism.9.d: "แม้ว่าโครงการริเริ่มแผนที่สีชมพูจะเป็นความฝันของชาติมาอย่างยาวนาน ทว่าเราได้ประเมินความสามารถในการทำให้มันเป็นจริงสูงเกินไป"
+ portuguese_colonialism.9.f: "เจ้าหน้าที่อาณานิคมผู้โดดเดี่ยวยืนอยู่ภายใต้แสงแดดแอฟริกาอันแผดเผาที่หน้ากระท่อมของเขา พลางกำสำเนาแผนที่สีชมพูที่ขาดวิ่นและยับยู่ยี่\n\nเบื้องหลังของเขา ธงชาติ [SCOPE.sCountry('por_scope').GetAdjectiveNoFormatting] ถูกลดลงจากเสาไม้ที่ทำขึ้นอย่างลนลาน โดยมีพวกคนงานขนส่งพื้นเมืองเฝ้ามองดูอย่างเงียบ ๆ บางคนมีรอยยิ้มซ่อนอยู่ บางคนมองด้วยความเหยียดหยาม\n\nภาพนิมิตของแอฟริกาที่ใช้ภาษาโปรตุเกสอันกว้างใหญ่ ซึ่งทอดตัวยาวเหยียดโดยไม่ขาดสายจากชายฝั่งสู่ชายฝั่ง พังทลายลงราวกับเศษกระดาษที่กรอบเปราะในมือของเขา"
+ portuguese_colonialism.9.a: "เราล้มเหลวในเรื่องนี้ได้อย่างไรกัน?"
+ portuguese_colonialism.9.b: "มันเป็นความไร้ความสามารถของ [SCOPE.gsInterestGroup('armed_forces_scope').GetName]"
+
+ #10 Pink Map POR: GBR Accepted, but wants a favor
+ portuguese_colonialism.10.t: "ข้อเรียกร้องของ [SCOPE.sCountry('gbr_scope').GetName]"
+ portuguese_colonialism.10.d: "[SCOPE.sCountry('gbr_scope').GetName] ได้ร้องขอการผ่อนปรนต่าง ๆ เพื่อแลกกับการอนุมัติการรณรงค์แผนที่สีชมพู"
+ portuguese_colonialism.10.f: ""ใต้เท้าพะยะค่ะ พวกเขาไม่น่าจะคัดค้านการอ้างสิทธิ์ในแผนที่สีชมพูของเรา หากเราเสนอการผ่อนปรนบางประการ ดังที่พวกเขากล่าวกันว่า [SCOPE.sCountry('por_scope').GetNameNoFormatting] สามารถวาดแผนที่ได้ ทว่าฝ่าย [SCOPE.sCountry('gbr_scope').GetAdjectiveNoFormatting] เป็นผู้ควบคุมพู่กัน การปฏิเสธอาจนำไปสู่ความโดดเดี่ยว การตกลงจะช่วยให้ได้รับการสนับสนุนจากพวกเขา ทว่ามันจะทำให้เราดูอ่อนแอในสายตาของประชาราษฎร์ในปกครองของเรา\n\nพวกข้าพระองค์กำลังรอคำตัดสินจากพระองค์พะยะค่ะ""
+ portuguese_colonialism.10.a: "ยอมให้พวกเขาได้ตามใจชอบในครั้งนี้เถิด"
+ portuguese_colonialism.10.a_tt: "[SCOPE.sCountry('gbr_scope').GetName] ร่าง [concept_treaty] #bold แผนที่สีชมพู#! กับ [SCOPE.sCountry('por_scope').GetName] โดยผูกมัดให้ [SCOPE.sCountry('por_scope').GetName] ต้องจ่ายเงินบรรณาการจำนวน @money! #bold 200#! ต่อเดือนเป็นเวลา #bold 24 เดือน#! "
+ portuguese_colonialism.10.b: "สิ่งนี้เริ่มรู้สึกเหมือนเป็นความทะเยอทะยานที่ไร้จุดหมาย"
+ portuguese_colonialism.10.c: "พวกเขากำลังคิดอะไรอยู่กันแน่?"
+
+ #11 Pink Map GBR: POR sends gift for our acceptance
+ #portuguese_colonialism.11.f: ""With deep expertise in drawing techniques and a constant emphasis on the 'balance of proportion and line,' he saw himself more as a draftsman than a painter. He was also a talented portrait artist.\n\n#italic João António Correia#! considered drawing essential for training any artist, no matter their field. His critical, demanding, yet open-minded approach allowed his students to cultivate their unique talents. This earned him an important teaching role that profoundly impacted his peers and future artists."\n\n— #italic Inscribed on the museum label beneath the gifted artwork#!"
+
+ #12 Pink Map GBR: POR decides not to pursue the Pink Map
+ #portuguese_colonialism.12.f: "Drums thundered through Kazembe’s royal court as Mwata Kazembe rose, wielding his shining axe. Warriors stomped with shields clashing in a steady rhythm, while women cried ululations, their voices cutting through the midday heat.\n\nThe king performed the Mutomboko dance, his feet pounding the dust as he symbolized ancient victories. Elders recounted migration stories, children played and laughed, and smoke rose from distant feasts. The nearby river sang softly, and everyone understood: today, they celebrated victory, heritage, and the resilient spirit of the Lunda."
+
+ #13 Pink Map GBR: POR accepts to give us the favor
+ #portuguese_colonialism.13.f: "The administrator gazed upon the piece of paper on the lectern before facing the crowd.\n\n"Of course—the proud [SCOPE.sCountry('por_scope').GetAdjectiveNoFormatting], a once-mighty navigator, crawled to us, asking for our approval, chasing their fantasies of empire across the belly of Africa. Huh! Let them march, I say! Let them sweat beneath the sun! For every mile they take, they do so not as masters, but as subjects who have paid for the privilege, for no flag flies without our approval!"\n\nThe crowd went ecstatic.
+
+ #14 Pink Map GBR: POR ignores our favor demand, pursues the Pink Map anyways
+ #portuguese_colonialism.14.f: ""Do you see this, Garrett?"\n\n"Good heavens—what on earth is that #italic thing#!?"\n\n"This? A region in Africa that [SCOPE.sCountry('por_scope').GetNameNoFormatting] claim as theirs. Quite absurd, really. And listen to this—our very own [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] asked for a toll to approve it, and the [SCOPE.sCountry('por_scope').GetAdjectiveNoFormatting] weren't amused.\n\n"No, you dolt, I am asking about that contraption at the bottom, with smoke billowing above it! #italic What is that#!?""
+
+ notification_pink_map_britain_portugal_intractable_name: "[SCOPE.sCountry('por_scope').GetName] ผู้ดื้อรั้น"
+ notification_pink_map_britain_portugal_intractable_desc: "แม้จะมีจุดยืนของเรา ทว่า [SCOPE.sCountry('por_scope').GetName] ได้ประกาศว่าพวกเขาจะดำเนินตามความทะเยอทะยานในการทำให้แผนที่สีชมพูเป็นจริง"
+ notification_pink_map_britain_portugal_intractable_tooltip: "#header $notification_pink_map_britain_portugal_intractable_name$#!\n$TOOLTIP_DELIMITER$\n$notification_pink_map_britain_portugal_intractable_desc$"
+
+ notification_pink_map_britain_accepts_with_gift_name: "[SCOPE.sCountry('por_scope').GetName] ส่งมอบของขวัญ"
+ notification_pink_map_britain_accepts_with_gift_desc: "เจ้าหน้าที่ของ [SCOPE.sCountry('por_scope').GetAdjective] ได้ส่งงานศิลปะอันงดงามมาให้เราเพื่อตอบแทนการสนับสนุนแผนที่สีชมพูของเรา\n\n[concept_prestige] ของเราได้รับการเพิ่มพูนตามนั้น"
+ notification_pink_map_britain_accepts_with_gift_tooltip: "#header $notification_pink_map_britain_accepts_with_gift_name$#!\n$TOOLTIP_DELIMITER$\n$notification_pink_map_britain_accepts_with_gift_desc$"
+
+ notification_pink_map_britain_portugal_backs_down_name: "[SCOPE.sCountry('por_scope').GetName] ละทิ้งแผนที่สีชมพู"
+ notification_pink_map_britain_portugal_backs_down_desc: "[SCOPE.sCountry('por_scope').GetName] ได้ตัดสินใจละทิ้งแผนที่สีชมพู พวกเขาจะต้องมองหาที่อื่นเพื่อขยายอำนาจ\n\n[concept_prestige] ของเราได้รับการเพิ่มพูนตามนั้น"
+ notification_pink_map_britain_portugal_backs_down_tooltip: "#header $notification_pink_map_britain_portugal_backs_down_name$#!\n$TOOLTIP_DELIMITER$\n$notification_pink_map_britain_portugal_backs_down_desc$"
+
+ notification_pink_map_britain_accepts_with_favor_name: "[SCOPE.sCountry('por_scope').GetName] มอบค่าชดเชย"
+ notification_pink_map_britain_accepts_with_favor_desc: "[SCOPE.sCountry('por_scope').GetName] ได้ยอมรับคำร้องขอค่าชดเชยของเราเพื่อแลกกับการอนุมัติแผนที่สีชมพู"
+ notification_pink_map_britain_accepts_with_favor_tooltip: "#header $notification_pink_map_britain_accepts_with_favor_name$#!\n$TOOLTIP_DELIMITER$\n$notification_pink_map_britain_accepts_with_favor_desc$"
+
+ notification_pink_map_britain_portugal_ignores_name: "[SCOPE.sCountry('por_scope').GetName] เพิกเฉยต่อข้อเรียกร้องของเรา"
+ notification_pink_map_britain_portugal_ignores_desc: "ฝ่าย [SCOPE.sCountry('por_scope').GetAdjective] ได้ปฏิเสธข้อเรียกร้องของเรา โดยระบุถึงความมุ่งมั่นของพวกเขาในการทำให้แผนที่สีชมพูเป็นจริงโดยไม่มีข้อผูกมัดผ่อนปรนใด ๆ\n\n[concept_prestige] ของเราลดลง และ [concept_relations] กับ [SCOPE.sCountry('por_scope').GetNameNoFormatting] ได้รับความเสียหาย"
+ notification_pink_map_britain_portugal_ignores_tooltip: "#header $notification_pink_map_britain_portugal_ignores_name$#!\n$TOOLTIP_DELIMITER$\n$notification_pink_map_britain_portugal_ignores_desc$"
+
+ #15 Goa decision
+ portuguese_colonialism.15.t:1 "รัฐแห่งอินเดีย"
+ portuguese_colonialism.15.d:1 "การสำมะโนประชากรครั้งล่าสุดของ [SCOPE.sState('goa_scope').GetName] แสดงให้เห็นอย่างชัดเจนว่ารัฐนี้สมควรได้รับประกาศการรับรองอย่างเป็นทางการจากรัฐบาลเพื่อผนวกเข้าเป็นรัฐของ [SCOPE.sCountry('por_scope').GetAdjective]"
+ portuguese_colonialism.15.f: "เทศกาลคาร์นิวัลของกัว ซึ่งเป็นเทศกาลที่มีชีวิตชีก่อนช่วงเทศกาลมหาพรต เป็นมรดกตกทอดจากการปกครองของเราที่นำสองวัฒนธรรมมารวมกัน\n\n#italic Entrudo#!— ผู้คนพากันสาดน้ำ ขว้างไข่ และบางครั้งก็สาดของเหลวสีต่าง ๆ ใส่กันตามท้องถนน\n\n#italic มาสเคอเรด#!—ผู้เข้าร่วมสวมเครื่องแต่งกายและหน้ากากสีสันสดใส และเต้นรำไปตามเสียงดนตรีโปรตุเกสและกัว\n\n#italic เร็กซ์ โมมัส #!—รูปจำลอง “#bold กษัตริย์โมโม#!คำราม” เป็นประธานในงานเฉลิมฉลอง ประกาศวันแห่งการรื่นเริงก่อนเทศกาลมหาพรต"
+ portuguese_colonialism.15.a: "ดำเนินงานด้านการแปลงเป็นวัฒนธรรมโปรตุเกสต่อไป"
+ portuguese_colonialism.15.b: "จงให้ประชาชนของเราเจริญรุ่งเรือง"
+
+ #16 Macao decision
+ portuguese_colonialism.16.t: "การสนับสนุนทุนแก่มาเก๊า"
+ portuguese_colonialism.16.d: "มีรายงานเพิ่มขึ้นอย่างมีนัยสำคัญเกี่ยวกับ [SCOPE.sState('macao_scope').GetName] ที่สามารถบรรลุผลงานความสำเร็จทางเศรษฐกิจอันน่าประทับใจสำหรับรัฐขนาดเล็กเช่นนี้"
+ portuguese_colonialism.16.f: "บรรดานักธุรกิจจากทุกวัฒนธรรมและทุกสาขาอาชีพต่างพากันหลั่งไหลมายังตลาดและโถงประชุมของ [SCOPE.sState('macao_scope').GetNameNoFormatting] ในช่วงไม่กี่ปีที่ผ่านมา เพื่อพยายามคว้าโอกาสทางการค้ากับเจ้าของกิจการท้องถิ่น นักผจญภัยชาวโปรตุเกสและนายหน้าชาวกวางตุ้งปะปนกันในตรอกแคบ ๆ และริมน้ำที่พลุกพล่าน\n\nกลิ่นหอมของเครื่องเทศและไอทะเลเค็มคลอเคล้าไปกับการเจรจาต่อรองอันดุเดือดเหนือเหล้าข้าว"
+ portuguese_colonialism.16.a: "ส่งผู้บริหารที่มีประสบการณ์ไปกำกับดูแลการค้า"
+ portuguese_colonialism.16.b: "สิ่งที่พวกเขาต้องการคือสถาปนิกและช่างก่อสร้าง"
+
+ # Modifiers
+ portuguese_insists_on_pink_map_mod: "ผู้ยืนกรานในแผนที่สีชมพู"
+ portuguese_colonialism_populate_colonies_mod: "การตั้งถิ่นฐานในอาณานิคม"
+ portuguese_colonialism_populate_distant_state_mod: "การตั้งถิ่นฐานในรัฐห่างไกล"
+ portuguese_colonialism_ig_approval_mod: "อาณานิคมที่ประสบความสำเร็จ"
+ portuguese_colonialism_prestige_mod: "การตั้งอาณานิคมอันทรงเกียรติ"
+ portuguese_colonialism_failed_mod: "การตั้งอาณานิคมชายฝั่งที่ล้มเหลว"
+ portuguese_colonialism_failed_with_ambition_mod: "การเบี่ยงเบนความผิดสำหรับความล้มเหลว"
+ portuguese_sends_gbr_gift_for_approval_mod: "ส่งของขวัญงานศิลปะ"
+ gbr_receives_gift_from_portugal_for_approval_mod: "ได้รับของขวัญงานศิลปะ"
+ portuguese_backs_down_from_pursuing_the_pink_map_mod: "ระงับโครงการแผนที่สีชมพู"
+ portuguese_refuses_to_back_down_from_pursuing_the_pink_map_mod: "ความล้มเหลวในการโน้มน้าวทางการทูต"
+ portuguese_refuses_to_back_down_from_pursuing_the_pink_map_ig_mod: "รัฐบาลปฏิเสธที่จะจัดตั้งอาณานิคม"
+ portuguese_successful_pink_map_campaign_mod: "ทำให้แผนที่สีชมพูเป็นจริง"
+ portuguese_arrogant_ruler_successful_pink_map_campaign_mod: "ผู้บงการแผนที่สีชมพู"
+ portuguese_ruler_ig_successful_pink_map_campaign_mod: "แผนที่สีชมพูที่ประสบความสำเร็จ"
+ portuguese_failed_pink_map_campaign_mod: "การรณรงค์แผนที่สีชมพูที่ล้มเหลว"
+ portuguese_failed_armed_forces_blamed_pink_map_campaign_mod: "ตำหนิกองทัพสำหรับความล้มเหลว"
+ portuguese_failed_armed_forces_pink_map_campaign_mod: "ถูกตำหนิว่าทำแผนที่สีชมพูล้มเหลว"
+ portuguese_colonialism_gbr_forces_por_to_back_down_mod: "ถอยกลับจากแผนที่สีชมพู"
+ portuguese_embraced_goa_migration_mod: "สนับสนุนการแปลงเป็นวัฒนธรรมโปรตุเกส"
+ portuguese_embraced_sol_mod: "การมอบความดีความชอบ"
+ portuguese_funded_macao_trade_capacity_mod: "ผู้กำกับดูแลที่มีประสบการณ์"
+ portuguese_funded_construction_mod: "สถาปนิกและช่างก่อสร้าง"
+ portuguese_funded_macao_expense_mod: "การสนับสนุนทุนแก่มาเก๊า"
+ modifier_portuguese_colonialism_refused: "ปฏิเสธโครงการอาณานิคม"
+
+ # TTs
+ portuguese_colonialism_je_completed_tt: "คำตัดสินใจใหม่ในการยืนยันสิทธิ์ทางการทูตเพื่อจัดตั้งอาณานิคมในระเบียงทางเดินระหว่างอาณาเขตแอฟริกาตะวันตกและตะวันออก"
+
+ # Treaties
+ treaty_name_the_pink_map_treaty: "สนธิสัญญาแผนที่สีชมพู"

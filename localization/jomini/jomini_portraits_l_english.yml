@@ -1,0 +1,6 @@
+﻿l_english: 
+ SETTING_ANIMATED_PORTRAITS: "ตัวละครเคลื่อนไหว"
+ SETTING_ANIMATED_PORTRAITS_TOOLTIP: "#T $SETTING_ANIMATED_PORTRAITS$\n#!กำหนดว่าตัวละครที่โดดเด่นควรจะเคลื่อนไหวหรือไม่\n\nการปิดใช้งานอาจช่วยเพิ่มประสิทธิภาพได้"
+ SETTING_PORTRAITS_SSAO: "SSAO ของตัวละคร"
+ SETTING_PORTRAITS_SSAO_TOOLTIP: "#T $SETTING_PORTRAITS_SSAO$\n#!กำหนดว่าจะใช้ screen space ambient occlusion กับภาพบุคคลหรือไม่\n\nการปิดใช้งานอาจช่วยเพิ่มประสิทธิภาพได้"
+ 

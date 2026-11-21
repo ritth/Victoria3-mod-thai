@@ -1,0 +1,1026 @@
+﻿l_english: 
+
+  objective_great_game: "เดอะเกรตเกม"
+  objective_great_game_desc: "ศตวรรษใหม่นี้ถือเป็นจุดเริ่มต้นของความขัดแย้งอันยาวนานที่เกิดขึ้นทั่วทั้งทวีปที่ใหญ่ที่สุดในโลก ผ่านอุบายสงคราม การทำศึก และการทูตอันแยบยล จงนำพารัสเซียและบริเตนเข้าครอบงำเอเชีย หรือนำพาอัฟกานิสถานหรือเปอร์เซียไปสู่เส้นทางแห่งอธิปไตย"
+
+  objective_great_game_idle_header: "ดำเนินต่อไปบนเส้นทางของคุณ"
+  objective_great_game_idle_hint: "ความท้าทายเพิ่มเติมจะปรากฏขึ้นในที่สุด"
+
+  objective_great_game_name_RUS: "#v $RUS$#!"
+  objective_great_game_desc_RUS: "#lore $RUS_FLAVOR_TEXT$#!"
+  objective_great_game_name_GBR: "#v $GBR$#!"
+  objective_great_game_desc_GBR: "#lore $GBR_FLAVOR_TEXT$#!"
+  objective_great_game_name_PER: "#v $PER$#!"
+  objective_great_game_desc_PER: "#lore $PER_FLAVOR_TEXT$#!"
+  objective_great_game_name_KAB: "#v $KAB$#!"
+  objective_great_game_desc_KAB: "#lore $KAB_FLAVOR_TEXT$#!"
+  objective_great_game_name_KAN: "#v $KAN$#!"
+  objective_great_game_desc_KAN: "#lore $KAN_FLAVOR_TEXT$#!"
+  objective_great_game_name_HER: "#v $HER$#!"
+  objective_great_game_desc_HER: "#lore $HER_FLAVOR_TEXT$#!"
+
+  modifier_great_game_victor: "ชัยชนะในเดอะเกรตเกม"
+  modifier_great_game_defeated: "ความพ่ายแพ้ในเดอะเกรตเกม"
+  modifier_great_game_stalemate: "การคุมเชิงในเดอะเกรตเกม"
+
+  gg_core.1.t: "ชัยชนะอันยิ่งใหญ่"
+  gg_core.1.d: "ด้วยอุบายสงคราม การทูตอันแยบยล และการทำศึกอันเด็ดขาด เราได้นำพาเดอะเกรตเกมไปสู่บทสรุปที่น่าพอใจ ชัยชนะของเราได้นำมาซึ่งเกียรติยศแก่ [ROOT.GetCountry.GetName] และความอัปยศอดสูแก่ [SCOPE.sCountry('opponent_scope').GetName] ในเวทีโลก"
+  gg_core.1.f: "บัดนี้ แม้แต่หนังสือพิมพ์ของ [SCOPE.sCountry('opponent_scope').GetAdjectiveNoFormatting] ก็กล่าวเช่นนั้น พาดหัวข่าวที่เคยปั่นให้ความพ่ายแพ้อันใหญ่หลวงกลายเป็นชัยชนะอันแนบเนียนและการล้างแค้น ดูเหมือนจะซบเซาลง รายงานข่าวต่างประเทศอย่างเคร่งขรึมราวกับว่าอำนาจของ [ROOT.GetCountry.GetAdjectiveNoFormatting] เป็นสิ่งที่ดำรงอยู่เสมอมา ท่านทูตมองกองหนังสือพิมพ์ แล้วหันไปหาเสมียนที่แทบจะระงับความตื่นเต้นของตนเองไว้ไม่อยู่\n\n"เอามาให้ข้าฉบับหนึ่ง" เขากล่าว "ข้าอยากจะเอามันไปติดไว้บนผนัง""
+  gg_core.1.a: "อัญมณีบนมงกุฎของเราที่ไม่มีใดเทียม"
+
+  gg_core.2.t: "ความพ่ายแพ้อันใหญ่หลวง"
+  gg_core.2.d: "ชัยชนะอันเด็ดขาดของ [SCOPE.sCountry('opponent_scope').GetAdjective] ทั่วทั้งสมรภูมิแห่งเดอะเกรตเกมได้สร้างความอัปยศอดสูอย่างใหญ่หลวงแก่ [ROOT.GetCountry.GetName] ในเวทีโลก ความขัดแย้งได้สิ้นสุดลงแล้ว และมันจบลงด้วยความพ่ายแพ้ของเรา"
+  gg_core.2.f: ""เราใช้เวลาหลายทศวรรษที่ผ่านมาในฝันกลางวันอันงดงาม สะดุดจากความผิดพลาดในการแทรกแซงอย่างไร้ศิลปะครั้งหนึ่งไปสู่อีกครั้งหนึ่งอย่างไม่มีเป้าหมาย มือข้างหนึ่งเราไขว่คว้าเป้าหมายที่อยู่เกินเอื้อม ส่วนอีกข้างก็ผลักไสผู้ที่เคยเปิดรับเราออกไป เดอะเกรตเกมไม่มีทางที่จะชนะได้เลย ความล้มเหลวในช่วงแรกของเราได้บั่นทอนเราไปนานแล้วก่อนที่เราจะเห็นว่ามันคืออะไร ก่อนที่เราจะตระหนักด้วยซ้ำว่าเรากำลังเล่นเกมอยู่""
+  gg_core.2.a: "วันคืนอันสงบสุขของเราได้ผ่านพ้นไปแล้วหรือ?"
+
+  gg_core.3.t: "การคุมเชิง"
+  gg_core.3.d: "แม้จะมีการใช้จ่ายมหาศาลในการต่อสู้เพื่ออิทธิพลระหว่างประเทศ แต่ทั้ง [ROOT.GetCountry.GetName] และ [SCOPE.sCountry('opponent_scope').GetName] ก็ไม่สามารถได้รับชัยชนะอย่างเด็ดขาดในเดอะเกรตเกมได้ ทั้งสองฝ่ายต่างบอบช้ำจากความขัดแย้งและไม่สามารถเอาชนะอีกฝ่ายได้"
+  gg_core.3.f: "แม้กระทั่งก่อนที่เกมจะดำเนินมาถึงครึ่งทาง ก็ได้มีหนังสือเปิดโปงเรื่องราวเกี่ยวกับมันตีพิมพ์ออกมาแล้ว บันทึกของนักสำรวจ ครุ่นคิดเกี่ยวกับสิ่งที่พวกเขาได้เห็นในบูคาราหรือคาบูล ไม่เคยมีฉันทามติใด ๆ เกิดขึ้น แม้ว่าจะมีช่วงเวลาที่ชัยชนะชั่วครู่ชั่วยามทำให้การประกาศความได้เปรียบของอังกฤษหรือรัสเซียเป็นที่นิยมก็ตาม\n\nอย่างไรก็ตาม บัดนี้ฉันทามติหนึ่งกำลังก่อตัวขึ้น และเป็นฉันทามติที่ไม่มีชาติใดภาคภูมิใจเลย นั่นคือเดอะเกรตเกมเป็นเรื่องโง่เขลา จากจุดนั้น มันจะเป็นเพียงก้าวสั้น ๆ ไปสู่เกมใหม่ เกมแห่งการหาตัวนักการเมืองมารับผิด"
+  gg_core.3.a: "ได้ไม่คุ้มเสีย"
+
+  gg_core.4.t: "ไม่มีเกมอีกต่อไป"
+  gg_core.4.d: "เดอะเกรตเกมซึ่งครั้งหนึ่งเคยปฏิบัติต่อบ้านเกิดของเราดั่งสนามประลองระหว่างมหาอำนาจต่างชาติได้มาถึงจุดสิ้นสุดแล้ว กองกำลัง [SCOPE.sCountry('russia_scope').GetAdjective] และ [SCOPE.sCountry('britain_scope').GetAdjective] ชุดสุดท้ายได้ออกจากเอเชียกลางไปแล้ว โดยถูกขับไล่ออกไปไม่ใช่ด้วยเล่ห์กลของอีกฝ่าย แต่ด้วยน้ำมือของเราเอง"
+  gg_core.4.f: "ในยุคนี้ หนังสือพิมพ์หาได้ง่ายขึ้น ท่านรัฐมนตรีได้สะสมไว้มากมาย ไม่ว่าจะเป็น Times of [SCOPE.sCountry('britain_scope').GetCapital.GetCityHubName], [SCOPE.sCountry('russia_scope').GetCapital.GetCityHubName] Record, และ Correspondent จากปารีส สัปดาห์ที่แล้ว พวกเขารายงานเกี่ยวกับการกลับมาของคณะสำรวจทางทหาร สัปดาห์นี้ เกี่ยวกับการลาออกของคู่ตำแหน่งของเขาใน [SCOPE.sCountry('britain_scope').GetAdjectiveNoFormatting] เรื่องราวเล็ก ๆ น้อย ๆ นับสิบเรื่องซึ่งบ่งบอกถึงความจริงอันเจ็บปวดของพวกเขา พวกเขาล้มเหลว และกำลังพยายามรักษาหน้า พวกเขาผู้หยิ่งทะนงตลอดมา อาจไม่เต็มใจที่จะพูดออกมาตรง ๆ แต่เขาก็รู้ดี และเขาคาดว่าประชาชนของพวกเขาเองก็รู้เช่นกัน"
+  gg_core.4.a: "บัดนี้และตลอดไป พวกเขาจะปฏิบัติต่อเราอย่างเท่าเทียม"
+
+  notification_great_game_loss_to_natives_name: "ความพ่ายแพ้ในเดอะเกรตเกม"
+  notification_great_game_loss_to_natives_desc: "ความพยายามของ [SCOPE.sCountry('gg_winner_scope').GetName] ได้นำไปสู่การล่มสลายของอิทธิพลของเราใน #b เปอร์เซีย#! และ #b เอเชียกลาง#! ด้วยเหตุนี้ เดอะเกรตเกมจึงไม่สามารถดำเนินต่อไปได้"
+  notification_great_game_loss_to_natives_tooltip: "#header $notification_great_game_loss_to_natives_name$#!\n$TOOLTIP_DELIMITER$\n$notification_great_game_loss_to_natives_desc$"
+
+  modifier_european_military_assistance: "ความช่วยเหลือทางทหารจากยุโรป"
+  modifier_afghan_military_training_costs: "การสนับสนุนผู้ท้าชิงชาวอัฟกัน"
+  all_pashtun_or_tajik_countries_puppeted_tt: "ทุก [Concept('concept_country', '$concept_countries$')] ของวัฒนธรรม [GetCulture('pashtun').GetName] หรือ [GetCulture('tajik').GetName] ใน [concept_strategic_region] [SCOPE.sStrategicRegion('persia_region').GetName] ล้วนเป็น [Concept('concept_subject', '$concept_subjects$')] ของเรา"
+
+  je_maintain_afghan_protectorate: "รักษาดินแดนในอารักขาอัฟกานิสถาน"
+  je_maintain_afghan_protectorate_reason: "ดินแดนชายแดนบนภูเขาระหว่างอนุทวีปอินเดียและทุ่งหญ้าสเตปป์แห่งเอเชียกลางถือกุญแจสำคัญในการสร้างพรมแดนที่มั่นคงและได้เปรียบต่อคู่แข่งของเรา เพื่อรักษาผลประโยชน์และเส้นทางในการโจมตีฝ่ายตรงข้าม เราต้องได้มาซึ่ง [Concept('concept_subject', '$concept_subjects$')] ที่มีเสถียรภาพทั่วทั้งภูมิภาคอัฟกานิสถาน"
+  je_maintain_afghan_protectorate_goal: "สถาปนาและรักษาสัมพันธ์ในฐานะ [concept_subject] กับทุกชาติอัฟกานิสถานเป็นเวลา #variable 10 ปี#!"
+
+  je_consolidate_afghanistan_objective: "ผนวกอัฟกานิสถาน"
+  je_consolidate_afghanistan_objective_reason: "พรมแดนที่ไม่ชัดเจนของอัฟกานิสถานก่อให้เกิดโอกาสสำหรับวิกฤตการณ์และสงครามทำลายล้างในปามีร์ เพื่อรักษาเสถียรภาพของพรมแดนระหว่างเรากับคู่แข่ง เราต้องร่วมมือกันเพื่อสร้างรัฐอัฟกานิสถานให้มั่นคง"
+
+  je_consolidate_afghanistan: "การปักปันเขตแดนปามีร์"
+  je_consolidate_afghanistan_reason: "พรมแดนที่หละหลวมและไม่ชัดเจนของรัฐต่าง ๆ ในอัฟกานิสถานได้กลายเป็นชนวนของความขัดแย้งภายในภูมิภาคปามีร์ การเจรจากับ [SCOPE.sCountry('rival_gp_scope').GetName] เพื่อปักปันเขตแดนของอัฟกานิสถานที่เป็นที่ยอมรับในระดับสากลจะช่วยลดความเสี่ยงของสงครามในปามีร์ได้อย่างมาก\n\nข้อเสนอของ [ROOT.GetCountry.GetAdjective]:\n• #v $AFG$#! จะสละการอ้างสิทธิ์ทั้งหมดนอกเหนือจากพรมแดนที่ได้รับการยอมรับ\n[SCOPE.GetRootScope.GetCountry.GetCustom('afghanistan_delineation_northern_proposal')]\n[SCOPE.GetRootScope.GetCountry.GetCustom('afghanistan_delineation_southeastern_proposal')][SCOPE.GetRootScope.GetCountry.GetCustom('afghanistan_delineation_offer_compensation')][SCOPE.GetRootScope.GetCountry.GetCustom('afghanistan_delineation_threaten_reprisals')]\n\nข้อเสนอของ [SCOPE.sCountry('rival_gp_scope').GetName]:\n• #v $AFG$#! จะสละการอ้างสิทธิ์ทั้งหมดนอกเหนือจากพรมแดนที่ได้รับการยอมรับ\n[SCOPE.sCountry('rival_gp_scope').GetCustom('afghanistan_delineation_northern_proposal')]\n[SCOPE.sCountry('rival_gp_scope').GetCustom('afghanistan_delineation_southeastern_proposal')][SCOPE.sCountry('rival_gp_scope').GetCustom('afghanistan_delineation_offer_compensation')][SCOPE.sCountry('rival_gp_scope').GetCustom('afghanistan_delineation_threaten_reprisals')]"
+
+  afghanistan_delimitatation_no_proposal_southeast: "• ไม่มีข้อเสนอสำหรับพื้นที่ตะวันออกเฉียงใต้ของ #v $AFG$#!"
+  afghanistan_delimitatation_durand_line: "• พรมแดนตะวันออกเฉียงใต้ของ #v $AFG$#! จะสิ้นสุดทางตะวันออกของ #bold ปาทานิสถาน#! #bold เควตตา#! และ #bold บะลูจิสถาน#!"
+  afghanistan_delimitatation_indus_river_line: "• พรมแดนตะวันออกเฉียงใต้ของ #v $AFG$#! จะถูกลากตามแนวแม่น้ำสินธุ"
+  afghanistan_delimitatation_status_quo_southeast: "• พรมแดนตะวันออกเฉียงใต้ในปัจจุบันของ #v $AFG$#! จะได้รับการยอมรับในระดับสากล"
+
+  afghanistan_delimitatation_no_proposal_north: "• ไม่มีข้อเสนอสำหรับพื้นที่ทางเหนือของ #v $AFG$#!"
+  afghanistan_delimitatation_torkestan_line: "• พรมแดนทางเหนือของ #v $AFG$#! จะสิ้นสุดทางใต้ของเทือกเขาทอร์เกสถานใน #bold บัลข์#!"
+  afghanistan_delimitatation_amu_darya_line: "• พรมแดนทางเหนือของ #v $AFG$#! จะถูกลากตามแนวแม่น้ำอามูดาร์ยาและที่ราบสูงการาบิล"
+  afghanistan_delimitatation_status_quo_north: "• พรมแดนทางเหนือในปัจจุบันของ #v $AFG$#! จะได้รับการยอมรับในระดับสากล"
+
+  afghanistan_delimitatation_blank: ""
+
+  afghanistan_delimitatation_compensation: "\n• ค่าปฏิกรรมสงครามจำนวนมากจะถูกเสนอให้แก่ #v $AFG$#! เพื่อแลกกับดินแดนที่สูญเสียไป"
+
+  afghanistan_delimitatation_reprisals: "\n• #v $AFG$#! จะได้รับแจ้งว่าการไม่เต็มใจที่จะเจรจาต่ออาจต้องเผชิญกับการใช้กำลังทหารเพื่อบังคับใช้เงื่อนไขสนธิสัญญา"
+
+  retract_delimitation_treaty_tt: ""
+
+  je_unify_afghanistan_objective: "รวมชาติอัฟกานิสถาน"
+  je_unify_afghanistan_objective_reason: "การล่มสลายของจักรวรรดิดูรานีได้ทิ้งให้อัฟกานิสถานอยู่ในสภาวะสงครามกลางเมืองอย่างต่อเนื่องระหว่างผู้ท้าชิงบัลลังก์รายย่อย เพื่อป้องกันมหาอำนาจยุโรปที่รุกล้ำเข้ามา เราต้องสร้างรัฐอัฟกานิสถานที่รวมเป็นหนึ่งและยั่งยืน"
+
+  je_unify_afghanistan: "การรวมชาติอัฟกานิสถาน"
+  je_unify_afghanistan_reason: "วิกฤตการณ์สืบราชบัลลังก์ที่เกิดขึ้นจากการสวรรคตของติมูร์ ชาห์ ดูรานี ในปี ค.ศ. 1793 ได้ผลักดันให้อดีตจักรวรรดิดูรานีเข้าสู่ยุคแห่งสงครามกลางเมืองที่ไม่สิ้นสุด ด้วยภัยคุกคามจากมหาอำนาจยุโรปที่รุกล้ำเข้ามาจากทุกทิศทาง เราจึงต้องรับภาระในการยุติยุคแห่งราชรัฐที่ทำสงครามกันนี้ และสร้างอัฟกานิสถานที่เป็นปึกแผ่นขึ้นมาใหม่\n\nในขณะที่การร้องขอความช่วยเหลือจาก [concept_great_power] ของยุโรปในการรวมชาติอาจทำให้เราได้รับการสนับสนุนจากพวกเขา แต่ #bold ศัตรู#! ของพวกเขาก็จะกลายเป็นปรปักษ์ต่อเป้าหมายของเรามากขึ้น"
+
+  state_is_bordering_afghanistan_tt: "ประเทศของเรา หรือหนึ่งใน [Concept('concept_subject', '$concept_subjects$')] ของเรามี [concept_state] ที่มีพรมแดนติดกับ #v $AFG$#!"
+  is_bordering_afghanistan_tt: "ประเทศของเรา หรือหนึ่งใน [Concept('concept_subject', '$concept_subjects$')] ของเรามีพรมแดนติดกับ #v $AFG$#!"
+  another_gp_is_bordering_afghanistan_tt: "[concept_great_power] ต่างชาติ หรือหนึ่งใน [Concept('concept_subject', '$concept_subjects$')] ของตน มีพรมแดนติดกับ #v $AFG$#!"
+
+  first_gp_approves_tt: "[SCOPE.sCountry('gp_scope').GetName] อนุมัติ #bold สนธิสัญญาการปักปันเขตแดน#!"
+  second_gp_approves_tt: "[SCOPE.sCountry('rival_gp_scope').GetName] อนุมัติ #bold สนธิสัญญาการปักปันเขตแดน#!"
+  afghanistan_approves_tt: "[SCOPE.sCountry('afghanistan_scope').GetName] อนุมัติ #bold สนธิสัญญาการปักปันเขตแดน#!"
+
+  je_consolidate_afghanistan_durand_line: "แบ่งแยกปาทานิสถาน"
+  je_consolidate_afghanistan_durand_line_desc: "การลากเส้นแบ่งครึ่งภูมิภาคที่พูดภาษาปาทานในเอเชียกลางจะทำให้อัฟกานิสถานไม่มีทางออกสู่ทะเลและจัดการได้ง่ายขึ้นมาก"
+
+  je_consolidate_afghanistan_indus_line: "เสนอแนวแม่น้ำสินธุ"
+  je_consolidate_afghanistan_indus_line_desc: "การลากเส้นพรมแดนเลียบฝั่งตะวันตกของแม่น้ำสินธุจะรวบรวมภูมิภาคที่พูดภาษาปาทานในอินเดียไว้ภายในอัฟกานิสถาน และทำให้รัฐอัฟกันมีทางออกสู่ทะเล"
+
+  je_consolidate_afghanistan_southeast_status_quo: "เสนอคงสถานะเดิมในตะวันออกเฉียงใต้"
+  je_consolidate_afghanistan_southeast_status_quo_desc: "การยอมรับพรมแดนโดยพฤตินัยในปัจจุบันของอัฟกานิสถานจะช่วยให้ความร่วมมือของอัฟกานิสถานมั่นคงขึ้น โดยต้องแลกกับดินแดนที่อาจได้รับ"
+
+  je_consolidate_afghanistan_torkestan_line: "ร้องขอเทือกเขาทอร์เกสถาน"
+  je_consolidate_afghanistan_torkestan_line_desc: "การลากเส้นพรมแดนตามแนวเทือกเขาทอร์เกสถานจะช่วยรักษาพื้นที่ส่วนใหญ่ของปามีร์ตอนใต้และส่วนที่พูดภาษาทาจิกของอัฟกานิสถานไว้ให้เรา โดยต้องแลกกับการมีพรมแดนติดกับภูมิภาคแคชเมียร์โดยตรง"
+
+  je_consolidate_afghanistan_amu_darya_line: "เสนอแนวแม่น้ำอามูดาร์ยา"
+  je_consolidate_afghanistan_amu_darya_line_desc: "การลากเส้นพรมแดนตามแนวแม่น้ำอามูดาร์ยาจะเป็นแนวกันชนที่มั่นคงระหว่างทาจิกิสถานและแคชเมียร์ โดยต้องแลกกับการสละดินแดนใด ๆ ที่เราอาจควบคุมอยู่ทางใต้ของแม่น้ำ"
+
+  je_consolidate_afghanistan_north_status_quo: "เสนอคงสถานะเดิมในตอนเหนือ"
+  je_consolidate_afghanistan_north_status_quo_desc: "การยอมรับพรมแดนโดยพฤตินัยในปัจจุบันของอัฟกานิสถานจะช่วยให้ความร่วมมือของอัฟกานิสถานมั่นคงขึ้น โดยต้องแลกกับดินแดนที่อาจได้รับ"
+
+  je_consolidate_afghanistan_approve_of_treaty: "อนุมัติข้อเสนอปัจจุบัน"
+  je_consolidate_afghanistan_approve_of_treaty_desc: "เราได้ระบุ #bold ข้อเสนอสนธิสัญญา#! ที่เราต้องการทั้งหมดแล้ว และจะนำเสนอฉบับของเราเพื่อประเมินผล"
+
+  je_consolidate_afghanistan_retract_treaty: "ถอนข้อเสนอปัจจุบัน"
+  je_consolidate_afghanistan_retract_treaty_desc: "เราต้องการถอน #bold ข้อเสนอสนธิสัญญา#! ปัจจุบันของเราและแก้ไขสนธิสัญญา"
+
+  je_consolidate_afghanistan_offer_compensation: "เสนอค่าชดเชย"
+  je_consolidate_afghanistan_offer_compensation_desc: "การให้ความช่วยเหลือทางการเงินแก่รัฐอัฟกันจะเป็นการจูงใจให้พวกเขายอมรับการไกล่เกลี่ยของเรา และให้ค่าชดเชยสำหรับการสูญเสียดินแดนที่อาจเกิดขึ้น"
+
+  je_consolidate_afghanistan_threaten_reprisals: "ขู่ตอบโต้"
+  je_consolidate_afghanistan_threaten_reprisals_desc: "รัฐอัฟกันไม่ได้อยู่ในฐานะที่จะเจรจาต่อรองได้ เราต้องเตือนให้พวกเขารู้ถึงตำแหน่งของตนในโลกเมื่อเทียบกับเรา"
+
+  already_approved_of_treaty_tt: "ยังไม่ได้ #bold อนุมัติ#! #bold ข้อเสนอสนธิสัญญา#!"
+  proposed_partition_plan_tt: "ฝ่ายใดฝ่ายหนึ่งได้เสนอข้อเสนอสำหรับพรมแดนของ #v $AFG$#!"
+
+  unlock_additional_proposals_for_afghanistan_tt: "#bold ข้อเสนอสนธิสัญญา#! เพิ่มเติมเกี่ยวกับ #v $AFG$#! จะถูกปลดล็อก"
+  reset_afghan_treaty_tt: "#bold ข้อเสนอสนธิสัญญา#! ปัจจุบันทั้งหมดจะถูก #bold รีเซ็ต#!"
+  approve_of_delimitation_treaty_tt: "เราจะ #bold อนุมัติ#! เงื่อนไขด้านล่าง:"
+
+  negotiations_failure_tt: "การเจรจาจะ #bold ล้มเหลว#!"
+
+  if_treaty_process_succeeds_tt: "หาก [concept_journal_entry] นี้ #bold เสร็จสิ้น#! สำเร็จ:"
+
+  if_treaty_process_fails_tt: "หาก [concept_journal_entry] นี้ #bold หมดเวลา#!:"
+
+  je_afghan_unification_appeal_to_russia_button: "ร้องขอต่อ #v $RUS$#!"
+  je_afghan_unification_appeal_to_russia_button_desc: "ร้องขอให้รัฐบาลรัสเซียให้ความช่วยเหลือเราในการรวมชาติอัฟกานิสถาน"
+  je_afghan_unification_appeal_to_britain_button: "ยื่นคำร้องต่อ #v $GBR$#! เพื่อขอความช่วยเหลือ"
+  je_afghan_unification_appeal_to_britain_button_desc: "ร้องขอให้รัฐบาลบริติชให้ความช่วยเหลือเราในการรวมชาติอัฟกานิสถาน"
+
+  has_formed_afghanistan_tt: "ได้ก่อตั้งชาติ #v $AFG$#! แล้ว"
+
+  afghanistan_exists_tt: "ชาติ #v $AFG$#! มีอยู่"
+
+  afghanistan_borders_tt: "พรมแดนของ #v $AFG$#! ได้รับการยอมรับในระดับสากลแล้ว"
+
+  AFG_appealed_to_RUS_tt: "ไม่มีคำร้องขอความช่วยเหลือที่ค้างอยู่หรือได้รับการยอมรับจาก #v $RUS$#!"
+  AFG_appealed_to_GBR_tt: "ไม่มีคำร้องขอความช่วยเหลือที่ค้างอยู่หรือได้รับการยอมรับจาก #v $GBR$#!"
+  opposes_rus_in_diplo_play_tt: "ไม่ได้ต่อต้าน #v $RUS$#! ใน [concept_diplomatic_play]"
+  opposes_gbr_in_diplo_play_tt: "ไม่ได้ต่อต้าน #v $GBR$#! ใน [concept_diplomatic_play]"
+
+  status_quo_north_tt: "พรมแดน #bold ทางเหนือ#! ปัจจุบันของ #v $AFG$#! จะยังคงไม่เปลี่ยนแปลง"
+  status_quo_southeast_tt: "พรมแดน #bold ตะวันออกเฉียงใต้#! ปัจจุบันของ #v $AFG$#! จะยังคงไม่เปลี่ยนแปลง"
+
+  harsh_relations_penalty_afghanistan_tt: "มหาอำนาจผู้เจรจาทั้งสองอาจดำเนินการตามคำขู่เรื่อง #bold การตอบโต้ทางทหาร#! ของตน"
+  harsh_relations_penalty_negotiating_power_tt: "#v $AFG$#! ได้เพิกเฉยต่อคำขู่เรื่อง #bold การตอบโต้ทางทหาร#! ของเรา"
+
+  if_treaty_process_fails_relations_hit_tt: "หาก #v $AFG$#! ปฏิเสธ #bold ข้อเสนอสนธิสัญญา#! นี้ [concept_relations] ของเราจะได้รับผลกระทบอย่างรุนแรง"
+
+  conflicting_treaty_proposal_north_tt: "#bold ข้อเสนอสนธิสัญญา#! ของเราสำหรับ #bold พรมแดนทางเหนือ#! ไม่ขัดแย้งกับข้อเสนอของ [SCOPE.sCountry('rival_gp_scope').GetAdjective]"
+
+  conflicting_treaty_proposal_southwest_tt: "#bold ข้อเสนอสนธิสัญญา#! ของเราสำหรับ #bold พรมแดนตะวันตกเฉียงใต้#! ไม่ขัดแย้งกับข้อเสนอของ [SCOPE.sCountry('rival_gp_scope').GetAdjective]"
+
+  is_not_already_negotiating_tt: "ไม่ได้กำลังหารือประเด็นนี้อยู่แล้ว"
+
+  je_consolidate_afghanistan_resolve_northern_conflict: "แก้ไขความขัดแย้งพรมแดนทางเหนือ"
+  je_consolidate_afghanistan_resolve_northern_conflict_desc: "ประนีประนอมความแตกต่างระหว่างข้อเสนอของเราสำหรับทางเหนือของอัฟกานิสถานกับข้อเสนอของคู่แข่ง"
+  je_consolidate_afghanistan_resolve_southwest_conflict: "แก้ไขความขัดแย้งพรมแดนตะวันตกเฉียงใต้"
+  je_consolidate_afghanistan_resolve_southwest_conflict_desc: "ประนีประนอมความแตกต่างระหว่างข้อเสนอของเราสำหรับทางตะวันตกเฉียงใต้ของอัฟกานิสถานกับข้อเสนอของคู่แข่ง"
+
+  AFG_no_other_afghan_nation_appealing_rus_tt: "ไม่มี [concept_country] อัฟกันอื่นใดกำลังร้องขอต่อ #v $RUS$#!"
+  AFG_no_other_afghan_nation_appealing_gbr_tt: "ไม่มี [concept_country] อัฟกันอื่นใดกำลังร้องขอต่อ #v $GBR$#!"
+
+  not_receiving_aid_tt: "ยังไม่ได้รับความช่วยเหลือทางทหารจากต่างชาติ"
+
+  abandon_proposed_torkestan_line_tt: "#bold ข้อเสนอสนธิสัญญา#! ของเราที่จะยึด #bold เทือกเขาทอร์เกสถาน#! จะถูกลบออก"
+  abandon_proposed_amu_darya_line_tt: "#bold ข้อเสนอสนธิสัญญา#! ของเราสำหรับ #bold แนวแม่น้ำอามูดาร์ยา#! จะถูกลบออก"
+  abandon_proposed_status_quo_north_tt: "#bold ข้อเสนอสนธิสัญญา#! ของเราสำหรับ #bold คงสถานะเดิมในตอนเหนือ#! จะถูกลบออก"
+  abandon_proposed_durand_line_tt: "#bold ข้อเสนอสนธิสัญญา#! ของเราที่จะ #bold แบ่งแยกปาทานิสถาน#! จะถูกลบออก"
+  abandon_proposed_indus_line_tt: "#bold ข้อเสนอสนธิสัญญา#! ของเราสำหรับ #bold แนวแม่น้ำสินธุ#! จะถูกลบออก"
+  abandon_proposed_status_quo_tt:1 "ข้อเสนอสนธิสัญญาของเราสำหรับ #bold การคงสถานะเดิมในตะวันออกเฉียงใต้#! จะถูกลบออก"
+
+  force_opponent_to_renegotiate_tt: "[SCOPE.sCountry('sender_scope').GetName] จะถูกบังคับให้เจรจา #bold ข้อเสนอสนธิสัญญา#! ของตนใหม่"
+
+  afghanistan_abandon_claims_tt: "#v $AFG$#! จะสละการอ้างสิทธิ์ทั้งหมดนอกเหนือจากพรมแดนที่ได้รับการยอมรับ"
+
+  notification_afghanistan_assistance_request_accepted_name: "[SCOPE.sCountry('relevant_country').GetName] ยอมรับคำร้องขอการสนับสนุน"
+  notification_afghanistan_assistance_request_accepted_desc: "[SCOPE.sCountry('relevant_country').GetName] ได้ยอมรับคำร้องขอการสนับสนุนของเราในการรวมชาติอัฟกานิสถาน ตอนนี้พวกเขามีแนวโน้มที่จะมาช่วยเหลือเรามากขึ้น"
+  notification_afghanistan_assistance_request_accepted_tooltip: "#header $notification_afghanistan_assistance_request_accepted_name$#!\n$TOOLTIP_DELIMITER$\n$notification_afghanistan_assistance_request_accepted_desc$"
+
+  notification_afghanistan_assistance_request_rejected_name: "[SCOPE.sCountry('relevant_country').GetName] ปฏิเสธคำร้องขอการสนับสนุน"
+  notification_afghanistan_assistance_request_rejected_desc: "[SCOPE.sCountry('relevant_country').GetName] ได้ส่งคำตอบทั่วไปต่อคำร้องขอการสนับสนุนของเราในการรวมชาติอัฟกานิสถาน โดยระบุว่าพวกเขาไม่สามารถให้ความช่วยเหลือได้ในเวลานี้"
+  notification_afghanistan_assistance_request_rejected_tooltip: "#header $notification_afghanistan_assistance_request_rejected_name$#!\n$TOOLTIP_DELIMITER$\n$notification_afghanistan_assistance_request_rejected_desc$"
+
+  AFG_GBR_support_request_rejected_tt: "ไม่ได้ร้องขอการสนับสนุนจาก #v $GBR$#! ในช่วง #variable 10 ปี#! ที่ผ่านมา"
+  AFG_RUS_support_request_rejected_tt: "ไม่ได้ร้องขอการสนับสนุนจาก #v $RUS$#! ในช่วง #variable 10 ปี#! ที่ผ่านมา"
+
+  AFG_appeal_accept_tt: "พวกเขาจะมีแนวโน้มที่จะสานสัมพันธ์เชิงบวกกับคุณมากขึ้น และคุณจะเป็นหนี้ [concept_obligation] แก่พวกเขา"
+
+  gg_afghanistan.1.t: "ข้อตกลง [SCOPE.sCountry('gp_scope').GetAdjectiveNoFormatting]-[SCOPE.sCountry('rival_gp_scope').GetAdjectiveNoFormatting]"
+  gg_afghanistan.1.d: "[Concept('concept_great_power','$concept_great_powers$')] ของ [SCOPE.sCountry('gp_scope').GetName] และ [SCOPE.sCountry('rival_gp_scope').GetName] ได้ตกลงร่วมกันในแผนที่จะ "แก้ไขข้อพิพาทพรมแดนที่ดำเนินมาอย่างยาวนานในอัฟกานิสถาน" สนธิสัญญาที่เสนอนั้นเรียกร้องสัมปทานจากประเทศของเรา"
+  gg_afghanistan.1.f: "น้ำเสียงนั้นเป็นของเอกสารที่จะสั่นสะเทือนโลก เป็นเอกสารที่จะนำมาซึ่งสันติภาพในภูมิภาคไปอีกหลายศตวรรษ สัมปทานแต่ละข้อจาก [ROOT.GetCountry.GetNameNoFormatting] ถูกกล่าวว่าเป็นความโปรดปรานจากหนึ่งในมหาอำนาจคู่แข่ง การโอนดินแดนที่หนึ่งในสองฝ่ายอ้างสิทธิ์ให้แก่ประชาชนที่อาศัยอยู่ที่นั่นอยู่แล้ว ท่านทูตครุ่นคิดว่า เป็นเรื่องน่าอัศจรรย์ที่ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ได้รับแจ้งถึงข้อตกลงนี้ด้วยซ้ำ"
+  gg_afghanistan.1.a: "เราไม่มีทางเลือกอื่นนอกจากต้องยอมรับ"
+  gg_afghanistan.1.b: "คัดค้านสิ่งนี้อย่างแข็งขันที่สุดเท่าที่เราจะทำได้"
+
+  gg_afghanistan.2.t: "อัฟกานิสถานปฏิเสธข้อตกลงที่เสนอ"
+  gg_afghanistan.2.d: "[SCOPE.sCountry('afghanistan_scope').GetRuler.GetPrimaryRoleTitle] ได้ส่งคำตอบของ [SCOPE.sCountry('afghanistan_scope').GetRuler.GetHerHis] ต่อข้อตกลง [SCOPE.sCountry('gp_scope').GetAdjectiveNoFormatting]-[SCOPE.sCountry('rival_gp_scope').GetAdjectiveNoFormatting] ที่เสนอ - เป็นการปฏิเสธอย่างหนักแน่น เมื่อรัฐบาลอัฟกันไม่เต็มใจที่จะบังคับใช้สนธิสัญญาในสภาพปัจจุบัน เราอาจต้องทำการแก้ไข"
+  gg_afghanistan.2.f: "ขณะที่เขาจากไป ผู้ส่งสารคาดหวังอย่างเต็มที่ว่าสายตาที่จ้องเขม็งของสหายของ [SCOPE.sCountry('afghanistan_scope').GetRuler.GetPrimaryRoleTitle] จะทำให้ชายเสื้อโค้ตของเขาลุกเป็นไฟ เขาได้รับการสนับสนุนจากปืนนับพันกระบอก เงินหลายล้านปอนด์ และกองเรืออันโอ่อ่า แต่สิ่งเหล่านั้นไม่มีความหมายเลยในตอนนี้ ซึ่งอยู่ไกลจากชายฝั่งใด ๆ และมีด่านหน้าที่ใกล้ที่สุดอยู่ห่างออกไปหลายไมล์"
+  gg_afghanistan.2.a: "กลับไปเริ่มต้นใหม่"
+
+  gg_afghanistan.3.t: "อัฟกานิสถานยื่นคำร้องขอความช่วยเหลือ"
+  gg_afghanistan.3.d: "[SCOPE.sCountry('afghan_nation_scope').GetName] ได้ยื่นคำร้องขอความช่วยเหลือจากเราในการรวมชาติอัฟกานิสถาน การรักษารัฐอัฟกันที่เป็นมิตรไว้จะเป็นประโยชน์ในฐานะเครื่องมือต่อสู้กับคู่แข่งของเราในภูมิภาค"
+  gg_afghanistan.3.f: "แผนที่นั้นอย่างดีที่สุดก็แค่นิยามไว้หลวมๆ เป็นกลุ่มรัฐที่เกิดจากการล่มสลายของจักรวรรดิดูรานี ซึ่งเป็นตัวแทนของทายาทผู้ทำสงครามแห่งราชวงศ์บารักไซและดูรานี รวมถึงความพยายามที่จะแสดงพื้นที่ควบคุมของชนเผ่าท้องถิ่นและมณฑลที่ก่อกบฏ ทูตพิเศษวางจดหมายลงบนโต๊ะใกล้ ๆ พลางมองนายทหารฝ่ายเสนาธิการสวมแว่นที่เขาเดินเข้ามาพบ\n\n"[SCOPE.sCountry('afghan_nation_scope').GetRuler.GetPrimaryRoleTitle] แห่ง [SCOPE.sCountry('afghan_nation_scope').GetNameNoFormatting]" เขาเริ่ม "นั่นคืออันสีน้ำเงิน ร้องขอความช่วยเหลือจากเราใน 'การปราบปรามมณฑลกบฏและฟื้นฟูการปกครองที่ชอบธรรมแก่อัฟกานิสถาน' มันควรค่าแก่การดูหรือไม่ หรือข้าควรจะร่างคำตอบแบบทั่วไป?""
+  gg_afghanistan.3.a: "เป็นโอกาสอันยอดเยี่ยม"
+  gg_afghanistan.3.b: "เราไม่สนใจเรื่องนี้"
+
+  gg_afghanistan.4.t: "การรวมชาติอัฟกานิสถาน"
+  gg_afghanistan.4.d: "ด้วยความพ่ายแพ้ของมณฑลกบฏแห่งสุดท้าย สงครามกลางเมืองที่ปะทุขึ้นจากการล่มสลายของจักรวรรดิดูรานีก็ได้สิ้นสุดลง บัดนี้ [ROOT.GetCountry.GetRuler.GetFullName] คือ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ที่ชอบธรรมเพียงหนึ่งเดียวของ [ROOT.GetCountry.GetName]"
+  gg_afghanistan.4.f: "สงครามเป็นส่วนที่ง่ายที่สุด [ROOT.GetCountry.GetRuler.GetSheHe] ครุ่นคิด การจัดการความภักดีของชนเผ่าและผู้ใต้บังคับบัญชาของ [ROOT.GetCountry.GetRuler.GetHerHis] นั้นซับซ้อนกว่าเสมอ และบัดนี้ [ROOT.GetCountry.GetRuler.GetSheHe] จะต้องทำเช่นเดียวกันในระดับชาติ หากรัฐบาลล้มเหลว จะใช้เวลานานเท่าใดกว่าจะเกิดการปฏิวัติระลอกใหม่? ช่างเป็น [ROOT.GetCountry.GetRuler.GetWomanMan] ที่หาได้ยากยิ่งนักที่สามารถเอาชนะได้ทั้งในสงครามและสันติภาพ\n\nอย่างไรก็ตาม สำหรับตอนนี้ ถึงเวลาเฉลิมฉลองแล้ว ประชาชนต่างปรีดาและเรียกร้องสุนทรพจน์ [ROOT.GetCountry.GetRuler.GetSheHe|U] จะกล่าวให้พวกเขาฟัง"
+  gg_afghanistan.4.a: "ยังมีดินแดนอีกมากที่ต้องยึดคืน"
+  gg_afghanistan.4.b: "เราจะรักษาประเทศของเราไว้ให้นานที่สุดเท่าที่จะทำได้"
+
+  gg_afghanistan.5.t: "เส้นที่ขัดแย้งกัน"
+  gg_afghanistan.5.d: "ข้อเสนอของเราสำหรับพรมแดนทางเหนือของ #v $AFG$#! ขัดแย้งกับข้อเสนอของทีมเจรจา [SCOPE.sCountry('sender_scope').GetAdjective] ถึงขั้นที่ไม่สามารถประนีประนอมได้ ฝ่ายหนึ่งต้องยอมเพื่อให้กระบวนการเจรจาดำเนินต่อไป"
+  gg_afghanistan.5.f: "มีเส้นสามเส้นลากผ่านตอนเหนือของอัฟกานิสถานด้วยหมึกสีต่างกัน พวกมันแตกต่างกันอย่างมาก คดเคี้ยวไปตามเทือกเขาทอร์เกสถานและแม่น้ำอามูดาร์ยา ทะเลทรายเติร์กเมนและปามีร์ตอนใต้ ส่วนที่ทับซ้อนกันน้อยนิดอย่างน่าหดหู่ปรากฏเป็นรอยหมึกสีรุ้งที่ซึมทะลุกระดาษไปหมด\n\n"เราควรลองอีกครั้ง" ตัวแทนคนหนึ่งพูดขึ้น และคนอื่น ๆ ก็พยักหน้าอย่างข่มใจ"
+  gg_afghanistan.5.a: "เราจะยอมรับข้อเสนอของ [SCOPE.sCountry('sender_scope').GetAdjective]"
+  gg_afghanistan.5.b: "เราจะยอมรับข้อเสนอของ [SCOPE.sCountry('sender_scope').GetAdjective]"
+  gg_afghanistan.5.c: "เราจะยอมรับข้อเสนอของ [SCOPE.sCountry('sender_scope').GetAdjective]"
+  gg_afghanistan.5.e: "การตัดสินใจของเราถือเป็นที่สิ้นสุด ฝ่าย [SCOPE.sCountry('sender_scope').GetAdjective] ต้องยอมจำนน"
+
+  gg_afghanistan.6.t: "เส้นที่ขัดแย้งกัน"
+  gg_afghanistan.6.d: "ข้อเสนอของเราสำหรับพรมแดนตะวันตกเฉียงใต้ของ #v $AFG$#! ขัดแย้งกับข้อเสนอของทีมเจรจา [SCOPE.sCountry('sender_scope').GetAdjective] ถึงขั้นที่ไม่สามารถประนีประนอมได้ ฝ่ายหนึ่งต้องยอมเพื่อให้กระบวนการเจรจาดำเนินต่อไป"
+  gg_afghanistan.6.f: "มีเส้นสามเส้นลากผ่านทางตะวันออกเฉียงเหนือของอินเดียด้วยหมึกสีต่างกัน พวกมันแตกต่างกันอย่างมาก คดเคี้ยวไปตามแม่น้ำสินธุและทะเลทรายบาลูจี ก่อตัวเป็นรูปทรงตามอำเภอใจขณะที่มันเลื้อยอย่างบ้าคลั่งขึ้นไปตามเทือกเขาคาการ์ที่ลูกคลื่น ส่วนที่ทับซ้อนกันน้อยนิดอย่างน่าหดหู่ปรากฏเป็นรอยหมึกสีรุ้งที่ซึมทะลุกระดาษไปหมด\n\n"เราควรลองอีกครั้ง" ตัวแทนคนหนึ่งพูดขึ้น และคนอื่น ๆ ก็พยักหน้าอย่างข่มใจ"
+  gg_afghanistan.6.a: "เราจะยอมรับข้อเสนอของ [SCOPE.sCountry('sender_scope').GetAdjective]"
+  gg_afghanistan.6.b: "เราจะยอมรับข้อเสนอของ [SCOPE.sCountry('sender_scope').GetAdjective]"
+  gg_afghanistan.6.c: "เราจะยอมรับข้อเสนอของ [SCOPE.sCountry('sender_scope').GetAdjective]"
+  gg_afghanistan.6.e: "การตัดสินใจของเราถือเป็นที่สิ้นสุด ฝ่าย [SCOPE.sCountry('sender_scope').GetAdjective] ต้องยอมจำนน"
+
+  sg_disrupt_russian_caucasus: "ก่อกวนคอเคซัสของรัสเซีย"
+  sg_secure_persian_border: "ก่อกวนคอเคซัสของรัสเซีย"
+
+  je_disrupt_russian_caucasus: "ก่อกวนคอเคซัสของรัสเซีย"
+  je_disrupt_russian_caucasus_reason: "รัฐเซอร์แคสเซียที่เพิ่งก่อตั้ง ซึ่งตั้งอยู่บนทะเลดำในภูมิภาคคอเคซัส เป็นโอกาสในการหยุดยั้งการผนวกรวมของรัสเซียในภูมิภาค การให้การยอมรับรัฐเซอร์แคสเซียและรับประกันการดำรงอยู่ของรัฐจะต้องเป็นสิ่งสำคัญอันดับแรกของเรา"
+
+  circassia_dead_tt: "#v $CIR$#! พ่ายแพ้แล้ว"
+
+  je_secure_persian_border: "รักษาพรมแดนเปอร์เซีย"
+  je_secure_persian_border_reason: "การมีอยู่ของรัฐผู้ก่อความไม่สงบในคอเคซัสตอนเหนือคุกคามการควบคุมภูมิภาคของเรา และส่งผลต่อความสามารถของเราในการแผ่อำนาจในตะวันออกกลาง สงครามคอเคซัสที่ดำเนินมาอย่างยาวนานต้องสิ้นสุดลงในลักษณะที่เป็นประโยชน์ต่อประเทศของเรา"
+
+  je_codify_chinese_border: "กำหนดพรมแดนจีน"
+  je_codify_chinese_border_reason: "พรมแดนของเรากับจีนนั้นทั้งยาวและไม่เป็นทางการ การพยายามลากเส้นพรมแดนอย่างเป็นทางการระหว่างรัฐของเรากับจีนอาจทำให้เกิดการโอนดินแดนจำนวนมากมาอยู่ในการควบคุมของเรา และมีความเสี่ยงน้อยที่สุดที่จะเกิดความขัดแย้งชายแดนในอนาคต"
+  china_doesnt_have_claim_tt: "ไม่มี [concept_country] ต่างชาติใดมี [concept_claim] เหนือ [SCOPE.sStateRegion('amur_scope').GetName], [SCOPE.sStateRegion('primorye_scope').GetName], [SCOPE.sStateRegion('jetisy_scope').GetName] หรือ [SCOPE.sStateRegion('altai_scope').GetName]"
+
+  je_consolidate_central_asia: "ผนวกดินแดนเอเชียกลาง"
+  je_consolidate_central_asia_reason: "ภูมิภาคเอเชียกลางอยู่นอกการควบคุมของเรามานานแล้ว โดยถูกปกครองโดยรัฐข่านและเอมิเรตที่แตกแยกกัน เพื่อให้สามารถเข้าถึงอินเดียได้ เราต้องแน่ใจว่ารัฐในเอเชียกลางถูกปราบปราม ไม่ว่าจะในฐานะ [Concept('concept_subject', '$concept_subjects$')] หรือผ่านการพิชิตโดยตรง"
+
+  owned_by_this_country_or_subjects_tt:1 "ถูกครอบครองโดย [ROOT.GetCountry.GetName] หรือ [Concept('concept_subject', '$concept_subjects$')] ของเธอ"
+  completely_owned_by_this_country_or_subjects_tt:1 "ถูกครอบครองโดยสมบูรณ์โดย [ROOT.GetCountry.GetName] หรือ [Concept('concept_subject', '$concept_subjects$')] ของเธอ"
+
+  je_chinese_concessions: "ได้รับสัมปทานแมนจูเรีย"
+  je_chinese_concessions_reason: "ภูมิภาคแมนจูเรียมีพื้นที่หลายแห่งที่อาจใช้เป็นท่าเรือน้ำอุ่นอันมีค่า การได้รับสัมปทานตามสนธิสัญญาและการสร้างทางรถไฟในภูมิภาคจะเป็นประโยชน์อย่างมหาศาลต่อการแผ่อำนาจของเราในมหาสมุทรแปซิฟิก"
+
+  owned_by_russia_or_chinese_country: "มลรัฐเป็นเจ้าของโดยประเทศนี้ หรือโดยประเทศอื่นที่มี [concept_primary_cultures] เป็น $manchu$ หรือ $han$"
+
+  je_pacify_kazakh_steppes: "ปราบทุ่งหญ้าสเตปป์คาซัค"
+  je_pacify_kazakh_steppes_reason: "แม้จะขยายอำนาจของเราเหนือรัฐข่านคาซัคต่าง ๆ อย่างเป็นทางการในช่วงต้นศตวรรษที่สิบแปด แต่การปกครองทุ่งหญ้าสเตปป์คาซัคอย่างมีประสิทธิภาพก็พิสูจน์แล้วว่าทำได้ยาก การจัดระเบียบภูมิภาคใหม่ของเราในปี 1828 ได้แทนที่อดีตข่านแต่ละคนอย่างเป็นทางการด้วย [Concept('concept_ruler','$RULER_TITLE_SENIOR_SULTAN$')] ที่รัสเซียแต่งตั้ง แต่ปัญหาการปล้นสะดมและความไม่พอใจอย่างกว้างขวางต่อการปกครองของพวกเขายังคงอยู่ เพื่อแก้ไขปัญหานี้ จะต้องปราบปรามสามซูซให้สำเร็จและนำมาอยู่ภายใต้การปกครองโดยตรงของรัสเซีย"
+
+  je_acquire_korean_protectorate: "รักษาดินแดนในอารักขาเกาหลี"
+  je_acquire_korean_protectorate_reason: "คาบสมุทรเกาหลีเป็นโอกาสในการขยายอิทธิพลของเราเข้าไปในเอเชียตะวันออกและมหาสมุทรแปซิฟิกต่อไป เกาหลีที่ได้รับการพัฒนาอย่างเหมาะสมภายใต้การดูแลของเราสามารถแข่งขันกับญี่ปุ่นได้ และทำหน้าที่เสริมความแข็งแกร่งให้กับดินแดนตะวันออกไกลของเราจากการรุกรานของต่างชาติ"
+
+  je_counter_russian_pacific_influence:1 "ต่อต้านอิทธิพลของรัสเซียในแปซิฟิก"
+  je_counter_russian_pacific_influence_reason: "การที่รัสเซียได้ท่าเรือคุณภาพบนชายฝั่งแปซิฟิกถือเป็นความเสี่ยงที่ยอมรับไม่ได้ในการสูญเสียอำนาจทางเรือในแปซิฟิกตอนเหนือ เพื่อจำกัดอิทธิพลของพวกเขาในภูมิภาค เราต้องแสวงหาพันธมิตรที่เชื่อถือได้ท่ามกลางมหาอำนาจอิสระในภูมิภาค"
+
+  capital_in_various_east_asian_regions_tt: "[concept_capital_state] อยู่ใน [concept_strategic_region] #bold ญี่ปุ่น#!, #bold แมนจูเรีย#!, #bold จีนเหนือ#!, #bold จีนใต้#!, หรือ #bold อินโดนีเซีย#!"
+
+  je_consolidate_british_india: "ขยายบริติชอินเดีย"
+  je_consolidate_british_india_reason: "การมีอยู่ของรัฐอิสระบริเวณชายขอบของ [SCOPE.sCountry('india_scope').GetName] เป็นโอกาสในการขยายและเพิ่มความมั่งคั่งให้กับอาณานิคมของเราในภูมิภาค ตลอดจนกำจัดช่องทางที่เป็นไปได้สำหรับคู่แข่งของเราในการคุกคามดินแดนอินเดียที่ทำกำไรได้สูง"
+
+  raj_expanded_westward_tt: "ทุก [Concept('concept_country', '$concept_countries$')] ใน [GetGeographicRegion('geographic_region_india').GetName] เป็น [Concept('concept_subject', '$concept_subjects$')] ของ [SCOPE.sCountry('britain_scope').GetName] หรือรัฐในปกครองของตน"
+  raj_expanded_eastwards_tt:1 "ทุก [Concept('concept_state', '$concept_states$')] ใน [GetGeographicRegion('geographic_region_burma').GetName] อยู่ภายใต้การควบคุมของ [SCOPE.sCountry('britain_scope').GetName] หรือ [Concept('concept_subject', '$concept_subjects$')] ของตน"
+
+  je_pamir_expedition_objective: "ท้าทายปามีร์ของรัสเซีย"
+  je_pamir_expedition_objective_reason: "การขยายตัวของรัสเซียเมื่อเร็วๆ นี้สู่เทือกเขาปามีร์ถือเป็นภัยคุกคามที่ไม่อาจยอมรับได้ต่อผลประโยชน์ของเราในอินเดีย การสร้างรัฐกันชนในทาจิกิสถานจะทำให้อัปยศอดสูแก่รัสเซียและทำให้ผลประโยชน์ของเราทางใต้ของปามีร์มีที่ว่างหายใจบ้าง โดยต้องแลกกับความเสี่ยงสูงที่จะเกิด #bold สงครามโดยตรง#! ระหว่าง #v $RUS$#! และ #v $GBR$#!.\n\nควรพิจารณาทางเลือกนี้อย่างรอบคอบ"
+	pamir_expedition_dismissed_tt: "เราจะ #bold ทิ้ง#! ตัวเลือกนี้"
+  je_pamir_expedition_dismiss_button: "ปฏิเสธข้อเสนอ"
+  je_pamir_expedition_dismiss_button_desc: "ข้อเสนอนี้เกือบจะนำไปสู่สงครามเต็มรูปแบบที่เลวร้ายกับรัสเซียอย่างแน่นอน เป็นการดีที่สุดที่จะไม่ให้มันเห็นแสงตะวันอีกเลย"
+
+  does_not_own_tajikistan_tt: "#v $RUS$#! ไม่มีมลรัฐใน [concept_state_region] #bold ทาจิกิสถาน#!"
+  does_not_own_tajikistan_subject_tt: "ไม่มีมลรัฐใน [concept_state_region] #bold ทาจิกิสถาน#!"
+  britain_owns_tajikistan_tt: "#v $GBR$#! มีมลรัฐใน [concept_state_region] #bold ทาจิกิสถาน#!"
+  britain_owns_tajikistan_subject_tt: "มีมลรัฐใน [concept_state_region] #bold ทาจิกิสถาน#!"
+
+  has_not_cancelled_pamir_expedition_tt: "ยังไม่ได้ #bold ทิ้ง#! ตัวเลือกนี้"
+  has_cancelled_pamir_expedition_tt: "ได้ #bold ทิ้ง#! ตัวเลือกนี้แล้ว"
+
+
+  great_game_core_progress_bar_name: "เดอะเกรตเกม"
+  great_game_core_progress_bar_britain_desc: "[GetGlobalVariable('great_game_gbr_progress').GetValue|1]#!"
+  great_game_core_progress_bar_russia_desc: "[GetGlobalVariable('great_game_rus_progress').GetValue|1]#!"
+
+  je_great_game_control: "เดอะเกรตเกม"
+  je_great_game_control_reason: "ความคืบหน้าไปทาง #bold ซ้าย#! ของแถบจะส่งผลดีต่อ #v $GBR$#! ในขณะที่ความคืบหน้าไปทาง #bold ขวา#! ของแถบจะส่งผลดีต่อ #v $RUS$#!\n\nนับตั้งแต่ต้นศตวรรษที่สิบเก้า #bold มหาเกม (Great Game)#! ได้กลายเป็นคำทั่วไปที่ใช้เรียกความขัดแย้งระหว่าง #v $GBR$#! และ #v $RUS$#! เพื่อแย่งชิงอิทธิพลเหนือ [GetGeographicRegion('geographic_region_central_asia_old').GetName] และพื้นที่โดยรอบ เนื่องจากรัฐบาลของทั้งสองฝ่ายต่างตระหนักดีว่าชัยชนะทางทหารอย่างเบ็ดเสร็จเด็ดขาดต่ออีกฝ่ายนั้นเป็นไปไม่ได้ #bold มหาเกม#! จึงถูกดำเนินผ่านสงครามตัวแทนและการช่วงชิงความได้เปรียบเหนือประเทศต่างๆ ที่ตั้งอยู่บนเส้นแบ่งระหว่างทั้งสองมหาอำนาจ\n\n#bold ชัยชนะ:#!\n[SCOPE.GetRootScope.GetCountry.GetCustom('great_game_victory_caucasus')][SCOPE.GetRootScope.GetCountry.GetCustom('great_game_victory_kazakhstan')][SCOPE.GetRootScope.GetCountry.GetCustom('great_game_victory_khanates')][SCOPE.GetRootScope.GetCountry.GetCustom('great_game_victory_afghanistan')][SCOPE.GetRootScope.GetCountry.GetCustom('great_game_victory_persia')][SCOPE.GetRootScope.GetCountry.GetCustom('great_game_victory_korea')]\n#bold ความคืบหน้า:#!\n#variable รัสเซีย#! - บังคับใช้สนธิสัญญาเติร์กเมนชาย\n#variable บริเตน#! - คณะสำรวจสู่บูคาราประสบความสำเร็จ\n[SCOPE.GetRootScope.GetCountry.GetCustom('great_game_advance_chinese_border')][SCOPE.GetRootScope.GetCountry.GetCustom('great_game_advance_consolidated_british_india')][SCOPE.GetRootScope.GetCountry.GetCustom('great_game_advance_manchurian_railway')][SCOPE.GetRootScope.GetCountry.GetCustom('great_game_advance_contained_russian_pacific')][SCOPE.GetRootScope.GetCountry.GetCustom('great_game_advance_trans_siberian_railway')]"
+
+  europeans_expelled_from_casia_tt: "ทั้ง #v $RUS$#! และ #v $GBR$#! ต่างไม่มี [Concept('concept_subject', '$concept_subjects$')] หรือครอบครอง [Concept('concept_state', '$concept_states$')] ใน [Concept('concept_strategic_region','$concept_strategic_regions$')] [GetGeographicRegion('geographic_region_central_asia_old').GetName] หรือ [GetGeographicRegion('geographic_region_persia_old').GetName]"
+
+  gg_drift_towards_britain: "#v $GBR$#!"
+  gg_drift_towards_russia: "#v $RUS$#!"
+  gg_drift_towards_nobody: "#v ไม่มีฝ่ายใด#!"
+
+  capital_in_persia_or_casia_tt: "[concept_capital_state] อยู่ใน [SCOPE.sStrategicRegion('central_asia_region').GetName] หรือ [SCOPE.sStrategicRegion('persia_region').GetName]"
+
+  any_casia_country_recognised_tt: "ประเทศที่มี [concept_capital_state] อยู่ใน [SCOPE.sStrategicRegion('central_asia_region').GetName] หรือ [SCOPE.sStrategicRegion('persia_region').GetName] ได้รับสถานะ [Concept('concept_recognized_power','$concept_recognized_power_short$')] และมีอันดับเป็น [concept_major_power] หรือสูงกว่า"
+
+  great_game_core_progress_bar_RUS_prestige: "[concept_prestige] ของ #v รัสเซีย#!"
+  great_game_core_progress_bar_GBR_prestige: "[concept_prestige] ของ #v บริติช#!"
+  great_game_core_progress_bar_military_balance: "สมดุล [concept_power_projection] ของกองทัพ"
+  great_game_core_progress_bar_prestige_balance: "สมดุล [concept_prestige]"
+  great_game_core_progress_passive_balance: "สมดุลของ [concept_gdp] ที่ควบคุมโดยตรงหรือโดย [concept_subject] ของ [Concept('concept_strategic_region','$concept_strategic_regions$')] #v เปอร์เซีย#! หรือ #v เอเชียกลาง#!\n(#v $GBR$#!: [GetGlobalVariable('great_game_british_passive_var').GetValue|v1%]#!, #v $RUS$#!: [GetGlobalVariable('great_game_russian_passive_var').GetValue|v1%]#!)"
+
+  great_game_complete_tt: "เดอะ #bold Great Game#! ได้สิ้นสุดลงแล้ว โดยทุกประเทศใน [Concept('concept_georegion','$concept_geogregions$')] [GetGeographicRegion('geographic_region_caucasus').GetName], [GetGeographicRegion('geographic_region_central_asia').GetName] และ [GetGeographicRegion('geographic_region_greater_persia').GetName] ต่างเป็น [concept_subject] หรือเป็นสมาชิก [concept_power_bloc] ของ #v $RUS$#! หรือ #v $GBR$#!"
+
+  outcome_depends_on_score_tt: "#bold ผลลัพธ์#! ของ #bold เดอะเกรตเกม#! จะขึ้นอยู่กับความสมดุลของ #bold แถบความคืบหน้า#!"
+
+  gg_caucasian_war_russian: "#bold สงครามคอเคซัส#! - ชัยชนะของ #variable รัสเซีย#!\n"
+  gg_caucasian_war_british: "#bold สงครามคอเคซัส#! - ชัยชนะของ #variable บริติช#!\n"
+  gg_caucasian_war_inconclusive: "#bold สงครามคอเคซัส#! - หาข้อสรุปไม่ได้\n"
+  gg_caucasian_war_blank: ""
+
+  gg_kazakhstan_russian: "#bold การปฏิวัติคาซัค#! - ชัยชนะของ #variable รัสเซีย#!\n"
+  gg_kazakhstan_british: "#bold การปฏิวัติคาซัค#! - ชัยชนะของ #variable บริติช#!\n"
+  gg_kazakhstan_inconclusive: "#bold การปฏิวัติคาซัค#! - หาข้อสรุปไม่ได้\n"
+  gg_kazakhstan_blank: ""
+
+  gg_khanates_russian: "#bold การพิชิตเอเชียกลาง#! - ชัยชนะของ #variable รัสเซีย#!\n"
+  gg_khanates_british: "#bold การพิชิตเอเชียกลาง#! - ชัยชนะของ #variable บริติช#!\n"
+  gg_khanates_inconclusive: "#bold การพิชิตเอเชียกลาง#! - หาข้อสรุปไม่ได้\n"
+  gg_khanates_blank: ""
+
+  gg_afghanistan_blank: ""
+  gg_afghanistan_russian: "#bold ดินแดนในอารักขาอัฟกานิสถาน#! - ชัยชนะของ #variable รัสเซีย#!\n"
+  gg_afghanistan_britain: "#bold ดินแดนในอารักขาอัฟกานิสถาน#! - ชัยชนะของ #variable บริติช#!\n"
+  gg_afghanistan_independent: "#bold ดินแดนในอารักขาอัฟกานิสถาน#! - ชัยชนะของ #variable อัฟกัน#!\n"
+  gg_afghanistan_inconclusive: "#bold ดินแดนในอารักขาอัฟกานิสถาน#! - หาข้อสรุปไม่ได้\n"
+
+  gg_persia_blank: ""
+  gg_persia_russian: "#bold อิทธิพลเหนือเปอร์เซีย#! - ชัยชนะของ #variable รัสเซีย#!\n"
+  gg_persia_britain: "#bold อิทธิพลเหนือเปอร์เซีย#! - ชัยชนะของ #variable บริติช#!\n"
+  gg_persia_independent: "#bold อิทธิพลเหนือเปอร์เซีย#! - ชัยชนะของ #variable เปอร์เซีย#!\n"
+  gg_persia_inconclusive: "#bold อิทธิพลเหนือเปอร์เซีย#! - หาข้อสรุปไม่ได้\n"
+
+  gg_korea_blank: ""
+  gg_korea_russian: "#bold เอกราชเกาหลี#! - ชัยชนะของ #variable รัสเซีย#!\n"
+  gg_korea_failure: "#bold เอกราชเกาหลี#! - ความพ่ายแพ้ของ #variable รัสเซีย#!\n"
+  gg_korea_inconclusive: "#bold เอกราชเกาหลี#! - หาข้อสรุปไม่ได้\n"
+
+  gg_chinese_border_blank: ""
+  gg_chinese_border_russian: "#variable รัสเซีย#! - กำหนดพรมแดนจีน\n"
+
+  gg_manchurian_railway_blank: ""
+  gg_manchurian_railway_russian: "#variable รัสเซีย#! - ได้รับสัมปทานในแมนจูเรีย\n"
+
+  gg_india_consolidated_blank: ""
+  gg_india_consolidated_british: "#variable บริเตน#! - ผนวกบริติชอินเดีย\n"
+
+  gg_pacific_containment_blank: ""
+  gg_pacific_containment_british: "#variable บริเตน#! - บรรลุการปิดล้อมแปซิฟิก\n"
+
+  gg_trans_siberian_railway_blank: ""
+  gg_trans_siberian_railway_russian: "#variable รัสเซีย#! - สร้างทางรถไฟสายทรานส์-ไซบีเรีย\n"
+
+  je_secure_persian_border_complete_tt: "[concept_journal_entry] #bold สงครามคอเคซัส#! ได้รับการ #bold ทำให้สำเร็จ#! แล้ว"
+  je_secure_persian_border_fail_tt: "[concept_journal_entry] #bold สงครามคอเคซัส#! ได้ #bold ล้มเหลว#!"
+
+  je_pacify_kazakh_steppes_success_tt:1 "[concept_journal_entry] #bold การปราบปรามทุ่งหญ้าสเตปป์#! ได้รับการ #bold ทำให้สำเร็จ#! แล้ว หรือ #bold การปฏิวัติคาซัค#! ได้ #bold พ่ายแพ้#!"
+  je_pacify_kazakh_steppes_fail_tt: "#bold การปฏิวัติคาซัค#! ได้ขับไล่อิทธิพลของ #bold รัสเซีย#! ออกจาก #variable หนึ่งหรือหลาย#! ซูซได้สำเร็จ"
+  pacify_the_steppe_modifier: "การต่อต้านการก่อความไม่สงบของรัสเซีย"
+
+  je_the_eastern_border_treaty_of_aigun: "เสนอร่างสนธิสัญญาไอกุน"
+  je_the_eastern_border_treaty_of_aigun_desc: "ดินแดน #bold อามูร์#! ถูกตัดขาดจากส่วนอื่น ๆ ของจีนอย่างมีประสิทธิภาพ และพร้อมสำหรับการตั้งถิ่นฐาน การเสริมกำลังทหารในไซบีเรียตะวันออกควรเป็นภัยคุกคามเพียงพอที่จะทำให้รัฐบาลจีนยอมจำนนดินแดนโดยไม่มีความขัดแย้ง"
+
+  obligation_for_amur_tt:0 "เราจะแลกเปลี่ยนภาระผูกพันของเราเพื่อ #bold อามูร์#!"
+  transfer_of_amur_tt:0 "เราจะเรียกร้องให้มีการโอน #bold อามูร์#! มาอยู่ภายใต้การปกครองของรัสเซีย"
+
+  east_siberia_formation_tt: "[concept_army] ใด ๆ ใน [concept_hq] [SCOPE.sStrategicRegion('east_siberia_region').GetName] มี [Concept('concept_unit','$concept_units$')] มากกว่า #variable 20#!"
+  owes_russia_obligation_tt: "เป็นหนี้ภาระผูกพันต่อ #bold รัสเซีย#!"
+
+  great_game_points_russia_increases_10_tt: "ดุลอำนาจของ #bold เดอะเกรตเกม#! จะเอียงไปทาง #v $RUS$#! #variable 10#! แต้ม"
+  great_game_points_russia_increases_15_tt: "ดุลอำนาจของ #bold เดอะเกรตเกม#! จะเอียงไปทาง #v $RUS$#! #variable 15#! แต้ม"
+  great_game_points_russia_increases_25_tt: "ดุลอำนาจของ #bold เดอะเกรตเกม#! จะเอียงไปทาง #v $RUS$#! #variable 25#! แต้ม"
+  great_game_points_britain_increases_10_tt: "ดุลอำนาจของ #bold เดอะเกรตเกม#! จะเอียงไปทาง #v $GBR$#! #variable 10#! แต้ม"
+  great_game_points_britain_increases_15_tt: "ดุลอำนาจของ #bold เดอะเกรตเกม#! จะเอียงไปทาง #v $GBR$#! #variable 15#! แต้ม"
+  great_game_points_britain_increases_25_tt: "ดุลอำนาจของ #bold เดอะเกรตเกม#! จะเอียงไปทาง #v $GBR$#! #variable 25#! แต้ม"
+  great_game_points_britain_increases_50_tt: "ดุลอำนาจของ #bold เดอะเกรตเกม#! จะเอียงไปทาง #v $GBR$#! #variable 50#! แต้ม"
+
+  russo_chinese.4.t: "สนธิสัญญาไอกุน"
+  russo_chinese.4.d: "การเสริมกำลังทหารอย่างเข้มข้นในไซบีเรียได้กระตุ้นให้เกิดการเจรจาระหว่างนักการทูตที่เป็นตัวแทนของรัฐ [ROOT.GetCountry.GetAdjective] และ [SCOPE.sCountry('china_scope').GetAdjective] มีการสร้างสนธิสัญญาขึ้นซึ่งจะรับประกันสิทธิการเดินเรือร่วมกันในแม่น้ำอามูร์ และโอนดินแดนของ [SCOPE.sState('amur_scope').GetName] ให้กับ [ROOT.GetCountry.GetName]"
+  russo_chinese.4.f: ""ฝั่งซ้ายของแม่น้ำอามูร์ เริ่มตั้งแต่แม่น้ำอาร์กุนไปจนถึงปากแม่น้ำอามูร์ จะเป็นกรรมสิทธิ์ของรัฐ [ROOT.GetCountry.GetAdjectiveNoFormatting] และฝั่งขวา ลงไปจนถึงแม่น้ำอุสสุรี จะเป็นกรรมสิทธิ์ของรัฐ [SCOPE.sCountry('china_scope').GetAdjectiveNoFormatting]\n\nพื้นที่และดินแดนจากแม่น้ำอุสสุรีถึงทะเล จนกว่าจะมีการกำหนดเขตแดนระหว่างสองรัฐ จะเป็นกรรมสิทธิ์ร่วมกันของรัฐ [SCOPE.sCountry('china_scope').GetAdjectiveNoFormatting] และรัฐ [ROOT.GetCountry.GetAdjectiveNoFormatting] เฉพาะเรือของรัฐ [SCOPE.sCountry('china_scope').GetAdjectiveNoFormatting] และรัฐรัสเซียเท่านั้นที่สามารถเดินเรือในแม่น้ำอามูร์ ซงการี และอุสสุรีได้ เรือของรัฐต่างชาติอื่น ๆ ทั้งหมดจะห้ามเดินเรือในแม่น้ำเหล่านี้...""
+  russo_chinese.4.a: "ขอให้สิ่งนี้ได้รับการปฏิบัติอย่างถูกต้องและไม่ละเมิด ตลอดไป"
+
+  emu_war.1.t: "สงครามอีมู"
+  emu_war.1.d: "[GetPopType('farmers').GetName] ใน [SCOPE.sState('westralia_state').GetName] ได้ร้องเรียนว่า [SCOPE.gsInterestGroup('armed_forces_ig').GetName] ไม่ได้ปกป้องพวกเขามากพอ ชื่อของศัตรูที่น่ากลัวที่สุดของพวกเขาคือ: Dromaius novaehollandiae"
+  emu_war.1.f: ""เตือนข้าอีกทีสิว่าทำไมเราต้องบรรจุกระสุนมากขนาดนี้เพื่อการล่าเป็ดที่ยกย่องกันไปเอง"\n\n"เป็ดเหรอ? แกคิดว่าเรากำลังจะไปล่านกน้ำรึไง? ไปล้างหูซะไป ไอ้ทึ่ม ขอพระเจ้าช่วยแกด้วยเถอะถ้าโดนกรงเล็บนั่นจิกเข้าให้ แล้วถ้าโดนขึ้นมา ข้าไม่ยัดไส้แกกลับเข้าไปให้หรอกนะ"\n\n"เออๆๆ โธ่เอ๊ยเพื่อน ข้าแค่หมายความว่ามันดูเกินไปหน่อยเท่านั้นแหละ""
+  emu_war.1.a: "เอาล่ะ ส่ง #italic ใครสักคน#! ไปที่นั่น"
+  emu_war.1.b: "เราจะร่างคำประกาศสงครามอย่างเป็นทางการให้พวกมันด้วยไหม?"
+
+  modifier_emu_war_pointless: "สงครามที่ไร้จุดหมาย"
+  modifier_emu_war_stampeded_crops: "พืชผลถูกเหยียบย่ำ"
+  modifier_emu_war_deferred_deployments: "การส่งกำลังที่ล่าช้า"
+
+  modifier_movement_pamphlets_distributed: "แจกจ่ายใบปลิว"
+  modifier_movement_pamphlets_confiscated: "ยึดใบปลิว"
+  modifier_movement_pamphlets_confiscated_arrests: "ดำเนินคดีผู้แจกใบปลิว"
+  modifier_movement_positive_influence: "ผู้สนับสนุนผู้ทรงอิทธิพล"
+  modifier_movement_society_benefits: "สมาคมผู้สนับสนุนที่จัดตั้งขึ้น"
+  modifier_movement_society_repressed: "สมาคมผู้สนับสนุนถูกปราบปราม"
+  modifier_movement_agitator_gaining_fame: "อยู่ใต้สปอตไลต์"
+  modifier_state_political_union_influence: "กิจกรรมสหภาพการเมือง"
+  modifier_movement_political_union_influence: "องค์กรสหภาพการเมือง"
+  modifier_movement_petition_accepted: "พิจารณาคำร้อง"
+  modifier_movement_petition_accepted_movement: "พิจารณาคำร้อง"
+  modifier_movement_petition_rejected_movement: "ปฏิเสธคำร้อง"
+  modifier_movement_petition_rejected_legitimacy: "ไม่ใส่ใจพลเมือง"
+  modifier_movement_political_meeting_allowed: "อนุญาตการประชุมทางการเมือง"
+  modifier_movement_political_meeting_forbidden: "ห้ามการประชุมทางการเมือง"
+  modifier_movement_rally_in_city_movement: "การชุมนุมประท้วงที่ประสบความสำเร็จ"
+  modifier_movement_rally_in_city: "การชุมนุมประท้วง"
+  modifier_movement_rally_in_city_suppressed: "การชุมนุมประท้วงที่ถูกปราบปราม"
+  modifier_movement_postering_campaign: "การรณรงค์ติดโปสเตอร์ทั่วประเทศ"
+  modifier_movement_postering_campaign_suppressed_ig: "การรณรงค์ติดโปสเตอร์ถูกปราบปราม"
+  modifier_movement_postering_campaign_suppressed_character: "การรณรงค์ที่ไม่มีประสิทธิภาพ"
+  modifier_disapproves_of_early_release: "ยอมจำนนต่อแรงกดดัน"
+  modifier_movement_supporter_release: "ปล่อยตัวผู้สนับสนุน"
+  modifier_movement_supporter_release_refused: "ปฏิเสธการปล่อยตัว"
+  modifier_approves_of_refused_release: "เข้มงวดกับอาชญากรรม"
+  modifier_movement_workers_emboldened: "สหภาพแรงงานได้รับการยอมรับ"
+  modifier_movement_worker_strikes: "การนัดหยุดงานทางการเมือง"
+  modifier_movement_union_negotiations: "การเจรจากับสหภาพแรงงาน"
+  modifier_movement_trade_unions_replaced: "การนัดหยุดงานพ่ายแพ้"
+  modifier_condemned_state_security: "ตัดหางปล่อยวัดเจ้าหน้าที่"
+  modifier_stood_by_state_security: "ยืนหยัดเคียงข้างกองกำลังตำรวจ"
+  modifier_movement_partisan_paper_founded: "การพิมพ์ของพรรคพวก"
+  modifier_movement_partisan_paper_denied: "ปฏิเสธใบอนุญาตการพิมพ์"
+  modifier_movement_funding_depleted: "เงินทุนหมด"
+  modifier_movement_organizing_people_in_state: "ความพยายามในการจัดตั้งในท้องถิ่น"
+  modifier_movement_organizing_people: "ความพยายามในการจัดตั้งในท้องถิ่น"
+  modifier_movement_equal_treatment_given: "ไม่ยอมอ่อนข้อ"
+  modifier_movement_arrested_for_brawl: "การบังคับใช้กฎหมายที่ไม่เป็นธรรม"
+  modifier_movement_arrested_for_brawl_movement: "ผู้จัดตั้งถูกตั้งข้อหา"
+  modifier_movement_student_protests: "การประท้วงของนักศึกษา"
+  modifier_movement_student_protests_support: "การประท้วงของนักศึกษาที่ทรงอิทธิพล"
+
+  movement_events.1.t: "ว่าด้วยนโยบายของรัฐบาล"
+  movement_events.1.d1: "[SCOPE.sCharacter('relevant_agitator').GetFullName] ในนามของ [SCOPE.sPoliticalMovement('relevant_movement').GetName] ได้ออกใบปลิววิพากษ์วิจารณ์นโยบายปัจจุบันของรัฐบาลอย่างรุนแรง ใบปลิวของ [SCOPE.sCharacter('relevant_agitator').GetHerHis|U] ได้รับความนิยมในแวดวงนักปฏิรูป"
+  movement_events.1.d2: "พันธมิตรของ [SCOPE.gsInterestGroup('relevant_ig').GetName] ใน [SCOPE.sPoliticalMovement('relevant_movement').GetName] ได้ออกใบปลิววิพากษ์วิจารณ์นโยบายปัจจุบันของรัฐบาลอย่างรุนแรง ใบปลิวนี้ได้รับความนิยมในแวดวงนักปฏิรูป"
+  movement_events.1.f: "#bold ว่าด้วยนโยบายของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]#!\n\nสุนทรพจน์ครั้งยิ่งใหญ่ที่กล่าวต่อหน้าสมาคมเพื่อการปฏิรูปแห่ง [ROOT.GetCountry.GetCapital.GetCityHubName] อันทรงเกียรติในช่วงกลางเดือนตุลาคม\n\nข้อผิดพลาดในการจัดหน้า - หลังจากอ่านสุนทรพจน์หน้าแรกแล้วให้ข้ามไปหน้า 5 จากนั้นไปหน้า 4 และ 6"
+  movement_events.1.a: "เราต้องเคารพหลักการแสดงออกอย่างเสรี"
+  movement_events.1.b: "ยึดใบปลิวนี้ทุกที่ที่ปรากฏ"
+  movement_events.1.c: "เริ่มการสอบสวนเพื่อระบุตัวตนของผู้เขียน"
+
+  movement_events.2.t: "สมาคมปฏิรูปแห่ง [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting]"
+  movement_events.2.d1: "[SCOPE.sCharacter('relevant_agitator').GetFullName] ได้ช่วยก่อตั้งองค์กรระดับชาติที่อุทิศตนเพื่อรวม [SCOPE.sPoliticalMovement('relevant_movement').GetName] ภายใต้การนำระดับชาติ"
+  movement_events.2.d2: "ตัวแทนของ [SCOPE.gsInterestGroup('relevant_ig').GetName] ได้ก่อตั้งองค์กรระดับชาติที่อุทิศตนเพื่อรวม [SCOPE.sPoliticalMovement('relevant_movement').GetName] ภายใต้การนำระดับชาติ"
+  movement_events.2.f: ""จึงควรกล่าวถึง ในกรณีที่เราประสบความสำเร็จ เราจะทำอะไร? โครงสร้างที่เรากำลังสร้างอยู่นี้อาจคงอยู่ไปอีกหลายชั่วอายุคน การปล่อยให้มันสลายไปจะเป็นโศกนาฏกรรม"\n\n"เราไม่สามารถพึ่งพาทุกคนที่เข้าร่วมเพื่อถือคบเพลิงต่อไปได้ ค่ายของเรามีผู้คนมากมาย ทุกคนมีเหตุผลของตนเองในการรับฟัง เราต้องไม่บอกเป็นนัยว่าเราต้องการให้พวกเขาปฏิบัติตามในเรื่องอื่นใด""
+  movement_events.2.a: "อย่างเลวร้ายที่สุดพวกเขาก็ไม่มีพิษมีภัย"
+  movement_events.2.b: "ส่งคำเตือนอย่างหนักแน่นถึงความไม่พอใจของเรา"
+  movement_events.2.c: "[SCOPE.sCharacter('relevant_agitator').GetFullName] เป็น [SCOPE.sCharacter('relevant_agitator').GetWomanMan] ที่น่าจับตามอง"
+
+  movement_events.3.t: "สหภาพการเมือง [SCOPE.sState('relevant_state').GetNameNoFormatting]"
+  movement_events.3.d: "ผู้จัดตั้งที่เกี่ยวข้องกับ [SCOPE.sPoliticalMovement('relevant_movement').GetName] ได้ก่อตั้งองค์กรที่อุทิศตนเพื่อส่งเสริมการมีส่วนร่วมของประชาชนในการเมืองในภูมิภาค [SCOPE.sState('relevant_state').GetNameNoFormatting]"
+  movement_events.3.f: ""สาเหตุโดยตรงของความทุกข์ยากของแผ่นดินเรา" ผู้ปราศรัยประกาศ "คือการรวมศูนย์อำนาจไว้ในชนชั้นที่โน้มเอียงไปทางความเกียจคร้านและการสมคบคิด ดังนั้นจึงเป็นหน้าที่ของเราที่จะรวบรวมความพยายามของชนชั้นผู้ขยันหมั่นเพียรเพื่อต่อต้านการบงการของพวกเขา และนำพวกเขาไปสู่การเผชิญหน้าทางศีลธรรมอันยิ่งใหญ่ - การแข่งขันระหว่างความจริงทางการเมืองและความถูกต้องกับความเสื่อมทรามและความผิดทางการเมือง"\n\nเป็นความรู้สึกที่ดี ผู้ฟังคนหนึ่งคิด ถ้าคนๆ หนึ่งมีใจเมตตา ถ้าไม่... เขากลัวที่จะคิดว่าคนๆ หนึ่งจะตีความการสมคบคิดเช่นนี้ได้แย่เพียงใด"
+  movement_events.3.a: "ประชาชนได้เริ่มส่งเสียงของตนเองแล้ว"
+  movement_events.3.b: "สั่งปิดที่นี่ก่อนที่มันจะลุกลามจนควบคุมไม่ได้"
+
+  movement_events.4.t: "ผู้ยื่นคำร้องเข้าพบรัฐบาล"
+  movement_events.4.d: "ผู้สนับสนุนคนสำคัญหลายคนของ [SCOPE.sPoliticalMovement('relevant_movement').GetName] ได้เข้าพบรัฐบาลพร้อมกับคำร้องที่ทะเยอทะยานเพื่อผลักดันวาระของพวกเขา คำร้องนี้ได้รับการส่งเสริมในหมู่สมาชิกขบวนการว่าเป็นจุดเริ่มต้นที่จำเป็น"
+  movement_events.4.f: "มีลายเซ็นบนกระดาษอย่างน้อยร้อยลายเซ็น บางลายเซ็นก็วิจิตรบรรจงจนอ่านไม่ออก บางลายเซ็นก็เป็นชื่อธรรมดาที่เจ้าหน้าที่จะต้องใช้ความสามารถในการอนุมานอย่างน่าทึ่งเพื่อจำกัดวงให้แคบลง นี่คือประโยชน์ของคำร้อง - เมื่อผ่านจุดหนึ่งไปแล้ว การลงโทษผู้ลงนามทุกคนจะกลายเป็นเรื่องที่เป็นไปไม่ได้\n\nหากมีคนคัดค้านเพียงคนเดียว ก็ง่ายที่จะจับกุมพวกเขา แต่เมื่อมีคนเป็นพันคน ทุกอย่างก็ยากขึ้นมาก"
+  movement_events.4.a: "อนุญาตให้มีการอภิปรายในประเด็นที่หยิบยกขึ้นมา"
+  movement_events.4.b: "ต้องยึดมั่นในขั้นตอนที่เป็นทางการของรัฐบาล"
+  movement_events.4.c: "สั่งให้มีการสอบสวนรายชื่อที่สะดวกนี้"
+
+  movement_events.5.t: "การประชุมใหญ่ของพลเมือง [SCOPE.sState('relevant_state').GetCityHubName]"
+  movement_events.5.d: "[SCOPE.sPoliticalMovement('relevant_movement').GetName] ได้จัดประชุมใน [SCOPE.sState('relevant_state').GetCityHubName] เพื่อรวบรวมการสนับสนุนและอภิปรายรายละเอียดของ [SCOPE.sLawType('relevant_law').GetName] ต่อสาธารณะ งานนี้ได้รับความสนใจจากคนในท้องถิ่นเป็นอย่างมาก"
+  movement_events.5.f: ""ดีใจที่ได้พบคุณอีกครั้ง การเดินทางเป็นอย่างไรบ้าง?"\n\n"ดีมาก ถนนแย่มากในเวลานี้ของปี ที่จริงแล้วเกือบจะสาย... ขอชมเชยคนขับรถของฉัน"\n\n"ดีสำหรับเขา ควรค่าแก่การขึ้นเงินเดือนไหม?"\n\n"ฉันก็หวังว่าอย่างนั้น! ถ้าในกระเป๋าของฉันยังมีอะไรเหลืออยู่เมื่อถึงเวลาที่หมวกเวียนมาถึง บางทีนะ""
+  movement_events.5.a: "ช่างเป็นการสนทนาที่มีชีวิตชีวา!"
+  movement_events.5.b: "สั่งห้ามการประชุมนี้ทันที"
+
+  movement_events.6.t: "การประท้วงทั่ว [SCOPE.sState('relevant_state').GetNameNoFormatting]"
+  movement_events.6.d: "[SCOPE.sPoliticalMovement('relevant_movement').GetName] ได้จัดการประท้วงครั้งใหญ่ทั่วทั้งภูมิภาค [SCOPE.sState('relevant_state').GetName] แม้ว่าการประท้วงจะยังคงสงบสุขในขณะนี้ แต่เจ้าหน้าที่ท้องถิ่นได้แสดงความกังวลเกี่ยวกับความรุนแรงที่อาจเกิดขึ้น"
+  movement_events.6.f: "มันเป็นผู้คนมากกว่าที่เขาเคยเห็นมาทั้งชีวิต [SCOPE.sState('relevant_state').GetFarmHubName] ซึ่งครั้งหนึ่งเคยเงียบสงบและเป็นที่รู้จักในด้านบรรยากาศแบบชนบท ได้มีชีวิตชีวาขึ้นด้วยเสียงตะโกนและธงที่โบกสะบัด เขาสงสัยว่ามีเพื่อนบ้านของเขาอยู่ในฝูงชนนั้นหรือไม่ เขาคิดเสมอว่าเขาไม่มีอะไรเหมือนกับพวกเขาเลย บางทีเขาอาจจะคิดผิด"
+  movement_events.6.a: "ปล่อยให้พวกเขาระบายความกังวล"
+  movement_events.6.b: "เจ้าหน้าที่ต้องดำเนินการเพื่อหยุดการแสดงออกเหล่านี้"
+
+  movement_events.7.t: "กำแพงและกาวแป้ง"
+  movement_events.7.d1: "[SCOPE.sCharacter('relevant_agitator').GetFullName] ได้จัดการรณรงค์ติดโปสเตอร์ทั่วประเทศในนามของ [SCOPE.sPoliticalMovement('relevant_movement').GetName] ในบางเมือง แทบจะไม่มีกำแพงใดเหลือที่ไม่ถูกทำเครื่องหมายด้วยป้ายสนับสนุน [SCOPE.sLawType('relevant_law').GetName]"
+  movement_events.7.d2: "ผู้สนับสนุน [SCOPE.gsInterestGroup('relevant_ig').GetFullName] ได้จัดการรณรงค์ติดโปสเตอร์ทั่วประเทศในนามของ [SCOPE.sPoliticalMovement('relevant_movement').GetName] ในบางเมือง แทบจะไม่มีกำแพงใดเหลือที่ไม่ถูกทำเครื่องหมายด้วยป้ายสนับสนุน [SCOPE.sLawType('relevant_law').GetName]"
+  movement_events.7.f: "#bold วันอาทิตย์: การชุมนุมเพื่อ [SCOPE.sLawType('relevant_law').GetNameNoFormatting]#!\n\nประชุมที่ศาลาประชาคมทุกแห่ง เวลา 19.00 - 20.00 น. แสดงการสนับสนุนของคุณต่อเจตนารมณ์อันชอบธรรมของ [SCOPE.sLawType('relevant_law').GetNameNoFormatting]!\n\n#italic มีของว่างให้บริการเวลา 19.30 น. สำหรับผู้เข้าร่วมทุกคน สมัครสมาชิกหนังสือพิมพ์ "Advocate" ฉบับท้องถิ่นเพื่อรับข้อมูลเพิ่มเติม#!"
+  movement_events.7.a: "เดี๋ยวฝนก็ชะล้างไปเอง"
+  movement_events.7.b: "สั่งให้ทำความสะอาดกำแพงเหล่านี้ทันที"
+
+  movement_events.8.t: "หลังลูกกรง"
+  movement_events.8.d: "การจับกุมและการปฏิบัติที่ไม่ดีต่อผู้ประท้วงที่ก่อความวุ่นวายซึ่งสังกัด [SCOPE.sPoliticalMovement('relevant_movement').GetName] ได้จุดประกายความไม่พอใจในหมู่เพื่อนร่วมอุดมการณ์ของเขา มีการจัดการประท้วงเพิ่มเติมเพื่อเรียกร้องให้ปล่อยตัวเขา"
+  movement_events.8.f: "คุกเป็นสถานที่ที่น่าสังเวช ลูกกรงเหล็ก กำแพงหิน และพื้นเย็น ในช่วงไม่กี่สัปดาห์ที่ผ่านมา ผู้คุมมักจะใช้กระบองแตะลูกกรงเบา ๆ เมื่อเดินผ่าน ทำให้ไม่สามารถนอนหลับได้ เขาไม่สามารถหลบหนีได้แม้ในความฝัน เนื่องจากความตึงเครียดที่เขารู้สึกในโลกแห่งความเป็นจริงเริ่มแทรกซึมเข้าไปในการนอนหลับของเขาด้วย\n\nและทั้งหมดนี้เพื่อผลักตำรวจออกไป? ตอนแรกเขารู้สึกเสียใจ แต่ตอนนี้ บางทีเขาอาจจะพูดได้ว่าพวกเขาทุกคนสมควรได้รับสิ่งนั้น และมากกว่านั้น"
+  movement_events.8.a: "บางทีอาจจะมีการปล่อยตัวก่อนกำหนดเนื่องจากความประพฤติดี"
+  movement_events.8.b: "เราจะไม่ยกเว้นให้เพราะพวกอันธพาลบางคน"
+
+  movement_events.9.t: "คลื่นการนัดหยุดงานใน [SCOPE.sState('relevant_state').GetName]"
+  movement_events.9.d: "คลื่นการนัดหยุดงานของคนงานที่ได้รับแรงบันดาลใจจาก [SCOPE.sPoliticalMovement('relevant_movement').GetName] ได้ทำลายล้างอุตสาหกรรมใน [SCOPE.sState('relevant_state').GetName] คนงานที่นัดหยุดงานได้เข้าร่วมการประท้วงในหลายเมืองทั่วทั้งภูมิภาค"
+  movement_events.9.f: "เจ้าหน้าที่คาดว่าคนงานจะแตกต่างไปจากที่เป็นอยู่ สกปรกมอมแมม เปื้อนคราบจากโรงงาน และชุ่มไปด้วยเหงื่อ พวกเขาไม่ได้เป็นเช่นนั้นเลย พวกเขาสวมเสื้อผ้าชุดเดียวกับที่ใส่ในวันหยุดสุดสัปดาห์ สดและสะอาด มีความภาคภูมิใจในแววตาของพวกเขา แทนที่จะเป็นสีหน้าที่แสดงความเกรงกลัวของคนที่เหนื่อยล้า พวกเขายืนหยัดอย่างท้าทาย ใบหน้าแข็งกร้าว มือของพวกเขาจับป้ายที่เรียกร้องโลกทั้งใบและมากกว่านั้น"
+  movement_events.9.a: "จงประกาศให้รู้ว่าเรารับทราบข้อเรียกร้องของพวกเขา"
+  movement_events.9.b: "ให้พวกเขากลับไปทำงาน!"
+
+  movement_events.10.t: "ถูกเหยียบย่ำ"
+  movement_events.10.d: "การประท้วงที่จัดโดย [SCOPE.sPoliticalMovement('relevant_movement').GetName] ใน [SCOPE.sState('relevant_state').GetName] ถูกตำรวจสลายการชุมนุมอย่างรุนแรง ทำให้มีผู้เสียชีวิตและบาดเจ็บสาหัสหลายราย ความทรงจำเกี่ยวกับเหตุการณ์นี้ได้กลายเป็นเสียงเรียกร้องให้ผู้เห็นต่าง"
+  movement_events.10.f: "เขายิ้มอยู่ ตอนที่เขาสั่งให้ม้าของเขาฝ่าฝูงชนเข้าไป สีหน้าของเขาถูกสลักไว้ในใจของเธอราวกับกรดบนแผ่นโลหะ ผู้ชายประเภทไหนกันที่สามารถรักษาความสงบน่าเกลียดเช่นนี้ไว้ได้ท่ามกลางเสียงกรีดร้อง กระดูกหัก และเลือดที่กระเซ็น? ขณะที่ผู้คนวิ่งหนีไปรอบ ๆ ตัวเขา เขาก็สั่งให้เจ้าหน้าที่ของเขาเดินหน้าต่อไป... แล้วเกิดอะไรขึ้น?\n\nท่ามกลางความสับสนอลหม่านของความหวาดกลัวของผู้คน เธอพบว่าตัวเองกำลังหลบอยู่ในบาร์ที่ปิดอย่างลวก ๆ คนอื่น ๆ อีกมากมายไม่โชคดีเช่นนั้น เมื่อเธอเดินผ่านสถานที่ที่เคยจัดการประท้วง เธอบอกไม่ได้ว่ามีกี่คนที่นอนอยู่บนพื้นหินที่ยังคงเคลื่อนไหวอยู่"
+  movement_events.10.a: "ตำหนิเจ้าหน้าที่ที่รับผิดชอบ"
+  movement_events.10.b: "พวกเขาได้รับคำสั่งให้สลายตัว ตำรวจไม่ใช่ฝ่ายผิด"
+
+  movement_events.11.t: "หนังสือพิมพ์ Advocate แห่ง [SCOPE.sState('relevant_state').GetCityHubName]"
+  movement_events.11.d: "หนังสือพิมพ์ที่เป็นกลางอย่างชัดเจนซึ่งก่อตั้งโดยสมาชิกของ [SCOPE.sPoliticalMovement('relevant_movement').GetName] ใน [SCOPE.sState('relevant_state').GetCityHubName] ได้ตีพิมพ์ฉบับแรกแล้ว ระหว่างโฆษณาและการ์ตูนการเมือง ก็มีการวิพากษ์วิจารณ์นโยบายของรัฐบาลอย่างโหดเหี้ยม"
+  movement_events.11.f: "มันมีความหลักแหลมอยู่ การพิมพ์บนกระดาษที่ถูกที่สุด การประหยัดหมึก การเต็มไปด้วยโฆษณาและตัวอักษรขนาดใหญ่ ทำให้สามารถผลิตหนังสือพิมพ์ที่ทำกำไรได้ในราคาเพียงหนึ่งเพนนีต่อฉบับ ในขณะที่คู่แข่งขายในราคาห้าถึงสิบเท่า การทำให้หนังสือพิมพ์นั้นสนับสนุนมุมมองบางอย่างอย่างไม่ลดละและไม่อาย จะทำให้คนทำงานทุกคนในเมืองของตนรับรู้ได้ภายในเย็นวันนั้น หากคู่แข่งของตนปฏิเสธที่จะลดตัวลงมาต่ำขนาดนั้น พวกเขาก็จะต้องรับผิดชอบต่อการหายใจไม่ออกของตนเอง"
+  movement_events.11.a: "หนังสือพิมพ์ที่เป็นกลางจะอยู่ได้นานแค่ไหน?"
+  movement_events.11.b: "อย่างนั้นหรือ? ปฏิเสธใบอนุญาตการพิมพ์ของพวกเขา"
+
+  movement_events.12.t: "กระเป๋าว่างเปล่า"
+  movement_events.12.d: "การตัดสินใจที่ถูกมองว่าไม่ดีหลายครั้งของ [SCOPE.sPoliticalMovement('relevant_movement').GetName] ได้นำไปสู่การลดลงอย่างเห็นได้ชัดของความสามารถในการระดมทุน ผู้เห็นใจที่ร่ำรวยจำนวนมากได้หยุดให้การสนับสนุนขบวนการในรูปแบบปัจจุบันอย่างเงียบ ๆ"
+  movement_events.12.f: ""เราไม่ต้องการที่จะดูเป็นกลาง" เป็นคำพูดซ้ำซากเดิม ๆ ผู้จัดงานเดินไปมาในห้องทำงานเล็ก ๆ ของเขา กำหมัดแน่นจนรู้สึกเหมือนข้อนิ้วของเขากำลังจะทะลุผิวหนังออกมา เขามองซองจดหมายที่ยังไม่ได้เปิดบนโต๊ะของเขาเป็นครั้งคราว ซึ่งเขารู้ว่าทั้งหมดจะพูดซ้ำในรูปแบบเดียวกัน\n\n"เป็นกลาง" - มันหมายความว่าอะไร? ว่าพวกเขาใส่ใจบางสิ่ง? ว่าพวกเขาเลือกที่จะทำบางอย่างนอกเหนือจากการนับเงินในห้องนิรภัยของพวกเขา? เขามีสิ่งที่สำคัญต้องทำ สิ่งที่จะปรับปรุงสังคมเอง พวกเขามีโอกาสที่จะทำเช่นเดียวกัน ในแง่นั้น ความเป็นกลางจะเป็นสิ่งที่ไม่ดีได้อย่างไร?"
+  movement_events.12.a: "บางทีมันอาจจะหาแหล่งเงินทุนทางเลือกได้"
+  movement_events.12.b: "ทุกสิ่งย่อมตายในที่สุด บางอย่างก็เร็วกว่าอย่างอื่น"
+
+  movement_events.13.t: "[SCOPE.sPoliticalMovement('relevant_movement').GetName] จัดตั้งใน [SCOPE.sState('relevant_state').GetName]"
+  movement_events.13.d: "ผู้จัดตั้งที่สังกัด [SCOPE.sPoliticalMovement('relevant_movement').GetName] ได้เริ่มการรณรงค์ที่มุ่งเน้นเพื่อสร้างแรงบันดาลใจให้เกิดการสนับสนุน [SCOPE.sLawType('relevant_law').GetNameNoFormatting] ใน [SCOPE.sState('relevant_state').GetName]"
+  movement_events.13.f: "ผู้อยู่อาศัยในทุกภูมิภาคของโลกชอบที่จะพูดว่าบ้านของพวกเขามีประวัติศาสตร์อันยาวนานและเป็นเอกลักษณ์ของชุมชนที่แน่นแฟ้น ผู้จัดงานเกือบจะเห็นด้วย ปัญหาคือ ชุมชนที่ว่านั้นมักจะไม่ขยายไปถึงคนนอก เขาถูกไล่ออกมานับครั้งไม่ถ้วน แต่เขาก็ยังคงยืนหยัดต่อไป ถ้าเขาสามารถแนะนำวลีที่ถูกต้องในวงการที่เหมาะสมได้ บางทีแม้แต่ความคิดที่ถูกปฏิเสธในตอนแรกก็อาจจะเริ่มได้รับการยอมรับ"
+  movement_events.13.a: "มีหูที่พร้อมจะฟังมากมายใน [SCOPE.sState('relevant_state').GetNameNoFormatting]"
+  movement_events.13.b: "พวกเขาต้องกังวลกับเรื่องที่เป็นรูปธรรมมากกว่านี้"
+
+  movement_events.14.t: "นักศึกษารวมตัวกับ [SCOPE.sPoliticalMovement('relevant_movement').GetName]"
+  movement_events.14.d: "กลุ่มนักศึกษาที่เข้าเรียนที่ [SCOPE.sBuilding('relevant_university').GetName] ใน [SCOPE.sState('relevant_state').GetName] ได้จัดการประท้วงเพื่อสนับสนุน [SCOPE.sPoliticalMovement('relevant_movement').GetName] การแสดงออกนี้ได้สร้างแรงบันดาลใจให้นักศึกษาคนอื่น ๆ เข้าร่วมอุดมการณ์"
+  movement_events.14.f: "ห้องบรรยายว่างเปล่า มักจะมีนักศึกษาขาดเรียนหนึ่งหรือสองคนเสมอเนื่องจากความเจ็บป่วย การเดินทาง หรือธุระครอบครัว แต่ไม่มีอะไรในระดับนี้ มีนักศึกษาสามหรือสี่คนต่อแถว แต่ละคนโดดเด่นจากเก้าอี้ว่างข้าง ๆ เขาคิดว่ามันเป็นเนื้อหาสำหรับการบรรยายของมันเอง เหมือนกองทรายที่เม็ดทรายปลิวไปทีละเม็ดจนรูปร่างของมันเปลี่ยนไปอย่างกะทันหัน เช่นเดียวกับสิ่งที่เคยเป็นชั้นเรียน"
+  movement_events.14.a: "เยาวชนจะนำพา [ROOT.GetCountry.GetNameNoFormatting] ไปสู่อนาคต!"
+  movement_events.14.b: "พวกเขาควรจะมุ่งเน้นไปที่การเรียนของพวกเขา"
+
+  movement_events.15.t: "หัวข้อที่เป็นที่ถกเถียง"
+  movement_events.15.d: "กิจกรรมที่จัดโดย [SCOPE.sPoliticalMovement('relevant_movement').GetName] กลายเป็นการทะเลาะวิวาทเมื่อฝ่ายตรงข้ามของขบวนการแทรกซึมเข้าไปในฝูงชน เมื่อตำรวจมาถึง ไม่มีผู้เข้าร่วมคนใดยอมให้การที่สอดคล้องกัน"
+  movement_events.15.f: "ส่วนใหญ่มีรอยฟกช้ำอย่างน้อยหนึ่งแห่ง ริมฝีปากแตก หรือจมูกเลือดออก ของเขาได้มาอย่างมีเกียรติน้อยกว่าของพวกเขาส่วนใหญ่ เขาชนสะโพกกับมุมโต๊ะขณะวิ่งไปที่ทางออก เพียงเพื่อเกือบจะวิ่งชนกับสารวัตรทหารที่กำลังเข้ามา เรื่องราวที่ขัดแย้งกันสองเรื่องผุดขึ้นมาในใจ เรื่องหนึ่งที่เขาจะบอกนักสืบ และอีกเรื่องที่เขาจะบอกเพื่อนของเขา"
+  movement_events.15.a: "ให้พวกเขาทั้งหมดอยู่ในคุกหนึ่งวันเพื่อให้ใจเย็นลง"
+  movement_events.15.b: "หาทางตั้งข้อหาผู้จัดงาน"
+
+  preferred_igs_in_government: "[Concept('concept_interest_group','$concept_interest_groups$')] ที่เข้ากันได้ [concept_in_government]"
+  member_of_lobby: "เป็นสมาชิกของ $concept_political_lobby$ นี้อยู่แล้ว"
+  enacted_laws: "[Concept('concept_law', '$concept_laws$')] ของ [SCOPE.sCountry('target_country').GetAdjectiveNoFormatting] ที่ประกาศใช้"
+  primary_culture_similarity: "ความเข้ากันได้ของ [concept_primary_cultures]"
+  religion_opinion: "ความเห็นของ [SCOPE.sCountry('target_country').GetAdjectiveNoFormatting] ต่อ [concept_state_religion] ของ [SCOPE.sCountry('country').GetAdjectiveNoFormatting]"
+  aligned_igs_in_government: "[Concept('concept_interest_group','$concept_interest_groups$')] ที่สอดคล้องกัน [concept_in_government]"
+  communist_solidarity: "ความเป็นปึกแผ่นของคอมมิวนิสต์"
+  baseline_opposition_to_communism: "ความระแวงต่อคอมมิวนิสต์"
+  anti_communism: "การต่อต้านคอมมิวนิสต์"
+  relations_less_than_cordial: "[concept_relations] เชิงลบ"
+  relations_cordial_or_better: "[concept_relations] อยู่ในระดับ #bold ไมตรีจิต#! หรือสูงกว่า"
+  republican_solidarity: "ความเป็นปึกแผ่นของฝ่ายสาธารณรัฐ"
+  republican_anti_monarchism: "ความรู้สึกนึกคิดแบบสาธารณรัฐนิยม"
+  orleanist_anglophilia: "ความนิยมอังกฤษของกลุ่มออร์เลออง"
+  bonapartist_revanchism: "ลัทธิล้างแค้นของกลุ่มโบนาปาร์ต"
+  hostile_country_attitude: "ทัศนคติที่เป็นปรปักษ์"
+  friendly_country_attitude: "ทัศนคติที่เป็นมิตร"
+  claimed_states: "[Concept('concept_claim', '$concept_claims$')] ของ [SCOPE.sCountry('country').GetAdjectiveNoFormatting] ใน [Concept('concept_state', '$concept_states$')] ของ [SCOPE.sCountry('target_country').GetAdjectiveNoFormatting]"
+  pacifist_ideology: "อุดมการณ์สันตินิยม"
+  jingoist_ideology: "อุดมการณ์ชาตินิยมสุดโต่ง"
+  target_power_rank: "[concept_rank] ของ [SCOPE.sCountry('target_country').GetNameNoFormatting]"
+  target_higher_power_rank: "[SCOPE.sCountry('target_country').GetNameNoFormatting] มี [concept_rank] สูงกว่า [SCOPE.sCountry('country').GetNameNoFormatting]"
+  target_lower_power_rank: "[SCOPE.sCountry('target_country').GetNameNoFormatting] มี [concept_rank] ต่ำกว่า [SCOPE.sCountry('country').GetNameNoFormatting]"
+  target_great_power_rank: "[SCOPE.sCountry('target_country').GetNameNoFormatting] คือ [concept_great_power]"
+  target_major_power_rank: "[SCOPE.sCountry('target_country').GetNameNoFormatting] คือ [concept_major_power]"
+  target_minor_power_rank: "[SCOPE.sCountry('target_country').GetNameNoFormatting] คือ [concept_minor_power] หรือต่ำกว่า"
+  in_same_power_bloc: "อยู่ใน [concept_power_bloc] เดียวกัน"
+  not_in_same_power_bloc: "อยู่ใน [concept_power_bloc] ที่แตกต่างกัน"
+  funding_lobbies: "[SCOPE.sCountry('target_country').GetNameNoFormatting] กำลัง [Concept('concept_fund_lobbies','$concept_funding_lobbies$')] ใน [SCOPE.sCountry('country').GetNameNoFormatting]"
+  rival_funding_lobbies: "[Concept('concept_rivalry','$concept_rival$')] ของ [SCOPE.sCountry('target_country').GetAdjectiveNoFormatting] กำลัง [Concept('concept_fund_lobbies','$concept_funding_lobbies$')] ใน [SCOPE.sCountry('country').GetNameNoFormatting]"
+  from_liberty_desire: "จาก [concept_liberty_desire]"
+  low_liberty_desire: "[concept_liberty_desire] ต่ำ"
+  relations_negative: "[concept_relations] เชิงลบ"
+  is_power_bloc_leader: "[SCOPE.sCountry('target_country').GetNameNoFormatting] คือ [Concept('concept_power_bloc_leader','$concept_power_bloc_leader_extra_short$')] ของ [concept_power_bloc] ที่ [SCOPE.sCountry('country').GetNameNoFormatting] อยู่"
+  economic_dependence_for_upper_classes: "ผลกระทบของ [concept_economic_dependence] ต่อ [concept_upper_strata] จากการเข้าถึง [Concept('concept_good', '$concept_goods$')] จาก [SCOPE.sCountry('target_country').GetNameNoFormatting] ที่เพิ่มขึ้น"
+  economic_dependence_for_middle_classes: "ผลกระทบของ [concept_economic_dependence] ต่อ [concept_middle_strata] จากการเข้าถึง [Concept('concept_good', '$concept_goods$')] จาก [SCOPE.sCountry('target_country').GetNameNoFormatting] ที่เพิ่มขึ้น"
+  economic_dependence_for_lower_classes: "ผลกระทบของ [concept_economic_dependence] ต่อ [concept_lower_strata] จากการถูกแข่งขันใน [Concept('concept_good', '$concept_goods$')] จาก [SCOPE.sCountry('target_country').GetNameNoFormatting]"
+  colonial_rule: "ผู้บริหารอาณานิคม"
+  colonial_subjects: "ประชากรในอาณานิคม"
+  POP_ACCEPTANCE: "[concept_acceptance] ของ [concept_pop]"
+  POP_HIGH_ACCEPTANCE: "[concept_acceptance] สูงของ [concept_pop]"
+  POP_LOW_ACCEPTANCE: "[concept_acceptance] ของ [concept_pop] ต่ำ"
+
+  formation_reason_defense: "การป้องกันประเทศ"
+  formation_reason_defense_desc: "ล็อบบี้ให้ความสำคัญกับ $formation_reason_defense$"
+  formation_reason_diplomacy: "ความสัมพันธ์ทางการทูต"
+  formation_reason_diplomacy_desc: "ล็อบบี้ให้ความสำคัญกับ $formation_reason_diplomacy$"
+  formation_reason_ideology: "อุดมการณ์ทางการเมือง"
+  formation_reason_ideology_desc: "ล็อบบี้ให้ความสำคัญกับ $formation_reason_ideology$"
+  formation_reason_funded: "เงินทุนจากต่างประเทศ"
+  formation_reason_funded_desc: "ล็อบบี้ก่อตั้งขึ้นเนื่องจาก $formation_reason_funded$"
+  formation_reason_aggression: "ความขัดแย้งกับต่างประเทศ"
+  formation_reason_aggression_desc: "ล็อบบี้ให้ความสำคัญกับ $formation_reason_aggression$"
+  formation_reason_religion: "ประเด็นทางศาสนา"
+  formation_reason_religion_desc: "ล็อบบี้ให้ความสำคัญกับ $formation_reason_religion$"
+  formation_reason_technology: "ความก้าวหน้าทางเทคโนโลยี"
+  formation_reason_technology_desc: "ล็อบบี้ให้ความสำคัญกับ $formation_reason_technology$"
+  formation_reason_economy: "การแข่งขันทางเศรษฐกิจ"
+  formation_reason_economy_desc: "ล็อบบี้ให้ความสำคัญกับ $formation_reason_economy$"
+
+
+  lobby_core.1.a: "ค้นหากลุ่มล็อบบี้"
+  lobby_core.1.b: "เปิดตัวตัวเร่งปฏิกิริยาด้วยตนเอง"
+  lobby_core.1.c: "สร้างกลุ่มล็อบบี้ด้วยตนเอง"
+  lobby_core.1.d: "สร้างกลุ่มล็อบบี้เจ้าเหนือหัวด้วยตนเอง"
+
+  lobby_found_tt: "[concept_political_lobby] ตั้งอยู่ใน [SCOPE.sCountry('lobby_found_country').GetName]"
+
+  lobby_proposal.1.t: "[SCOPE.sPoliticalLobby('relevant_lobby').GetName] เรียกร้องให้ดำเนินการ"
+  lobby_proposal.1.d: "[SCOPE.sPoliticalLobby('relevant_lobby').GetName] ได้ร้องขอให้เรา [SCOPE.GetRootScope.GetCountry.GetCustom('pro_lobby_demand_text_def')] [SCOPE.sCountry('third_party_country').GetName] [SCOPE.sCountry('third_party_country').GetNameNoFormatting] เป็นที่รู้จักกันดีว่าเป็นคู่แข่งกับผลประโยชน์ของ [SCOPE.sCountry('relevant_country').GetAdjective]"
+  lobby_proposal.1.f: ""เราต้องครอบคลุมให้มากที่สุดเท่าที่จะเป็นไปได้ แนวทางอื่นใดถือว่าขาดความรับผิดชอบ การรุกรานของ [SCOPE.sCountry('third_party_country').GetAdjectiveNoFormatting] นั้นเก่าแก่พอๆ กับเนินเขา"\n\n"ข้าเกรงว่ามันอาจดูเหมือนว่าเรากำลังใช้ชาติของเราเองเป็นหมากบนกระดานหมากรุก เพื่อประโยชน์ของมหาอำนาจต่างชาติ ท่านจะว่าอย่างไรหากถูกกดดัน?"\n\n"การร่วมมือตามสถานการณ์จะไม่ทำให้เราตกเป็นรอง ในกรณีนี้ ผลประโยชน์ของ [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting] บังเอิญเป็นผลประโยชน์ของ [ROOT.GetCountry.GetAdjectiveNoFormatting] มันง่ายอย่างนั้นแหละ""
+  lobby_proposal.1.a: "เราจะตรวจสอบเรื่องนี้"
+  lobby_proposal.1.b: "นี่ไม่ใช่ผลประโยชน์ของเรา"
+
+  lobby_proposal.2.t: "[SCOPE.sPoliticalLobby('relevant_lobby').GetName] เรียกร้องให้ดำเนินการ"
+  lobby_proposal.2.d: "[SCOPE.sPoliticalLobby('relevant_lobby').GetName] ได้ร้องขอให้เรา [SCOPE.GetRootScope.GetCountry.GetCustom('anti_lobby_demand_text_def')] [SCOPE.sCountry('relevant_country').GetName] การดำเนินการตามข้อเสนอได้สำเร็จจะทำให้รัฐบาลของเราได้รับความนิยมอย่างมากจากกลุ่มล็อบบี้"
+  lobby_proposal.2.f: ""และสำหรับผู้ที่จะปฏิเสธ และต้องการรักษาสถานะเดิมไว้?"\n\nไม่มีความลังเล คำตอบของเขาฟังดูเหมือนซ้อมมาอย่างดี เพราะมันเป็นเช่นนั้น นี่คือชายผู้มีความคิดริเริ่ม เป็นคนที่ใช้เวลาหลายชั่วโมงเดินไปมาในห้องทำงานและคาดการณ์ถึงการโจมตีที่จะเกิดขึ้น\n\n"คำตอบของข้าคือเราไม่ควรปล่อยให้พวกเขาเข้ามาใกล้ชิดเราตั้งแต่แรก มิตรภาพที่สร้างขึ้นบนการหลอกลวงนั้นไม่มีค่าอะไรเลย และความปรารถนาดีที่ได้มานั้นก็เป็นเพียงภาพลวงตา""
+  lobby_proposal.2.a: "เราจะตรวจสอบเรื่องนี้"
+  lobby_proposal.2.b: "นี่ไม่ใช่ผลประโยชน์ของเรา"
+
+  lobby_proposal.3.t: "[SCOPE.sPoliticalLobby('relevant_lobby').GetName] เสนอโอกาส"
+  lobby_proposal.3.d: "[SCOPE.sPoliticalLobby('relevant_lobby').GetName] ได้เสนอโอกาสให้เรา [SCOPE.GetRootScope.GetCountry.GetCustom('pro_lobby_opportunity_text_def')] [SCOPE.sCountry('relevant_country').GetName] กลุ่มล็อบบี้ได้เสนอที่จะใช้เส้นสายของตนเพื่อทำให้กระบวนการเจรจาราบรื่นขึ้น"
+  lobby_proposal.3.f: "การเจรจาซึ่งทำกันอย่างลับๆ กับตัวแทนของรัฐบาล [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting] นั้นยาวนานและยากลำบาก ตัวแทนของ [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting] รู้ว่าพวกเขากำลังติดต่อกับกลุ่มที่ไม่มีอำนาจเทียบเท่ากับพวกเขา และได้ปรับกลยุทธ์ของตนตามนั้น อย่างไรก็ตาม พวกเขาก็ได้บรรลุข้อตกลง ไม่มีอะไรเป็นลายลักษณ์อักษร แต่นั่นก็ไม่สำคัญเท่าไหร่ เมื่อรัฐบาลส่งสำเนาอย่างเป็นทางการ - ถ้าพวกเขาส่ง - พวกเขาจะพบว่ามีร่างคำตอบรออยู่ที่ [SCOPE.sCountry('relevant_country').GetCapital.GetCityHubName] แล้ว"
+  lobby_proposal.3.a: "เรายินดีที่จะดำเนินการเรื่องนี้"
+  lobby_proposal.3.b: "นี่ไม่ใช่ผลประโยชน์ของเรา"
+
+  lobby_proposal.4.t: "[SCOPE.sPoliticalLobby('relevant_lobby').GetName] เสนอโอกาส"
+  lobby_proposal.4.d: "[SCOPE.sPoliticalLobby('relevant_lobby').GetName] ได้เสนอโอกาสให้เรา [SCOPE.GetRootScope.GetCountry.GetCustom('anti_lobby_opportunity_text_def')] [SCOPE.sCountry('third_party_country').GetName] ข้อเสนอของพวกเขาหากได้รับการยอมรับ มีวัตถุประสงค์เพื่อต่อต้านผลประโยชน์ของ [SCOPE.sCountry('relevant_country').GetAdjective]"
+  lobby_proposal.4.f: "มันเป็นการรุกรานแบบซ่อนเร้น ซึ่งในทางทฤษฎีแล้วสามารถดึงดูดทั้งพวกชาตินิยมสุดโต่งและผู้ที่ต้องการลดความสูญเสีย มันจะบังคับให้ศัตรูต้องตอบโต้ อาจผลักดันให้พวกเขาไปสู่การเผชิญหน้าที่บุ่มบ่ามเพื่อตอบสนองต่อการกระทำที่ดูเหมือนไม่มีพิษภัย\n\n"แผนการที่จะต่อสู้กับ [SCOPE.sCountry('relevant_country').GetNameNoFormatting] จนถึง [SCOPE.sCountry('third_party_country').GetAdjectiveNoFormatting] คนสุดท้าย" รัฐมนตรีคนหนึ่งกล่าว ตัวแทนหน้าแดง เขาได้ฝึกซ้อมคำตอบในทั้งสองแนวทาง แต่ไม่มีอันไหนที่เหมาะสมเลย"
+  lobby_proposal.4.a: "เรายินดีที่จะดำเนินการเรื่องนี้"
+  lobby_proposal.4.b: "นี่ไม่ใช่ผลประโยชน์ของเรา"
+
+  anti_lobby_proposal_embargo_def: "ตั้ง [concept_embargo] ต่อ"
+  anti_lobby_proposal_rivalry_def: "ประกาศ [concept_rivalry] กับ"
+  anti_lobby_proposal_war_def: "เริ่ม [concept_diplomatic_play] ต่อ"
+  anti_lobby_proposal_leave_power_bloc_def: "ออกจาก [concept_power_bloc] ของ"
+  anti_lobby_proposal_break_alliance_def: "ยุบ [concept_alliance] ของเรากับ"
+  anti_lobby_proposal_revoke_trade_privilege_def: "เพิกถอน [Concept('concept_trade_privilege','$concept_trade_privileges$')] ของ"
+  anti_lobby_proposal_break_defensive_pact_def: "ยุบ [concept_defensive_pact] ของเรากับ"
+
+  pro_lobby_proposal_defensive_pact_def: "จัดตั้ง [concept_defensive_pact] กับ"
+  pro_lobby_proposal_alliance_def: "จัดตั้ง [concept_alliance] กับ"
+  pro_lobby_proposal_trade_privilege_def: "ได้รับ [Concept('concept_trade_privilege','$concept_trade_privileges$')] จาก"
+  pro_lobby_proposal_power_bloc_def: "เข้าร่วม [concept_power_bloc] ของ"
+  pro_lobby_proposal_power_bloc_invite_def: "ส่งคำเชิญเข้าร่วม [concept_power_bloc] ของเราไปยัง"
+  pro_lobby_proposal_investment_agreement_def: "จัดตั้งข้อตกลง [concept_foreign_investment_rights] กับ"
+  pro_lobby_proposal_military_assistance_def: "ให้ [concept_military_assistance] แก่"
+
+  lobby_request_ignored: "ข้อเรียกร้องของ [Concept('concept_political_lobby','$concept_political_lobby_short$')] ถูกเพิกเฉย"
+  lobby_request_accepted: "ข้อเรียกร้องของ [Concept('concept_political_lobby','$concept_political_lobby_short$')] ได้รับการยอมรับ"
+
+  can_reach_country_tt: "สามารถเข้าถึงประเทศนี้ได้"
+
+  je_pro_lobby_opportunity: "โอกาสจากกลุ่มล็อบบี้"
+  je_pro_lobby_opportunity_reason: "[SCOPE.sPoliticalLobby('relevant_lobby').GetName] ได้ใช้เส้นสายของตนเพื่อมอบโอกาสให้รัฐบาลของเรา [SCOPE.GetRootScope.GetCountry.GetCustom('pro_lobby_opportunity_text_def')] [SCOPE.sCountry('target').GetName]\n\nความพยายามของพวกเขาจะเพิ่มการยอมรับของ [SCOPE.sCountry('target').GetAdjectiveNoFormatting] ต่อ [concept_diplomatic_action] นี้ แต่หน้าต่างสำหรับโอกาสนี้จะเปิดเพียงช่วงเวลาจำกัด"
+
+  je_anti_lobby_opportunity: "โอกาสจากกลุ่มล็อบบี้"
+  je_anti_lobby_opportunity_reason: "[SCOPE.sPoliticalLobby('relevant_lobby').GetName] ได้ใช้เส้นสายของตนเพื่อสร้างโอกาสในการ [SCOPE.GetRootScope.GetCountry.GetCustom('anti_lobby_opportunity_text_def')] [SCOPE.sCountry('third_party_country').GetName] หากดำเนินการตาม ข้อเสนอของพวกเขาจะช่วยเสริมสร้างความสัมพันธ์ของเรากับศัตรูของ [SCOPE.sCountry('target').GetName] และส่งเสริมเป้าหมายในการต่อต้านผลประโยชน์ของ [SCOPE.sCountry('target').GetAdjectiveNoFormatting]\n\nความพยายามของพวกเขาจะเพิ่มการยอมรับของ [SCOPE.sCountry('third_party_country').GetAdjectiveNoFormatting] ต่อ [concept_diplomatic_action] นี้ แต่หน้าต่างสำหรับโอกาสนี้จะเปิดเพียงช่วงเวลาจำกัด"
+
+  je_pro_lobby_demand: "ข้อเรียกร้องของกลุ่มล็อบบี้"
+  je_pro_lobby_demand_reason: "[SCOPE.sPoliticalLobby('relevant_lobby').GetName] ได้ร้องขอให้เรา [SCOPE.GetRootScope.GetCountry.GetCustom('pro_lobby_demand_text_def')] [SCOPE.sCountry('third_party_country').GetName] ซึ่งเป็นคู่แข่งที่รู้จักกันดีของ [SCOPE.sCountry('target').GetName] หากดำเนินการตาม ข้อเสนอของพวกเขาจะช่วยส่งเสริมผลประโยชน์ของ [SCOPE.sCountry('target').GetAdjectiveNoFormatting]\n\nในขณะที่การดำเนินการตามคำร้องขอของพวกเขาได้สำเร็จจะทำให้เราได้รับความนิยมจาก [Concept('concept_political_lobby','$concept_political_lobby_short$')] แต่การไม่ทำเช่นนั้นในเวลาที่กำหนดจะทำให้พวกเขาไม่พอใจอย่างมาก"
+
+  je_anti_lobby_demand: "ข้อเรียกร้องของกลุ่มล็อบบี้"
+  je_anti_lobby_demand_reason: "[SCOPE.sPoliticalLobby('relevant_lobby').GetName] ได้ร้องขอให้เรา [SCOPE.GetRootScope.GetCountry.GetCustom('anti_lobby_demand_text_def')] [SCOPE.sCountry('target').GetName]\n\nในขณะที่การดำเนินการตามคำร้องขอของพวกเขาได้สำเร็จจะทำให้เราได้รับความนิยมจาก [Concept('concept_political_lobby','$concept_political_lobby_short$')] แต่การไม่ทำเช่นนั้นในเวลาที่กำหนดจะทำให้พวกเขาไม่พอใจอย่างมาก"
+  enforced_wargoal_on_rival_tt: "[SCOPE.sCountry('relevant_country').GetName] ได้ยอมถอยใน [concept_diplomatic_play] กับเรา"
+  enforced_wargoal_on_rival_2_tt: "[SCOPE.sCountry('third_party_country').GetName] ได้ยอมถอยใน [concept_diplomatic_play] กับเรา"
+
+  # Generic lobbies events
+
+  religion_is_discriminated_tt: "[concept_religion] ถูกเลือกปฏิบัติในประเทศนี้"
+
+  modifier_lobby_attempt_failed: "การร่วมมือกับกลุ่มล็อบบี้ล้มเหลว"
+  modifier_disparaged_lobby: "ปฏิเสธการสนับสนุน"
+  modifier_party_position_rejected: "แนวนโยบายของพรรคถูกปฏิเสธ"
+  modifier_rejected_military_support: "ปฏิเสธแรงบันดาลใจทางทหาร"
+  modifier_closer_western_ties: "ความหลงใหลในการทำให้เป็นตะวันตก"
+  modifier_rejected_western_ties: "ปฏิเสธความหลงใหลในตะวันตก"
+  modifier_hasty_lobby_creation: "การปรับแนวร่วมอย่างเร่งรีบ"
+  modifier_lobby_philistinism: "รายล้อมไปด้วยคนไร้วัฒนธรรม"
+  modifier_lobby_membership_forced: "สวนกระแสมวลชน"
+  modifier_commercial_lobby_disregarded: "เพิกเฉยต่อกลุ่มล็อบบี้การค้า"
+  modifier_xenophobic_lobby_rejected: "ดูหมิ่นความเกลียดชังชาวต่างชาติ"
+  modifier_suspected_of_disloyalty: "ต้องสงสัยว่าไม่ภักดี"
+  modifier_jingoism_not_wanted: "ลัทธิชาตินิยมสุดโต่งไม่ได้รับการตอบสนอง"
+  modifier_ig_spread_thin: "ภาระผูกพันกับกลุ่มล็อบบี้มากเกินไป"
+
+  lobby_events.1.t: "การปฏิวัติที่ถูกทรยศ"
+  lobby_events.1.d_join: "เพื่อหลีกเลี่ยงข้อกล่าวหาว่าเป็นคอมมิวนิสต์โดยการวางแนวนโยบายต่างประเทศที่แข็งกร้าว ผู้นำ [GetIdeology('ideology_social_democrat').GetName] ของ [SCOPE.gsInterestGroup('relevant_ig').GetName] ได้เริ่มที่จะเข้าร่วมกับ [SCOPE.sPoliticalLobby('relevant_lobby').GetName]"
+  lobby_events.1.d_form: "เพื่อหลีกเลี่ยงข้อกล่าวหาว่าเป็นคอมมิวนิสต์โดยการวางแนวนโยบายต่างประเทศที่แข็งกร้าว ผู้นำ [GetIdeology('ideology_social_democrat').GetName] ของ [SCOPE.gsInterestGroup('relevant_ig').GetName] ได้วางรากฐานสำหรับกลุ่มล็อบบี้เพื่อต่อต้านผลประโยชน์ของ [SCOPE.sCountry('relevant_country').GetAdjective]"
+  lobby_events.1.f: ""เราได้เป็นพันธมิตรกันเพื่อต่อสู้กับคอมมิวนิสต์" [SCOPE.gsInterestGroup('relevant_ig').GetLeader.GetSheHe] กล่าว "เพราะพวกเขาได้แสดงตนเป็นศัตรูของประชาธิปไตย หากปราศจากประชาธิปไตย ก็ไม่มีเสรีภาพ ความรุนแรง ไม่ว่าใครจะใช้ก็ตาม มักเป็นปฏิกิริยาสะท้อนกลับเสมอ"\n\nการตอบรับนั้นจืดชืด เสียงปรบมือเบาบางจนสามารถระบุผู้เข้าร่วมแต่ละคนได้ แต่มันก็มากกว่าที่ [SCOPE.gsInterestGroup('relevant_ig').GetLeader.GetSheHe] เคยได้รับจากฝูงชนนี้ - มากกว่ามาก"
+  lobby_events.1.a: "ความรักชาติของพวกเขาเป็นตัวอย่างที่ดี"
+  lobby_events.1.b: "ความรักชาติของพวกเขาเป็นตัวอย่างที่ดี"
+  lobby_events.1.c: "พวกเขาควรหลีกเลี่ยงการพัวพันกับต่างชาติเหล่านี้"
+
+  lobby_events.2.t: "พี่น้องที่ถูกกดขี่ของเรา"
+  lobby_events.2.d_join: "รายงานที่เผยแพร่เกี่ยวกับการเลือกปฏิบัติต่อชาว [SCOPE.sReligion('relevant_religion').GetName] ใน [SCOPE.sCountry('relevant_country').GetName] ได้นำ [SCOPE.gsInterestGroup('relevant_ig').GetName] ไปสู่การเข้าร่วมกับ [SCOPE.sPoliticalLobby('relevant_lobby').GetName]"
+  lobby_events.2.d_form: "รายงานที่เผยแพร่เกี่ยวกับการเลือกปฏิบัติต่อชาว [SCOPE.sReligion('relevant_religion').GetName] ใน [SCOPE.sCountry('relevant_country').GetName] ได้นำ [SCOPE.gsInterestGroup('relevant_ig').GetName] ไปสู่การเริ่มล็อบบี้เพื่อท่าทีที่เป็นปรปักษ์ต่อ [SCOPE.sCountry('relevant_country').GetName]"
+  lobby_events.2.f: ""แม้แต่พวกเขาอาจได้รับการให้อภัย ใช่ แต่สิ่งนั้นต้องมีการสำนึกผิด และรัฐบาล [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting] คือนิยามของความเย่อหยิ่งที่ไม่สำนึกผิดโดยแท้จริง"\n\n"ช่างเมตตาเสียนี่กระไร"\n\n"แต่ข้าก็ยังแสดงความเมตตามากกว่าที่ [SCOPE.sCountry('relevant_country').GetRuler.GetPrimaryRoleTitle] ของพวกเขาเคยทำ!"\n\nเขากำลังอยู่ในเส้นทางแห่งสงคราม - นั่นเห็นได้ชัดเจนสำหรับผู้ช่วยทูตที่กำลังลำบาก และถ้าเขาได้ทำตามใจตน ชาติก็คงจะเป็นเช่นนั้นในไม่ช้า"
+  lobby_events.2.a: "เมื่อคำพูดล้มเหลว เราต้องนำดาบมาใช้"
+  lobby_events.2.b: "เมื่อคำพูดล้มเหลว เราต้องนำดาบมาใช้"
+  lobby_events.2.c: "พวกเขาต้องการสร้างเหตุการณ์ระหว่างประเทศเพราะเรื่อง #italic นี้#! เหรอ?"
+
+  lobby_events.3.t: "ความสามารถทางเทคนิค"
+  lobby_events.3.d_join: "ด้วยแรงบันดาลใจจากความสามารถของ [GetPopType('engineers').GetName] และ [GetPopType('academics').GetName] ของ [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting] ทำให้ [SCOPE.gsInterestGroup('relevant_ig').GetName] ที่มีความโน้มเอียงทางเทคนิคได้เริ่มเข้าร่วมกับ [SCOPE.sPoliticalLobby('relevant_lobby').GetName]"
+  lobby_events.3.d_form: "ด้วยแรงบันดาลใจจากความสามารถของ [GetPopType('engineers').GetName] และ [GetPopType('academics').GetName] ของ [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting] ทำให้ [SCOPE.gsInterestGroup('relevant_ig').GetName] ที่มีความโน้มเอียงทางเทคนิคได้เริ่มล็อบบี้เพื่อความสัมพันธ์ที่ใกล้ชิดกับ [SCOPE.sCountry('relevant_country').GetName]"
+  lobby_events.3.f: ""ตามมาตรฐานของเราเหรอ? ด้วยวิธีการที่พวกเขาใช้ในโรงงานของพวกเขา พวกเขามักจะประหยัดเวลาทำงานได้ครึ่งชั่วโมงต่อคนงานเพื่อผลิตผลผลิตเท่ากับเรา อาคารที่ข้าไปเยี่ยมชมก็มีระบบไฟส่องสว่างที่ล้ำสมัยมากเช่นกัน ลองนึกภาพดูสิว่ากะการทำงานจะสามารถขยายออกไปได้อีกถึงหนึ่งชั่วโมงต่อวัน..."\n\nเพื่อนร่วมชาติมีหนวดของเขาดึงกระดาษออกมาแล้ว ลากเส้นระหว่างชุดการคำนวณที่แตกต่างกัน เมื่อผลรวมสองชุดถูกวางไว้ข้างกัน เขาก็ผิวปากเบาๆ"
+  lobby_events.3.a: "เราจะก้าวหน้าไปพร้อมกันอย่างยิ่งใหญ่"
+  lobby_events.3.b: "เราจะก้าวหน้าไปพร้อมกันอย่างยิ่งใหญ่"
+  lobby_events.3.c: "ผลงานของเราเหนือกว่าของเล่นราคาถูกของ [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting] เหล่านั้นมาก"
+
+  lobby_events.4.t: "ไม่เหมือนเดิมอีกต่อไป"
+  lobby_events.4.d: "ความพ่ายแพ้ของ [SCOPE.gsInterestGroup('relevant_foreign_ig').GetName] ของ [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting] ในการปฏิวัติได้ทำลายความสนใจของ [SCOPE.gsInterestGroup('relevant_ig').GetNameNoFormatting] ในการรักษา [SCOPE.sPoliticalLobby('relevant_lobby').GetName] พวกเขาได้หยุดการสนับสนุนความสัมพันธ์ที่ใกล้ชิดกับ [SCOPE.sCountry('relevant_country').GetName]"
+  lobby_events.4.f: "จดหมายที่พวกเขาส่งไปทั้งหมดไม่ได้รับการตอบกลับ การไปเยือนอย่างลับๆ ยืนยันความสงสัยที่เลวร้ายที่สุดของพวกเขา - อาคารที่พวกเขาเคยเป็นเจ้าของถูกยึด และตอนนี้เป็นที่อยู่ของทนายความที่ดูเฉยเมย สำนักงานของเขา และครอบครัวขยายของเขา ชายคนใหม่นี้เป็นเพื่อนของรัฐมนตรี - คนที่เพิ่งต่อสู้เพื่อตำแหน่งของเขาในความหมายที่แท้จริง การมองเห็นรูกระสุนที่ยังคงประปรายอยู่บนด้านหน้าอาคารเป็นคำยืนยันที่ชัดเจนว่าจะไม่มีการชดใช้"
+  lobby_events.4.a: "งานทั้งหมดของพวกเขา หายไปในพริบตา"
+  lobby_events.4.b: "ดูเหมือนว่าพวกเขาเป็นเพียงกลุ่มแรกจากอีกหลายกลุ่ม"
+  many_igs_leave_lobby_tt: "[SCOPE.gsInterestGroup('leaving_ig').GetName] ออกจาก [SCOPE.sPoliticalLobby('relevant_lobby').GetName]"
+
+  lobby_events.5.t: "ผลประโยชน์ด้านทุน"
+  lobby_events.5.d_join: "ความสนใจของ [SCOPE.gsInterestGroup('relevant_ig').GetName] ในการค้า [SCOPE.sGoods('relevant_goods').GetName] ที่ร่ำรวยกับ [SCOPE.sCountry('relevant_country').GetName] ได้นำพวกเขาไปสู่การเข้าร่วมกับ [SCOPE.sPoliticalLobby('relevant_lobby').GetName]"
+  lobby_events.5.d_form: "ความสนใจของ [SCOPE.gsInterestGroup('relevant_ig').GetName] ในการค้า [SCOPE.sGoods('relevant_goods').GetName] ที่ร่ำรวยกับ [SCOPE.sCountry('relevant_country').GetName] ได้นำพวกเขาไปสู่การเริ่มล็อบบี้เพื่อความสัมพันธ์ที่ใกล้ชิดกับ [SCOPE.sCountry('relevant_country').GetNameNoFormatting]"
+  lobby_events.5.f: ""ปริมาณที่เพิ่มขึ้นไม่ทำให้เสี่ยงมากขึ้นหรือ?"\n\n"ตรงกันข้ามเลย เมื่อเงินจำนวนมากไหลเข้ากระเป๋า คนเราจะโน้มเอียงไปทางความคลั่งไคล้ เหรียญพิเศษสำหรับบริกร ค่าธรรมเนียมที่เคยน่าตกใจกลับจ่ายออกไปพร้อมรอยยิ้ม หากไม่ระมัดระวัง คนเราจะเลิกดูบัญชีของตน พวกเขาจ่าย #italic มากกว่า#! ที่เคยจ่าย - และนี่คือหนทางสู่ความพินาศ"\n\n"เป็นประเด็นที่ยอดเยี่ยม มันจะ justifies การส่งเรือรบหรือไม่?"\n\n"มันควรจะเป็นเช่นนั้น ถ้าไม่ บางทีการบริจาคอาจจะช่วยได้""
+  lobby_events.5.a: "ดื่มเพื่อความเจริญรุ่งเรืองของเรา"
+  lobby_events.5.b: "ดื่มเพื่อความเจริญรุ่งเรืองของเรา"
+  lobby_events.5.c: "ความสัมพันธ์ของเราควรเป็นเรื่องธุรกิจอย่างเคร่งครัด"
+
+  lobby_events.6.t: "อดีตมิตร"
+  lobby_events.6.d: "ผู้แปรพักตร์ที่นำโดย [SCOPE.gsInterestGroup('relevant_ig').GetName] กำลังรีบออกจาก [SCOPE.sPoliticalLobby('relevant_lobby').GetName] เนื่องจากไม่พอใจการปกครองแบบคอมมิวนิสต์ใน [SCOPE.sCountry('relevant_country').GetName]"
+  lobby_events.6.f: ""ในช่วงเวลาไม่กี่เดือน พวกคอมมิวนิสต์ได้ดับจิตวิญญาณของชาติ [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting] ไป พวกเขาได้ถอนรากถอนโคนระเบียบสังคมโบราณ และทำลายอนุสาวรีย์ทางวัฒนธรรม คนของเราใน [SCOPE.sCountry('relevant_country').GetCapital.GetCityHubName] แทบจะหนีเอาชีวิตรอดมาไม่ได้"\n\nผู้ช่วยทูตเชื่อได้ คำพูดของชายคนนั้นดูเหมือนจะสลักอากาศให้กลายเป็นภาพธงแดง ปลายดาบปลายปืน และควันที่พวยพุ่งออกจากปล่องไฟของสถานทูต\n\n"ข้าเข้าใจแล้ว" เขากล่าวด้วยน้ำเสียงที่แสดงความเคารพอย่างช่ำชอง "ข้าจะเรียกประชุมคณะกรรมการทันที""
+  lobby_events.6.a: "นี่ไม่น่าแปลกใจเลย"
+  lobby_events.6.b: "เราสามารถจำกัดขอบเขตของการแปรพักตร์นี้ไว้ก่อนได้หรือไม่?"
+
+  lobby_events.7.t: "ความเป็นปึกแผ่นของชนชั้นกรรมาชีพ"
+  lobby_events.7.d_join_defect: "[SCOPE.gsInterestGroup('relevant_ig').GetName] ที่มี [SCOPE.sIdeology('relevant_ideology').GetName] ได้อ้างถึงความเป็นปึกแผ่นระหว่างประเทศกับชนชั้นกรรมาชีพของ [SCOPE.sCountry('relevant_country').GetName] และได้แปรพักตร์จาก [SCOPE.sPoliticalLobby('old_lobby').GetName] ไปยัง [SCOPE.sPoliticalLobby('relevant_lobby').GetName]"
+  lobby_events.7.d_join: "[SCOPE.gsInterestGroup('relevant_ig').GetName] ที่มี [SCOPE.sIdeology('relevant_ideology').GetName] ได้อ้างถึงความเป็นปึกแผ่นระหว่างประเทศกับชนชั้นกรรมาชีพของ [SCOPE.sCountry('relevant_country').GetName] และได้เข้าร่วมกับ [SCOPE.sPoliticalLobby('relevant_lobby').GetName]"
+  lobby_events.7.d_defect: "[SCOPE.gsInterestGroup('relevant_ig').GetName] ที่มี [SCOPE.sIdeology('relevant_ideology').GetName] ได้อ้างถึงความเป็นปึกแผ่นระหว่างประเทศกับชนชั้นกรรมาชีพของ [SCOPE.sCountry('relevant_country').GetName] และได้แปรพักตร์จาก [SCOPE.sPoliticalLobby('old_lobby').GetName] เพื่อสนับสนุนพันธมิตร [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting] ของพวกเขา"
+  lobby_events.7.d_form: "[SCOPE.gsInterestGroup('relevant_ig').GetName] ที่มี [SCOPE.sIdeology('relevant_ideology').GetName] ได้อ้างถึงความเป็นปึกแผ่นระหว่างประเทศกับชนชั้นกรรมาชีพของ [SCOPE.sCountry('relevant_country').GetName] และได้เริ่มล็อบบี้เพื่อสนับสนุนพันธมิตร [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting] ของพวกเขา"
+  lobby_events.7.f: ""พวกคอมมิวนิสต์รังเกียจที่จะปกปิดความคิดเห็นและเป้าหมายของตน พวกเขาประกาศอย่างเปิดเผยว่าเป้าหมายของพวกเขาสามารถบรรลุได้โดยการโค่นล้มเงื่อนไขทางสังคมที่มีอยู่ทั้งหมดด้วยกำลังเท่านั้น ขอให้ชนชั้นปกครองสั่นสะท้านกับการปฏิวัติคอมมิวนิสต์ ชนชั้นกรรมาชีพไม่มีอะไรจะเสีย นอกจากโซ่ตรวนที่พันธนาการพวกเขาอยู่ พวกเขามีโลกทั้งใบที่จะต้องเอาชนะ\n\nเหล่าผู้ใช้แรงงานทั่วทุกประเทศ จงสามัคคีกัน!""
+  lobby_events.7.a: "สามัคคีตลอดไป!"
+  lobby_events.7.b: "ความภักดีที่แท้จริงของพวกเขาได้เผยออกมาแล้ว"
+  lobby_events.7.c: "ไม่ว่าพวกเขาจะทำอะไร เราจะไม่ฟังพวกเขา"
+
+  lobby_events.8.t: "เข้าแถว"
+  lobby_events.8.d: "[SCOPE.gsInterestGroup('first_party_member').GetName] ซึ่งเป็นผู้สนับสนุนคนสำคัญของ [SCOPE.sParty('relevant_party').GetName] ได้เสนอให้การสนับสนุน [SCOPE.sPoliticalLobby('relevant_lobby').GetName] เป็นส่วนหนึ่งของแนวนโยบายอย่างเป็นทางการของพรรค"
+  lobby_events.8.f: ""ข้าได้พิจารณาความเสี่ยงแล้ว และข้ายินดีที่จะผลักดันมันต่อไป ความจริงก็คือผู้มีสิทธิเลือกตั้งไม่เคยสนใจอะไรนอกพรมแดนของเราเลย และไม่เคยเป็นเช่นนั้น แม้ว่าบรรยากาศจะเปลี่ยนไปอย่างมากต่อ [SCOPE.sCountry('relevant_country').GetNameNoFormatting] ในอีกไม่กี่เดือนข้างหน้า เราก็ยังสามารถดำเนินนโยบายภายในของเราต่อไปได้โดยไม่กระทบต่อหลักการที่กว้างขวางกว่าของเรา"\n\n"ข้าเห็นเหตุผลแล้ว อย่างไรก็ตาม ข้าอยากจะรู้เพิ่มเติมก่อนที่จะตัดสินใจเลือกข้าง จุดยืนที่ชาติของเราจะยึดถือนั้นต้องไม่มาจากความต้องการของนักอุดมการณ์ แต่มาจากความจำเป็นอย่างแท้จริง""
+  lobby_events.8.a: "พรรคยืนหยัดร่วมกันในเรื่องนี้"
+  lobby_events.8.b: "แล้วถูกกล่าวหาว่าเป็นหุ่นเชิดของต่างชาติเหรอ?"
+  lobby_events.8.c: "สิ่งนี้จะเป็นประโยชน์ต่อการรณรงค์ของพรรค"
+
+  lobby_events.9.t: "การใช้อาวุธ"
+  lobby_events.9.d_join: "ประทับใจกับการใช้ [SCOPE.GetRootScope.GetCountry.GetCustom('impressive_miltech_text')] ที่ซับซ้อนของกองทัพ [SCOPE.sCountry('relevant_country').GetAdjective] ทำให้ [SCOPE.gsInterestGroup('relevant_ig').GetName] เริ่มที่จะเข้าร่วมกับ [SCOPE.sPoliticalLobby('relevant_lobby').GetName]"
+  lobby_events.9.d_form: "ประทับใจกับการใช้ #v [SCOPE.GetRootScope.GetCountry.GetCustom('impressive_miltech_text')]#! ที่ซับซ้อนของกองทัพ [SCOPE.sCountry('relevant_country').GetAdjective] ทำให้ [SCOPE.gsInterestGroup('relevant_ig').GetName] เริ่มล็อบบี้เพื่อความสัมพันธ์ที่ใกล้ชิดกับ [SCOPE.sCountry('relevant_country').GetNameNoFormatting]"
+  lobby_events.9.f: "รายงานจาก [SCOPE.sCountry('relevant_country').GetNameNoFormatting] ถูกส่งต่อกันไปทั่วห้องหลายครั้งจนขอบเริ่มนิ่มแล้ว ผู้เข้าร่วมบางคนรู้สึกทึ่ง บางคนมีความเห็นที่สุขุมกว่า บางคนก็ไม่เชื่อสิ่งที่เขียนไว้\n\n"ข้าเชื่อว่า" นายทหารที่ปลายโต๊ะกล่าว "ถ้าพวกเขาสามารถทำได้ เราก็ทำได้เช่นกัน แต่จนกว่าเราจะทำได้ เราควรจะใช้มาตรการเพื่อให้แน่ใจว่าปืนเหล่านั้นไม่ได้ชี้มาที่เรา""
+  lobby_events.9.a: "แบบอย่างของ [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting] เป็นสิ่งที่ควรค่าแก่การปฏิบัติตาม"
+  lobby_events.9.b: "แบบอย่างของ [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting] เป็นสิ่งที่ควรค่าแก่การปฏิบัติตาม"
+  lobby_events.9.c: "พวกเขาควรจะประทับใจได้ยากกว่านี้"
+
+  impressive_miltech_tanks: "ยานเกราะเคลื่อนที่"
+  impressive_miltech_breech_loading_artillery: "ปืนใหญ่บรรจุกระสุนทางท้าย"
+  impressive_miltech_ironclads: "เรือหุ้มเกราะ"
+  impressive_miltech_auto_machine_guns: "ปืนกลอัตโนมัติ"
+
+  lobby_events.10.t: "แรงบันดาลใจจากต่างแดน"
+  lobby_events.10.d: "[SCOPE.gsInterestGroup('relevant_ig').GetName] ได้เกิดความหลงใหลใน [SCOPE.sCountry('relevant_country').GetName] โดยมองว่าเป็นต้นแบบในการปรับปรุงรัฐ [ROOT.GetCountry.GetAdjective] ให้ทันสมัย การวิเคราะห์กฎหมายและเทคโนโลยีของ [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting] ปรากฏเต็มไปหมดในสิ่งพิมพ์ของพวกเขา"
+  lobby_events.10.f: "[SCOPE.gsInterestGroup('relevant_ig').GetLeader.GetSheHe|U] ได้พัฒนาวิสัยทัศน์ขึ้นมา ทางรถไฟจาก [ROOT.GetCountry.GetCapital.GetCityHubName] ไปยัง [ROOT.GetCountry.GetCapital.GetFarmHubName], เมืองที่วางแผนไว้พร้อมถนนกว้างที่มีไฟแก๊สส่องสว่าง, ระบบราชการที่มีประสิทธิภาพและเป็นมืออาชีพ ชาวตะวันตกและพันธมิตรของพวกเขามีสิ่งเหล่านี้ทั้งหมด ท่ามกลางสิ่งอื่น ๆ อีกมากมาย [ROOT.GetCountry.GetNameNoFormatting] ก็สามารถมีสิ่งนี้ได้เช่นกัน - ไม่มีอะไรหยุดยั้งพวกเขาได้\n\nแต่นั่นไม่ใช่ความจริงทั้งหมด และ [SCOPE.gsInterestGroup('relevant_ig').GetLeader.GetSheHe] ก็ตระหนักดีถึงเรื่องนี้ สิ่งประดิษฐ์ทุกชิ้นที่นำเข้ามาล้วนมีสัมภาระติดมาด้วย ความเสี่ยงที่จะกลายเป็นจังหวัดหนึ่งของ [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting] [SCOPE.gsInterestGroup('relevant_ig').GetLeader.GetSheHe] จะสร้างสมดุลได้อย่างไร?"
+  lobby_events.10.a: "เรามีอะไรมากมายที่จะได้รับจากความสัมพันธ์ที่ใกล้ชิดกับตะวันตก"
+  lobby_events.10.b: "เรามีอะไรมากมายที่จะได้รับจากความสัมพันธ์ที่ใกล้ชิดกับตะวันตก"
+  lobby_events.10.c: "ความหลงใหลของพวกเขาคุกคามอธิปไตยของเรา"
+
+  lobby_events.11.t: "คอนเสิร์ตที่ถูกขัดจังหวะ"
+  lobby_events.11.d_leave: "ด้วยความตกใจจากการที่ [SCOPE.sCountry('relevant_country').GetName] ก่อกวน Concert of Europe อย่างก้าวร้าว ทำให้ [SCOPE.gsInterestGroup('relevant_ig').GetName] ที่เคยสนับสนุน [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting] ได้ออกจาก [SCOPE.sPoliticalLobby('relevant_lobby').GetName]"
+  lobby_events.11.d_join: "ด้วยความตกใจจากการที่ [SCOPE.sCountry('relevant_country').GetName] ก่อกวน Concert of Europe อย่างก้าวร้าว ทำให้ [SCOPE.gsInterestGroup('relevant_ig').GetName] ได้เข้าร่วมกับ [SCOPE.sPoliticalLobby('relevant_lobby').GetName]"
+  lobby_events.11.d_form: "การปะทุของสงครามในยุโรป ซึ่งกระตุ้นโดยการกระทำที่ก้าวร้าวของ [SCOPE.sCountry('relevant_country').GetName] ได้นำ [SCOPE.gsInterestGroup('relevant_ig').GetName] ไปสู่การเริ่มล็อบบี้เพื่อต่อต้านผลประโยชน์ของ [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting]"
+  lobby_events.11.f: ""เจ้าพวกโง่เขลาบัดซบ! ข้ามีการลงทุนที่นั่น! [SCOPE.sCountry('relevant_country').GetRuler.GetPrimaryRoleTitle] ของพวกเขาคิดว่า [SCOPE.sCountry('relevant_country').GetRuler.GetHerselfHimself] เป็นนโปเลียนหรือไง? ใครจะเป็นรายต่อไปที่จะฉวยโอกาส?"\n\n"พวกเดนมาร์ก ข้าคาดว่าอย่างนั้น"\n\n"ใช่ๆ พวกเดนมาร์ก... ข้าก็ว่าอย่างนั้น ไม่ว่าอย่างไรก็ตาม ท่านก็รู้แล้วว่าต้องทำอะไร"\n\nเขาจากไปพร้อมกับการปิดประตูเสียงดังและหน้าบึ้ง เลขานุการที่ถูกทิ้งไว้ข้างหลังได้เตรียมซองจดหมายที่จ่าหน้าถึง [SCOPE.sCountry('relevant_country').GetCapital.GetCityHubName] แล้ว ด้วยโชคดี มันจะไปถึงภายในหนึ่งเดือน และอนุญาตให้กอบกู้บางอย่างจากความยุ่งเหยิงนี้ได้"
+  lobby_events.11.a: "[SCOPE.sCountry('relevant_country').GetNameNoFormatting] มีโอกาสทุกอย่างที่จะเลือกต่างออกไป"
+  lobby_events.11.b: "[SCOPE.sCountry('relevant_country').GetNameNoFormatting] มีโอกาสทุกอย่างที่จะเลือกต่างออกไป"
+  lobby_events.11.c: "ต้องใช้เวลาอีกมากในการชดใช้ความผิดพลาดของพวกเขา"
+  lobby_events.11.e: "ช่างหันหลังกลับเร็วเสียจริง"
+
+  has_war_with_cover_tt: "กำลังทำสงครามกับประเทศนี้"
+
+  is_valid_lobby_target_tt: "เป็นเป้าหมาย [concept_political_lobby] ที่ถูกต้อง"
+
+  lobby_events.12.t: "แรงบันดาลใจทางศิลปะ"
+  lobby_events.12.d_join: "ด้วยความหลงใหลใน [SCOPE.GetRootScope.GetCountry.GetCustom('impressive_cultech_text')] อันงดงามที่สร้างสรรค์โดยศิลปิน [SCOPE.sCountry('relevant_country').GetAdjective] ทำให้ [SCOPE.gsInterestGroup('relevant_ig').GetName] เริ่มที่จะเข้าร่วมกับ [SCOPE.sPoliticalLobby('relevant_lobby').GetName]"
+  lobby_events.12.d_form: "ด้วยความหลงใหลใน [SCOPE.GetRootScope.GetCountry.GetCustom('impressive_cultech_text')] อันงดงามที่สร้างสรรค์โดยศิลปิน [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting] ทำให้ [SCOPE.gsInterestGroup('relevant_ig').GetName] เริ่มล็อบบี้เพื่อความสัมพันธ์ที่ใกล้ชิดกับ [SCOPE.sCountry('relevant_country').GetName]"
+  lobby_events.12.f: "ลัทธิประทับใจแบบ [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting] ตอนนี้คำเหล่านี้ดูเหมือนจะเข้ากันได้อย่างลงตัวเหมือนไวน์ฝรั่งเศสหรือผ้าไหมจีน ได้รับความหมายที่ยิ่งใหญ่กว่าผลรวมของส่วนประกอบของมัน เขาสามารถใช้ชีวิตที่เหลืออยู่ในแกลเลอรีนี้ นำเข้าผลงานชิ้นเอกมากมายจนเคลือบผนังทุกด้านในบ้านของเขา และยังคงหลงใหลเหมือนครั้งแรกที่ได้เห็น\n\nภาพวาดแต่ละภาพเป็นหน้าต่างสู่วัฒนธรรมที่เขาสามารถใช้เวลาทั้งชีวิตพยายามทำความเข้าใจ แต่ละฝีแปรงขับเคลื่อนด้วยพลังที่เติบโตจากเมล็ดพันธุ์ต่างชาติ เขาจะเข้าใจเกี่ยวกับ [SCOPE.sCountry('relevant_country').GetNameNoFormatting] ผ่านสิ่งเหล่านี้ได้มากแค่ไหน หากเขามีเวลาและความสามารถเพียงพอ?"
+  lobby_events.12.a: "ช่างเป็นวัฒนธรรมที่ยอดเยี่ยม!"
+  lobby_events.12.b: "ช่างเป็นวัฒนธรรมที่ยอดเยี่ยม!"
+  lobby_events.12.c: "วัฒนธรรมอะไรกัน?"
+
+  impressive_cultech_romanticism: "งานศิลปะแบบโรแมนติก"
+  impressive_cultech_realism: "งานศิลปะแบบสัจนิยม"
+  impressive_cultech_camera: "ภาพถ่าย"
+  impressive_cultech_film: "ภาพยนตร์"
+
+  lobby_events.13.t: "ฝูงชนที่เอาแน่เอานอนไม่ได้"
+  lobby_events.13.d: "ฐานเสียงประชานิยมของ [SCOPE.gsInterestGroup('relevant_ig').GetName] ได้หันมาต่อต้านการสนับสนุนการพัวพันกับต่างชาติ แรงกดดันจากภายในทำให้กลุ่มต้องตีตัวออกห่างจาก [SCOPE.sPoliticalLobby('relevant_lobby').GetName]"
+  lobby_events.13.f: "#bold [ROOT.GetCountry.GetAdjectiveNoFormatting] ต้องมาก่อน#!\n\nประชาชนกล่าวว่า - ไม่เอาการพัวพันกับต่างชาติ และไม่เอาสนธิสัญญากับต่างชาติ!\n\n#italic ความเจริญรุ่งเรืองในบ้าน หรือความโกลาหลในต่างแดน? ไม่มีมหาอำนาจต่างชาติใดสามารถโจมตี [ROOT.GetCountry.GetNameNoFormatting] ที่มีป้อมปราการได้สำเร็จ!#!"
+  lobby_events.13.a: "เป็นการผิดพลาดที่พึ่งพาพวกเขา"
+  lobby_events.13.b: "พวกเขาต้องหลีกเลี่ยงกระแสประชานิยมเหล่านี้"
+
+  lobby_events.14.t: "ซื้อ ไม่งั้น..."
+  lobby_events.14.d: "กลุ่มที่เป็นตัวแทนของผู้ที่อยู่ใน [SCOPE.gsInterestGroup('relevant_ig').GetName] ที่มีผลประโยชน์ในการค้า [SCOPE.sGoods('relevant_goods').GetName] ได้เริ่มล็อบบี้รัฐบาลให้ดำเนินการกับ [SCOPE.sCountry('relevant_country').GetName] โดยอ้างถึงพฤติกรรมการค้าที่เป็นปรปักษ์"
+  lobby_events.14.f: "พวกเขาเข้าๆ ออกๆ จากห้องทำงานของรัฐมนตรีต่างประเทศตลอดทั้งเช้า ชายผู้มั่งคั่งและมีสถานะ ซึ่งทุกคนในกระทรวงรู้จักดี ต่างก็บ่นเรื่องเดียวกัน "สงครามการค้าของ [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting]", "อุปสรรคต่อการเคลื่อนย้ายสินค้าอย่างเสรี" และ "การยึดผลกำไรที่ยังไม่เกิดขึ้นจริง"\n\nทันทีที่เขายืนขึ้นเพื่อจะปิดล็อคประตูสำหรับวันนั้น ก็มีเสียงเคาะดังขึ้นอีกครั้ง พลังงานไหลออกจากตัวเขาไปในทันที เกือบจะทำให้เขาล้มลงบนพรม ด้วยหน้าตาบูดบึ้ง เขาบังคับตัวเองให้ก้าวไปข้างหน้าอีกก้าว แล้วเปิดประตูออก\n\n"ครับท่าน ถ้าท่านจะนั่ง..."
+  lobby_events.14.a: "เป็นเรื่องที่เข้าใจได้"
+  lobby_events.14.b: "เราจะไม่เปลี่ยนจุดยืนตามคำสั่ง"
+
+  lobby_events.15.t: "ดีงาม มิใช่ต่างชาติ"
+  lobby_events.15.d_join: "การไหลเข้าของการลงทุนจากต่างประเทศจาก [SCOPE.sCountry('relevant_country').GetName] ได้กระตุ้นความกลัวในหมู่กลุ่มชาตินิยม [SCOPE.gsInterestGroup('relevant_ig').GetName] ซึ่งระแวดระวังการบ่อนทำลายจากต่างชาติอยู่เสมอ ได้เข้าร่วมกับ [SCOPE.sPoliticalLobby('relevant_lobby').GetName] เพื่อตอบโต้"
+  lobby_events.15.d_form: "การไหลเข้าของการลงทุนจากต่างประเทศจาก [SCOPE.sCountry('relevant_country').GetName] ได้กระตุ้นความกลัวในหมู่กลุ่มชาตินิยม [SCOPE.gsInterestGroup('relevant_ig').GetName] ซึ่งระแวดระวังการบ่อนทำลายจากต่างชาติอยู่เสมอ ได้เริ่มล็อบบี้เพื่อต่อต้านผลประโยชน์ของ [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting]"
+  lobby_events.15.f: ""พวกเขาสร้างโรงงานทั้งหมดจากกระดาษแข็งและเศษตะกั่ว และเหล็กของพวกเขาก็เหมาะสำหรับใบมีดโกนเท่านั้น และถึงอย่างนั้น ถ้าคุณใช้มัน มันก็อาจจะทำให้คุณฟกช้ำได้!"\n\nวงสนทนาของชายที่โต๊ะหัวเราะลั่น ชายที่ผูกผ้าพันคอสีแดงยิ้มอย่างรู้ทัน และพูดต่อไป "ถ้าเราปล่อยให้พวกเขาซื้อที่ดินของเรา จะมีสายลับ [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting] อยู่ในหอพักทุกแห่งภายในหนึ่งปี ข้ารู้จักพวกเขาดี ข้าเคยใช้เวลาหนึ่งเดือนใน [SCOPE.sCountry('relevant_country').GetCapital.GetCityHubName] นะจะบอกให้...""
+  lobby_events.15.a: "แล้วจะทำอย่างไรดี?"
+  lobby_events.15.b: "กลุ่มเด็กขี้ระแวง"
+
+  lobby_events.16.t: "รักยาก"
+  lobby_events.16.d: "การปะทุของความเป็นปรปักษ์ทางอาวุธระหว่าง [ROOT.GetCountry.GetName] และ [SCOPE.sCountry('relevant_country').GetName] ได้ส่งผลกระทบอย่างร้ายแรงต่อ [SCOPE.sPoliticalLobby('relevant_lobby').GetName] นำโดย [SCOPE.gsInterestGroup('relevant_ig').GetName] ผู้สนับสนุนที่เคยแน่วแน่ได้เริ่มอพยพออกจากกลุ่มล็อบบี้"
+  lobby_events.16.f: "กระสุนนัดแรกถูกยิงในขณะที่พวกเขากำลังหลับ และพวกเขาตื่นขึ้นมาในโลกที่แปลกไปจากโลกที่พวกเขาจากมา ภายในหนึ่งสัปดาห์ ความเป็นปึกแผ่นทั้งหมดระหว่างสองฝ่ายได้หายไป และพวกเขาเริ่มถูกมองด้วยสายตาที่ไม่เป็นมิตรบนถนนทุกครั้งที่เข้าใกล้สำนักงานของตน หลังจากที่ตำรวจหน้าตาเคร่งขรึมคนที่สามแวะมาเพื่อให้แน่ใจว่าพวกเขา "ปฏิบัติตามกฎระเบียบด้านอัคคีภัย" แม้แต่คนที่แน่วแน่ที่สุดในหมู่พวกเขาก็แตกสลาย ตู้ถูกทำให้ว่างเปล่าและกระเป๋าเอกสารถูกบรรจุเต็ม และที่นั่งก็ถูกทิ้งไว้เอียงๆ"
+  lobby_events.16.a: "พวกเขาควรจะหนีไปในขณะที่ชื่อเสียงของพวกเขายังคงอยู่"
+  lobby_events.16.b: "เป็นการดีที่สุดที่จะเตรียมพร้อมสำหรับวันที่สงครามนี้สิ้นสุดลง"
+
+  lobby_events.17.t: "ไม่ว่าจะทางไหนก็ตาม"
+  lobby_events.17.d: "ด้วยทัศนคติของ [SCOPE.gsInterestGroup('relevant_ig').GetName] ที่มีต่อ [SCOPE.sCountry('relevant_country').GetName] ที่เริ่มเฉยเมยมากขึ้น ผู้นำของกลุ่มได้เริ่มหารือเกี่ยวกับการประเมินการสนับสนุนของกลุ่มต่อ [SCOPE.sPoliticalLobby('relevant_lobby').GetName] อีกครั้ง"
+  lobby_events.17.f: "ทุกวันนี้การนัดหมายที่กระทรวงการต่างประเทศทำได้ยากขึ้น ความสนใจเริ่มแรกที่พวกเขาได้สร้างแรงบันดาลใจได้จางหายไปนานแล้ว กิจกรรมของกลุ่มล็อบบี้กลายเป็นเสียงรบกวนใน [ROOT.GetCountry.GetCapital.GetCityHubName] [SCOPE.gsInterestGroup('relevant_ig').GetNameNoFormatting] เป็นกลุ่มแรกที่หมดความสนใจ ตัวแทนของพวกเขาเริ่มท้อแท้จากการไม่มีข่าวสาร และจากนั้นก็ไม่สนใจที่จะอ่านหนังสือพิมพ์เมื่อมาถึง\n\n"เรามีเหตุผลอะไรที่จะต้องสนใจเหตุการณ์ใน [SCOPE.sCountry('relevant_country').GetCapital.GetCityHubName]?" สมาชิกรุ่นเยาว์ของพวกเขาท้าทาย ผู้อาวุโสไม่รู้จะตอบอย่างไร"
+  lobby_events.17.a: "ถึงเวลาเปลี่ยนทิศทางแล้ว"
+  lobby_events.17.b: "ทำไมต้องเปลี่ยนสิ่งที่ได้ผลอยู่แล้ว?"
+  remains_in_lobby_tt: "[SCOPE.gsInterestGroup('relevant_ig').GetName] จะยังคงอยู่ใน [SCOPE.sPoliticalLobby('relevant_lobby').GetName]"
+
+  lobby_events.18.t: "พรมแดนที่ถูกต้อง"
+  lobby_events.18.d_join: "[SCOPE.gsInterestGroup('relevant_ig').GetName] ที่มีความเป็นชาตินิยมอย่างแรงกล้าได้หันวาทกรรมของตนไปยัง [SCOPE.sCountry('relevant_country').GetName] และจังหวัด [SCOPE.sState('revanchist_state').GetName] ของตน พวกเขาได้เข้าร่วมกับ [SCOPE.sPoliticalLobby('relevant_lobby').GetName] ด้วยความหวังที่จะบรรลุความทะเยอทะยานทางดินแดนของตน"
+  lobby_events.18.d_form: "[SCOPE.gsInterestGroup('relevant_ig').GetName] ที่มีความเป็นชาตินิยมอย่างแรงกล้าได้หันวาทกรรมของตนไปยัง [SCOPE.sCountry('relevant_country').GetName] และจังหวัด [SCOPE.sState('revanchist_state').GetName] ของตน พวกเขาได้เริ่มล็อบบี้เพื่อการกระทำที่เป็นปรปักษ์ต่อ [SCOPE.sCountry('relevant_country').GetNameNoFormatting] เพื่อบรรลุความทะเยอทะยานทางดินแดนของตน"
+  lobby_events.18.f: ""เป็นที่แน่ชัดว่า [SCOPE.sState('revanchist_state').GetNameNoFormatting] มีลักษณะเฉพาะของ [ROOT.GetCountry.GetAdjectiveNoFormatting] อย่างชัดเจน ในความเป็นจริง ภูมิภาคนี้เคยเป็นของรัฐก่อนหน้าหลายแห่งที่เราเป็นผู้สืบทอดมรดก ประการแรก..."\n\nนายทหารนั่งอย่างสุภาพขณะที่ชายที่หน้าห้องบรรยายนำเสนอวิทยานิพนธ์ของเขา เมื่อเขาชูเหรียญโบราณที่เขาอ้างว่าพบใต้ [SCOPE.sState('revanchist_state').GetCityHubName] ผู้ชมก็โห่ร้องด้วยความดีใจ เขาปรบมือตาม แต่เป็นเพียงท่าทางเชิงกลไก จิตใจของเขาได้จากยุคของดาบและใบเรือไปแล้ว การยึดคืน [SCOPE.sState('revanchist_state').GetNameNoFormatting] เป็นเรื่องของปัจจุบัน ของควันปืนและกระสุนปืนใหญ่ เรื่องอื่น ๆ ทั้งหมดสามารถโต้เถียงกันได้ในภายหลัง"
+  lobby_events.18.a: "[SCOPE.sState('revanchist_state').GetNameNoFormatting] เป็นของ [ROOT.GetCountry.GetAdjectiveNoFormatting] โดยชอบธรรม!"
+  lobby_events.18.b: "เราขอปฏิเสธการข่มขู่นี้อย่างหนักแน่น"
+
+  lobby_events.19.t: "เมฆที่ขอบฟ้า"
+  lobby_events.19.d_join_country: "การที่ [SCOPE.sCountry('relevant_country').GetName] ปราบปราม [SCOPE.sCountry('relevant_subject').GetName] ได้ทำให้ [SCOPE.gsInterestGroup('relevant_ig').GetName] เกิดความกลัวว่าชาติของเราจะตกเป็นเหยื่อของชะตากรรมที่คล้ายคลึงกัน ความกังวลของพวกเขาได้นำไปสู่การเข้าร่วมกับ [SCOPE.sPoliticalLobby('relevant_lobby').GetName]"
+  lobby_events.19.d_form_country: "การที่ [SCOPE.sCountry('relevant_country').GetName] ปราบปราม [SCOPE.sCountry('relevant_subject').GetName] ได้ทำให้ [SCOPE.gsInterestGroup('relevant_ig').GetName] เกิดความกลัวว่าชาติของเราจะตกเป็นเหยื่อของชะตากรรมที่คล้ายคลึงกัน ความกังวลของพวกเขาได้นำไปสู่การเริ่มล็อบบี้เพื่อต่อต้านผลประโยชน์ของ [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting]"
+  lobby_events.19.d_join_state: "การมีอยู่ของอาณานิคม [SCOPE.sCountry('relevant_country').GetAdjective] ที่อยู่ใกล้เคียงของ [SCOPE.sState('relevant_colonial_state').GetName] ได้ทำให้ [SCOPE.gsInterestGroup('relevant_ig').GetName] เกิดความกลัวว่าชาติของเราจะตกเป็นเหยื่อของชะตากรรมที่คล้ายคลึงกัน ความกังวลของพวกเขาได้นำไปสู่การเข้าร่วมกับ [SCOPE.sPoliticalLobby('relevant_lobby').GetName]"
+  lobby_events.19.d_form_state: "การมีอยู่ของอาณานิคม [SCOPE.sCountry('relevant_country').GetAdjective] ที่อยู่ใกล้เคียงของ [SCOPE.sState('relevant_colonial_state').GetName] ได้ทำให้ [SCOPE.gsInterestGroup('relevant_ig').GetName] เกิดความกลัวว่าชาติของเราจะตกเป็นเหยื่อของชะตากรรมที่คล้ายคลึงกัน ความกังวลของพวกเขาได้นำไปสู่การเริ่มล็อบบี้เพื่อต่อต้านผลประโยชน์ของ [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting]"
+  lobby_events.19.f: ""การเต็มไปด้วยความหวาดกลัวเป็นเรื่องปกติ ไม่มีอะไรน่าอาย การเข้าถึงของพวกเขาทอดข้ามโลกเหมือนสัตว์ประหลาดในทะเล และกลืนกินทุกสิ่งที่อ่อนแออยู่เบื้องหน้า พวกเขาประสบความสำเร็จโดยไม่ล้มเหลว และคุกคามเราจากทุกทิศทาง อย่างไรก็ตาม เรายังไม่ล้มลง และมีเหตุผลสำหรับสิ่งนี้"\n\nมันเป็นความหวังที่เปราะบางอย่างแท้จริง [SCOPE.gsInterestGroup('relevant_ig').GetLeader.GetLastNameNoFormatting] คิดได้เพียงใบหญ้าใบเดียวที่เหลืออยู่หลังจากไฟป่า\n\n"เราต้องมองไปที่เหตุผลเหล่านั้น และใช้มันเป็นอาวุธ เราต้องการเวลาในการทำเช่นนั้น และท่านต้องซื้อเวลานั้นให้เรา""
+  lobby_events.19.a: "พวกเขาพูดถูกที่ต้องระวังภัยคุกคามจาก [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting]"
+  lobby_events.19.b: "ความเป็นปรปักษ์อาจกระตุ้นให้เกิดปฏิกิริยาที่พวกเขากลัว"
+
+  lobby_events.20.t: "กระจายตัวเกินไป"
+  lobby_events.20.d: "ทรัพยากรทางการเมืองที่จำกัดของ [SCOPE.gsInterestGroup('relevant_ig').GetName] ได้ทำให้ผู้นำของกลุ่มตั้งคำถามถึงการเป็นสมาชิกในทั้ง [SCOPE.sPoliticalLobby('relevant_lobby_1').GetName] และ [SCOPE.sPoliticalLobby('relevant_lobby_2').GetName]"
+  lobby_events.20.f: ""และสำหรับเครื่องใช้สำนักงาน โดยเฉลี่ย..." ผู้ตรวจสอบบัญชีพลิกหน้าไปยังรายการที่เกี่ยวข้อง และกวาดสายตาลงไปตามคอลัมน์ "สามร้อยคราวน์ต่อเดือน"\n\nสำหรับชายที่นั่งอยู่ตรงข้ามเขา โลกเริ่มหมุน "ท่านแน่ใจนะ?"\n\n"และหนึ่งพันสองร้อยสำหรับค่าใช้จ่ายในการเดินทางที่เกี่ยวข้องกับงาน"\n\n"...ขอโทษที" เขาพยายามพูด "ข้าขอสำเนาใบแจ้งหนี้ได้ไหม? ข้าต้องไปพบเพื่อนร่วมงานของข้าทันที""
+  lobby_events.20.a: "ไม่มีเหตุผลที่จะยังคงอยู่ใน [SCOPE.sPoliticalLobby('relevant_lobby_1').GetNameNoFormatting]"
+  lobby_events.20.b: "การเป็นสมาชิกใน [SCOPE.sPoliticalLobby('relevant_lobby_2').GetNameNoFormatting] ไม่เป็นประโยชน์อีกต่อไป"
+  lobby_events.20.c: "การละทิ้งฝ่ายใดฝ่ายหนึ่งจะเป็นการไม่ฉลาด"
+
+  modifier_no_honest_politicians: "ประชากรที่ไม่แยแส"
+  modifier_foreign_owned_accusations: "ความไม่ไว้วางใจในการล็อบบี้"
+  modifier_foreign_influence_concerns: "ถูกกล่าวหาว่าได้รับการสนับสนุนจากต่างชาติ"
+  modifier_foreign_influence_concerns_dismissed: "ข้อกล่าวหาที่ไม่มีมูล"
+  modifier_foreign_influence_ignored: "ได้รับการคุ้มครองจากรัฐบาล"
+  modifier_accused_of_blatant_opportunism: "การฉวยโอกาสอย่างโจ่งแจ้ง"
+  modifier_accepted_blatant_opportunism: "พรรคแห่งอำนาจ"
+
+  fund_lobbies_events.1.t: "ใยแห่งความไม่ไว้วางใจ"
+  fund_lobbies_events.1.d: "การไหลเข้าของเงินล็อบบี้จาก [SCOPE.sCountry('relevant_country').GetAdjective] สู่การเมืองของ [ROOT.GetCountry.GetAdjective] ได้เพิ่มความตึงเครียดในประเทศอย่างมีนัยสำคัญ ข่าวลือและข้อกล่าวหาว่านักการเมืองบางคนเป็นสายลับของ [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting] ได้กลายเป็นเรื่องปกติ"
+  fund_lobbies_events.1.f: ""ข้ามักจะรู้สึกว่ามันเป็นไปไม่ได้ที่จะทำอะไรให้สำเร็จในทุกวันนี้ ข้าถูกถามเกี่ยวกับการซื้อของโดยลูกพี่ลูกน้องของข้า - ผู้หญิงที่ข้าเคยพบเพียงครั้งเดียว"\n\n"ใครถาม?"\n\n"คนของกระทรวงการคลังคนหนึ่ง ข้าบอกเขาอย่างที่ข้ากำลังบอกท่านตอนนี้"\n\n"ดูเหมือนว่าพวกเขาจะตื่นตัวเป็นพิเศษเมื่อเร็วๆ นี้ ข้าโทษเจ้าโง่ข้างล่างนั่น เครื่องเงินจาก [SCOPE.sCountry('relevant_country').GetCapital.GetFarmHubName] แล้วเขาก็ใช้มันในการประชุมกับรัฐมนตรี? เราปล่อยให้เขาเข้ามาในสิ่งที่ดี และเขาก็กำลังทำลายมันทั้งหมดเพื่อพวกเราที่เหลือ""
+  fund_lobbies_events.1.a: "ท่านเป็นชาว [ROOT.GetCountry.GetAdjectiveNoFormatting] หรือเป็นชาว [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting] กันแน่ครับ?"
+  fund_lobbies_events.1.b: "ใครเคยได้ยินเรื่องนักการเมืองที่ซื่อสัตย์บ้าง?"
+
+  fund_lobbies_events.2.t: "รับผิดชอบต่อใคร?"
+  fund_lobbies_events.2.d: "ผู้เขียนนิรนามที่เกี่ยวข้องกับ [SCOPE.gsInterestGroup('opposing_ig').GetName] ได้เขียนบทความโจมตีความสัมพันธ์ของ [SCOPE.gsInterestGroup('relevant_ig').GetName] กับ [SCOPE.sPoliticalLobby('relevant_lobby').GetName] เอกสารกล่าวหาว่าพวกเขาเป็นสายลับต่างชาติที่ได้รับการสนับสนุนจากหน่วยสืบราชการลับของ [SCOPE.sCountry('relevant_country').GetAdjective]"
+  fund_lobbies_events.2.f: ""เรามักจะคิดในแง่ดี และนี่เป็นคุณลักษณะที่เราเป็นคนสุดท้ายที่จะประณาม ขอให้เราจินตนาการถึงโลกที่ไม่มี [SCOPE.sCountry('relevant_country').GetNameNoFormatting] และดังนั้นจึงไม่มี [SCOPE.sPoliticalLobby('relevant_lobby').GetNameNoFormatting] ในโลกนี้ เราเชื่อว่าการกระทำของ [SCOPE.gsInterestGroup('relevant_ig').GetLeader.GetCustom('getMsMr')] [SCOPE.gsInterestGroup('relevant_ig').GetLeader.GetLastNameNoFormatting] จะชอบธรรมอย่างสมบูรณ์\n\n[SCOPE.gsInterestGroup('relevant_ig').GetLeader.GetSheHe|U] มีสิทธิ์ที่จะได้รับความประทับใจแรกที่ดี อย่างไรก็ตาม มันก็เป็นความรับผิดชอบของเราที่จะต้อง #italic เป็นกลาง#! และรายงานข้อบกพร่องเมื่อเราพบ ด้วยเหตุนี้ สำหรับทุกเหรียญที่ [SCOPE.gsInterestGroup('relevant_ig').GetLeader.GetSheHe] ยอมรับระหว่างการเยือนสถานทูต [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting] ของ [SCOPE.gsInterestGroup('relevant_ig').GetLeader.GetHerHis] เราต้องปรับความประทับใจแรกที่ดีนี้ตามนั้น...""
+  fund_lobbies_events.2.a: "การใส่ร้ายป้ายสีเหล่านี้ไม่มีที่ยืนในสังคมอารยะ"
+  fund_lobbies_events.2.b: "มันเป็นความจริงนะ คุณรู้ไหม"
+  fund_lobbies_events.2.c: "เราได้ตรวจสอบตัวเองแล้ว และไม่พบการกระทำผิดใดๆ"
+
+  fund_lobbies_events.3.t: "พิสูจน์แล้วว่าถูกต้อง"
+  fund_lobbies_events.3.d: "รายงานเรื่องเงินจาก [SCOPE.sCountry('relevant_country').GetAdjective] ที่ไปถึงมือนักแสดงในประเทศที่เป็นมิตรกับพวกเขา ทำให้ [SCOPE.sPoliticalLobby('relevant_lobby').GetName] ออกมาประณามฝ่ายตรงข้ามอย่างต่อเนื่อง"
+  fund_lobbies_events.3.f: "ความรู้สึกว่าตนเองถูกต้องเป็นสิ่งที่ [SCOPE.gsInterestGroup('relevant_ig').GetLeader.GetLastNameNoFormatting] รู้สึกบ่อยขึ้นเรื่อยๆ ในช่วงหลัง รายงานที่กระจายอยู่บนโต๊ะทำงานของ [SCOPE.gsInterestGroup('relevant_ig').GetLeader.GetHerHis] ยืนยันสิ่งที่ [SCOPE.gsInterestGroup('relevant_ig').GetLeader.GetSheHe] ได้เตือนมาตลอดหลายปี - การแทรกซึมของอิทธิพลของ [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting] เข้าสู่ระดับสูงสุดของการปกครอง คู่แข่งของ [SCOPE.gsInterestGroup('relevant_ig').GetLeader.GetHerHis] ทั้งหมดอาจกล่าวได้ว่าเป็นผู้ต้องสงสัย และพันธมิตรของ [SCOPE.gsInterestGroup('relevant_ig').GetLeader.GetHerHis] ก็ถูกมองว่าเป็นคนวงในที่ฉลาดหลักแหลม\n\nแน่นอนว่ามันต้องใช้ความพยายาม การยืนยันเดียวกันนี้จะไหลไปยังกลุ่มอื่นนอกเหนือจากของ [SCOPE.gsInterestGroup('relevant_ig').GetLeader.GetHerHis] และคนอื่นๆ ก็ต้องมีความคิดเดียวกันอย่างแน่นอน ตอนนี้มันคือการแข่งขัน และผู้ที่เริ่มต้นเร็วที่สุดเกือบจะรับประกันได้ว่าจะเข้าเส้นชัยเป็นคนแรก"
+  fund_lobbies_events.3.a: "พวกเขาได้สร้างตัวเองให้เป็นผู้มีอำนาจ"
+  fund_lobbies_events.3.b: "แม้แต่นาฬิกาที่เสียแล้วก็ยังถูกเป็นครั้งคราว"
+
+  fund_lobbies_events.4.t: "เกินตัว"
+  fund_lobbies_events.4.d: "[SCOPE.sCharacter('relevant_character').GetFullName] พันธมิตรคนสำคัญของ [SCOPE.sPoliticalLobby('relevant_lobby').GetName] เพิ่งถูกพบเห็นว่าใช้ชีวิตอย่างหรูหราเกินตัว ผู้ไม่หวังดีต่อ [SCOPE.sCharacter('relevant_character').GetHerHis] อ้างว่าวิถีชีวิตของ [SCOPE.sCharacter('relevant_character').GetHerHis] ได้รับการสนับสนุนจาก "เงินบริจาค" ของ [SCOPE.sCountry('relevant_country').GetAdjective]"
+  fund_lobbies_events.4.f: "ใครๆ ก็สามารถระบุที่พักใหม่ของ [SCOPE.sCharacter('relevant_character').GetFullNameNoFormatting] ได้ทันที ปูนปั้นที่ขัดเงาใหม่ของมันแตกต่างจากด้านหน้าอาคารที่เก่าแก่ของเพื่อนบ้านของ [SCOPE.sCharacter('relevant_character').GetHerHis] ซึ่งทั้งหมดส่งผ่านความสง่างามที่เงียบสงบและเหนือกาลเวลา ไม่มีสิ่งนั้นในด้านหน้าอาคารของ [SCOPE.sCharacter('relevant_character').GetHerHis] และไม่มีสิ่งนั้นอยู่ข้างใน มันจัดงานเลี้ยงที่หรูหราซึ่งดูเหมือนจะเบลอไประหว่างวันโดยไม่เคยหยุด\n\nภาพของมันได้ตั้งคำถามกับทุกคนที่สังเกต มันลอยอยู่ในอากาศ สัมผัสได้และกดดัน อย่างไร?"
+  fund_lobbies_events.4.a: "สั่งให้มีการสอบสวนแหล่งที่มาของความมั่งคั่งนี้"
+  fund_lobbies_events.4.b: "บางที [SCOPE.sCharacter('relevant_character').GetSheHe] อาจจะแค่ลงทุนได้ดี"
+  fund_lobbies_events.4.c: "ทำไมใครๆ ถึงเลือกที่จะยากจน?"
+
+  character_sent_to_jail_tt: "[SCOPE.sCharacter('relevant_character').GetFullName] จะถูกตัดสินว่ามีความผิดฐานทุจริตและถูกจำคุก"
+  character_exonerated_tt: "[SCOPE.sCharacter('relevant_character').GetFullName] จะพ้นจากข้อกล่าวหาทั้งหมด"
+
+  fund_lobbies_events.5.t: "การฉวยโอกาสอย่างไม่ละอาย"
+  fund_lobbies_events.5.d: "ด้วยการไหลเข้าของเงินล็อบบี้จาก [SCOPE.sCountry('relevant_country').GetAdjective] ทำให้องค์ประกอบของ [SCOPE.gsInterestGroup('relevant_ig').GetName] ได้เห็นโอกาสในการเพิ่มพูนความมั่งคั่งและอำนาจของตนเอง พวกเขาได้เริ่มโน้มเอียงไปทาง [SCOPE.sPoliticalLobby('relevant_lobby').GetName]"
+  fund_lobbies_events.5.f: "ส่วนหนึ่งของพวกเขาแก้ตัว ส่วนน้อยของพวกเขาแก้ตัวได้ดี เป็นเรียงความที่นำเสนอแนวตรรกะที่ยาวเหยียดกว่าร้อยหน้า ส่วนใหญ่ไม่ได้ทำเช่นนั้น พวกเขาอ้างว่าการตัดสินใจของพวกเขาได้รับอิทธิพลจากเพื่อนของพวกเขา หรือจากความโหดร้ายของศัตรูของ [SCOPE.sCountry('relevant_country').GetNameNoFormatting] หรือจากความรู้สึกยุติธรรมที่ไม่เคยผิดพลาดของพวกเขา\n\nแต่ทำไมล่ะ นักวิจารณ์ของพวกเขากล่าว พวกเขาถึงเพิ่งจะตระหนักรู้ในตอนนี้? ทำไมไม่ใช่ตอนที่เงินในกระเป๋าของพวกเขาเบาบาง และทั้งหมดที่พวกเขามีคือหลักการของพวกเขา?\n\nไม่มีใครคิดคำตอบออก"
+  fund_lobbies_events.5.a: "พวกเขาควรจะละอายใจตัวเอง"
+  fund_lobbies_events.5.b: "เป็นการดีที่สุดที่จะสันนิษฐานว่าพวกเขามีเหตุผลที่ดีกว่านั้น"
+  fund_lobbies_events.5.c: "ถ้ามีโอกาสเข้ามา - ก็คว้ามันไว้!"
+
+  # Korea
+  modifier_donghak_founder: "หัวใจสวรรค์"
+  modifier_donghak_founder_hunted: "หัวใจสวรรค์"
+  modifier_donghak_petition_rejected: "ชาวนาที่ไม่พอใจ"
+  modifier_donghak_petition_accepted: "ขบวนการทงฮักที่ได้รับการปลอบโยน"
+  modifier_donghak_movement: "ขบวนการทงฮัก"
+  modifier_donghak_peasant_revolts: "การกบฏทงฮัก"
+  modifier_donghak_peace_and_fellowship: "ความยุติธรรมและภราดรภาพ"
+  modifier_donghak_heaven_on_earth: "สวรรค์บนดิน"
+  modifier_donghak_movement_betrayed: "คำสัญญาที่ถูกละทิ้ง"
+  modifier_failed_korean_intervention: "ความอับอายในเกาหลี"
+  modifier_victory_in_korean_intervention: "ชัยชนะในเกาหลี"
+  modifier_empress_myeongseong: "ราชินีมิน"
+
+  je_donghak_movement: "ขบวนการทงฮัก"
+  je_donghak_movement_reason: "ทงฮัก หรือ บูรพาวิทยา ได้เริ่มแพร่หลายในหมู่ [GetPopType('peasants').GetName] ของ [ROOT.GetCountry.GetName] เพื่อตอบสนองต่อการเปิดประเทศสู่โลกภายนอก ผู้ติดตามทงฮัก ซึ่งมักเกี่ยวข้องกับ [SCOPE.gsInterestGroup('donghak_ig').GetName] สนับสนุนความเท่าเทียมและสิทธิสำหรับทุกคน และการปฏิเสธอิทธิพลจากต่างชาติ\n\nโครงสร้างพื้นฐานที่ผู้ติดตามทงฮักได้สร้างขึ้นแพร่กระจายไปทั่วประเทศ และอาจใช้เป็นหนทางในการจัดตั้งการกบฏอย่างรวดเร็วในอนาคต"
+  donghak_petition_complete_tt: "ได้ทำ [concept_journal_entry] #bold คโยโจชินวอน#! สำเร็จแล้ว"
+
+  je_gyojo_shinwon: "คโยโจชินวอน"
+  je_gyojo_shinwon_reason: "ผู้ติดตามทงฮักในหมู่ [SCOPE.gsInterestGroup('donghak_ig').GetName] ได้ยื่นคำร้องต่อรัฐบาล เรียกร้องให้ยอมรับหลักคำสอนของทงฮัก การขับไล่ชาวต่างชาติ และการประหารชีวิตสมาชิกที่ทุจริตของ [SCOPE.gsInterestGroup('yangban_ig').GetName]\n\nการที่รัฐบาลสัญญาว่าจะรับฟังข้อเรียกร้องของขบวนการได้ลดความไม่สงบในสังคมจากผู้ติดตามลงชั่วคราว แต่การหันหลังให้กับผู้ยื่นคำร้องจะนำไปสู่กิจกรรมปฏิวัติครั้งใหม่อย่างแน่นอน"
+
+  je_korean_rebellion: "การกบฏเกาหลี"
+  je_korean_rebellion_reason: "การกบฏที่ปะทุขึ้นทั่ว [SCOPE.sCountry('korea_scope').GetName] ได้คุกคามดุลอำนาจในประเทศ การโค่นล้ม [SCOPE.sCharacter('korea_ruler_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('korea_ruler_scope').GetFullName] จะนำไปสู่ความเป็นอิสระของ [SCOPE.sCountry('korea_scope').GetNameNoFormatting] อย่างแน่นอน และเปิดโอกาสให้มหาอำนาจยุโรปเข้ามามีอิทธิพลในคาบสมุทร"
+  korean_ruler_retained_tt: "[SCOPE.sCharacter('korea_ruler_scope').GetFullName] ยังคงเป็น [SCOPE.sCharacter('korea_ruler_scope').GetPrimaryRoleTitle] ของ [SCOPE.sCountry('korea_scope').GetName]"
+  korean_ruler_deposed_tt: "รัฐบาลของ [SCOPE.sCountry('korea_scope').GetName] ถูกโค่นล้มโดย [concept_revolution]"
+  japan_demands_korea_tt: "[SCOPE.sCountry('japan_scope').GetName] จะมีโอกาสช่วงชิง #bold อิทธิพลเพิ่มเติม#! ใน [SCOPE.sCountry('korea_scope').GetName]"
+  je_korean_rebellion_government_victory: "เพื่อบรรลุชัยชนะของ #b รัฐบาล#!:\n"
+  je_korean_rebellion_on_government_victory: "เมื่อ #b รัฐบาล#! ได้รับชัยชนะ:\n$EFFECT$"
+  je_korean_rebellion_rebel_victory: "เพื่อบรรลุชัยชนะของ #b กลุ่มกบฏ#!:\n"
+  je_korean_rebellion_on_rebel_victory: "เมื่อ #b กลุ่มกบฏ#! ได้รับชัยชนะ:\n$EFFECT$"
+
+  korea_fail_condition_war_tt: "[SCOPE.sCountry('korea_rebellion_scope').GetName] อยู่ในภาวะ [concept_war] กับ [SCOPE.sCountry('korea_scope').GetName]"
+
+  korea_fail_condition_rebels_tt: "เราไม่ได้เข้าข้าง [SCOPE.sCountry('korea_rebellion_scope').GetName] ใน [concept_diplomatic_play] ของตนกับ [SCOPE.sCountry('korea_scope').GetName]"
+  korea_fail_condition_gov_tt: "เราไม่ได้เข้าข้าง [SCOPE.sCountry('korea_scope').GetName] ใน [concept_diplomatic_play] ของตนกับ [SCOPE.sCountry('korea_rebellion_scope').GetName]"
+
+  gg_korea.1.t: "ทงฮัก"
+  gg_korea.1.d: "[GetPopType('peasants').GetName] ที่ได้รับแรงบันดาลใจจากปรัชญาของทงฮักได้เริ่มจัดตั้งองค์กรทั่ว [ROOT.GetCountry.GetName] การเรียกร้องของพวกเขาเพื่อความเสมอภาคทางสังคม ความอดทนทางศาสนา และการขับไล่อิทธิพลจากต่างชาติได้กลายเป็นเรื่องยากที่จะเพิกเฉยมากขึ้นเรื่อยๆ"
+  gg_korea.1.f: "เมื่อถึงปีซินโหย่ว บัณฑิตจากทุกสารทิศเข้ามาหาข้าพเจ้า ถามว่า "ด้วยจิตวิญญาณแห่งสวรรค์ที่เสด็จลงมา ท่านอาจารย์ สิ่งนี้หมายความว่าอย่างไร?"\n\nข้าพเจ้าตอบว่า "มันโอบรับหลักการแห่งการกลับคืนอันไม่มีที่สิ้นสุด"\n\n"แล้วเราจะเรียกวิถีนี้ว่าอะไร?"\n\n"มันคือวิถีแห่งสวรรค์"\n\n"มันแตกต่างจากวิถีของตะวันตกหรือไม่?"\n\n"การเรียนรู้ของตะวันตกมีความแตกต่าง เช่น คาถาที่ไร้ซึ่งแก่นสาร แต่กระนั้น การเคลื่อนไหวนั้นเหมือนกัน วิถีนั้นเป็นหนึ่งเดียว แต่หลักการนั้นไม่ใช่""
+  gg_korea.1.a: "สงครามชาวนาอีกครั้งกำลังจะเกิดขึ้นหรือไม่?"
+  gg_korea_effect_tt: "ในขณะที่ #v ขบวนการทงฮัก#! ยังคงดำเนินอยู่ [SCOPE.gsInterestGroup('donghak_ig').GetName] จะได้รับอำนาจ และ [Concept('concept_revolution','$concept_revolutions$')] จะเป็นภัยคุกคามต่อประเทศของเรามากขึ้น"
+
+  gg_korea.2.t: "การกบฏทงฮัก"
+  gg_korea.2.d: "ความไม่พอใจในหมู่ [SCOPE.gsInterestGroup('donghak_ig').GetName] ได้ทวีความรุนแรงขึ้นจนกลายเป็นการเริ่มต้นของความขัดแย้งอย่างเปิดเผย ทั่วทั้ง [ROOT.GetCountry.GetName] ชาวนาได้ใช้โครงสร้างพื้นฐานของทงฮักเพื่อจัดตั้งตัวเองสำหรับการปฏิวัติ"
+  gg_korea.2.f: "คำสั่งได้ถูกส่งไปยังทุกคนในเมือง พวกเขาจะต้องมุ่งหน้าไปยัง [ROOT.GetCountry.GetCapital.GetCityHubName] ให้เร็วที่สุดเท่าที่จะทำได้ ขับไล่ชาวต่างชาติ และสังหารสมาชิกทุกคนในตระกูล [SCOPE.sCharacter('gov_leader_scope').GetLastNameNoFormatting]\n\nนี่จะเป็นการเดินทัพที่เมตตาปรานี ละเว้นผู้บริสุทธิ์และทรัพย์สินของพวกเขา จ่ายค่าเสบียงของตน และแสดงความภักดีและความศรัทธาต่อทุกคนที่เห็นพวกเขา มันแตกต่างจากการปฏิบัติของทหารของรัฐบาลอย่างสิ้นเชิง"
+  gg_korea.2.a: "เรียกระดมพล และเตรียมพร้อมสำหรับการรบ"
+
+  gg_korea.3.t: "บูรพาวิทยา"
+  gg_korea.3.d: "หลักคำสอนใหม่ ทงฮัก ได้เกิดขึ้นในจังหวัด [SCOPE.sState('choi_je_woo_state').GetName] ซึ่งได้รับการสนับสนุนจาก [SCOPE.sCharacter('choi_je_woo_scope').GetFullName] มันเรียกร้องความเสมอภาคสำหรับทุกคนและการสถาปนาสวรรค์บนดิน"
+  gg_korea.3.f: ""ด้วยชัยชนะและการพิชิตของตะวันตก ความสำเร็จดูเหมือนจะหลีกเลี่ยงไม่ได้ แต่ก็นำมาซึ่งการทำลายล้างของทุกสิ่ง เป็นเสียงคร่ำครวญของการล่มสลายที่หลีกเลี่ยงไม่ได้ แล้วเราจะรักษาชาติและนำสันติสุขมาสู่ประชาชนได้อย่างไร? อนิจจา ในยุคนี้ ผู้คนไม่ตระหนักถึงโชคชะตาของตน เมื่อได้ยินคำเหล่านี้ บางคนอาจเห็นด้วยในขณะที่บางคนอาจไม่เห็นด้วย พูดคุยกันในตรอกซอกซอย ความกลัวที่เกิดจากการขาดคุณธรรม""
+  gg_korea.3.a: "ยาบรรเทาความทุกข์ของประชาชน"
+  gg_korea.3.b: "ผู้หลอกลวงและเป็นอันตรายต่อโลก"
+
+  gg_korea.4.ta: "คำร้องซัมรเย"
+  gg_korea.4.tb: "คำร้อง [SCOPE.sState('petition_state').GetFarmHubName]"
+  gg_korea.4.d: "ผู้ศรัทธาทงฮักได้ยื่นคำร้องต่อรัฐบาลของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetLastName] เพื่อขอการปฏิรูปหลายประการ ซึ่งรวมถึงความอดทนทางศาสนา การขับไล่ชาวต่างชาติ และการประหารชีวิตเจ้าหน้าที่ที่ทุจริต"
+  gg_korea.4.f: "[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ได้คุ้นเคยกับผู้ติดตามของทงฮักผ่านรายงานการจัดตั้งองค์กรในชนบทและคำร้องและจดหมายเล็กๆ น้อยๆ นับไม่ถ้วนที่ส่งถึงทั้ง [ROOT.GetCountry.GetRuler.GetHerselfHimself] และเจ้าหน้าที่ของ [ROOT.GetCountry.GetRuler.GetHerHis] ทั้งหมดมีแนวโน้มไปในทางเดียวกัน - คำแถลงที่ไม่มีอะไรนอกจากความภักดีอย่างสูงสุดต่อ [ROOT.GetCountry.GetRuler.GetHerHim] ตามด้วยคำอธิบายคำร้องขอของพวกเขา\n\nมันไม่ใช่ครั้งแรกของประเภทนี้ [ROOT.GetCountry.GetRuler.GetSheHe] ครุ่นคิด แต่มันเป็นครั้งที่โดดเด่นที่สุดอย่างแน่นอน ทางเลือกของพระองค์มีสองทาง ทำให้ชาวนาที่เพิ่งจัดตั้งใหม่แปลกแยก หรือดึงความโกรธเกรี้ยวจากราชสำนักของพระองค์เอง?"
+  gg_korea.4.a: "ขู่ตอบโต้หากพวกเขาไม่สลายตัว"
+  gg_korea.4.b: "[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] จะรับฟังคำร้องนี้"
+
+  gg_korea.5.t: "สวรรค์ผ่านความอดทน"
+  gg_korea.5.d: "ด้วยการปฏิรูปอย่างระมัดระวังและความร่วมมือกับ [SCOPE.gsInterestGroup('donghak_ig').GetName] เราได้ปลอบโยนขบวนการทงฮักได้สำเร็จ [ROOT.GetCountry.GetName] จะยืนหยัดอย่างโดดเดี่ยวจากโลก แต่จะทำเช่นนั้นอย่างสมานฉันท์"
+  gg_korea.5.f: "เรือลำสุดท้ายได้ออกจากท่าเรือไปแล้ว และประตูเมืองก็ได้ปิดลง ที่ไหนสักแห่งข้ามทะเล พ่อค้าชาวยุโรปบางคนคงจะตกอยู่ในอาการช็อก และกำลังส่งจดหมายไปยังเจ้าหน้าที่รัฐทุกคนที่เขารู้จัก ชาวตะวันตกจะกลับมา - นั่นเป็นเรื่องแน่นอน และก็แน่นอนเช่นกันว่าพวกเขาจะกลับมาพร้อมอาวุธหนัก\n\nแต่มีบางอย่างใหม่เกี่ยวกับผู้คนใน [ROOT.GetCountry.GetCapital.GetPortHubName] ซึ่งเป็นพลังงานที่มองไม่เห็นซึ่งติดตามพวกเขาไปในขณะที่พวกเขาดำเนินชีวิตประจำวัน พวกเขาไม่กลัวเรือและปืนอีกต่อไป และพวกเขาไม่ถือว่ากันและกันเป็นภัยคุกคามที่ยิ่งใหญ่ที่สุดอีกต่อไป เมื่อชาวตะวันตกกลับมา จะไม่มีรอยร้าวภายในให้ใช้ประโยชน์ - และกองกำลังสำรวจใดเล่าจะสามารถพิชิตกองทัพสำรองนับล้านได้?"
+  gg_korea.5.a: "เราได้บังคับใช้ความยุติธรรมและภราดรภาพแล้ว"
+  gg_korea.5.b: "เราจะสร้างสวรรค์ท่ามกลางขุนเขา"
+
+  gg_korea.6.t: "ถูกทอดทิ้ง"
+  gg_korea.6.d: "หลังจากรอคอยการปฏิรูปที่สัญญาไว้เป็นเวลานานจนเกินทน ความอดทนของขบวนการทงฮักก็ได้หมดลง ทัศนคติของ [SCOPE.gsInterestGroup('donghak_ig').GetName] ในตอนนี้คือความรู้สึกถูกทรยศ และการกบฏที่กำลังก่อตัว"
+  gg_korea.6.f: "พวกเขาสูญเสียผู้ส่งสารไปอีกคน แม้จะมีความหวังจากครอบครัวของเขา ผู้ตรวจการสงสัยว่าพวกเขาจะไม่ได้พบเขาอีกเลย คนเก็บภาษี คนสำรวจสำมะโนประชากร ผู้ส่งสาร ตำรวจ - พวกเขาทั้งหมดเริ่มหายตัวไปในภูมิภาคนี้ หากพวกเขาออกห่างจากถนนมากเกินไป มันไม่เคยเป็นพวกเขาทั้งหมด แต่มันก็เพียงพอ - บรรยากาศภายในค่ายทหารได้เปลี่ยนจากความเฉยเมยเย็นชาไปสู่ความหวาดกลัว และดูเหมือนว่าจะไม่เปลี่ยนแปลง\n\nแทนที่จะเป็นประเทศที่เป็นปึกแผ่น [ROOT.GetCountry.GetNameNoFormatting] ได้เริ่มดูเหมือนหมู่เกาะของเมืองที่เชื่อมต่อกันด้วยใยแมงมุมที่บางที่สุด ล้อมรอบด้วยทะเลแห่งความดูถูกอันกว้างใหญ่และน่าสะพรึงกลัว"
+  gg_korea.6.a: "เราต้องอยู่กับผลที่ตามมา"
+
+  gg_korea.7.ta: "การกบฏทงฮัก"
+  gg_korea.7.tb: "การกบฏ [SCOPE.sState('korea_rebellion_capital').GetCityHubName]"
+  gg_korea.7.d.japan: "การกบฏได้ปะทุขึ้นทั่ว [SCOPE.sCountry('korea_scope').GetName] คุกคามการปกครองของ [SCOPE.sCountry('korea_scope').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('korea_scope').GetRuler.GetFullName] การกบฏนี้เป็นโอกาสอันยอดเยี่ยมในการขยายอิทธิพลของเราใน [SCOPE.sCountry('korea_scope').GetNameNoFormatting] โดยต้องแลกกับ [SCOPE.sCountry('china_scope').GetName]"
+  gg_korea.7.d.china: "การกบฏได้ปะทุขึ้นทั่ว [SCOPE.sCountry('korea_scope').GetName] คุกคามการปกครองของ [SCOPE.sCountry('korea_scope').GetRuler.GetPrimaryRoleTitle] ผู้ภักดี หากการกบฏประสบความสำเร็จในการโค่นล้มรัฐบาล [SCOPE.sCountry('korea_scope').GetNameNoFormatting] จะต้องไร้ที่พึ่งอย่างแน่นอนเมื่อเผชิญกับมหาอำนาจต่างชาติ"
+  gg_korea.7.f: "เมื่อโทรเลขมาถึง ทั้งห้องก็เคลื่อนไหวทันที รายงานจาก [SCOPE.sCountry('korea_scope').GetNameNoFormatting] นั้นยาวและเจ็บปวด - ในสถานการณ์ปกติ ผู้ที่อ่านมันจะรู้สึกเหมือนอากาศถูกดูดออกจากปอด แต่ไม่ใช่ตอนนี้ พวกเขารู้ว่าพวกเขาไม่ใช่คนเดียวที่อ่านมัน และอีกฟากหนึ่งของทะเลตะวันออก คู่แข่งของพวกเขาก็กำลังเตรียมการแบบเดียวกัน ไม่ว่าจะทางบกหรือทางทะเล ตอนนี้มันเป็นเกมว่าใครจะระดมพลได้เร็วกว่ากัน"
+  gg_korea.7.a: "รัฐบาล [SCOPE.sCountry('korea_scope').GetAdjective] จะต้องได้รับการสนับสนุน"
+  gg_korea.7.b: "การกบฏจะส่งเสริมผลประโยชน์ของเราในชัยชนะ"
+  gg_korea.7.c: "เราไม่สนใจเรื่องนี้"
+
+  gg_korea.8.t: "โอกาสใน [SCOPE.sCountry('korea_scope').GetName]"
+  gg_korea.8.d: "การที่เราเอาชนะการกบฏใน [SCOPE.sCountry('korea_scope').GetNameNoFormatting] ได้เปิดโอกาสให้เรากำหนดระเบียบหลังสงครามที่เอื้ออำนวย การเรียกร้องให้ [SCOPE.sCountry('china_scope').GetName] ยอมรับเอกราชของ [SCOPE.sCountry('korea_scope').GetNameNoFormatting] อย่างเป็นทางการจะทำให้เราสามารถรวบรวมอิทธิพลในภูมิภาคได้อย่างมีประสิทธิภาพมากขึ้น"
+  gg_korea.8.f: ""พวกยังบันนั้นสิ้นหวังเป็นส่วนใหญ่ แต่รัฐมนตรีบางคนก็เปิดรับความรู้สึกที่ทันสมัยกว่า"\n\n"ใครบ้าง?"\n\n"[SCOPE.sCharacter('industrialists_leader_scope').GetLastNameNoFormatting], [SCOPE.sCharacter('intelligentsia_leader_scope').GetLastNameNoFormatting], อาจจะ [SCOPE.sCharacter('pb_leader_scope').GetLastNameNoFormatting] เรามีผู้สมัครมากมายสำหรับคณะรัฐมนตรีฉุกเฉิน พวกเขาจะดีใจมากที่ได้มีโอกาสประกาศใช้สิ่งที่พวกเขาพอใจ""
+  gg_korea.8.a: "ส่งข้อเรียกร้อง"
+  gg_korea.8.b: "เราไม่ควรประนีประนอมความสัมพันธ์ของเรากับ [SCOPE.sCountry('china_scope').GetName]"
+
+  china_demanded_to_cede_korea_tt: "[SCOPE.sCountry('china_scope').GetName] จะต้องยอมยก #v $KOR$#! หรือเผชิญกับ [concept_war]"
+
+  gg_korea.9.t: "[SCOPE.sCountry('japan_scope').GetName] เรียกร้องให้ถอนตัวออกจาก [SCOPE.sCountry('korea_scope').GetName]"
+  gg_korea.9.d: "รัฐบาล [SCOPE.sCountry('japan_scope').GetAdjectiveNoFormatting] ได้ส่งข้อเรียกร้องมาให้เรา ซึ่งข้อเรียกร้องหลักคือการถอนกำลังออกจาก [SCOPE.sCountry('korea_scope').GetNameNoFormatting] ข้อเรียกร้องของพวกเขาสนับสนุนโดยกองกำลังที่เหลืออยู่ในคาบสมุทรเกาหลี ซึ่งปฏิเสธที่จะถอนตัวหลังจากการพ่ายแพ้ของการกบฏ"
+  gg_korea.9.f: "ผู้พิมพ์มองพระราชกฤษฎีกาด้วยความหวาดกลัว มันเป็นเหมือนกลุ่มควันที่ม้วนตัว แต่ละบรรทัดก็ดูเป็นลางร้ายมากขึ้นเรื่อยๆ เหตุการณ์ที่นำไปสู่จุดสุดยอดที่มืดมน ความโกลาหลที่หมุนวนไปสู่การกบฏ พวก [SCOPE.sCountry('japan_scope').GetAdjectiveNoFormatting] ถูกประณามอย่างรุนแรงที่สุด การล่วงละเมิดของพวกเขาถูกเปิดโปงเหมือนปืนไรเฟิลในหน่วยประหาร\n\n"ยากที่จะหาเหตุผล", "ไม่มีการยั่วยุ", "ขาดคำอธิบายที่น่าพอใจ" คำสละสลวยที่บิดเบือนของรัฐบาลที่กำลังเดือดร้อน รัฐบาลซึ่งหากไม่มีการเปลี่ยนแปลงทิศทางอย่างกะทันหัน ก็กำลังล่องลอยไปสู่สงครามอย่างไม่อาจหลีกเลี่ยงได้"
+  gg_korea.9.a: "เกาหลีเป็นภาระที่เรายินดีที่จะกำจัด"
+  gg_korea.9.b: "เราจะไม่ยอมรับสัมปทานจากต่างชาติอีก"
+
+  korea_monarchy.1.t: "กษัตริย์ผู้ประชวร"
+  korea_monarchy.1.d: "แม้จะทรงพระเยาว์ แต่ [SCOPE.sCharacter('heonjong_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('heonjong_scope').GetFullName] ก็ทรงประชวรหนัก การเสื่อมโทรมอย่างรวดเร็วของ [SCOPE.sCharacter('heonjong_scope').GetHerHis] ได้จุดประกายความกลัวว่า [SCOPE.sCharacter('heonjong_scope').GetSheHe] จะไม่มีพระชนม์ชีพยืนยาว"
+  korea_monarchy.1.f: "นี่ไม่ใช่ครั้งแรกที่พระองค์ประชวร หรือแม้แต่ครั้งที่ห้า พระอาการของกษัตริย์ได้สะท้อนสภาพของประเทศตั้งแต่ทรงขึ้นครองราชย์ - ขณะที่ประเทศถูกน้ำท่วมและมรสุมโหมกระหน่ำ พระองค์ก็ทรงประชวรด้วยโรคภัยไข้เจ็บ หรือรายงานการทุจริตและการทรยศในราชสำนัก บางครั้ง พระองค์ทรงกลัวว่าจะไม่ทิ้งมรดกใดไว้เลย ว่ารัชสมัยที่ใช้เวลาเพียงต่อสู้กับวิกฤตการณ์จะเป็นรัชสมัยที่ผู้สืบทอดของพระองค์จะมองว่าสูญเปล่า พระองค์อาจจะคิดผิด พระองค์ทรงคิด เพราะบางทีพระองค์อาจจะไม่มีผู้สืบทอดเลยก็ได้"
+  korea_monarchy.1.a: "สายสกุลของพระเจ้าช็องโจได้สิ้นสุดลงแล้ว"
+  korea_monarchy.1.b: "แพทย์ของ [SCOPE.sCharacter('heonjong_scope').GetHerHis] ต้องรู้จักวิธีการรักษาบางอย่าง"
+
+  korea_monarchy.2.t: "บ้านที่ว่างเปล่า"
+  korea_monarchy.2.d: "การสิ้นพระชนม์ของพระราชโอรสทุกพระองค์ของ [SCOPE.sCharacter('cheoljong_scope').GetFullName] และการไม่มีญาติสนิทที่จะอ้างสิทธิ์ในราชบัลลังก์ ทำให้การสืบราชสมบัติของ [SCOPE.sCharacter('cheoljong_scope').GetPrimaryRoleTitle] ผู้ประชวรไม่แน่นอน ตระกูลคิมแห่งอันดงได้เสนอชื่อ [SCOPE.sCharacter('gojong_scope').GetFullName] เป็นผู้สืบทอดของ [SCOPE.sCharacter('cheoljong_scope').GetHerHis]"
+  korea_monarchy.2.f: ""ทรงนอนติดเตียงอีกครั้ง โดยไม่มีทายาท มีความหวังบ้างไหม?"\n\n"พระองค์ทรงทำเท่าที่ทำได้ แต่ความหวังของเราอาจจะผิดที่ ท่านได้ยินเรื่องที่เกิดขึ้นเมื่อวันก่อนกับผู้พิพากษาหรือไม่?"\n\n"ข้ายังไม่ทราบ บอกข้าที"\n\n"เขาต้องเตือนกษัตริย์ว่าพระองค์คือใคร และทูลขอให้พระองค์รักษาราชบัลลังก์ไว้ ตอนแรกข้าโกรธ - แต่ตอนนี้ ข้าไม่โทษเขาเลย""
+  korea_monarchy.2.a: "ราชวงศ์อีจะคงอยู่ต่อไป"
+
+  korea_monarchy.3.t: "ราชินีมิน"
+  korea_monarchy.3.d: "[SCOPE.sCharacter('myeongseong_scope').GetFullName] พระมเหสีอย่างเป็นทางการของ [SCOPE.sCharacter('gojong_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('gojong_scope').GetFullName] ผู้มีความเห็นทางการเมืองอย่างตรงไปตรงมา ได้สร้างตำแหน่งที่แข็งแกร่งให้กับตัวเองในราชสำนัก [ROOT.GetCountry.GetAdjective] การอุปถัมภ์ของพระนางจะเป็นประโยชน์อย่างยิ่งต่อ [SCOPE.sCharacter('myeongseong_scope').GetInterestGroup.GetName]"
+  korea_monarchy.3.f: ""ในแต่ละโอกาส ข้าพเจ้าประทับใจในพระสิริโฉมและพระจรรยามารยาทอันงดงามของราชินี พระเมตตาที่เปี่ยมด้วยความคิดคำนึง พระปรีชาสามารถและพลังอันโดดเด่น และพระปรีชาสามารถในการสนทนาอันน่าทึ่งแม้จะผ่านล่าม ข้าพเจ้าไม่แปลกใจในอิทธิพลทางการเมืองอันเป็นเอกลักษณ์ของพระนาง หรืออิทธิพลของพระนางที่มีต่อ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] และคนอื่นๆ อีกมากมาย พระนางรายล้อมไปด้วยศัตรู ซึ่งทุกคนต่างขมขื่นกับพระนางเพราะด้วยพระปรีชาสามารถและพลังของพระนาง พระนางจึงประสบความสำเร็จในการแต่งตั้งสมาชิกในครอบครัวของพระนางให้ดำรงตำแหน่งสำคัญเกือบทั้งหมดของรัฐ\n\nชีวิตของพระนางคือการต่อสู้ พระนางต่อสู้ด้วยเสน่ห์ ความหลักแหลม และความเฉียบแหลมทั้งหมดเพื่ออำนาจ เพื่อศักดิ์ศรีและความปลอดภัยของพระสวามีและพระราชโอรส และเพื่อการล่มสลายของผู้ที่ต่อต้านพระนาง""
+  korea_monarchy.3.a: "การอุปถัมภ์ของพระนางจะเป็นเครื่องมือสำคัญในการปรับปรุงให้ทันสมัย"
+  korea_monarchy.3.b: "พระนางควรจะมุ่งเน้นไปที่หน้าที่ในราชสำนักของพระนาง"
+
+  heonjong_recovers_tt: "[SCOPE.sCharacter('heonjong_scope').GetFullName] ทรงหายจากพระอาการประชวรของ [SCOPE.sCharacter('heonjong_scope').GetHerHis]"
+
+  support_for_afghan_claimant: "การสนับสนุนผู้ท้าชิงชาวอัฟกัน"
+  overlord_support_for_afghan_claimant: "#bold เจ้าเหนือหัว#! สนับสนุนผู้ท้าชิงชาวอัฟกัน"
+  defending_against_great_game_rival: "การต่อต้านคู่แข่งใน #bold เดอะเกรตเกม#!"
+  committed_to_upholding_korean_government: "การสนับสนุนรัฐบาล #v เกาหลี#!"
+  committed_to_overthrowing_korean_government: "การสนับสนุนกบฏ #v เกาหลี#!"
+  defending_korea: "การต่อต้านอิทธิพลต่างชาติใน #v เกาหลี#!"
+  RUSSIA_WANTS_INFLUENCE_IN_MANCHURIA: "ต้องการอิทธิพลใน #bold แมนจูเรีย#!"
+  supporting_kenesary: "การสนับสนุนเอกราชของ #bold คาซัค#!"
+  recognised_kenesary: "ยอมรับการอ้างสิทธิ์ของ #bold เคนีซารี ข่าน#!"

@@ -1,0 +1,320 @@
+﻿l_english: 
+
+ ### Philippines Content ###
+
+ je_philippines_development: "ความก้าวหน้าในหมู่เกาะ"
+ je_philippines_development_reason: "ในหมู่เกาะอันห่างไกลของ [ROOT.GetCountry.GetNameNoFlag] การค้าที่เพิ่มขึ้นระหว่างประเทศได้เตรียมความพร้อมให้แก่ชนชั้นกลางที่กำลังเติบโตเพื่อขึ้นมามีอิทธิพลมากขึ้น ท่ามกลางความวุ่นวายทางการเมืองที่กำลังดำเนินอยู่\n\nจงพัฒนาภาคเกษตรกรรมภายในประเทศ เพิ่มพูน [concept_sol] และสร้างท่าเรือเพื่อรับประกันอนาคตอันอุดมสมบูรณ์ของ [ROOT.GetCountry.GetNameNoFormatting]"
+ philippines10a_tt: ""$STATE_VISAYAS$ จะเจริญรุ่งเรืองอย่างแน่นอนไปอีกหลายชั่วอายุคน""
+ philippines10b_tt: ""$STATE_MINDANAO$ จะยังคงพัฒนาไปสู่ภูมิภาคที่มั่งคั่งสืบไป"\n$TAB$#b #r ตัวเลือกนี้ใช้ได้เฉพาะเมื่อ [JournalEntry.GetCountry.GetName] ครอบครองท่าเรือดาเบา#! #!"
+ modifier_archipelagic_anger: "ความเชื่อมโยงทางการค้าที่แตกหัก"
+ modifier_developmental_dearth: "ภาวะขาดแคลนการพัฒนา"
+
+ je_filipino_ethnogenesis: "การกำเนิดชาติพันธุ์แห่งหมู่เกาะ"
+ je_filipino_ethnogenesis_reason: "ชาติ [ROOT.GetCountry.GetAdjective] เป็นบ้านของกลุ่มชนมากมาย ผู้ซึ่งแม้จะมีประวัติศาสตร์ร่วมกัน แต่ยังคงมีความแตกต่างกันในด้านวัฒนธรรมและภาษา หากเราต้องการสร้างชาติที่แข็งแกร่ง ความแตกต่างเล็กๆ น้อยๆ เหล่านั้นจะต้องถูกปัดตกไป"
+
+ je_filipino_ethnogenesis_colonization_button: "ตั้งอาณานิคมใน [GetStateRegion('STATE_MINDANAO').GetName]"
+ je_filipino_ethnogenesis_colonization_button_desc: "นับตั้งแต่รัฐสุลต่านอันเกรียงไกรแห่งอ่าว [GetCulture('moro').GetName] ไปจนถึงเผ่า [GetCulture('lumad').GetName] ต่างๆ ที่กระจัดกระจายอยู่ในพื้นที่สูง ชนชาติต่างๆ แห่ง [GetStateRegion('STATE_MINDANAO').GetName] ได้ต่อต้านความพยายามของเราในการจัดระเบียบดินแดนที่ไร้อารยธรรมแห่งนี้มาเป็นเวลานาน\n\nถึงเวลาแล้วที่จะนำพวกเขาเข้าสู่ร่มเงาของฟิลิปปินส์ ไม่ว่าพวกเขาจะต้องการหรือไม่ก็ตาม"
+ modifier_integrating_the_highlands: "การบูรณาการพื้นที่สูง"
+ modifier_settling_the_highlands_cost: "โครงการโครงสร้างพื้นฐานแห่งมินดาเนา"
+ modifier_phi_spanish_vision: "ไข่มุกแห่งตะวันออกของสเปน"
+ modifier_phi_indepenent_vision: "เสรีภาพ ความยุติธรรม และความเสมอภาค"
+ modifier_popular_genesis: "การกำเนิดของมหาชน"
+
+ je_philippines_main: "Perla del Mar de Oriente"
+ je_philippines_main_reason: "การยกระดับสถานะทางสังคมของชนชั้นกลางที่กำลังเติบโตได้มีส่วนช่วยสร้างความตระหนักรู้ในชาติที่เพิ่มพูนขึ้น ความตึงเครียดภายใน [ROOT.GetCountry.GetName] กำลังทวีความรุนแรง [GetPopType('clergymen').GetName] ชาว [GetCulture('spanish').GetName] เข้าครอบงำทั้งชีวิตทางโลกและทางธรรม ในขณะที่ [GetPopType('clergymen').GetNameNoFormatting] ชาว [GetCulture('filipino_mestizo').GetName] เป็นผู้นำการก่อกบฏต่ออำนาจของพวกเขา กลุ่มชนชั้นนำชาว [GetCulture('filipino_mestizo').GetNameNoFormatting] แห่ง [SCOPE.gsInterestGroup('intelligentsia_ig').GetName] เองก็กำลังเคลื่อนไหวเพื่อเรียกร้องสิทธิ์ในการเป็นผู้แทนในรัฐบาลที่มากขึ้นด้วยเช่นกัน\n\nท้ายที่สุดแล้ว รัฐบาล [SelectLocalization(ROOT.GetCountry.GetTopOverlord.IsValid, ROOT.GetCountry.GetTopOverlord.GetAdjective, 'SPA_ADJ')] คาดหวังเป็นอย่างยิ่งว่า [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] จะรักษาการปกครองด้วยกำปั้นเหล็กเหนือดินแดนของตนในมหาสมุทรแปซิฟิก ความขัดแย้งนี้คุกคามที่จะทำลายเสถียรภาพของเรา และทำให้ความมั่นคงในอนาคตของ [ROOT.GetCountry.GetName] ต้องตกอยู่ในความเสี่ยง"
+
+ philippines2a_tt: ""อนาคตของ [JournalEntry.GetCountry.GetName] ช่างโชติช่วงยิ่งนัก""
+ philippines3a_tt: ""สิ่งนี้ถือเป็นบทใหม่สำหรับประเทศของเราอย่างแท้จริง""
+ spain_is_overlord_tt: "[concept_overlord] คือ #b $SPA$#!"
+
+ filipino_assimilation_tooltip: "[concept_pop], [concept_character] และ [concept_homeland] ทุกแห่งของชาว [GetCulture('filipino_mestizo').GetName] จะกลายเป็นชาว [GetCulture('filipino').GetName]"
+ filipino_hispanophone_assimilation_tooltip: "[concept_pop], [concept_character] และ [concept_homeland] ทุกแห่งของชาว [GetCulture('filipino_mestizo').GetName] จะกลายเป็นชาว [GetCulture('filipino_hispanophone').GetName]"
+
+ # custom headers for the different outcomes
+ je_philippines_main_header_independence_complete: "#title จะจบลงด้วยผลลัพธ์ #b เอกราชของฟิลิปปินส์#! หาก:#!\n"
+ je_philippines_main_header_independence_on_complete: "#title หากจบลงด้วยผลลัพธ์ #b เอกราชของฟิลิปปินส์#!:#!\n$EFFECT$"
+ je_philippines_main_header_reliance_complete: "#title จะจบลงด้วยผลลัพธ์ #b การพึ่งพา#! หาก:#!\n"
+ je_philippines_main_header_on_reliance_complete: "#title หากจบลงด้วยผลลัพธ์ #b การพึ่งพา#!:#!\n$EFFECT$"
+
+ je_philippines_ethnogenesis_header_independence_complete: "#title จะจบลงด้วยผลลัพธ์ #b การกำเนิดชาติพันธุ์ฟิลิปปินส์#! หาก:#!\n"
+ je_philippines_ethnogenesis_header_independence_on_complete: "#title หากจบลงด้วยผลลัพธ์ #b การกำเนิดชาติพันธุ์ฟิลิปปินส์#!:#!\n$EFFECT$"
+ je_philippines_ethnogenesis_header_reliance_complete: "#title จะจบลงด้วยผลลัพธ์ #b การกำเนิดชาติพันธุ์ผู้ใช้ภาษาสเปน#! หาก:#!\n"
+ je_philippines_ethnogenesis_header_reliance_on_complete: "#title หากจบลงด้วยผลลัพธ์ #b การกำเนิดชาติพันธุ์ผู้ใช้ภาษาสเปน#!:#!\n$EFFECT$"
+
+ # je_philippines_main scripted buttons
+ je_philippines_main_ilustrado_button: "สนับสนุนกลุ่มอิลุสตราโดส"
+ je_philippines_main_ilustrado_button_desc: "ชาว [GetCulture('filipino_mestizo').GetCustom('getPluralDemonym')] ชนชั้นสูงและชนชั้นกลางจำนวนมาก รวมถึงผู้ที่ถูกเรียกว่า #italic อินดิโอส#! ได้รับอิทธิพลจากอุดมการณ์ [GetIdeology('ideology_liberal').GetName] ของชาว [GetCulture('spanish').GetName] ชนชั้นผู้มีการศึกษาที่เติบโตอย่างรวดเร็วนี้ได้เริ่มหันมาเข้าพวกกับ [GetInterestGroupVariant('ig_intelligentsia',GetPlayer).GetName] พวกเขาปรารถนาที่จะปฏิรูปกฎหมายและกำหนดแนวทางที่เป็นเสรีนิยมมากขึ้นใน [ROOT.GetCountry.GetName]"
+ je_philippines_development_complete: "เสร็จสิ้น [concept_journal_entry] $je_philippines_development$"
+
+ # notification from on_become_independent if player gains independence as Philippines before researching Nationalism or without je_philippines_main
+ notification_filipino_mestizo_now_primary_culture_name: "ชาว [GetCulture('spanish').GetName] ไม่ใช่ [Concept('concept_primary_cultures','$concept_primary_culture$')] อีกต่อไป"
+ notification_filipino_mestizo_now_primary_culture_desc: "บัดนี้เมื่อเราไม่ได้อยู่ใต้การปกครองแบบ $SPA_ADJ$ อีกต่อไป ชาว [GetCulture('filipino_mestizo').GetName] จึงกลายเป็น [Concept('concept_primary_cultures','$concept_primary_culture$')] ของเรา"
+ notification_filipino_mestizo_now_primary_culture_tooltip: "#header $notification_filipino_mestizo_now_primary_culture_name$#!\n$TOOLTIP_DELIMITER$\n$notification_filipino_mestizo_now_primary_culture_desc$"
+
+ # loc for philippines_events
+ philippines.1.t: "อัตลักษณ์แห่ง [ROOT.GetCountry.GetAdjective]"
+ philippines.1.d: "ท่ามกลางความตึงเครียดที่เพิ่มขึ้น ประชาชนจำนวนมากต่างแสวงหาการเป็นผู้แทนในรัฐบาลที่มากขึ้น ในขณะที่คนอื่นๆ เรียกร้องเอกราชจาก [ROOT.GetCountry.GetTopOverlord.GetName] การปกครองของ [ROOT.GetCountry.GetTopOverlord.GetAdjectiveNoFormatting] จะยังคงอยู่ หรือประชาชนแห่ง [ROOT.GetCountry.GetName] จะประสบความสำเร็จในการได้รับเสรีภาพที่ยิ่งใหญ่กว่า?"
+ philippines.1.f: ""ดังนั้น ฟิลิปปินส์จะยังคงอยู่ภายใต้การปกครองของสเปนต่อไป แต่ด้วยกฎหมายที่มากขึ้นและเสรีภาพที่ยิ่งใหญ่กว่า หรือมิฉะนั้น พวกเขาจะประกาศตนเป็นเอกราช หลังจากที่ได้นองเลือดทั้งตนเองและประเทศแม่แล้ว\n\nเนื่องจากไม่มีใครควรปรารถนาหรือหวังให้เกิดการแตกหักอันน่าสลดใจเช่นนั้น ซึ่งจะเป็นผลร้ายต่อทุกคนและเป็นเพียงข้อโต้แจ้งสุดท้ายในสถานการณ์ที่สิ้นหวังที่สุด ให้เรามาดูกันว่าด้วยรูปแบบวิวัฒนาการอันสงบสุขใดที่หมู่เกาะเหล่านี้จะยังคงอยู่ภายใต้อำนาจของสเปนโดยเกิดความเสียหายต่อสิทธิ ผลประโยชน์ และศักดิ์ศรีของทั้งสองฝ่ายน้อยที่สุด"\n\n—โฮเซ รีซัล, #italic The Philippines a Century Hence#!"
+ philippines.1.a: "การได้รับเอกราชคือสิ่งสำคัญที่สุด"
+ philippines.1.b: "ท้ายที่สุดแล้ว เราต้องขึ้นตรงต่อ [ROOT.GetCountry.GetTopOverlord.GetNameNoFlag]"
+ modifier_phi_lib_gain: "ขบวนการกู้เอกราชที่เพิ่งเริ่มก่อตัว"
+ modifier_phi_lib_lose: "สมาคมภราดรภาพสเปน-ฟิลิปปินส์"
+
+ philippines.2.t: "ประเทศอันเป็นที่รัก ดินแดนที่ถูกเลือกสรร"
+ philippines.2.d: "ด้วยความเป็นเอกราชและความเจริญรุ่งเรือง [ROOT.GetCountry.GetName] จะเป็นมหาอำนาจที่มั่นคงในมหาสมุทรแปซิฟิกไปอีกหลายปีข้างหน้า"
+ philippines.2.f: ""ดินแดนแห่งรุ่งอรุณ\nบุตรแห่งดวงตะวันที่หวนคืน\nด้วยความรุ่มร้อนอันแผดเผา\nจิตวิญญาณของเราขอบูชาพระองค์"\n\n–โฮเซ ปาลมา, #italic Lupang Hinirang#!"
+ philippines.2.a: "อนาคตของ [ROOT.GetCountry.GetName] ช่างโชติช่วงยิ่งนัก"
+
+ notification_filipino_culture_genesis_name: "การกำเนิดของวัฒนธรรม [GetCulture('filipino').GetName]"
+ notification_filipino_culture_genesis_desc: "[SCOPE.sCountry('filipino_nation_scope').GetName] ได้ประสบกับการตื่นตัวทางวัฒนธรรมอย่างแพร่หลาย โดยเปลี่ยนผ่านไปสู่กระแสวัฒนธรรม [GetCulture('filipino').GetName] ที่เด่นชัด"
+ notification_filipino_culture_genesis_tooltip: "#header $notification_filipino_culture_genesis_name$#!\n$TOOLTIP_DELIMITER$\n$notification_filipino_culture_genesis_desc$"
+
+ philippines.3.t: "การพึ่งพา [SelectLocalization(ROOT.GetCountry.GetTopOverlord.IsValid, ROOT.GetCountry.GetTopOverlord.GetNameNoFormatting, 'SPA')]"
+ philippines.3.d: "เรายังคงได้รับผลประโยชน์จากความสัมพันธ์ของเรากับประเทศแม่ ในขณะที่กิจการของ [ROOT.GetCountry.GetTopOverlord.GetAdjective] และ [ROOT.GetCountry.GetAdjective] เริ่มเกี่ยวพันกันมากขึ้นเรื่อยๆ"
+ philippines.3.f: "การปกครองของ [ROOT.GetCountry.GetTopOverlord.GetAdjectiveNoFormatting] ในหมู่เกาะแห่งนี้ยังคงมั่นคงดั่งเช่นที่เป็นมานานหลายศตวรรษ และประชาชนแห่ง [ROOT.GetCountry.GetNameNoFormatting] ได้แสดงให้เห็นถึงความมุ่งมั่นที่เพิ่มขึ้นในการกระชับความสัมพันธ์กับ [ROOT.GetCountry.GetTopOverlord.GetNameNoFormatting]\n\nสำหรับสมาชิกบางคนของ [SCOPE.gsInterestGroup('ilustrado_ig_scope').GetNameNoFormatting] นี่คือชัยชนะและคำมั่นสัญญาถึงสิ่งยิ่งใหญ่ที่จะตามมา สำหรับคนอื่นๆ พันธนาการอันแน่นแฟ้นเหล่านี้เป็นเรื่องที่น่ากังวลและเป็นภัยคุกคามต่ออนาคตของประเทศ"
+ philippines.3.a: "สิ่งนี้ถือเป็นบทใหม่สำหรับประเทศของเราอย่างแท้จริง"
+ modifier_metropole_business_networks: "ความผูกพันทางการเงินกับประเทศแม่"
+ modifier_national_consolidation: "การขับเคลื่อนการรวมชาติ"
+
+ notification_filipino_hispanophone_culture_genesis_name: "การกำเนิดของวัฒนธรรม [GetCulture('filipino_hispanophone').GetName]"
+ notification_filipino_hispanophone_culture_genesis_desc: "[SCOPE.sCountry('filipino_nation_scope').GetName] ได้ประสบกับการตื่นตัวทางวัฒนธรรมอย่างแพร่หลาย โดยเปลี่ยนผ่านไปสู่กระแสวัฒนธรรม [GetCulture('filipino_hispanophone').GetName] ที่เด่นชัด"
+ notification_filipino_hispanophone_culture_genesis_tooltip: "#header $notification_filipino_hispanophone_culture_genesis_name$#!\n$TOOLTIP_DELIMITER$\n$notification_filipino_hispanophone_culture_genesis_desc$"
+
+ philippines.4.t: "ความขัดแย้งของคณะนักบวชท้องถิ่น"
+ philippines.4.d: "บทความในหนังสือพิมพ์ที่เขียนขึ้นเพื่อประท้วงกฤษฎีกาเก่าจากรัฐบาล [ROOT.GetCountry.GetTopOverlord.GetAdjective] โต้ยอมรับว่าบาทหลวงชาว [GetCulture('filipino_mestizo').GetName] ควรมีอำนาจเทียบเท่ากับบาทหลวงชาว [GetCulture('spanish').GetName]"
+ philippines.4.f: "หนังสือพิมพ์ดังกล่าวถูกแพร่กระจายไปทั่วใน [ROOT.GetCountry.GetCapital.GetCityHubName] สร้างความโกรธแค้นให้แก่บาทหลวงชาว [GetCulture('spanish').GetNameNoFormatting] และผู้บริหารของรัฐบาลเช่นเดียวกัน\n\n"เป็นเวลานับทศวรรษที่บาทหลวงชาว [GetCulture('filipino_mestizo').GetNameNoFormatting] ได้ดูแลเขตแพริชท้องถิ่น" นักเขียนนิรนามโต้แย้ง "เหตุใดเราจึงต้องสละสิทธิ์การควบคุมให้แก่ชาว [GetCulture('spanish').GetNameNoFormatting] อีกครั้งเล่า?""
+ philippines.4.a: "บาทหลวงชาว [GetCulture('filipino_mestizo').GetNameNoFormatting] มีความสามารถในการดูแลเขตแพริชท้องถิ่นได้ดีไม่แพ้กัน"
+ philippines.4.b: "คุณูปการของบาทหลวงชาว [GetCulture('spanish').GetName] นั้นประเมินค่ามิได้"
+ pedro_pelaez_appears_tt: "เปโดร เปลาเอซ ปรากฏตัวใน [ROOT.GetCountry.GetNameNoFormatting]"
+ friar_agitator_popularity: "การสนับสนุนจากคณะนักบวชท้องถิ่น"
+
+ philippines.5.t: "การปฏิรูปของกลุ่มอิลุสตราโดส"
+ philippines.5.d: "ด้วยความพยายามของเรา กลุ่มอิลุสตราโดสสามารถสร้างรากฐานที่มั่นคงยิ่งขึ้นในรัฐบาล [ROOT.GetCountry.GetAdjective]"
+ philippines.5.f: ""บัดนี้มีชนชั้นผู้ทรงปัญญาจำนวนมากดำรงอยู่ทั้งภายในและภายนอกหมู่เกาะ ชนชั้นที่ถูกสร้างขึ้นและเพิ่มพูนขึ้นอย่างต่อเนื่องโดยความโง่เขลาของอำนาจปกครองบางส่วน ซึ่งบีบบังคับให้ชาวเมืองต้องละทิ้งประเทศเพื่อไปรับการศึกษาในต่างประเทศ และชนชั้นนี้ดำรงอยู่และต่อสู้ได้ก็ด้วยการยั่วยุและระบบจารกรรมที่เป็นที่นิยม ชนชั้นนี้ซึ่งมีจำนวนเพิ่มขึ้นแบบทวีคูณ กำลังติดต่อสื่อสารกับส่วนที่เหลือของหมู่เกาะอยู่ตลอดเวลา และหากในวันนี้พวกเขาเป็นเพียงสมองของประเทศ ในอีกไม่กี่ปีข้างหน้าพวกเขาจะกลายเป็นระบบประสาททั้งหมดและสำแดงการมีอยู่ของตนในทุกการกระทำ"\n\n—โฮเซ รีซัล, #italic The Philippines a Century Hence#!"
+ philippines.5.a: "อิทธิพลของกลุ่มอิลุสตราโดสจะยังคงเติบโตต่อไป"
+ ilustrados_education_fervor_add: "นักการศึกษาผู้กระตือรือร้น"
+
+ philippines.7.t: "กองกำลังกวาร์เดียซีบิลในฟิลิปปินส์"
+ philippines.7.d: "[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetLastName] ในนามของฝ่ายบริหารของ [ROOT.GetCountry.GetTopOverlord.GetAdjectiveNoFormatting] ได้นำ [GetInterestGroupVariant('ig_armed_forces',GetPlayer).GetNameWithCountryVariant] เข้าสู่หมู่เกาะ [ROOT.GetCountry.GetAdjectiveNoFormatting]"
+ philippines.7.f: ""ทว่าแม้จะเผชิญกับสถานการณ์ที่เลวร้ายมากมาย แต่อำนาจของสเปนก็ยังคงยืนหยัดมาได้นานกว่าสามศตวรรษ และแม้ว่าจะถูกลดทอนลงไปบ้าง แต่ก็ยังคงทำหน้าที่กำหนดชะตากรรมของกลุ่มเกาะฟิลิปปินส์ต่อไป"\n\n—โฮเซ รีซัล, #italic The Philippines a Century Hence#!"
+ philippines.7.a: "แต่เหล่านายทหารจะใช้อำนาจที่เพิ่งได้มานี้ในทางที่ผิดหรือไม่?"
+ philippines.7.b: "ดีมาก [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ควบคุมทุกอย่างไว้ได้เป็นอย่างดี"
+ ig_guardia_civil_modifier_b: "อิทธิพลของผู้สำเร็จราชการ"
+
+ philippines.9.t: "อนาคตอันอุดมสมบูรณ์"
+ philippines.9.d: "เมื่อท่าเรือเปิดรับการค้าต่างประเทศ หมู่เกาะแห่งนี้ก็มีศักยภาพมากขึ้นในการพัฒนาไปสู่ภูมิภาคที่รุ่งเรือง เมืองท่าและภาคเกษตรกรรมคือผู้ที่จะได้รับผลประโยชน์มากที่สุด"
+ philippines.9.f: "ณ ฝั่งขวาของแม่น้ำปาสิก เป็นที่พำนักของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] แห่ง [ROOT.GetCountry.GetNameNoFormatting] ผู้ดูแลการพัฒนาเกาะเหล่านี้ในนามของฝ่ายบริหารของ [ROOT.GetCountry.GetTopOverlord.GetAdjectiveNoFormatting] และบนฝั่งแม่น้ำเดียวกันห่างออกไปสามไมล์คือท่าเทียบเรือและคลังสินค้าของเหล่าพ่อค้าผู้ประสบความสำเร็จ ซึ่งช่วยค้ำจุนเศรษฐกิจไว้เป็นจำนวนไม่น้อย\n\n[ROOT.GetCountry.GetCapital.GetCityHubName] หนึ่งในท่าเรือที่มีผู้มาเยือนมากที่สุดในภูมิภาค เต็มไปด้วยโอกาสสำหรับผู้ที่เสาะแสวงหามัน"
+ philippines.9.a: "เราต้องมุ่งเน้นความพยายามไปที่ท่าเรือของเรา"
+ philippines.9.b: "สิ่งสำคัญคือเราต้องมุ่งเน้นไปที่การพัฒนาภาคเกษตรกรรม"
+ philippines_development_modifier_a: "โอกาสของเมืองท่า"
+ philippines_development_modifier_b: "เกษตรกรรมแห่งหมู่เกาะ"
+
+ philippines.10.t: "การพัฒนาอันน่าประทับใจ"
+ philippines.10.d: "บัดนี้เวทีได้ถูกจัดเตรียมไว้สำหรับชนชั้นกลางที่กำลังเติบโตเพื่อขึ้นมามีอิทธิพลทางการเมืองมากขึ้น ความก้าวหน้าอย่างมั่นคงเกิดขึ้นในการพัฒนาหมู่เกาะแห่งนี้"
+ philippines.10.f: "ใน [ROOT.GetCountry.GetCapital.GetCityHubName] ทาง [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] รู้สึกประทับใจกับการพัฒนาภาคเกษตรกรรมและท่าเรือที่กำลังรุ่งเรืองใน [ROOT.GetCountry.GetNameNoFormatting]\n\nเมื่อการพัฒนาของประเทศสร้างความประทับใจให้แก่ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ชีวิตของคนจำนวนมากก็ดีขึ้น และเงินทองก็หลั่งไหลเข้าสู่กระเป๋าของชนชั้นกลางที่กำลังลืมตาอ้าปาก ครอบครัวที่มีฐานะดีขึ้นเหล่านี้ต่างส่งบุตรหลานไปศึกษาต่อในมหาวิทยาลัยทั้งใน [ROOT.GetCountry.GetCapital.GetCityHubName] และต่างประเทศ อนาคตภายในประเทศกำลังรุ่งโรจน์ขึ้นอย่างแน่นอน"
+ philippines.10.a: "[SCOPE.sState('visayas_scope').GetStateRegion.GetName] จะเจริญรุ่งเรืองอย่างแน่นอนไปอีกหลายชั่วอายุคน"
+ philippines.10.b: "[SCOPE.sState('mindanao_scope').GetStateRegion.GetName] จะยังคงพัฒนาไปสู่ภูมิภาคที่มั่งคั่งสืบไป"
+ unlocks_je_philippines_main_ilustrado_button_tt: "ผ่านเงื่อนไขในการใช้ปุ่ม #b $je_philippines_main_ilustrado_button$#! ใน [concept_journal_entry] #b $je_philippines_main$#!"
+ modifier_growth_of_the_middle_class: "การเติบโตของชนชั้นกลาง"
+
+ philippines.11.t: "อัตลักษณ์แห่งเกาะ"
+ philippines.11.d: "งานอันยิ่งใหญ่ของเราในการมอบการศึกษาให้แก่ประชาชน [ROOT.GetCountry.GetAdjective] ได้ส่งผลให้เกิดการสร้างอัตลักษณ์ชาตินิยมร่วมฟิลิปปินส์"
+ philippines.11.f: ""การสร้างรัฐเอกราชเป็นเพียงก้าวแรกสู่การปลดปล่อยชาติที่แท้จริง ต่อเมื่อประชาชนที่เป็นองค์ประกอบทั้งหมดพูดเป็นเสียงเดียวกันเท่านั้น งานของเราจึงจะเสร็จสมบูรณ์อย่างแท้จริง""
+ philippines.11.a: "พวกเราจะก้าวเดินไปด้วยกันสู่อนาคต"
+
+ philippines.12.t: "บุตรอันเป็นที่รักของประเทศแม่"
+ philippines.12.d: "ความพยายามในการจัดการศึกษาอย่างครอบคลุมและความสัมพันธ์ที่มั่นคงของเรากับชาติ [GetCulture('spanish').GetName] ได้ส่งผลให้เกิดการก่อตัวของอัตลักษณ์ร่วมฟิลิปปินส์แบบใหม่ ที่มีความโดดเด่นและใช้ภาษาสเปน"
+ philippines.12.f: ""มารดาสเปน ภาษาของท่านคือลูกกุญแจ: เราใช้มันเปิดประตูสำนักงาน หนังสือพิมพ์ และมหาวิทยาลัย""
+ philippines.12.a: "ความเชื่อมโยงทางวัฒนธรรมของเรากับสเปนคือแหล่งที่มาของความแข็งแกร่ง"
+
+
+ ### IP4 Building Monuments Content ###
+
+ # Sagrada Família Cathedral
+ je_sagrada_familia: "มหาวิหารซากราดาฟามีเลีย"
+ je_sagrada_familia_reason: "ผู้นิยมใน [SCOPE.gsInterestGroup('relevant_ig').GetName] ได้ระดมทุนเพื่อสร้างมหาวิหารใน [SCOPE.sState('relevant_state').GetCityHubName] ผู้ใจบุญรายหนึ่งได้ซื้อที่ดินสำหรับโครงการอันทะเยอทะยานนี้แล้ว และได้ว่าจ้างสถาปนิกชื่อดังให้ออกแบบศาสนสถานแห่งนี้\n\n$building_sagrada_familia_cathedral_3$ จะต้องถูกสร้างขึ้นในสามระยะ และอาจก่อสร้างได้ในแผงควบคุมรัฐสำหรับ [SelectLocalization(SCOPE.sState('relevant_state').IsValid, SCOPE.sState('relevant_state').GetName, 'STATE_CATALONIA')]"
+
+ no_cathedral_status_loc: ""
+ cathedral_0_built_cathedral_1_ready_status_loc: "ระยะแรกของ [GetBuildingType('building_sagrada_familia_cathedral_1').GetName] พร้อมสำหรับการก่อสร้างแล้ว"
+ cathedral_1_built_cathedral_2_ready_status_loc: "ระยะที่สองของ [GetBuildingType('building_sagrada_familia_cathedral_2').GetName] พร้อมสำหรับการก่อสร้างแล้ว"
+ cathedral_2_built_cathedral_3_ready_status_loc: "ระยะที่สามของ [GetBuildingType('building_sagrada_familia_cathedral_3').GetName] พร้อมสำหรับการก่อสร้างแล้ว"
+ cathedral_3_built_complete_status_loc: "The $building_sagrada_familia_cathedral_3$ เสร็จสมบูรณ์แล้ว"
+
+ sagrada_familia_complete_tt: "[ROOT.GetCountry.GetNameNoFormatting] ได้สร้าง $building_sagrada_familia_cathedral_3$ ครบทั้งสามระยะใน [Concept('concept_state_region','$concept_state_region$')] แห่ง $STATE_CATALONIA$"
+ sagrada_familia_populated_tt: "[concept_occupancy] ของกำลังแรงงานใน $building_sagrada_familia_cathedral_3$ มีค่ามากกว่าหรือเท่ากับ #variable 50%#!"
+ rejected_sagrada_familia_project_tt: "[ROOT.GetCountry.GetNameNoFormatting] ปฏิเสธข้อเสนอในการก่อสร้าง $building_sagrada_familia_cathedral_3$"
+ does_not_have_state_catalonia_tt: "[ROOT.GetCountry.GetNameNoFormatting] ไม่มี $STATE_CATALONIA$"
+
+ sagrada_familia.1.t: "สถาปัตยกรรมแบบโมเดิร์นนิสต์"
+ sagrada_familia.1.d: "สมาคมผู้ศรัทธาในนักบุญโจเซฟได้ว่าจ้างสถาปนิกผู้ออกแบบแนวคิดของ $building_sagrada_familia_cathedral_3$ ในรูปแบบโมเดิร์นนิสต์อันเป็นเอกลักษณ์ของ $STATE_CATALONIA$ เมื่อได้รับการอนุมัติ การก่อสร้างจะสามารถเริ่มต้นได้ทันที"
+ sagrada_familia.1.f: ""ในธรรมชาตินั้นไม่มีเส้นตรงหรือมุมที่คมฉาก\nดังนั้น สิ่งปลูกสร้างจึงต้องไม่มีเส้นตรงหรือมุมที่คมฉากเช่นกัน"\n\n— อันตอนี เกาดี"
+ sagrada_familia.1.a: "มอบหมายให้สถาปนิกผู้นี้ดูแลการก่อสร้าง"
+ sagrada_familia.1.b: "โครงการนี้มันเหลวไหลสิ้นดี"
+
+ sagrada_familia_1_construct_tt: "อาจก่อสร้าง $building_sagrada_familia_cathedral_1$ ได้ในแผงควบคุมรัฐสำหรับ [SelectLocalization(SCOPE.sState('relevant_state').IsValid, SCOPE.sState('relevant_state').GetName, 'STATE_CATALONIA')]"
+ sagrada_familia_2_construct_tt: "อาจก่อสร้าง $building_sagrada_familia_cathedral_2$ ได้ในแผงควบคุมรัฐสำหรับ [SelectLocalization(SCOPE.sState('relevant_state').IsValid, SCOPE.sState('relevant_state').GetName, 'STATE_CATALONIA')]"
+ sagrada_familia_3_construct_tt: "อาจก่อสร้างส่วนหน้าอาคารอีกด้านหนึ่งของ $building_sagrada_familia_cathedral_3$ ได้ในแผงควบคุมรัฐสำหรับ [SelectLocalization(SCOPE.sState('relevant_state').IsValid, SCOPE.sState('relevant_state').GetName, 'STATE_CATALONIA')] ซึ่งต้องใช้ [concept_technology] $pneumatic_tools$"
+ dismissed_sagrada_familia_je_tt: "#r [concept_journal_entry] #bold $je_sagrada_familia$#! จะถูกยกเลิก#!"
+
+ sagrada_familia_accepted: "ยอมรับการก่อสร้างมหาวิหาร"
+ sagrada_familia_rejected: "ปฏิเสธการก่อสร้างมหาวิหาร"
+
+ sagrada_familia.2.t: "ส่วนหน้าอาคารด้านการประสูติ"
+ sagrada_familia.2.d: "การพัฒนา $building_sagrada_familia_cathedral_3$ มีความคืบหน้าอย่างมั่นคง ด้วยความประทับใจในความทุ่มเทของสถาปนิกที่มีต่อโครงการ บัดนี้ [SCOPE.gsInterestGroup('relevant_ig').GetName] จึงหันมาสนับสนุนการก่อสร้างในระยะต่อไป"
+ sagrada_familia.2.f: "เมื่อมองจากระยะไกล ส่วนหน้าอาคารด้านการประสูติที่หันไปทางทิศตะวันออกของ $building_sagrada_familia_cathedral_1$ จะทอประกายเมื่อต้องแสงอรุณสีทอง รูปทรงพฤกษชาติที่โค้งมนพรรณนาถึงการประสูติของพระเยซูคริสต์ แม้ในสภาพที่เพิ่งสร้างเสร็จเพียงบางส่วน ศาสนสถานแห่งนี้ก็ยังคงเป็นสิ่งมหัศจรรย์"
+ sagrada_familia.2.a: "[SCOPE.gsInterestGroup('relevant_ig').GetNameNoFormatting] ตาแหลมคมยิ่งนัก"
+
+ sagrada_familia_patron: "ผู้อุปถัมภ์ศิลปะโมเดิร์นนิสต์"
+
+ # Passion Facade
+ sagrada_familia.3.t: "ผลงานชิ้นเอกที่ยังไม่เสร็จสมบูรณ์"
+ sagrada_familia.3.d: "แม้จะยังไม่เสร็จสิ้นแต่ก็ไม่เคยถูกทอดทิ้ง การก่อสร้าง $building_sagrada_familia_cathedral_3$ ยังคงดำเนินต่อไป แม้ว่าสถาปนิกผู้ออกแบบแผนการอันยิ่งใหญ่ของศาสนสถานแห่งนี้จะล่วงลับไปแล้วก็ตาม ผู้สืบทอดของเขาจะมารับช่วงต่อเพื่อไม่ให้การก่อสร้างต้องหยุดชะงักและถูกละเลย"
+ sagrada_familia.3.f: ""ไม่มีเหตุผลใดที่ต้องเสียใจที่ข้าพเจ้าไม่สามารถสร้างโบสถ์นี้ให้เสร็จได้ ข้าพเจ้าจะแก่ตัวลง แต่คนอื่นๆ จะตามมาข้างหลัง สิ่งที่ต้องรักษาไว้เสมอคือจิตวิญญาณของผลงาน ทว่าชีวิตของมันย่อมขึ้นอยู่กับคนรุ่นหลังที่จะรับช่วงต่อ และผู้ที่มันจะดำรงอยู่และหลอมรวมเป็นหนึ่งเดียวด้วย"\n\n— อันตอนี เกาดี"
+ sagrada_familia.3.a: "มรดกของเขาจะยังคงอยู่สืบไป"
+
+ sagrada_familia_construction: "มหาผลงานชิ้นเอกแบบโมเดิร์นนิสต์"
+
+ sagrada_familia.4.t: "บทสรุปในตอนนี้"
+ sagrada_familia.4.d: "ส่วนหน้าอาคารอีกด้านหนึ่งของ $building_sagrada_familia_cathedral_3$ ได้รับการต่อเติมจนเสร็จสิ้น ซึ่งเป็นสัญญาณบ่งบอกถึงจุดสิ้นสุดของการก่อสร้างในขณะนี้ วิสัยทัศน์อันยอดเยี่ยมของสถาปนิกโมเดิร์นนิสต์ถือเป็นรากฐานสำคัญทางวัฒนธรรมใน [SCOPE.sState('relevant_state').GetName]"
+ sagrada_familia.4.f: "หลังจากการก่อสร้างยาวนานหลายปี แบบแปลนสถาปัตยกรรมอันทะเยอทะยานของส่วนหน้าอาคารอีกด้านหนึ่งก็ได้รับการทำให้เป็นจริง นักเดินทางต่างชาติที่มาเยือน $building_sagrada_familia_cathedral_3$ ต่างตกตะลึงในรูปแบบอันเป็นเอกลักษณ์ของสิ่งปลูกสร้างนี้ ผู้มาเยือนสองคนยืนอยู่หน้าส่วนต่อเติมล่าสุดของศาสนสถาน\n\n"งดงามจนแทบหยุดหายใจ" นักเดินทางคนหนึ่งกล่าว โดยไม่สามารถซ่อนความตกตะลึงในน้ำเสียงของเขาได้\n\nอย่างไรก็ตาม เพื่อนร่วมทางของเขากลับมองดูด้วยความกังขา "บางทีสไตล์โมเดิร์นนิสต์นี้อาจเป็นรสนิยมเฉพาะกลุ่มกระมัง""
+ sagrada_familia.4.a: "ศิลปะที่ยอดเยี่ยมอะไรเช่นนี้!"
+ sagrada_familia.4.b: "สิ่งมหัศจรรย์ทางสถาปัตยกรรมที่แท้จริง"
+
+ sagrada_familia_reward_loc: "ผลงานชิ้นเอกแบบโมเดิร์นนิสต์"
+ sagrada_familia_reward_int: "เสียงชื่นชมทางสถาปัตยกรรม"
+
+ # Palácio da Pena Restoration
+ je_pena_palace: "สวนเอเดนอันรุ่งโรจน์"
+ je_pena_palace_reason: "คู่สมรสของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetFullName] ได้ครอบครองคอนแวนต์เปนาหลังเก่าบนยอดเขาซินตราเมื่อไม่นานมานี้ ด้วยความทะเยอทะยานทางศิลปะอันยิ่งใหญ่ เขาปรารถนาที่จะเปลี่ยนโฉมอารามแห่งนี้ให้กลายเป็นพระราชวังฤดูร้อนสำหรับราชวงศ์"
+
+ pena_palace_possible_tt: "[JournalEntry.GetCountry.GetName] มี $building_pena_convent$ ใน [Concept('concept_state_region','$concept_state_region$')] แห่ง $STATE_ESTREMADURA$"
+ pena_palace_complete_tt: "[ROOT.GetCountry.GetNameNoFormatting] ได้สร้าง $building_pena_palace$ ใน [Concept('concept_state_region','$concept_state_region$')] แห่ง $STATE_ESTREMADURA$"
+ pena_palace_populated_tt: "[concept_occupancy] ของกำลังแรงงานใน $building_pena_palace$ มีค่ามากกว่าหรือเท่ากับ #variable 50%#!"
+ rejected_pena_palace_project_tt: "[ROOT.GetCountry.GetNameNoFormatting] ปฏิเสธข้อเสนอในการก่อสร้างและบูรณะ $building_pena_palace$"
+ does_not_have_state_estremadura_tt: "[ROOT.GetCountry.GetNameNoFormatting] ไม่มี $STATE_ESTREMADURA$"
+
+ pena_palace.1.t: "สวนเอเดนอันรุ่งโรจน์"
+ pena_palace.1.d: "คู่สมรสของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetFullName] มีแผนที่จะว่าจ้างให้ดำเนินการปฏิสังขรณ์และบูรณะคอนแวนต์เปนา"
+ pena_palace.1.f: ""ดูเถิด! สวนเอเดนอันรุ่งโรจน์แห่งซินตราสอดแทรกเข้ามา\nในแนวเขาและหุบเขาอันสลับซับซ้อนหลากหลาย\nอนิจจา! มือใดเล่าจะพู่กันหรือปากกาจะนำทางได้\nเพื่อบันทึกกึ่งหนึ่งของสิ่งที่ดวงตาขยายกว้าง\nผ่านทัศนียภาพอันตระการตาต่อสายตามนุษย์ยิ่งนัก\nยิ่งกว่าสิ่งที่กวีเล่าขานถึงสิ่งเหล่านั้น\nผู้ซึ่งเปิดประตูแห่งอิลิเซียมสู่โลกที่ตกตะลึง?"\n\n— ลอร์ด ไบรอน"
+ pena_palace.1.a: "พระราชวังแห่งนี้จะเป็นความสำเร็จทางศิลปะอันยิ่งใหญ่ของ [ROOT.GetCountry.GetNameNoFormatting]!"
+ pena_palace.1.b: "ช่างฟุ่มเฟือยไร้สาระสิ้นดี"
+
+ pena_palace_construct_tt: "อาจก่อสร้าง $building_pena_palace$ ได้ในแผงควบคุมรัฐสำหรับ [SelectLocalization(SCOPE.sState('relevant_state').IsValid, SCOPE.sState('relevant_state').GetName, 'STATE_ESTREMADURA')]"
+ dismissed_pena_palace_je_tt: "#r [concept_journal_entry] #bold $je_pena_palace$#! จะถูกยกเลิก#!"
+
+ pena_palace_accepted: "ยอมรับการก่อสร้างพระราชวัง"
+ pena_palace_rejected: "ปฏิเสธการก่อสร้างพระราชวัง"
+
+ pena_palace.2.t: "อัญมณีแห่งซินตรา"
+ pena_palace.2.d: "การบูรณะ $building_pena_palace$ เสร็จสิ้นแล้ว ซากปรักหักพังของคอนแวนต์หลังเก่าได้รับการพลิกโฉมอย่างสิ้นเชิง"
+ pena_palace.2.f: "ในวันที่ท้องฟ้าแจ่มใส ยามที่หมอกบนภูเขาซินตราจางลง สิ่งปลูกสร้างบนยอดเขาจะสามารถมองเห็นได้จาก [SCOPE.sState('relevant_state').GetCityHubName] ด้วยกำเนิดจากจินตนาการของกษัตริย์และสร้างสรรค์ขึ้นใหม่โดยสถาปนิกแนวจินตนิยม ส่วนหน้าอาคารสีแดงและเหลืองอันสดใสของ $building_pena_palace$ ช่างระยิบระยับงดงาม—สมกับเป็นสมบัติอันล้ำค่าที่แท้จริงของ [ROOT.GetCountry.GetAdjectiveNoFormatting]"
+ pena_palace.2.a: "ความงามของพระราชวังนี้ไม่มีใครเทียบเคียงและปฏิเสธได้"
+ pena_palace.2.b: "โลกจะตื่นตะลึงในความสำเร็จทางศิลปะของเรา"
+
+ pena_palace_reward_loc: "สรวงสวรรค์แห่งพระราชวัง"
+ pena_palace_reward_int: "กษัตริย์ศิลปิน"
+
+ # Gran Teatro de La Habana, Gran Teatro-Centro Gallego
+ je_gran_teatro: "โรงละครกรันเตอาโตร"
+ je_gran_teatro_reason: "ใจกลาง [SCOPE.sState('relevant_state').GetName] คือจัตุรัสปลาซาเดอิซาเบลลา จัตุรัสอันได้รับการดูแลเป็นอย่างดีซึ่งเป็นที่ตั้งของร้านกาแฟและร้านอาหารที่ทันสมัยที่สุดใน [SCOPE.sState('relevant_state').GetCityHubName] ประชาชนจากทุกชนชั้นมารวมตัวกันตั้งแต่เวลาเก้าโมงเย็นจนถึงช่วงเช้ามืด ทำให้จัตุรัสแห่งนี้มีชีวิตชีวา โรงละครเตอาโตรตากอนเป็นหนึ่งในสถานประกอบการอันงดงามหลายแห่งที่ตั้งอยู่ตรงข้ามจัตุรัส ทว่าแม้ภายในจะโอ่อ่าตระการตา แต่รูปลักษณ์ภายนอกกลับทิ้งสิ่งต่างๆ ให้ต้องปรับปรุงอีกมาก\n\nสมาชิกชาว [GetCulture('galician').GetName] แห่ง [SCOPE.gsInterestGroup('relevant_ig').GetName] ได้ร่างข้อเสนอเพื่อขยายและเปลี่ยนโฉมสถานที่ตั้งของโรงละครเตอาโตรตากอนให้กลายเป็น $building_gran_teatro_de_la_habana$ ด้วยความหวังว่ามันจะได้รับการเฉลิมฉลองอย่างยิ่งใหญ่ในอีกหลายทศวรรษข้างหน้า"
+
+ gran_teatro_complete_tt: "[ROOT.GetCountry.GetNameNoFormatting] ได้สร้าง $building_gran_teatro_de_la_habana$ ใน [Concept('concept_state_region','$concept_state_region$')] แห่ง $STATE_WESTERN_CUBA$"
+ gran_teatro_populated_tt: "[concept_occupancy] ของกำลังแรงงานใน $building_gran_teatro_de_la_habana$ มีค่ามากกว่าหรือเท่ากับ #variable 50%#!"
+ rejected_gran_teatro_project_tt: "ข้อเสนอในการก่อสร้าง $building_gran_teatro_de_la_habana$ ถูกปฏิเสธ"
+ does_not_have_state_western_cuba_tt: "[ROOT.GetCountry.GetNameNoFormatting] ไม่มี $STATE_WESTERN_CUBA$"
+
+ gran_teatro.1.t:1 "การขยายงานศิลปะใน $HUB_NAME_STATE_WESTERN_CUBA_city$"
+ gran_teatro.1.d: "สมาชิกชาว [GetCulture('galician').GetName] แห่ง [SCOPE.gsInterestGroup('relevant_ig').GetName] ได้ยื่นข้อเสนอให้ก่อสร้าง $building_gran_teatro_de_la_habana$ ขึ้นใจกลาง [SCOPE.sState('relevant_state').GetName] ณ สถานที่ตั้งของโรงละครเตอาโตรตากอน กลุ่มดังกล่าวได้ระดมทุนเป็นจำนวนเงินจำนวนมากเพื่อใช้ในความพยายามบูรณะครั้งนี้"
+ gran_teatro.1.f: ""โรงละครตากอนอันเลื่องชื่อตั้งอยู่ตรงข้ามปาเซโอเดอิซาเบลลา และถูกสร้างขึ้นตรงหัวมุมถนนซานราฟาเอล มันเป็นโครงสร้างที่กว้างขวาง แต่รูปลักษณ์ภายนอกเรียบง่ายและไม่น่าประทับใจอย่างยิ่ง ... ภาพจิตรกรรมฝาผนังมีสไตล์ที่ดี และการตกแต่ง โดยที่ไม่ได้มากเกินไป มีรสนิยมที่ยอดเยี่ยมและกลมกลืน โคมระย้าแก้วขนาดใหญ่ที่งดงามซึ่งจุดด้วยแก๊ส และโคมขนาดเล็กจำนวนมากที่ยื่นออกมาจากกล่องที่นั่ง ให้แสงสว่างเจิดจ้าแก่โรงละครอันหรูหราแห่งนี้ ซึ่งเป็นหนึ่งในโรงละครที่ใหญ่ที่สุดในโลก"\n\n— มาทูริน เมอร์เรย์ บัลลู"
+ gran_teatro.1.a: "ความโอ่อ่าตระการตาของ $building_gran_teatro_de_la_habana$ จะไม่มีใครโต้แย้งได้"
+ gran_teatro.1.b: "[SCOPE.sState('relevant_state').GetCityHubName] ไม่มีความจำเป็นสำหรับโครงการเช่นนี้"
+
+ gran_teatro_construct_tt: "อาจก่อสร้าง $building_gran_teatro_de_la_habana$ ได้ในแผงควบคุมรัฐสำหรับ [SelectLocalization(SCOPE.sState('relevant_state').IsValid, SCOPE.sState('relevant_state').GetName, 'STATE_WESTERN_CUBA')]"
+ dismissed_gran_teatro_je_tt: "#r [concept_journal_entry] #bold $je_gran_teatro$#! จะถูกยกเลิก#!"
+
+ gran_teatro_accepted: "ยอมรับการก่อสร้างโรงละคร"
+ gran_teatro_rejected: "ปฏิเสธการก่อสร้างโรงละคร"
+
+ gran_teatro.2.t: "ปลาซาเดลเซนโตรกาเยโก"
+ gran_teatro.2.d: "การก่อสร้างและการบูรณะที่เสนอโดยสมาชิกชาว [GetCulture('galician').GetName] แห่ง [SCOPE.gsInterestGroup('relevant_ig').GetName] เสร็จสิ้นสมบูรณ์แล้ว ศิลปะเฟื่องฟูไม่เพียงแต่ภายใน $building_gran_teatro_de_la_habana$ ที่สร้างขึ้นใหม่เท่านั้น แต่ยังรวมถึงตามท้องถนนใน [SCOPE.sState('relevant_state').GetCityHubName] อีกด้วย"
+ gran_teatro.2.f: ""ดนตรียามเย็นในที่โล่งแจ้งนั้นมีเสน่ห์เสมอ ทว่าไม่มีที่ใดที่จะสัมผัสอิทธิพลของมันได้ลึกซึ้งเท่าภายใต้ความผุดผ่องอันนุ่มนวลของค่ำคืนในเขตร้อน เราไม่สามารถจินตนาการถึงการแสดงดนตรีใดที่จะได้รับความเพลิดเพลินและคุณค่ามากไปกว่าที่ปลาซาเดอาร์มาส หรือกอร์เกเดอิซาเบลลาในฮาวานา สถานที่แห่งหลังนี้เป็นจุดพักผ่อนของคนทุกชนชั้นในยามที่มีคอนเสิร์ต ... แม้แต่ชนชั้นที่ต่ำต้อยก็พบเห็นได้เป็นจำนวนมาก กำลังเดินเล่นอย่างเงียบๆ อยู่บริเวณรอบนอกของจัตุรัสเพื่อฟังการแสดงอันไพเราะของวงดนตรี และเพลิดเพลินกับเสียงเพลงอย่างสงบ 'ยังคงถูกสยบและนำทางโดยผู้วิเศษนี้'"\n\n— มาทูริน เมอร์เรย์ บัลลู"
+ gran_teatro.2.a: "ศิลปะแห่ง $CUB_ADJ$ จะรุ่งเรืองในภูมิภาคนี้"
+ gran_teatro.2.b: "สิ่งนี้จะทำให้ศิลปะแห่ง $CUB_ADJ$ ก้าวสู่เวทีโลกอย่างแน่นอน"
+
+ gran_teatro_reward_loc: "ศิลปะอันรุ่งเรือง"
+ gran_teatro_reward_int: "ความโดดเด่นบนเวที"
+
+ # Estación de Madrid Atocha
+ je_atocha_railway: "สถานีรถไฟอาโตชา"
+ je_atocha_railway_reason: "เป็นเวลาหลายปีที่ [SCOPE.gsInterestGroup('relevant_ig').GetName] พยายามจะสร้าง $building_estacion_de_madrid_atocha$ ใน [SCOPE.sState('relevant_state').GetName] ทว่าความพยายามของพวกเขาต้องหยุดชะงักลงด้วยความต้องการและผลประโยชน์ที่ขัดกัน—ตั้งแต่การแทรกแซงของรัฐบาลไปจนถึงการเสียชีวิตของสถาปนิกที่จ้างมาเพื่อดูแลการก่อสร้าง ไม่มีข้อเสนอใดที่ตรงตามเกณฑ์ทั้งหมดจนกระทั่งบัดนี้\n\nความหวังของ [SCOPE.gsInterestGroup('relevant_ig').GetNameNoFormatting] ในการสร้างสถานีไม่ได้ลดน้อยลงเลย พวกเขาเชื่อว่า $building_estacion_de_madrid_atocha$ จะเป็นสถาบันหลักสำหรับ [ROOT.GetCountry.GetNameNoFormatting] ไม่เพียงแต่ภายใน [SCOPE.sState('relevant_state').GetNameNoFormatting] เท่านั้น แต่ทว่ารวมถึงทั่วทั้งทวีปด้วยเช่นกัน"
+
+ atocha_railway_possible_tt: "[ROOT.GetCountry.GetNameNoFormatting] มี $building_railway$ ใน [Concept('concept_state_region','$concept_state_region$')] แห่ง $STATE_NEW_CASTILE$"
+ atocha_railway_complete_tt: "[ROOT.GetCountry.GetNameNoFormatting] ได้สร้าง $building_estacion_de_madrid_atocha$ ใน [Concept('concept_state_region','$concept_state_region$')] แห่ง $STATE_NEW_CASTILE$"
+ atocha_railway_populated_tt: "[concept_occupancy] ของกำลังแรงงานใน $building_estacion_de_madrid_atocha$ มีค่ามากกว่าหรือเท่ากับ #variable 50%#!"
+ rejected_atocha_railway_project_tt: "[ROOT.GetCountry.GetNameNoFormatting] ปฏิเสธข้อเสนอในการก่อสร้าง $building_estacion_de_madrid_atocha$"
+ does_not_have_state_new_castile_tt: "[ROOT.GetCountry.GetNameNoFormatting] ไม่มี $STATE_NEW_CASTILE$"
+
+ atocha_railway.1.t: "ข้อเสนอที่ได้รับการปรับปรุง"
+ atocha_railway.1.d: "หลังจากแผนงานหลายฉบับถูกปฏิเสธ ข้อเสนอที่ได้รับการปรับปรุงใหม่โดยสถาปนิกที่จ้างมาใหม่ดูเหมือนจะตรงตามเกณฑ์ของทั้งรัฐบาลและ [SCOPE.gsInterestGroup('relevant_ig').GetName] ในการเริ่มก่อสร้าง $building_estacion_de_madrid_atocha$"
+ atocha_railway.1.f: "วิศวกรหนุ่ม ผู้เชี่ยวชาญด้านสถาปัตยกรรมโครงเหล็กที่เป็นที่นิยมใน $FRA$ นำเสนอแบบแปลนล่าสุดของ $building_estacion_de_madrid_atocha$ ต่อคณะกรรมการเพื่อรับการตรวจสอบ สมาชิกของ [SCOPE.gsInterestGroup('relevant_ig').GetNameNoFormatting] เฝ้ามองด้วยความกระตือรือร้นและพึงพอใจอย่างยิ่งกับแผนการที่ได้รับการปรับปรุงใหม่หลังจากการถกเถียงกันมานานหลายปี\n\nวิศวกรให้ความมั่นใจแก่ทุกคนถึงความเป็นไปได้ของโครงการ: "เมื่อโครงการได้รับการอนุมัติ งานจะสามารถเริ่มต้นได้ทันที!""
+ atocha_railway.1.a: "สิ่งนี้สอดคล้องกับผลประโยชน์ของทุกฝ่ายอย่างแน่นอน"
+ atocha_railway.1.b: "[SCOPE.gsInterestGroup('relevant_ig').GetNameNoFormatting] คำนวณอุปสงค์ของสิ่งปลูกสร้างเช่นนี้ผิดพลาดไป"
+
+ atocha_railway_construct_tt: "อาจก่อสร้าง $building_estacion_de_madrid_atocha$ ได้ในแผงควบคุมรัฐสำหรับ [SelectLocalization(SCOPE.sState('relevant_state').IsValid, SCOPE.sState('relevant_state').GetName, 'STATE_NEW_CASTILE')]"
+ dismissed_atocha_railway_je_tt: "#r [concept_journal_entry] #bold $je_atocha_railway$#! จะถูกยกเลิก#!"
+
+ atocha_railway_accepted: "ยอมรับการก่อสร้างสถานีรถไฟ"
+ atocha_railway_rejected: "ปฏิเสธการก่อสร้างสถานีรถไฟ"
+
+ atocha_railway.2.t: "เปิดใช้งาน $building_estacion_de_madrid_atocha$ เป็นปฐมฤกษ์"
+ atocha_railway.2.d: "ใจกลาง [SCOPE.sState('relevant_state').GetCityHubName] บัดนี้ $building_estacion_de_madrid_atocha$ ได้เปิดใช้งานแล้ว ความทะเยอทะยานของ [SCOPE.gsInterestGroup('relevant_ig').GetNameNoFormatting] ได้รับการเติมเต็มให้เป็นจริง"
+ atocha_railway.2.f: "ทางรถไฟที่สร้างขึ้นใหม่นั้นสวยงามราวกับภาพวาดด้วยอิฐสีแดงที่ทำจากทรายละเอียดอัดและเครื่องประดับดินเผา ทางเดินกลางของห้องโถงสถานี $building_estacion_de_madrid_atocha$ ต้อนรับผู้โดยสารที่หลั่งไหลเข้ามาเมื่อเดินทางมาถึง [SCOPE.sState('relevant_state').GetNameNoFormatting] และนำพาพวกเขาเข้าสู่ท้องถนนอันคึกคักของ [SCOPE.sState('relevant_state').GetCityHubName]"
+ atocha_railway.2.a: "ผลประโยชน์ของสถานีรถไฟแห่งนี้มีมากมายมหาศาลจนมิอาจประเมินค่าได้"
+ atocha_railway.2.b: "$building_estacion_de_madrid_atocha$ เป็นมากกว่าเส้นทางรถไฟ มันคือผลงานศิลปะชิ้นเอก!"
+
+ atocha_railway_reward_loc: "ทางรถไฟอันมั่นคง"
+ atocha_railway_reward_int: "ศิลปะที่รังสรรค์อย่างประณีต"
+
+ # Manila Cathedral
+ je_manila_cathedral: "การสร้างมหาวิหารมะนิลาขึ้นใหม่"
+ je_manila_cathedral_reason: "ความเสียหายจากแผ่นดินไหวที่รุนแรงมากทำให้ $building_manila_cathedral_original$ กลายเป็นซากปรักหักพัง ในขณะที่ [SCOPE.sState('relevant_state').GetNameNoFormatting] กำลังฟื้นตัวจากความหายนะของภัยพิบัติ [GetPopType('clergymen').GetNameNoFormatting] แห่ง [SCOPE.gsInterestGroup('relevant_ig').GetNameNoFormatting] ได้รวบรวมทุนทรัพย์และต้องการที่จะดำเนินการสร้างมหาวิหารขึ้นใหม่"
+
+ manila_cathedral_possible_tt: "[ROOT.GetCountry.GetNameNoFormatting] มี $building_manila_cathedral_ruins$ ใน [Concept('concept_state_region','$concept_state_region$')] แห่ง $STATE_LUZON$"
+ manila_cathedral_complete_tt: "[ROOT.GetCountry.GetNameNoFormatting] ได้สร้าง $building_manila_cathedral_monument$ ขึ้นใหม่ใน [Concept('concept_state_region','$concept_state_region$')] แห่ง $STATE_LUZON$"
+ manila_cathedral_populated_tt: "[concept_occupancy] ของกำลังแรงงานใน $building_manila_cathedral_monument$ มีค่ามากกว่าหรือเท่ากับ #variable 50%#!"
+ rejected_manila_cathedral_project_tt: "[ROOT.GetCountry.GetNameNoFormatting] ปฏิเสธข้อเสนอในการสร้าง $building_manila_cathedral_monument$ ขึ้นใหม่"
+ does_not_have_state_luzon_tt: "[ROOT.GetCountry.GetNameNoFormatting] ไม่มี $STATE_LUZON$"
+
+ manila_cathedral.1.t: "แผ่นดินไหวที่ [SelectLocalization(SCOPE.sState('relevant_state').IsValid, SCOPE.sState('relevant_state').GetNameNoFormatting, 'STATE_LUZON')]"
+ manila_cathedral.1.d:1 "บัดนี้ $building_manila_cathedral_original$ ได้พังทลายเป็นซากปรักหักพังหลังจากแผ่นดินไหวรุนแรงโจมตี [SCOPE.sState('relevant_state').GetName] เหล่า [GetPopType('clergymen').GetName] แห่ง [SCOPE.gsInterestGroup('relevant_ig').GetName] ได้ยื่นข้อเสนอให้สร้างมหาวิหารขึ้นใหม่ กลุ่มดังกล่าวได้ระดมทุนเป็นจำนวนเงินจำนวนมากเพื่อใช้ในการก่อสร้าง"
+ manila_cathedral.1.f: ""ความเสียหายและการเปลี่ยนแปลงอันเนื่องมาจากการทำลายล้างของแผ่นดินไหวไม่มีที่ใดที่จะน่าพิศวงไปกว่าในฟิลิปปินส์ พวกมันทำให้ภูเขาพังทลาย ถมจนเต็มหุบเขา ทำลายล้างที่ราบอันกว้างใหญ่ เปิดเส้นทางให้ทะเลไหลเข้าสู่ดินแดนภายใน และจากทะเลสาบสู่ท้องทะเล มีเรื่องเล่าสืบต่อกันมามากมายเกี่ยวกับการเปลี่ยนแปลงทางดินแดนเหล่านี้ ทว่าสำหรับภัยพิบัติที่เกิดขึ้นเมื่อไม่นานมานี้ บันทึกต่างๆ ล้วนเชื่อถือได้ ... แผ่นดินไหวที่เกิดขึ้นติดต่อกันได้นำพามหันตภัยครั้งแล้วครั้งเล่ามาสู่เกาะลูซอน""\n\n— จอห์น บาวริง"
+ manila_cathedral.1.a: "เราต้องรีบสร้างมหาวิหารขึ้นใหม่โดยเร็ว"
+ manila_cathedral.1.b:1 "[SCOPE.sState('relevant_state').GetNameNoFormatting] มีปัญหาอื่นที่เร่งด่วนกว่ามาก"
+
+ manila_cathedral_construct_tt: "อาจก่อสร้าง $building_manila_cathedral_monument$ ได้ในแผงควบคุมรัฐสำหรับ [SelectLocalization(SCOPE.sState('relevant_state').IsValid, SCOPE.sState('relevant_state').GetName, 'STATE_LUZON')]"
+ dismissed_manila_cathedral_je_tt: "#r [concept_journal_entry] #bold $je_manila_cathedral$#! จะถูกยกเลิก#!"
+ pedro_pelaez_dies_tt: "[SCOPE.sCharacter('relevant_character').GetLastName] ได้เสียชีวิตจากเหตุการณ์มหาวิหารมะนิลาถล่ม"
+ pelaez_in_memoriam: "เพื่อเป็นอนุสรณ์"
+
+ manila_cathedral_accepted: "ยอมรับการซ่อมแซมมหาวิหาร"
+ manila_cathedral_rejected: "ปฏิเสธการซ่อมแซมมหาวิหาร"
+
+ manila_cathedral.2.t: "$building_manila_cathedral_monument$ แห่งที่หก"
+ manila_cathedral.2.d: "แม้จะเกิดความเสียหายต่อสิ่งปลูกสร้างก่อนหน้า แต่บัดนี้ $building_manila_cathedral_monument$ ได้กลับมาเป็นมหาวิหารประจำอัครสังฆมณฑลมะนิลาอีกครั้งหนึ่งแล้ว"
+ manila_cathedral.2.f: ""แม้ว่าจะมีการเรียกเมืองหลวงของหมู่เกาะฟิลิปปินส์ว่ามะนิลา ทว่าในตอนแรกนั้น ชื่อนี้ใช้เรียกเพียงป้อมปราการและกองทหารรักษาการณ์ที่ทางการเข้ายึดครองเท่านั้น ... พระราชวังตั้งอยู่ด้านหนึ่งของจัตุรัสสาธารณะในป้อมปราการ มหาวิหารตั้งอยู่อีกด้านหนึ่งของสถานที่เดียวกัน คล้ายกับจัตุรัสต่างๆ ในลอนดอน แต่มีข้อดีตรงที่ใจกลางจัตุรัสได้รับการประดับประดาด้วยพฤกษชาติอันงดงามของเขตร้อน ซึ่งใบไม้แสดงสีสันที่หลากหลาย ตั้งแต่สีเหลืองสดใสไปจนถึงสีเขียวเข้ม และดอกไม้ของพวกมันก็โดดเด่นในเรื่องความโอ่อ่าและความงดงาม""\n\n— จอห์น บาวริง"
+ manila_cathedral.2.a: "มหาวิหารแห่งนี้คือการแสดงออกถึงความศรัทธาอันน่าตื้นตันใจ"
+ manila_cathedral.2.b: "มหาวิหารแห่งนี้จะทำหน้าที่เป็นสัญลักษณ์ที่ยั่งยืนของมะนิลา"
+
+ manila_cathedral_reward_loc: "การแสดงออกแห่งความศรัทธา"
+ manila_cathedral_reward_int: "อำนาจทางศาสนจักร"
+
+ notification_manila_cathedral_in_ruins_name: "$building_manila_cathedral_monument$ พังทลายเป็นซากปรักหักพัง"
+ notification_manila_cathedral_in_ruins_desc: "บัดนี้ $building_manila_cathedral_monument$ ได้พังทลายเป็นซากปรักหักพังหลังจากแผ่นดินไหวโจมตี [SCOPE.sState('relevant_state').GetName] เราสามารถสร้างมันขึ้นมาใหม่อีกครั้งได้"
+ notification_manila_cathedral_in_ruins_tooltip: "#header $notification_manila_cathedral_in_ruins_name$#!\n$TOOLTIP_DELIMITER$\n$notification_manila_cathedral_in_ruins_desc$"
+
+ notification_manila_cathedral_rebuilt_name: "$building_manila_cathedral_monument$ แห่งที่ [SCOPE.GetRootScope.GetCountry.GetCustom('getManilaCathedralCount')]"
+ notification_manila_cathedral_rebuilt_desc: "$building_manila_cathedral_monument$ ได้รับการสร้างขึ้นใหม่ใน [SCOPE.sState('relevant_state').GetName] มรดกที่ยั่งยืนนี้จะเป็นประโยชน์แก่ [ROOT.GetCountry.GetNameNoFormatting] ทั้งหมด"
+ notification_manila_cathedral_rebuilt_tooltip: "#header $notification_manila_cathedral_rebuilt_name$#!\n$TOOLTIP_DELIMITER$\n$notification_manila_cathedral_rebuilt_desc$"
+
+ seventh_manila_cathedral_loc: "ที่เจ็ด"
+ eighth_manila_cathedral_loc: "ที่แปด"

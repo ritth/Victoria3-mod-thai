@@ -1,0 +1,1066 @@
+﻿l_english: 
+
+from_monarchist_leanings: "แนวคิดนิยมสถาบันกษัตริย์"
+from_july_monarchy: "ระบอบกษัตริย์เดือนกรกฎาคม"
+
+modifier_landowners_assisting_labour: "พันธมิตรกับแรงงาน"
+modifier_landowners_assisting_labour_enactment: "การสนับสนุนจากชนชั้นสูง"
+modifier_guilds_abolition_benefit: "ระบบสมาคมช่างที่อ่อนแอลง"
+modifier_guilds_abolished_mobility: "ตลาดแรงงานเสรี"
+modifier_tolerated_union_crackdown: "กฎหมายแรงงานที่ถูกละเลย"
+modifier_tolerated_union_crackdown_ig: "การยินยอมให้ปราบปรามสหภาพ"
+modifier_punished_union_crackdown: "การบังคับใช้กฎหมายแรงงาน"
+modifier_punished_union_crackdown_ig: "การลงโทษการปราบปรามสหภาพ"
+modifier_conditions_of_the_working_class: "วรรณกรรมสร้างแรงบันดาลใจ"
+modifier_conditions_of_the_working_class_ig: "ความอับอายจากการข้องเกี่ยว"
+modifier_nationwide_strikes: "คลื่นการนัดหยุดงานทั่วประเทศ"
+modifier_strikes_stall: "ปฏิบัติการนัดหยุดงาน"
+modifier_artisans_uprising: "การลุกฮือของช่างฝีมือ"
+modifier_repressed_artisans_riots: "การลุกฮือของช่างฝีมือที่ถูกปราบปราม"
+modifier_accepted_favorable_report: "ยอมรับรายงานที่เป็นคุณ"
+modifier_accepted_favorable_report_cons: "$modifier_accepted_favorable_report$"
+modifier_accepted_hostile_report: "ยอมรับรายงานที่เป็นภัย"
+modifier_accepted_hostile_report_tus: "$modifier_accepted_hostile_report$"
+modifier_favorable_trade_union_report: "รายงานที่เป็นคุณต่อสหภาพแรงงาน"
+modifier_hostile_trade_union_report: "รายงานที่เป็นภัยต่อสหภาพแรงงาน"
+modifier_preempetive_strikes_ig: "การเมินเฉยต่อกฎหมายต่อต้านสหภาพ"
+modifier_slow_and_boring: "การบังคับใช้กฎหมายต่อต้านสหภาพ"
+modifier_preempetive_strikes: "การรวมตัวโดยธรรมชาติ"
+modifier_anti_union_propaganda: "โฆษณาชวนเชื่อต่อต้านสหภาพ"
+modifier_anti_union_propaganda_ig: "การตอบโต้โฆษณาชวนเชื่อต่อต้านสหภาพ"
+
+labour_associations_events.1.t: "ปลอดสหภาพ"
+labour_associations_events.1.d: "ด้วยความหวั่นเกรงต่อการเสริมความแข็งแกร่งของสมาคมแรงงานภายใต้ [SCOPE.sLaw('current_law_scope').GetName] ทาง [SCOPE.gsInterestGroup('industrialists_ig').GetName] จึงได้เผยแพร่รายงานจำนวนมากเกี่ยวกับอันตรายของแรงงานที่มีการรวมกลุ่มเป็นสหภาพ"
+labour_associations_events.1.f: "#bold การมีสหภาพดีต่อข้าพเจ้าจริงหรือ?#!\n\n• เงินค่าบำรุงที่ถูกหักจากค่าจ้างของคุณ\n• ไม่มีการรับประกันเรื่องค่าจ้าง ผลประโยชน์ หรือกฎการทำงาน\n• ไม่มียื่นข้อต่อรองส่วนบุคคล\n\n#italic บริษัทของคุณคือผู้ให้งานและจ่ายค่าจ้าง - สหภาพไม่เคยและจะไม่มีวันทำ!#!"
+labour_associations_events.1.a: "พวกเขาคงกำลังหวาดกลัว"
+labour_associations_events.1.b: "ทุกคนมีสิทธิ์ในการไล่ตามผลประโยชน์ของตน"
+
+labour_associations_events.2.t: "การนัดหยุดงานชิงตัดหน้า"
+labour_associations_events.2.d: "ข่าวความพยายามของรัฐบาลในการบัญญัติ [SCOPE.sLaw('current_law_scope').GetName] ได้แพร่กระจายไปอย่างรวดเร็วในชุมชนชนชั้นแรงงาน [SCOPE.gsInterestGroup('industrialists_ig').GetName] ได้เริ่มร้องเรียนถึงกิจกรรมสหภาพที่ผิดกฎหมายซึ่งเพิ่มขึ้นตามมา"
+labour_associations_events.2.f: "ทันทีที่รัฐบาลประกาศความคิดริเริ่ม โปสเตอร์ก็เริ่มปรากฏ ความพยายามอันไร้ผลของยามค่ำคืนในการจับกุมผู้กระทำผิดไม่บังเกิดผล ทำให้บริษัทต้องเข้าสู่การควบคุมความเสียหาย ทุกคืน กำแพงจะถูกฉาบไปด้วยโปสเตอร์ และในตอนเช้า บริษัทก็จะเติมเต็มถังขยะด้วยความพยายามของคืนที่ผ่านมา\n\nในสัปดาห์ต่อมา พนักงานเก็บขยะก็ได้ประกาศสหภาพใหม่ของพวกเขา"
+labour_associations_events.2.a: "สั่งการให้ศาลเพิกเฉยต่อข้อร้องเรียนเหล่านี้"
+labour_associations_events.2.b: "กฎหมายปัจจุบันยังคงมีผลบังคับใช้"
+
+labour_associations_events.3.t: "คณะกรรมาธิการว่าด้วยสหภาพแรงงาน"
+labour_associations_events.3.d: "หลังจากการยื่นคำร้องจากกลุ่มแรงงาน [SCOPE.GetRootScope.GetCountry.GetCustom('country_legislature_name')] ได้จัดตั้งคณะกรรมาธิการว่าด้วย [SCOPE.sLaw('current_law_scope').GetName] คณะกรรมาธิการได้ส่งมอบรายงานสองฉบับแก่รัฐบาล - รายงานเสียงข้างมากที่เขียนโดย [SCOPE.gsInterestGroup('opposed_ig').GetName] และรายงานเสียงข้างน้อยที่เห็นอกเห็นใจ [SCOPE.gsInterestGroup('unions_ig').GetName]"
+labour_associations_events.3.f: ""อันที่จริง กฎหมายดังที่มันเป็นอยู่นั้นลำเอียงและไม่ยุติธรรม เพราะในขณะที่การรวมกลุ่มของคนงานเกือบทุกครั้งเพื่อบรรลุวัตถุประสงค์ของพวกเขาถูกมองว่าเป็นการสมคบคิดเพื่อขัดขวางการค้า และดังนั้นจึงต้องรับโทษทางอาญา การกระทำที่คล้ายคลึงกันอย่างยิ่งที่กระทำโดยนายจ้างกลับรอดพ้นสายตาของกฎหมาย โดยไม่ถือเป็นความผิดฐานสมคบคิด แต่ในความเป็นจริง นายจ้างของคนงานหลายพันคน ก็คือการรวมกลุ่มในตัวของมันเอง"" #- เฮนรี บรูซ, ว่าด้วยพระราชบัญญัติสหภาพแรงงานปี 1871
+labour_associations_events.3.a: "นำรายงานเสียงข้างน้อยมาใช้"
+labour_associations_events.3.b: "รายงานเสียงข้างมากน่าเชื่อถือกว่า"
+
+labour_associations_events.4.t: "อุตสาหกรรมที่กำลังจะตาย"
+labour_associations_events.4.d: "การโจมตีของรัฐบาลต่อ [GetLawType('law_guild_system').GetName] ได้กระตุ้นให้เกิดการจลาจลในหมู่ผู้ที่รู้สึกว่าอาชีพของตนกำลังถูกคุกคาม ใน [SCOPE.sState('relevant_state').GetName] ช่างฝีมือและแรงงานมีทักษะที่ก่อจลาจลได้ทุบทำลายเครื่องจักรและข่มขู่ผู้รับเหมา"
+labour_associations_events.4.f: "คำสาปแช่งจงมีแด่พระเจ้าผู้ซึ่งคำร้องของเรา\nเราส่งไปโดยเปล่าประโยชน์เมื่ออยู่ในภาวะอดอยาก\nเราหวังโดยเปล่าประโยชน์ และเรารอโดยเปล่าประโยชน์\nพระองค์เพียงแต่เยาะเย้ยและเย้ยหยันชะตากรรมอันน่าเศร้าของเรา—\nเรากำลังทอผ้า เรากำลังทอผ้า!" #- Die armen Weber, ไฮน์ริช ไฮเนอ
+labour_associations_events.4.a: "หากพวกเขาไม่สามารถแข่งขันได้อย่างเสรี พวกเขาอาจหางานอื่นทำ"
+labour_associations_events.4.b: "ส่งกองทัพเข้าไปเพื่อปกป้องทรัพย์สิน"
+
+labour_associations_events.5.t: "ความพยายามครั้งสุดท้าย"
+labour_associations_events.5.d: "ความพยายามของรัฐบาลในการบังคับใช้ [SCOPE.sLaw('current_law_scope').GetName] ได้รับการต่อต้านอย่างกว้างขวางจาก [SCOPE.gsInterestGroup('trade_unions_ig').GetName] ผู้นำสหภาพได้เรียกร้องให้มีการนัดหยุดงานทั่วไปเพื่อบีบให้รัฐบาลยอมจำนน"
+labour_associations_events.5.f: "สหภาพแรงงานออกมาอย่างเต็มกำลัง เสาไฟทุกต้นในระยะหนึ่งไมล์จาก [SCOPE.GetRootScope.GetCountry.GetCustom('country_legislature_name')] ถูกประดับด้วยริบบิ้นสีแดง และการสัญจรไปมาด้วยเท้าเป็นความพยายามที่สิ้นหวัง สมาชิกรัฐสภาหลายคนเลือกที่จะนอนในห้องทำงานของตนแทนที่จะฝ่าคลื่นมนุษย์ออกไป คนอื่นๆ ซึ่งเป็นกลุ่มหัวรุนแรงในฝ่ายค้าน ได้เลือกที่จะเข้าร่วมกับฝูงชน พวกเขาพบว่าเส้นทางกลับของพวกเขาถูกตัดขาดด้วยแนวตำรวจที่ล้อมรอบอาคาร\n\nบัดนี้ทั้งสองฝ่ายมองว่ามันเป็นสภาวะการปิดล้อม ผู้ประท้วงได้จัดทำระบบโลจิสติกส์ที่น่าประทับใจอย่างแท้จริงเพื่อแจกจ่ายขนมปังและน้ำให้กัน ในขณะที่สมาชิกสภานิติบัญญัติใช้โรงอาหารและห้องเก็บไวน์ของ [SCOPE.GetRootScope.GetCountry.GetCustom('country_legislature_name')]\n\n"อีกนานแค่ไหน?" สมาชิกรุ่นเยาว์ถาม เพื่อนร่วมงานของเขาไม่สามารถรวบรวมพลังงานเพื่อตอบได้อีกต่อไป"
+labour_associations_events.5.a: "ปฏิกิริยาของพวกเขาแสดงให้เห็นถึงความชอบธรรมของร่างกฎหมายนี้"
+labour_associations_events.5.b: "เสนอการเจรจา"
+labour_associations_events.5.c: "สกัดกั้นช่องทางการสื่อสารของพวกเขา"
+
+labour_associations_events.6.t: "ความขัดแย้งที่ไม่อาจทนได้"
+labour_associations_events.6.d: "หนังสือที่ให้รายละเอียดเกี่ยวกับสภาพอันน่าสะพรึงกลัวที่คนงานในโรงงานอุตสาหกรรมต้องเผชิญเป็นประจำได้กลายเป็นหนังสือที่ประสบความสำเร็จในชั่วข้ามคืน ความสำเร็จของหนังสือเล่มนี้ได้กระตุ้นความสนใจของสาธารณชนใน [SCOPE.sLaw('current_law_scope').GetName] ในขณะเดียวกันก็สร้างความอับอายให้กับ [SCOPE.gsInterestGroup('industrialists_ig').GetName]"
+labour_associations_events.6.f: ""ดังนั้นระเบียบทางสังคมจึงทำให้ชีวิตครอบครัวแทบจะเป็นไปไม่ได้สำหรับคนงาน ในบ้านที่อึดอัด สกปรก แทบจะไม่ดีพอสำหรับเป็นที่พักพิงในตอนกลางคืน มีเครื่องเรือนน้อย มักจะไม่กันฝนหรือไม่อบอุ่น บรรยากาศเหม็นอับในห้องที่แออัดยัดเยียดไปด้วยผู้คน ความสะดวกสบายในบ้านเป็นไปไม่ได้เลย สามีทำงานตลอดทั้งวัน บางทีภรรยาและลูกโตๆ ก็เช่นกัน ต่างคนต่างทำงานในที่ต่างๆ พวกเขาพบกันแค่ตอนเช้าและตอนกลางคืน ทุกคนอยู่ภายใต้สิ่งยั่วยวนให้ดื่มสุราตลอดเวลา ชีวิตครอบครัวแบบไหนที่จะเป็นไปได้ภายใต้เงื่อนไขเช่นนี้?"" #- ฟรีดริช เองเกลส์, สภาพของชนชั้นแรงงานในอังกฤษ
+labour_associations_events.6.a: "คนงานควรจะสามารถสนับสนุนตนเองได้"
+labour_associations_events.6.b: "เราต้องไม่สร้างความไม่พอใจให้กับเจ้าของกิจการไปมากกว่านี้"
+
+labour_associations_events.7.t: "ลายลักษณ์อักษรแห่งกฎหมาย"
+labour_associations_events.7.d: "ด้วยความฮึกเหิมจากการที่รัฐบาลหันมาต่อต้านแรงงานที่รวมตัวกัน [SCOPE.gsInterestGroup('relevant_bourgeois_ig').GetName] ได้เริ่มปราบปรามสหภาพแรงงานในร้านค้าของตนล่วงหน้า [SCOPE.gsInterestGroup('unions_ig').GetName] เรียกร้องการตอบสนองในขณะที่กฎหมายเก่ายังคงอยู่"
+labour_associations_events.7.f: "มันเป็นเรื่องไร้สาระ เสมียนรู้ หัวหน้าของเขารู้ และตัวแทนสหภาพที่ยืนอยู่ตรงหน้าเขาก็น่าจะรู้เช่นกัน คำร้องในนาทีสุดท้ายที่อาศัยกฎหมายซึ่งจะหายไปจากหน้าประวัติศาสตร์ก่อนที่มันจะไปถึงผู้พิพากษา\n\nแต่มันก็สมบูรณ์แบบ มันไม่มีข้อผิดพลาดที่ชัดเจนใดๆ ที่จะทำให้เขาปฏิเสธมันได้ทันที ทางเลือกเดียวของเขาคือปล่อยให้มันไปอุดตันกล่องจดหมายของคนอื่น มุมปากของเขาเกร็งเป็นรอยยิ้มที่ไร้ความสุข\n\n"ขอบคุณครับท่าน กระทรวงจะติดต่อท่านทางไปรษณีย์""
+labour_associations_events.7.a: "พวกเขาไม่มีสถานะใดๆ อีกต่อไป"
+labour_associations_events.7.b: "เราต้องยึดถือกฎหมายที่มีอยู่"
+
+labour_associations_events.8.t: "ตลาดแรงงานเสรี"
+labour_associations_events.8.d: "ในขณะที่รัฐบาลกำลังดำเนินการเพื่อรื้อถอน [GetLawType('law_guild_system').GetName] [GetPopType('laborers').GetName] และ [GetPopType('machinists').GetName] ที่กล้าหาญขึ้นได้เริ่มบุกเข้าไปในสายงานที่พวกเขาเคยถูกกีดกัน"
+labour_associations_events.8.f: ""ข้าไปล่ะ ข้าตั้งใจจะบอกก่อนหน้านี้ ข้าได้งานใน [SCOPE.sState('relevant_state').GetCityHubName] ที่โรงงาน พวกเขาเสนอเงินกู้ให้ข้าเป็นค่าเดินทาง ที่นอน..."\n\nเขาพูดค้างไป มองหน้าเพื่อนๆ ทีละคน\n\n"ขอบคุณ สำหรับทุกสิ่ง ข้าจะเขียนจดหมาย หรือจะวานให้ใครเขียนให้ มัน... มันยอดเยี่ยมมาก ข้าจะกลับมาพบพวกท่านอีก สักวันหนึ่ง ข้าสัญญา""
+labour_associations_events.8.a: "ความพยายามของเราได้รับการตอบแทนอย่างดี"
+labour_associations_events.8.b: "ชัยชนะอันยิ่งใหญ่เพื่อเสรีภาพ"
+
+labour_associations_events.9.t: "แรงจูงใจแอบแฝง"
+labour_associations_events.9.d: "เมื่อสัมผัสได้ถึงโอกาสที่จะทำให้คู่แข่งทางเศรษฐกิจในเมืองเสียเปรียบ สมาชิกคนสำคัญของ [SCOPE.gsInterestGroup('landowners_ig').GetName] ได้ออกมาสนับสนุนการบังคับใช้ [SCOPE.sLaw('current_law_scope').GetName]"
+labour_associations_events.9.f: ""สหภาพเป็นตัวแทนของความไม่เป็นระเบียบ - แต่ที่สำคัญคือ เป็นตัวแทนที่สงวนความเป็นปรปักษ์ที่ยิ่งใหญ่ที่สุดไว้สำหรับคู่แข่งโดยตรงของเรา พวกเขาจะเรียกร้องสัมปทานจากผู้บังคับบัญชา สัมปทานที่จะกัดเซาะเข้าไปในกระเป๋าของผู้มีอิทธิพลของ [SCOPE.sState('relevant_state').GetCityHubName] อย่างลึกซึ้ง เพื่อชดเชยความสูญเสียเหล่านี้ พวกเขาจะถูกบังคับให้ขึ้นราคา ทำให้ผลผลิตของเราอยู่ในสถานะที่ได้เปรียบอย่างมาก"\n\n"แล้วประชากรของเราล่ะ? เราต้องกลัวสหภาพชาวนาหรือไม่?"\n\n"พวกเขาได้สูดอากาศบริสุทธิ์และรู้สึกถึงแสงแดดบนคอของพวกเขา หลายคนถือครองที่ดินของตนเอง พวกเขาจะต้องการสหภาพไปเพื่ออะไร?""
+labour_associations_events.9.a: "ข้อตกลงที่ใช้การได้ดี"
+labour_associations_events.9.b: "เราต้องระวังข้อเสนอเช่นนี้"
+
+# Legislature names
+legislature_congress: "รัฐสภาคองเกรส"
+legislature_parliament: "รัฐสภา"
+legislature_court: "ราชสำนัก"
+legislature_national_assembly: "สมัชชาแห่งชาติ"
+legislature_duma: "สภาดูมา"
+legislature_diet: "สภาไดเอท"
+legislature_reichsrat: "สภาไรชส์ราท"
+legislature_landtag: "สภาลันด์ทาค"
+legislature_federal_diet: "สภาสหพันธรัฐ"
+legislature_grand_council: "สภาสูง"
+legislature_advisory_council: "สภาที่ปรึกษา"
+legislature_riksdag: "สภาริกส์ดาก"
+legislature_storting: "สภาสตอร์ติง"
+legislature_folketing: "สภาโฟลเกททิง"
+legislature_althing: "สภาอัลทิง"
+legislature_board_of_directors: "คณะกรรมการบริหาร"
+legislature_congress_of_soviets: "สภาคองเกรสแห่งโซเวียต"
+legislature_congress_of_councils: "สภาคองเกรสแห่งสภา"
+legislature_chamber_of_corporations: "สภาบรรษัท"
+legislature_grand_council_of_state: "สภาแห่งรัฐสูงสุด"
+
+# 1848
+red_winter_loc: "ฤดูหนาว"
+red_spring_loc: "ฤดูใบไม้ผลิ"
+red_summer_loc: "ฤดูร้อน"
+red_autumn_loc: "ฤดูใบไม้ร่วง"
+
+je_red_summer: "[SCOPE.GetRootScope.GetCountry.GetCustom('country_red_season_name')] สีแดง"
+je_red_summer_reason: "กระแสการปฏิวัติของ #b $je_springtime_of_the_peoples$#! ได้กวาดล้างรัฐบาลเสรีนิยมใหม่เข้าสู่อำนาจใน [ROOT.GetCountry.GetName] อย่างไรก็ตาม การได้มาซึ่งอำนาจนั้นไม่เหมือนกับการรักษามันไว้ รัฐบาลเสรีนิยมถูกคุกคามโดยทั้ง #b กองกำลังอนุรักษ์นิยม#! ที่ต้องการล้มล้างระเบียบรัฐสภาใหม่ และ #b กลุ่มหัวรุนแรง#! ที่คุกคามการปฏิวัติครั้งที่สองที่ครอบคลุมกว่ามาก\n\n#b การปฏิวัติซ้อน#!\nจนกว่ารัฐบาลเสรีนิยมจะยึดอำนาจได้อย่างมั่นคง ก็จะถูกคุกคามโดยกลุ่มอำนาจเก่าที่เหลืออยู่ที่มุ่งแก้แค้น หาก #b ความคืบหน้าการปฏิวัติซ้อน#! ถึง #v 100#! รัฐบาลปฏิวัติจะถูก #b ถอดออกจากอำนาจ#! และระเบียบอนุรักษ์นิยมจะถูกสถาปนาขึ้นใหม่"
+if_failed_through_counter_revolution_tt: "หาก #b ความคืบหน้าการปฏิวัติซ้อน#! ถึง #v 100#!:"
+if_failed_through_civil_war_tt: "หากเกิด [concept_civil_war] ขึ้น:"
+
+liberals_in_government_tt: "#tooltippable;tooltip:[GetPlayer.GetTooltipTag],red_summer_liberal_ideologies_list_tt [Concept('concept_politician', '$concept_politicians$')] นักปฏิวัติ#! กำลัง [concept_in_government] อยู่ในขณะนี้"
+liberals_out_of_government_tt: "@warning! #b การปฏิวัติซ้อน#! อาจ #r คืบหน้าอย่างรวดเร็ว#! #tooltippable;tooltip:[GetPlayer.GetTooltipTag],red_summer_liberal_ideologies_list_tt [Concept('concept_politician', '$concept_politicians$')] นักปฏิวัติ#! #bold ไม่ได้#! [concept_in_government]"
+
+peoples_springtime.9.t: "การปฏิวัติ [SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting]"
+peoples_springtime.9.d: "ด้วยแรงบันดาลใจจากคลื่นปฏิวัติที่แพร่กระจายไปทั่วยุโรป นักปฏิวัติใน [SCOPE.sState('relevant_state').GetCityHubName] ได้รวมตัวกันเพื่อเรียกร้องต่อ [SCOPE.sCharacter('ruler_scope').GetPrimaryRoleTitle] พวกเขาเรียกร้อง [GetLawType('law_universal_suffrage').GetName] รัฐธรรมนูญที่เป็นประชาธิปไตย และการจัดตั้ง [GetLawType('law_national_guard').GetName]"
+peoples_springtime.9.f: "ฝูงชนกำลังหลั่งไหลไปยังที่พำนักของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ในขณะนี้ ถูกกั้นไว้เพียงกำแพงบางๆ ของทหารหน้าหิน คำสบประมาทและเศษขยะบนท้องถนนลอยไปทางแถวดาบปลายปืนและปืนใหญ่ ทำให้หางม้าแส้ ในย่านการค้า ร้านค้าปลีกที่เลือกไม่เข้าร่วมการเดินขบวนกำลังปิดร้านของตนด้วยแผ่นไม้ ไกลออกไปหลังแนวรบเฉพาะกิจ คนงานได้ถอนเสาไฟเพื่อทุบประตูเมือง ท่อที่หักส่องแสงครึ่งๆ กลางๆ ที่น่าขนลุกไปทั่วท้องถนน"
+peoples_springtime.9.a: "เราไม่สามารถเสี่ยงสงครามกลางเมืองได้"
+peoples_springtime.9.b: "ประนีประนอมเรื่องสิทธิการเลือกตั้ง แต่จงทำให้สำเร็จ"
+peoples_springtime.9.c: "ส่งกองทัพเข้าไปทันที"
+
+had_springtime_revolution_tt: "[ROOT.GetCountry.GetNameNoFlag] ถูกบังคับให้ประกาศใช้รัฐธรรมนูญที่เป็นประชาธิปไตย"
+had_springtime_revolution_tt_no_scope: "[concept_country] นี้ถูกบังคับให้ประกาศใช้รัฐธรรมนูญที่เป็นประชาธิปไตย"
+has_liberal_or_radical_in_government_tt: "มี [concept_interest_group] สาย #tooltippable;tooltip:[GetPlayer.GetTooltipTag],liberal_ideologies_list_tt เสรีนิยม#!, #tooltippable;tooltip:[GetPlayer.GetTooltipTag],progressive_ideologies_list_tt ก้าวหน้า#! หรือ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],socialist_ideologies_list_tt สังคมนิยม#! [concept_in_government]"
+has_census_voting_or_universal_suffrage_tt: "ได้ประกาศใช้กฎหมายรูปแบบใดรูปแบบหนึ่งของ [GetLawType('law_census_voting').GetName] หรือ [GetLawType('law_universal_suffrage').GetName]"
+
+peoples_springtime.10.t: "[SCOPE.GetRootScope.GetCountry.GetCustom('country_red_season_name_dynamic')] สีแดง"
+peoples_springtime.10.d: "กระแสการปฏิวัติในยุโรปได้กวาดล้างรัฐบาลเสรีนิยมเข้าสู่อำนาจใน [ROOT.GetCountry.GetName] ระเบียบเสรีนิยมที่เปราะบางนี้ถูกคุกคามโดยทั้งกองกำลังอนุรักษ์นิยมที่ต้องการย้อนกลับสิ่งที่พวกเขาได้รับ และกลุ่มหัวรุนแรงที่คุกคามการปฏิวัติครั้งใหม่"
+peoples_springtime.10.f:1 ""ข้าพเจ้าพบคนงานติดอาวุธหนึ่งแสนคนในเมืองหลวงที่รวมตัวกันเป็นกองทหาร ว่างงาน อดอยาก แต่ในใจเต็มไปด้วยทฤษฎีไร้สาระและความหวังลมๆ แล้งๆ ข้าพเจ้าเห็นสังคมแบ่งออกเป็นสองส่วน: ผู้ที่ไม่มีอะไรเลย รวมกันเป็นหนึ่งด้วยความโลภร่วมกัน ผู้ที่มีบางสิ่ง รวมกันเป็นหนึ่งด้วยความหวาดกลัวร่วมกัน ไม่มีพันธะ ไม่มีความเห็นอกเห็นใจระหว่างสองส่วนที่ยิ่งใหญ่นี้ ทุกหนทุกแห่งมีความคิดเรื่องการต่อสู้ที่หลีกเลี่ยงไม่ได้และใกล้เข้ามาดูเหมือนจะอยู่ใกล้แค่เอื้อม"\n\n—อเล็กซิส เดอ โตเกอวีล, #italic ความทรงจำของอเล็กซิส เดอ โตเกอวีล#!" #- อเล็กซิส เดอ โตเกอวีล
+peoples_springtime.10.a: "รัฐธรรมนูญจงเจริญ!"
+peoples_springtime.10.b: "เรื่องตลกที่น่าสมเพชนี้ต้องยุติลง"
+red_summer_counter_revolution_bonus_tt: "#bold การปฏิวัติซ้อน#! จะ #bold คืบหน้า#! #variable 1#! ทุกเดือน เพิ่มโอกาสแห่งชัยชนะของฝ่าย #b อนุรักษ์นิยม#!"
+red_summer_tt: "เพิ่ม #variable [SCOPE.GetRootScope.GetCountry.GetCustom('country_red_season_name_dynamic')] สีแดง#! ลงในบันทึกของ [ROOT.GetCountry.GetName|v]"
+
+red_summer_liberal_victory_tt: "เพื่อให้บรรลุชัยชนะของฝ่าย #b [GetIdeology('ideology_liberal').GetName]#!:"
+red_summer_radical_victory_tt: "เพื่อให้บรรลุชัยชนะของฝ่าย #b [GetIdeology('ideology_radical').GetName]#!:"
+red_summer_complete_tt: "#b ความคืบหน้า#! ถึง #v 100%#!"
+red_summer_fail_tt: "#b การปฏิวัติซ้อน#! ถึง #v 100%#!"
+
+je_springtime_of_the_peoples_complete_header: "#title จะส่งผลให้เกิดชัยชนะของฝ่าย #b นักปฏิวัติ#! หาก:#!\n"
+je_springtime_of_the_peoples_on_complete_header: "#title เมื่อฝ่าย #b นักปฏิวัติ#! ได้รับชัยชนะ:#!\n$EFFECT$"
+je_springtime_of_the_peoples_fail_header: "#title จะส่งผลให้เกิดชัยชนะของฝ่าย #b อนุรักษ์นิยม#! หาก:#!\n"
+je_springtime_of_the_peoples_on_fail_header: "#title เมื่อฝ่าย #b อนุรักษ์นิยม#! ได้รับชัยชนะ:#!\n$EFFECT$"
+
+on_liberal_victory_tt: "เมื่อฝ่าย #b [GetIdeology('ideology_liberal').GetName]#! ได้รับชัยชนะ:\n• ทำให้เกิดเหตุการณ์ #v $peoples_springtime.71.t$#!"
+on_radical_victory_tt: "เมื่อฝ่าย #b [GetIdeology('ideology_radical').GetName]#! ได้รับชัยชนะ:\n• ทำให้เกิดเหตุการณ์ #v $peoples_springtime.7.t$#!"
+
+interest_group_in_government: "[concept_interest_group] [concept_in_government]"
+interest_group_in_opposition: "[concept_interest_group] [concept_in_opposition]"
+
+je_king_in_parliament_advance_50_tt: "แถบ #b ความคืบหน้า#! [concept_journal_entry] #v $je_king_in_parliament$#! จะก้าวหน้า #v 50#!"
+je_king_in_parliament_advance_25_tt: "แถบ #b ความคืบหน้า#! [concept_journal_entry] #v $je_king_in_parliament$#! จะก้าวหน้า #v 25#!"
+
+red_summer_progress_bar: "ฤดูร้อนสีแดง"
+red_summer_progress_bar_desc: "ความคืบหน้า: #v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%]#! ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|1]/100)"
+
+red_summer_counter_revolution_progress_bar: "การปฏิวัติซ้อน"
+red_summer_counter_revolution_progress_bar_desc: "การปฏิวัติซ้อน: #v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%]#! ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|1]/100)"
+
+no_radical_agitators_or_politicians_tt: "ไม่มี [concept_leader] หรือ [concept_agitator] ในประเทศนี้ที่มี [concept_ideology] แบบ [GetIdeology('ideology_radical').GetName]"
+all_radical_movements_suppressed_tt: "[Concept('concept_political_movement', '$concept_political_movements$')] แบบ [GetIdeology('ideology_radical_movement').GetName] หรือ [GetIdeology('ideology_national_liberal_movement').GetName] ทั้งหมด [Concept('concept_suppress','$concept_suppressed$')] โดยมี [Concept('concept_political_movement_support', '$concept_political_movement_support_short$')] ต่ำกว่า #v 10%#!"
+
+red_summer_legitimacy_tt: "[concept_legitimacy]"
+red_summer_liberal_movements_tt: "[Concept('concept_political_movement_support', '$concept_political_movement_support_short$')] ของ [Concept('concept_political_movement','$concept_political_movements_short$')] [GetIdeology('ideology_liberal_movement').GetName] และ [GetIdeology('ideology_modernizer').GetName]"
+red_summer_intelligentsia_tt: "[concept_clout] ของ [GetInterestGroupVariant('ig_intelligentsia',GetPlayer).GetName]"
+red_summer_marginal_landowners_tt: "[concept_marginalized] [GetInterestGroupVariant('ig_landowners',GetPlayer).GetName]"
+red_summer_marginal_armed_forces_tt: "[concept_marginalized] [GetInterestGroupVariant('ig_armed_forces',GetPlayer).GetName]"
+red_summer_unpopular_monarch_tt: "[concept_ruler] ที่ไม่เป็นที่นิยมภายใต้ [GetLawType('law_monarchy').GetName]"
+red_summer_monarchy_tt: "[concept_law] [GetLawType('law_monarchy').GetName]"
+red_summer_landowners_tt: "[concept_clout] ของ [GetInterestGroupVariant('ig_landowners',GetPlayer).GetName]"
+red_summer_armed_forces_tt: "[concept_clout] ของ [GetInterestGroupVariant('ig_armed_forces',GetPlayer).GetName]"
+red_summer_no_liberal_igs_in_government_tt: "ไม่มี [Concept('concept_interest_group', '$concept_interest_groups$')] #tooltippable;tooltip:[GetPlayer.GetTooltipTag],liberal_ideologies_list_tt เสรีนิยม#!, #tooltippable;tooltip:[GetPlayer.GetTooltipTag],progressive_ideologies_list_tt ก้าวหน้า#!, หรือ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],socialist_ideologies_list_tt สังคมนิยม#! [concept_in_government]"
+red_summer_active_insurrection_tt: "[Concept('concept_political_movement','$concept_political_movements$')] #tooltippable;tooltip:[GetPlayer.GetTooltipTag],liberal_movements_list_tt เสรีนิยม#! หรือ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],socialist_movements_list_tt สังคมนิยม#! ที่ [Concept('concept_insurrection', '$concept_insurrectionary$')]"
+red_summer_conservative_insurrection_tt: "[Concept('concept_political_movement','$concept_political_movements$')] #tooltippable;tooltip:[GetPlayer.GetTooltipTag],conservative_movements_list_tt อนุรักษ์นิยม#! ที่ [Concept('concept_insurrection', '$concept_insurrectionary$')]"
+red_summer_subject_rebellion_tt: "[Concept('concept_subject', '$concept_subjects$')] ที่ก่อกบฏ"
+red_summer_events_and_effects_tt: "เหตุการณ์และผลกระทบอื่นๆ"
+
+movement_is_liberal_tt: "[concept_political_movement] ถูกจัดว่าเป็น #tooltippable;tooltip:[GetPlayer.GetTooltipTag],liberal_movements_list_tt เสรีนิยม#!"
+movement_is_socialist_tt: "[concept_political_movement] ถูกจัดว่าเป็น #tooltippable;tooltip:[GetPlayer.GetTooltipTag],socialist_movements_list_tt สังคมนิยม#!"
+movement_is_conservative_tt: "[concept_political_movement] ถูกจัดว่าเป็น #tooltippable;tooltip:[GetPlayer.GetTooltipTag],conservative_movements_list_tt อนุรักษ์นิยม#!"
+
+liberal_movements_list_tt: "#bold [Concept('concept_political_movement','$concept_political_movements$')] เสรีนิยม#! ได้แก่:\n• $movement_liberal$\n• $movement_radical$\n• $movement_anti_slavery$\n• $movement_positivist$\n• $movement_labor$\n• $movement_feminist$\n• $movement_german_national$\n• $movement_italian_national$\n• $movement_yugoslav_national$\n• $movement_india_pan_national$\n• $movement_utilitarian$\n• $movement_modernizer$"
+socialist_movements_list_tt: "#bold [Concept('concept_political_movement','$concept_political_movements$')] สังคมนิยม#! ได้แก่:\n• $movement_socialist$\n• $movement_nihilist$\n• $movement_communist$\n• $movement_anarchist$"
+conservative_movements_list_tt: "[Concept('concept_political_movement','$concept_political_movements$')] ฝ่าย #bold อนุรักษนิยม#! รวมถึง:\n• $movement_royalist_constitutional$\n• $movement_royalist_absolutist$\n• $movement_orleanist$\n• $movement_legitimist$\n• $movement_bonapartist$\n• $movement_reactionary$\n• $movement_corporatist$\n• $movement_fascist$\n• $movement_pro_slavery$\n• $movement_carlist$\n• $movement_miguelist$\n• $movement_religious_majority$\n• $movement_cultural_majority$"
+
+has_liberal_ideology_tt: "มี [concept_ideology] #tooltippable;tooltip:[GetPlayer.GetTooltipTag],liberal_ideologies_list_tt เสรีนิยม#!"
+has_progressive_ideology_tt: "มี [concept_ideology] #tooltippable;tooltip:[GetPlayer.GetTooltipTag],progressive_ideologies_list_tt ก้าวหน้า#!"
+has_socialist_ideology_tt: "มี [concept_ideology] #tooltippable;tooltip:[GetPlayer.GetTooltipTag],socialist_ideologies_list_tt สังคมนิยม#!"
+has_conservative_ideology_tt: "มี [concept_ideology] ฝ่าย #tooltippable;tooltip:[GetPlayer.GetTooltipTag],conservative_ideologies_list_tt อนุรักษนิยม#!"
+has_reactionary_ideology_tt: "มี [concept_ideology] ฝ่าย #tooltippable;tooltip:[GetPlayer.GetTooltipTag],reactionary_ideologies_list_tt ปฏิกิริยา#!"
+
+red_summer_liberal_ideologies_list_tt: "[Concept('concept_ideology','$concept_ideologies$')] ที่เกี่ยวข้อง ได้แก่:\n• [GetIdeology('ideology_liberal').GetName]\n• [GetIdeology('ideology_republican_leader').GetName]\n• [GetIdeology('ideology_radical').GetName]\n• [GetIdeology('ideology_reformer').GetName]\n• [GetIdeology('ideology_abolitionist').GetName]\n• [GetIdeology('ideology_market_liberal').GetName]\n• [GetIdeology('ideology_nihilist').GetName]\n• [GetIdeology('ideology_radical').GetName]\n• [GetIdeology('ideology_feminist').GetName]\n• [GetIdeology('ideology_social_democrat').GetName]\n• [GetIdeology('ideology_humanitarian').GetName]\n• [GetIdeology('ideology_humanitarian_royalist').GetName]\n• [GetIdeology('ideology_communist').GetName]\n• [GetIdeology('ideology_vanguardist').GetName]\n• [GetIdeology('ideology_anarchist').GetName]\n• [GetIdeology('ideology_utopian').GetName]"
+
+socialist_ideologies_list_tt: "#bold [Concept('concept_ideology','$concept_ideologies$')] สังคมนิยม#! ได้แก่:\n• [GetIdeology('ideology_communist').GetName]\n• [GetIdeology('ideology_vanguardist').GetName]\n• [GetIdeology('ideology_anarchist').GetName]\n• [GetIdeology('ideology_nihilist').GetName]\n• [GetIdeology('ideology_utopian').GetName]"
+liberal_ideologies_list_tt: "#bold [Concept('concept_ideology','$concept_ideologies$')] เสรีนิยม#! ได้แก่:\n• [GetIdeology('ideology_republican_leader').GetName]\n• [GetIdeology('ideology_radical').GetName]\n• [GetIdeology('ideology_reformer').GetName]\n• [GetIdeology('ideology_abolitionist').GetName]\n• [GetIdeology('ideology_market_liberal').GetName]"
+progressive_ideologies_list_tt: "#bold [Concept('concept_ideology','$concept_ideologies$')] ก้าวหน้า#! ได้แก่:\n• [GetIdeology('ideology_nihilist').GetName]\n• [GetIdeology('ideology_radical').GetName]\n• [GetIdeology('ideology_feminist').GetName]\n• [GetIdeology('ideology_social_democrat').GetName]\n• [GetIdeology('ideology_humanitarian').GetName]\n• [GetIdeology('ideology_humanitarian_royalist').GetName]"
+conservative_ideologies_list_tt: "[Concept('concept_ideology','$concept_ideologies$')] ฝ่าย #bold อนุรักษนิยม#! รวมถึง:\n• [GetIdeology('ideology_traditionalist').GetName]\n• [GetIdeology('ideology_traditionalist_minoritarian').GetName]\n• [GetIdeology('ideology_slaver').GetName]\n• [GetIdeology('ideology_royalist').GetName]\n• [GetIdeology('ideology_orleanist').GetName]\n• [GetIdeology('ideology_bonapartist').GetName]\n• [GetIdeology('ideology_theocrat').GetName]\n• [GetIdeology('ideology_corporatist_leader').GetName]"
+reactionary_ideologies_list_tt: "[Concept('concept_ideology','$concept_ideologies$')] ฝ่าย #bold ปฏิกิริยา#! รวมถึง:\n• [GetIdeology('ideology_traditionalist').GetName]\n• [GetIdeology('ideology_fascist').GetName]\n• [GetIdeology('ideology_integralist').GetName]\n• [GetIdeology('ideology_ethno_nationalist').GetName]\n• [GetIdeology('ideology_theocrat').GetName]\n• [GetIdeology('ideology_legitimist').GetName]\n• [GetIdeology('ideology_luddite').GetName]\n• [GetIdeology('ideology_corporatist_leader').GetName]\n• [GetIdeology('ideology_carlist').GetName]\n• [GetIdeology('ideology_miguelist').GetName]"
+no_monarchists_in_government_tt: "#b ไม่มี#! [Concept('concept_interest_group','$concept_interest_groups$')] [concept_in_government] ที่สนับสนุนการบังคับใช้ [GetLawType('law_monarchy').GetName]"
+
+peoples_springtime.71.t: "สันติภาพ เสรีภาพ และความปรองดอง"
+peoples_springtime.71.d: "รัฐบาลเสรีนิยมใน [ROOT.GetCountry.GetName] ประสบความสำเร็จในการเอาชนะภัยคุกคามแฝดของการฟื้นฟูระบอบสมบูรณาญาสิทธิราชย์และการปฏิวัติสังคม ช่วงเวลาแห่งความวุ่นวายปฏิวัติได้สิ้นสุดลงอย่างสันติ"
+peoples_springtime.71.f:1 ""ไม่มีสิ่งใดที่อุดมสมบูรณ์ในความมหัศจรรย์ยิ่งไปกว่าศิลปะแห่งการมีเสรีภาพ แต่ไม่มีสิ่งใดยากไปกว่าการฝึกฝนเพื่อเสรีภาพ"\n\n—อเล็กซิส เดอ โตเกอวีล, #italic ประชาธิปไตยในอเมริกา#!" #- อเล็กซิส เดอ โตเกอวีล
+peoples_springtime.71.a: "ยุคแห่งเสรีภาพรุ่งอรุณใน [ROOT.GetCountry.GetNameNoFormatting]"
+peoples_springtime.71.b: "ชาว [SCOPE.sCulture('primary_culture_scope').GetName] ได้รับเสรีภาพของพวกเขาแล้ว"
+
+modifier_age_of_liberty: "ยุคแห่งเสรีภาพ"
+
+modifier_red_summer: "ความวุ่นวายปฏิวัติ"
+
+king_in_parliament_tt: "เพิ่ม #b กษัตริย์ในรัฐสภา#! ลงในบันทึกของ [concept_country] นี้"
+je_king_in_parliament: "[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]-ใน-รัฐสภา"
+je_king_in_parliament_reason: "การสิ้นสุดของการปกครองแบบสมบูรณาญาสิทธิราชย์ใน [ROOT.GetCountry.GetName] ยังไม่ได้ยุติคำถามเกี่ยวกับดุลอำนาจระหว่าง [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] และ [SCOPE.GetRootScope.GetCountry.GetCustom('country_legislature_name')] เพื่อที่จะยึดอำนาจให้มั่นคง ระเบียบรัฐสภาใหม่จะต้องสถาปนาเจตจำนงของประชาชนให้อยู่เหนือเจตจำนงของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]"
+je_king_in_parliament_goal: "สิ่งต่อไปนี้จะต้องเป็นจริงเป็นเวลา #v 10#! ปี:"
+je_king_in_parliament_complete_tt: "[Concept('concept_political_movement','$concept_political_movements$')] [GetIdeology('ideology_absolutist_movement').GetName] จะถูกแทนที่ด้วย $concept_political_movements_short$ [GetIdeology('ideology_royalist_movement').GetName]"
+
+autocracy.4.t: "รัฐบาลที่รับผิดชอบ"
+autocracy.4.d: "เสถียรภาพของระเบียบรัฐสภา [ROOT.GetCountry.GetAdjectiveNoFlag] ได้นำไปสู่การที่กลุ่มนิยมกษัตริย์ละทิ้งความหวังในการฟื้นฟูระบอบสมบูรณาญาสิทธิราชย์ ระบอบกษัตริย์ภายใต้รัฐธรรมนูญได้ถูกสถาปนาขึ้นเป็นสถานะเดิมใหม่"
+autocracy.4.f: ""รัฐสภาคืออำนาจสูงสุดและเด็ดขาดนั้น ซึ่งให้ชีวิตและการเคลื่อนไหวแก่รัฐบาล มันชี้นำและกระตุ้นกระบวนการต่างๆ ทั้งหมดของรัฐบาล ในฐานะผู้ให้กำเนิดสันติภาพของเรา ผู้พิทักษ์ศรัทธาของเรา และรากฐานแห่งทรัพย์สินของเรา และเนื่องจากรัฐธรรมนูญแห่งฤดูใบไม้ผลิอันยิ่งใหญ่นี้ และพลังขับเคลื่อนแรกเริ่มของกิจการ อยู่ในความแข็งแกร่งและความงดงาม ดังนั้นการกระทำและการปฏิบัติงานทั้งหมดที่มาจากมัน ก็จะมีความสมดุลและความคล้ายคลึงกันที่เหมาะสม"" #- เอิร์ลแห่งชาฟท์สบรีที่ 1
+autocracy.4.a: "ดื่มอวยพรให้ [SCOPE.GetRootScope.GetCountry.GetCustom('country_legislature_name')]!"
+autocracy.4.b: "[SCOPE.GetRootScope.GetCountry.GetCustom('GetDivinity')] ทรงคุ้มครอง [SCOPE.sCharacter('ruler_scope').GetPrimaryRoleTitle]!"
+
+modifier_constitutional_monarch: "ประมุขผู้เป็นที่รัก"
+modifier_constitutional_monarch_movement_support: "องค์อธิปัตย์ผู้เป็นที่รัก"
+modifier_constitutional_order: "ระเบียบรัฐธรรมนูญ"
+
+je_balkan_national_awakenings: "การตื่นรู้แห่งชาติ"
+je_balkan_national_awakenings_reason: "ในขณะที่ [ROOT.GetCountry.GetName] ได้ก้าวแรกสู่การเป็นชาติ แต่ก็ยังคงเป็นดินแดนของชาวนา ประชากรส่วนใหญ่ของเรายังคงมองโลกผ่านเลนส์ของหมู่บ้านและเผ่าพันธุ์ มากกว่าที่จะเป็นภราดรภาพแห่งชาติ เราต้องส่งเสริม [concept_fervor] ทางวัฒนธรรมในหมู่ประชากรของเรา และสร้างชาติที่เป็นหนึ่งเดียวจากชาว [SCOPE.sCulture('primary_culture_scope').GetName]\n\n[concept_fervor] ของวัฒนธรรม [SCOPE.sCulture('primary_culture_scope').GetName] ได้รับผลกระทบจากเงื่อนไขต่อไปนี้:\n• [concept_literacy] โดยเฉลี่ยของ [Concept('concept_pop', '$concept_pops$')] [SCOPE.sCulture('primary_culture_scope').GetName]\n• ปริมาณของ [GetPopType('academics').GetName] [SCOPE.sCulture('primary_culture_scope').GetName]\n• ประเทศ [SCOPE.sCulture('primary_culture_scope').GetName] ที่กำลังวิจัย #b $nationalism$#! และ #b $pan-nationalism$#!\n• [concept_acceptance] โดยเฉลี่ยของกลุ่มประชากร [SCOPE.sCulture('primary_culture_scope').GetName]\n• ประเทศ [SCOPE.sCulture('primary_culture_scope').GetName] ที่เป็นอิสระหรือเคยเป็นอิสระ"
+
+claims_on_all_homelands_tt: "[ROOT.GetCountry.GetName] ได้รับ [Concept('concept_claim', '$concept_claims$')] ใน [Concept('concept_homeland','$concept_homelands$')] ทั้งหมดของ [SCOPE.sCulture('primary_culture_scope').GetName]"
+
+has_formed_yugoslavia_tt: "ได้ก่อตั้ง #v $YUG$#!"
+
+national_awakening.1.t: "การฟื้นฟู [SCOPE.sCulture('primary_culture_scope').GetNameNoFormatting]"
+national_awakening.1.d: "ความพยายามของรัฐ [ROOT.GetCountry.GetAdjective] ในการส่งเสริมความกระตือรือร้นของชาติได้นำไปสู่การฟื้นฟูวัฒนธรรม แม้ในหมู่บ้านที่ห่างไกลที่สุดของ [SCOPE.sState('rural_state').GetName] พลเมืองของเราในขณะนี้ก็เข้าใจถึงตำแหน่งของตนในฐานะส่วนหนึ่งของชาติ [SCOPE.sCulture('primary_culture_scope').GetName]"
+national_awakening.1.f: "เจ้าหน้าที่สำรวจสำมะโนประชากรเฝ้าดูขณะที่ประตูสู่กระท่อมเปิดออก มันเป็นหมู่บ้านที่ห่างไกลที่สุดที่เขาเคยไปเยือน สถานที่ที่มีม้าสองตัวและถนนคดเคี้ยวเพียงสายเดียว ชายคนหนึ่งยืนอยู่ที่ประตู และทำความเคารพอย่างเฉียบขาดเมื่อเห็นกระดุมทองเหลืองของเขา\n\n"เจ้าชื่ออะไร?"\n\n"[SCOPE.sCharacter('relevant_character').GetFullNameNoFormatting]" ชายที่ประตูตอบ\n\n"แล้วเจ้ามาจากไหน?"\n\n"ข้าพเจ้าเป็นชาว [SCOPE.sCulture('primary_culture_scope').GetNameNoFormatting] ครับท่าน เช่นเดียวกับบิดาและบิดาของเขามาก่อน""
+national_awakening.1.a: "ชาว [SCOPE.sCulture('primary_culture_scope').GetNameNoFormatting] จงเจริญ!"
+national_awakening.1.b: "ชาติที่ยิ่งใหญ่สมควรได้รับกองทัพที่ยิ่งใหญ่"
+
+modifier_fervour_military_bonus: "ความกระตือรือร้นชาตินิยม "
+modifier_fervour_military_bonus_ig: "ปลุกเร้าความกระตือรือร้นชาตินิยม"
+
+2TAB: "    "
+
+national_awakening.2.t: "การศึกษาในหมู่บ้าน"
+national_awakening.2.d: "[GetPopType('academics').GetName] ที่รับเงินเดือนจากรัฐบาลได้ก่อตั้งโรงเรียนในหมู่บ้านทั่วชนบทของ [SCOPE.sState('relevant_state').GetName] โรงเรียนในหมู่บ้านเหล่านี้พยายามที่จะเพิ่มอัตราการรู้หนังสือและส่งเสริมความรู้สึกของอัตลักษณ์แห่งชาติ [SCOPE.sCulture('relevant_culture').GetName] ในหมู่ชาวนา"
+national_awakening.2.f: ""ชาติของเราโชคไม่ดี" ครูเริ่ม "มันยังไม่ได้รวมกันอย่างสมบูรณ์ ในดินแดนเหล่านี้ ประชาชนของเราต้องพึ่งพาชาวต่างชาติ"\n\nเธอชี้ไปที่แผนที่บนผนัง ที่ภูมิภาคหลายแห่งที่แรเงาเป็นสีดำ\n\n"ในจังหวัดเหล่านี้ ชาวต่างชาติปกครอง และมันยากมากสำหรับพี่น้องของเรา..."" #- ดัดแปลงมาจากตำราเรียนชั้นประถมศึกษาปีที่ 4 สำหรับนักเรียนชาวเซอร์เบียโดย Protić และ Stojanović
+national_awakening.2.a: "เป็นความคิดริเริ่มที่ยอดเยี่ยม"
+national_awakening.2.b: "เสนอเงินทุนเพิ่มเติมให้พวกเขา"
+
+national_awakening.3.t: "มหากาพย์แห่งชาติ"
+national_awakening.3.d: "การรวบรวมบทกวีและเพลง [SCOPE.sCulture('relevant_culture').GetName] แบบดั้งเดิมที่เพิ่งเปิดตัวเมื่อเร็วๆ นี้ ได้ดึงดูดประชากรที่รู้หนังสือมากขึ้นของ [ROOT.GetCountry.GetName] สำเนาที่อ่านอย่างดีของ [SCOPE.GetRootScope.GetCountry.GetCustom('country_national_epic_name')] อาจพบได้บนชั้นหนังสือทุกแห่งใน [ROOT.GetCountry.GetCapital.GetCityHubName]"
+national_awakening.3.f: "โรงพิมพ์ไม่เคยยุ่งขนาดนี้มาก่อน คนงานที่ถือแผ่นกระดาษอุ่นๆ เดินขวักไขว่ไปยังสถานีที่จะทากาวและหุ้มด้วยหนัง ด้านหลัง แท่นพิมพ์ขนาดใหญ่พิมพ์หน้าแล้วหน้าเล่า แต่ละหน้าประดับด้วยปมที่สง่างามและรูปภาพของดอกไม้ กองนี้ห้าสิบเล่มมุ่งหน้าไปยัง [ROOT.GetCountry.GetCapital.GetCityHubName] กองนี้สำหรับ [ROOT.GetCountry.GetCapital.GetFarmHubName] จดหมายจากบุคคลทั่วไปและผู้ขายหนังสือต่างกองอยู่บนเคาน์เตอร์ รอการป้อนเข้าสู่บัญชีแยกประเภท\n\nเสียงตะโกนดังมาจากด้านหน้า ซึ่งชายในเครื่องแบบเพิ่งจากไป "คำสั่งจากกระทรวง - พวกเขาต้องการสองร้อยเล่มภายในวันศุกร์!""
+national_awakening.3.a: "ผลงานที่จะผูกมัดชาติของเราไว้ด้วยกัน"
+national_awakening.3.b: "ดื่มอวยพรให้กับปราชญ์ของเรา!"
+
+national_awakening.4.t: "ในภาษาพื้นถิ่น"
+national_awakening.4.d: "นักวิชาการชื่อดัง [SCOPE.sCharacter('intelligentsia_leader').GetFullName] ได้แปลพันธสัญญาใหม่เป็นภาษา [SCOPE.sCulture('relevant_culture').GetName] คลังผลงานภาษา [SCOPE.sCulture('relevant_culture').GetNameNoFormatting] ที่เพิ่มขึ้นได้กระตุ้นให้เกิดการเพิ่มขึ้นของศักดิ์ศรีของภาษาในหมู่นักบวชและปัญญาชน"
+national_awakening.4.f:1 ""ข้าพเจ้าได้สั่งสำเนา #italic Principia#! ในภาษา [SCOPE.sCulture('relevant_culture').GetNameNoFormatting] และหนึ่งในเพื่อนร่วมงานของข้าพเจ้าได้ขอพระคัมภีร์ฉบับสมบูรณ์ในภาษาเดียวกัน หากเราสามารถแปลผลงานที่มีคุณค่าหนึ่งชิ้นต่อปี และแต่ละฉบับแปลโดยนักเรียนที่ไปสอนผู้อื่นต่อ เราจะมีคลังผลงานจำนวนมากภายในสิ้นศตวรรษนี้ มากกว่านั้น หากซัพพลายเออร์ตระหนักถึงความต้องการ"\n\n"เป็นการดำเนินการที่ทะเยอทะยานอย่างแท้จริง ท่านเชื่อว่าท่านจะสามารถจัดการเปลี่ยนแผนกได้หรือไม่?"\n\n"ข้าพเจ้าฝันถึงอนาคตที่ภาษาของเราเป็นภาษาที่ผู้อื่นปรารถนาที่จะเรียนรู้ - ที่ชาวสวีเดนอาจขอเรียงความจากผู้จัดพิมพ์ [SCOPE.sCulture('relevant_culture').GetNameNoFormatting] และยิ่งไปกว่านั้น ข้าพเจ้าฝันว่าหนึ่งในนักเรียนของข้าพเจ้าจะเป็นผู้ประพันธ์เรียงความเหล่านั้น""
+national_awakening.4.a: "ในไม่ช้า ทั่วยุโรปจะตีพิมพ์เป็นภาษา [SCOPE.sCulture('relevant_culture').GetNameNoFormatting]!"
+national_awakening.4.b: "เราต้องมุ่งมั่นที่จะผลิตผลงานต้นฉบับด้วยเช่นกัน"
+
+national_awakening.5.t: "จินตนิยมชาตินิยม"
+national_awakening.5.d: "ด้วยแรงบันดาลใจจากกระแสชาตินิยม [SCOPE.sCulture('relevant_culture').GetName] ที่เพิ่มสูงขึ้น [SCOPE.sBuilding('arts_academy_building').GetName] [SCOPE.sState('arts_academy_state').GetCityHubName] เพิ่งผลิตภาพวาดจินตนิยมอันงดงามที่แสดงถึงตำนานการก่อตั้งชาติของเรา"
+national_awakening.5.f: "บุคลาธิษฐานของชาติ [SCOPE.sCulture('relevant_culture').GetNameNoFormatting] ยืนอยู่เบื้องหน้า สวมเสื้อคลุมและถือธง [ROOT.GetCountry.GetAdjectiveNoFormatting] โซ่ที่ขาดซึ่งนำไปสู่เงาของอดีตที่น่าอับอายลากมาจากข้อเท้าของเธอ ในพื้นหลังเป็นพื้นหลังของความงามที่สามารถพบได้ใน [ROOT.GetCountry.GetNameNoFormatting] เท่านั้น ส่องสว่างด้วยดวงอาทิตย์ขึ้นที่เจิดจ้าซึ่งแสงส่องเป็นสีประจำชาติ\n\nมันส่งข้อความที่ทุกคนสามารถเข้าใจได้ แต่มีน้อยคนนักที่จะทำซ้ำได้ จากอดีตที่มืดมน สู่ฤดูใบไม้ผลิใหม่ที่เจิดจ้า จากการกดขี่ สู่เสรีภาพ"
+national_awakening.5.a: "ผลงานที่จะก้าวข้ามผลงานชิ้นเอกของปารีส"
+national_awakening.5.b: "ขอให้สิ่งนี้กลายเป็นสัญลักษณ์ใหม่ล่าสุดของชาติเรา"
+
+national_awakening.6.t: "คติชน"
+national_awakening.6.d: "การค้นหาอัตลักษณ์แห่งชาติร่วมกันได้หันเหความสนใจของ [SCOPE.gsInterestGroup('intelligentsia_ig').GetName] ไปสู่ชนบท การศึกษาประเพณีของ [SCOPE.gsInterestGroup('rural_folk_ig').GetName] ถูกมองอย่างกว้างขวางว่าเป็นการมองเห็นวัฒนธรรมดั้งเดิมของ [SCOPE.sCulture('relevant_culture').GetNameNoFormatting] ที่ไม่ถูกแตะต้องโดยการปกครองของต่างชาติ"
+national_awakening.6.f: ""พวกเขากล่าวว่าอเล็กซานเดอร์มหาราชคือ [SCOPE.sCulture('relevant_culture').GetNameNoFormatting] คนแรก เมื่อจักรวรรดิของพระองค์แตกแยก นายพลของพระองค์ได้ก่อตั้งอาณาจักร [SCOPE.sCulture('relevant_culture').GetNameNoFormatting] แห่งแรก"\n\n"เป็นเช่นนั้นหรือ?"\n\n"ที่พวกเขาพูด หรือที่มันเป็นความจริง?"\n\n"อย่างหลัง"\n\n"มันไม่มีความแตกต่างใช่หรือไม่? หากมีคนพูดมากพอ เราจะทำให้มันเป็นจริง""
+national_awakening.6.a: "ดังนั้นเมล็ดพันธุ์แห่งชาติจึงเติบโต"
+national_awakening.6.b: "เรามีอะไรให้เรียนรู้มากมายจากประเทศที่แท้จริง"
+
+national_awakening.7.t: "หนึ่งชาติ หนึ่งประชาชน"
+national_awakening.7.d: "ความพยายามของรัฐในการกำหนดนิยามของชาติด้วยอัตลักษณ์ร่วมของ [SCOPE.sCulture('primary_culture').GetName] ได้กระตุ้นความรู้สึกตื่นตระหนกในหมู่ประชากร [SCOPE.sCulture('minority_culture').GetName] ของตน ชาว [SCOPE.sCulture('minority_culture').GetNameNoFormatting] จำนวนมากกลัวว่าพวกเขาจะถูกบังคับให้ดูดกลืนเข้ากับวัฒนธรรมที่โดดเด่น"
+national_awakening.7.f: ""ถ้าเขาต้องการที่จะสำเร็จการศึกษา เขาจะต้องเรียนภาษา [SCOPE.sCulture('primary_culture').GetNameNoFormatting] และผ่านการสอบที่เขียนด้วยภาษา [SCOPE.sCulture('primary_culture').GetNameNoFormatting] เราไม่สามารถผ่อนปรนได้ในเวลานี้"\n\nผู้หญิงคนนั้นตอบเป็นภาษา [SCOPE.sCulture('minority_culture').GetNameNoFormatting] ลูกชายของเธอซึ่งมีสีหน้าขอโทษ ถ่ายทอดคำพูดของเธอเป็นภาษาของเจ้าหน้าที่\n\n"แล้วการเรียนภาษา [SCOPE.sCulture('minority_culture').GetNameNoFormatting] ล่ะ? พวกเราหลายคนที่นี่ และนั่นคือสิ่งที่เราพูดที่บ้าน หากไม่มีชั้นเรียนภาษา [SCOPE.sCulture('minority_culture').GetNameNoFormatting] เขาจะลืมมันเมื่อเขาออกจากบ้าน และสูญเสียความเชื่อมโยงทั้งหมดกับครอบครัวของเขา"\n\n"คำแนะนำของข้าพเจ้าที่มีต่อท่านสุภาพสตรี คือการเรียนภาษา [SCOPE.sCulture('primary_culture').GetNameNoFormatting] ท่านเป็นพลเมือง [ROOT.GetCountry.GetAdjectiveNoFormatting] ไม่ใช่หรือ?""
+national_awakening.7.a: "พวกเขาต้องกลายเป็น [SCOPE.sCulture('primary_culture').GetCustom('getPluralDemonym')] อย่างแท้จริง"
+national_awakening.7.b: "ไม่มีอะไรที่พวกเขาต้องกลัว"
+
+modifier_national_awakening_village_schooling: "การศึกษาในหมู่บ้าน"
+modifier_national_awakening_teaching_expenses: "ค่าใช้จ่ายในการสอน"
+modifier_national_awakening_luminaries: "กวีแห่งชาติผู้ทรงเกียรติ"
+modifier_national_awakening_national_epic_prestige: "มหากาพย์แห่งชาติ"
+modifier_national_awakening_national_epic: "มหากาพย์แห่งชาติ"
+modifier_national_awakening_tech_spread: "การแปลภาษาพื้นถิ่น"
+modifier_national_awakening_domestic_works: "การพิมพ์ภาษาพื้นถิ่น"
+modifier_national_awakening_romantic_nationalism_prestige: "จินตนิยมชาตินิยม"
+modifier_national_awakening_romantic_nationalism_throughput: "สัญลักษณ์ประจำชาติ"
+modifier_national_awakening_roots_of_the_nation: "ให้เกียรติชาวบ้าน"
+modifier_national_awakening_folklore: "การศึกษาคติชน"
+modifier_national_awakening_intense_assimilation_programs: "นโยบายการกลืนชาติอย่างเข้มข้น"
+modifier_national_awakening_lessened_assimilation: "ปฏิเสธนโยบายการกลืนชาติ"
+
+support_separatism_nationalist_propaganda: "โฆษณาชวนเชื่อชาตินิยมข้ามพรมแดน"
+
+bosnian_epic_loc: "ฮาซานากินิกา"
+montenegrin_epic_loc: "พวงมาลาภูเขา"
+serbian_epic_loc: "ยุทธการที่โคโซโว"
+croatian_epic_loc: "จูดิตา"
+hungarian_epic_loc: "ภัยพิบัติแห่งซิเกต"
+romanian_epic_loc: "มิโอริตซา"
+slovene_epic_loc: "พิธีล้างบาปที่ซาวิคา"
+bulgarian_epic_loc: "มหากาพย์ของผู้ที่ถูกลืม"
+greek_epic_loc: "โอดิสซีย์"
+albanian_epic_loc: "ผึ้งอัลบาเนีย"
+national_epic_loc: "มหากาพย์แห่งชาติ"
+
+shelved_too_soon_ago_tt: "เรา #b ไม่ได้#! พับเก็บข้อเสนอนี้ไปเมื่อเร็วๆ นี้"
+
+je_danubian_federation: "ทางออกสหพันธรัฐ"
+je_danubian_federation_reason: "ความขัดแย้งระหว่างเชื้อชาติต่างๆ มากมายของ [ROOT.GetCountry.GetName] เป็นอันตรายต่อบูรณภาพของจักรวรรดิมาช้านาน ผู้สนับสนุนสิทธิของเชื้อชาติต่างๆ ได้เรียกร้องให้มีการจัดตั้งสหพันธรัฐในรูปแบบต่างๆ สำหรับจักรวรรดิมานานแล้ว และในช่วงไม่กี่ปีที่ผ่านมาพวกเขาได้ติดต่อกับสมาชิกของ [SCOPE.gsInterestGroup('armed_forces_ig').GetName] ที่สนใจในการปฏิรูปอย่างรุนแรงในนามของการรักษาไว้ซึ่งราชวงศ์ #b $dyn_c_usga$#! ที่ถูกเสนอ ซึ่งเป็นข้อเสนอล่าสุดในบรรดาข้อเสนอเหล่านี้ จะยกเลิกดินแดนในพระองค์แบบเก่า และแทนที่ด้วยรัฐที่ปกครองตนเองซึ่งคัดเลือกมาตามสายชาติพันธุ์\n\nข้อเสนอนี้ถูกต่อต้านจากนักการเมือง [GetCulture('hungarian').GetName] ที่คัดค้านการแบ่งส่วนฮังการีในประวัติศาสตร์ตามที่เสนอ ตลอดจนประชากร [GetCulture('south_german').GetName] ซึ่งมีแนวโน้มที่จะกลายเป็นชนกลุ่มน้อยในรัฐที่ไม่ใช่เยอรมัน"
+
+austria_federation.1.t: "ข้อเสนอ [SelectLocalization(SCOPE.sCharacter('relevant_character').IsValid, SCOPE.sCharacter('relevant_character').GetLastName, 'สหพันธรัฐ')]"
+austria_federation.1.d: "[SCOPE.sCharacter('relevant_character').GetFullName] ผู้สนับสนุนสิทธิเชื้อชาติชาว [SCOPE.sCharacter('relevant_character').GetCulture.GetName] ได้นำเสนอข้อเสนอสำหรับการจัดระเบียบจักรวรรดิใหม่ให้เป็นรัฐสหพันธรัฐที่มีหลายชาติพันธุ์ ข้อเสนอของ [SCOPE.sCharacter('relevant_character').GetHerHis|U] ได้รับความนิยมในหมู่ผู้ร่วมงานที่มีแนวคิดคล้ายคลึงกันของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]"
+austria_federation.1.d_mil: "[SCOPE.sCharacter('relevant_character').GetFullName] บุคคลผู้มีอิทธิพลภายใน [SCOPE.sCharacter('relevant_character').GetInterestGroup.GetName] ได้นำเสนอข้อเสนอเพื่อฟื้นฟูอำนาจของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ผ่านการจัดตั้งสหพันธรัฐจักรวรรดิ ข้อเสนอของ [SCOPE.sCharacter('relevant_character').GetHerHis|U] ได้รับความนิยมในหมู่สมาชิกราชสำนักที่มีแนวคิดคล้ายคลึงกัน"
+austria_federation.1.f: ""จากมุมมองนี้ มันไม่ใช่คำถามของ "การล่มสลาย" แต่เป็นการจัดระเบียบใหม่ การเกิดใหม่ของ [ROOT.GetCountry.GetNameNoFormatting] หากเพียงแต่ทุกคนที่ห่วงใยจักรวรรดินี้อย่างจริงใจ แม้ในความปรารถนาอันมืดมนของพวกเขา จะตระหนักอย่างเต็มที่ถึงหนทางที่ถูกต้องข้างหน้า ประการแรก ไม่เป็นความจริงที่ว่ามีเพียงรัฐชาติที่เป็นอิสระเท่านั้นที่มีสิทธิ์ดำรงอยู่ $SWI$ ตัวอย่างที่ถูกอ้างถึงบ่อยครั้งและถูกต้อง เป็นประเภทของรัฐที่มีเชื้อชาติผสม และไม่มีใครต้องการปฏิเสธสิทธิ์ในการดำรงอยู่ของมันอย่างสมเหตุสมผล ในความเป็นจริง ในจักรวรรดิของเรา กระบวนการทางประวัติศาสตร์เป็นเพียงการดิ้นรนเพื่อรูปแบบความสัมพันธ์ระหว่างรัฐชาติที่ทันสมัยซึ่งสอดคล้องกับความต้องการที่เพิ่งตื่นขึ้นใหม่"\n\n— Aurel Popovici, #italic สหรัฐออสเตรียอันยิ่งใหญ่#!"
+austria_federation.1.a: "นี่คือการปฏิรูปที่ [ROOT.GetCountry.GetNameNoFormatting] ต้องการ"
+austria_federation.1.b: "เราไม่สามารถหวังที่จะจัดการเรื่องนี้ได้ในตอนนี้"
+modifier_endorse_popovici_proposal: "รับรองข้อเสนอ"
+modifier_shelve_popovici_proposal: "พับเก็บข้อเสนอ"
+
+austria_federation.2.t: "เส้นทางอื่น"
+austria_federation.2.d: "การประกาศของ [ROOT.GetCountry.GetName] ได้สถาปนาสหภาพที่ไม่เกี่ยวกับชาติเป็นทางเลือกที่มั่นคงแทนที่รูปแบบรัฐชาติที่แพร่หลาย ในขณะที่ผู้อื่นอาจได้รับความชอบธรรมจากสายเลือดร่วมกัน เราจะดึงความแข็งแกร่งของเราจากราชวงศ์และความหลากหลายของผู้คนของเรา"
+austria_federation.2.f: ""จงชื่นชมยินดี เปลวไฟอันเจิดจ้าของพระเจ้า\nธิดาแห่งเอลิเซียม\nด้วยความปิติยินดีอันร้อนแรง เทวี\nเราเข้าใกล้สักการสถานของท่าน!\nเวทมนตร์ของท่านรวมเป็นหนึ่งอีกครั้ง\nผู้ซึ่งธรรมเนียมอันเข้มงวดได้พรากจากไป\nมนุษย์ทุกคนจะกลายเป็นพี่น้องกัน\nภายใต้ปีกที่ปกป้องของท่าน"\n\n— ฟรีดริช ชิลเลอร์, "บทกวีแห่งความปิติยินดี""
+austria_federation.2.a: "จักรวรรดิรวมประชาชนทั้งหมดไว้ด้วยกัน"
+austria_federation.2.b: "ไชโยสามครั้งแด่จักรพรรดิของประชาชน!"
+
+austria_federation.3.t: "ปัญหาโบฮีเมีย"
+austria_federation.3.desc: "เป็นเวลาหลายร้อยปีที่ดินแดนของอดีตราชบัลลังก์โบฮีเมียมีประชากรทั้ง [SCOPE.sCulture('czech_culture').GetName] และ [GetCulture('south_german').GetName] หากจะมีการจัดตั้งรัฐ [GetCulture('czech').GetNameNoFormatting] ภายในสหพันธรัฐ จะต้องแก้ไขปัญหาของชาวเยอรมันโบฮีเมียและโมเรเวีย"
+austria_federation.3.f: ""ทำไมแผนที่ถึงมีลักษณะเช่นนั้น? มันเป็นรูปทรงที่แปลกใช่ไหม?"\n\n"ชาวโบฮีเมียเชิญพวกเขาเข้ามา เมื่อหลายร้อยปีก่อน ตอนนั้นไม่สำคัญว่าจะเป็นชาวเยอรมันหรือชาวเช็ก ทุกคนเท่าเทียมกันภายใต้พระเจ้าและกษัตริย์ ถ้าเจ้าถามข้า พวกเขาทั้งคู่ควรโทษพวกโปรเตสแตนต์""
+austria_federation.3.a: "ชาวเยอรมันโบฮีเมียและโมเรเวียต้องมีรัฐของตนเอง"
+austria_federation.3.b: "โบฮีเมียจะถูกรวมเป็นหนึ่ง โดยมีชาวเยอรมันเป็นพลเมืองที่เท่าเทียมกัน"
+austria_federation.3.c: "หากชาวเยอรมันอาจมีเอกราช ชาวเช็กก็อาจมีสโลวาเกีย"
+austria_federation.3.d: "เชโกสโลวาเกียจะถูกรวมเป็นหนึ่ง โดยไม่มีข้อแม้ใดๆ"
+
+austria_federation.4.t: "ชะตากรรมของสโลวาเกีย"
+austria_federation.4.desc: "ดินแดนที่ประชากร [SCOPE.sCulture('slovak_culture').GetName] อาศัยอยู่มีความสัมพันธ์กับฮังการีมานาน การคิดที่จะแยก [SelectLocalization(SCOPE.sState('slovakia_state').IsValid, SCOPE.sState('slovakia_state').GetName, 'STATE_SLOVAKIA')] ออกจากฮังการีจะสร้างความโกรธเคืองให้กับกลุ่มชาตินิยม [GetCulture('hungarian').GetName] อย่างแน่นอน แต่อาจจะช่วยรักษาความน่าเชื่อถือของโครงการของเรากับประชาชนชาวสลาฟตะวันตกอื่นๆ"
+austria_federation.4.f: ""มันเคยเป็นเมืองหลวงของฮังการี ท่านควรระมัดระวังในเรื่องนี้"\n\n"แล้วชาวสโลวักได้ร้องขอให้มันเป็นเมืองหลวงของฮังการีหรือไม่? ทำไมพวกเขาถึงควรถูกกีดกันเพราะฮังการี? เราควรพิจารณาความคิดเห็นของผู้ที่อาศัยอยู่ในภูมิภาคนี้ และพวกเขาเพียงผู้เดียว ข้าพเจ้าเริ่มเบื่อหน่ายกับ realpolitik (การเมืองเชิงปฏิบัติ) แล้ว""
+austria_federation.4.a: "จัดตั้งรัฐ [SCOPE.sCulture('slovak_culture').GetName]"
+austria_federation.4.b: "ตั้งเงื่อนไขให้รัฐ [SCOPE.sCulture('slovak_culture').GetName] มีเอกราชสำหรับชาวเยอรมันซิปเซอร์"
+austria_federation.4.c: "สโลวาเกียจะยังคงเป็นส่วนหนึ่งของฮังการี"
+austria_federation.4.d: "รับรองรัฐร่วมสำหรับชาวเช็กและชาวสโลวัก"
+
+austria_federation.5.t: "อนาคตของกาลิเซีย"
+austria_federation.5.desc: "ภูมิภาคกาลิเซียเป็นสิ่งที่ [ROOT.GetCountry.GetNameNoFlag] ได้รับจากการแบ่งส่วนโปแลนด์ ในขณะที่ดินแดนนี้ถูกครอบงำโดยขุนนาง [SCOPE.sCulture('polish_culture').GetName] มาแต่ดั้งเดิม แต่ส่วนตะวันออกส่วนใหญ่มีชาว [GetCulture('ukrainian').GetName] เป็นประชากรส่วนใหญ่ เพื่อให้ได้รับการสนับสนุนจาก [SCOPE.sCulture('polish_culture').GetNameNoFormatting] เราต้องจัดให้มีการแบ่งส่วนที่เหมาะสม"
+austria_federation.5.f: ""ท่านคิดอย่างไร? เราจะขีดเส้นแบ่งที่ตรงไหน?"\n\n"ชาวรูทีเนียมีความคาดหวังต่ำกว่าชาวโปล การแบ่งแยกตะวันออกจากตะวันตกอย่างเรียบร้อยจะทำให้พวกเขาพอใจ แต่จะทำให้ชาวโปลโกรธ ซึ่งคาดหวังมากกว่านั้นโดยธรรมชาติ มอบเลมเบิร์กให้ชาวโปล และชาวรูทีเนียอาจยังคงเต็มใจที่จะตามใจเราเพื่อแลกกับสัมปทานอื่น ข้าพเจ้าไม่อิจฉางานของท่าน แต่ก็อาจพิสูจน์ได้ว่าเป็นไปได้""
+austria_federation.5.a: "จำกัดรัฐ [GetCulture('polish').GetName] ให้อยู่ที่กาลิเซียตะวันตก"
+austria_federation.5.b: "แบ่งส่วนกาลิเซีย โดยให้ลวูฟอยู่ภายใต้อำนาจของ [GetCulture('polish').GetName]"
+austria_federation.5.c: "รักษากาลิเซียทั้งหมดไว้เป็นรัฐ [GetCulture('polish').GetName]"
+
+austria_federation.6.t: "การแบ่งส่วนฮังการี"
+austria_federation.6.desc: "พรมแดนดั้งเดิมของฮังการีรวมถึงภูมิภาคที่ไม่ใช่ [SCOPE.sCulture('hungarian_culture').GetName] ขนาดใหญ่จำนวนมาก เราต้องเลือกระหว่างการเอาใจชาว [SCOPE.sCulture('hungarian_culture').GetName] หรือการแบ่งส่วนฮังการีและกระตุ้นให้เกิดการต่อต้านจาก [SCOPE.sCulture('hungarian_culture').GetNameNoFormatting] ต่อโครงการสหพันธรัฐ"
+austria_federation.6.desc_dual: "ชาติ [SCOPE.sCulture('hungarian_culture').GetName] เป็นครึ่งหนึ่งที่เท่าเทียมกันของจักรวรรดิของเรามานาน ปกครองเหนือดินแดนที่หลากหลายอย่างมากโดยไม่มีการตรวจสอบ เราต้องเลือกระหว่างการเอาใจ [SCOPE.sCountry('hungary_scope').GetNameNoFlag] หรือการให้สัญชาติของตนมีรัฐของตนเองและกระตุ้นให้เกิดปฏิกิริยาจาก [SCOPE.sCulture('hungarian_culture').GetNameNoFormatting]"
+austria_federation.6.f: ""ข้าพเจ้ามักกังวลว่าแผนนี้จะใช้การไม่ได้ ชาวฮังการีจะไม่ก่อกบฏหรือ?"\n\n"นายพลชาวจีนคนหนึ่งล่าช้าเพราะฝนตก และถามผู้ช่วยของเขาว่าบทลงโทษสำหรับการมาสายคืออะไร "ความตาย" เขาตอบ แล้วเขาก็ถามถึงบทลงโทษสำหรับการก่อกบฏ - เหมือนกันแน่นอน และนั่นคือวิธีที่ราชวงศ์ล่มสลาย สถานการณ์ที่เรามีกับชาวฮังการีก็เหมือนกัน หากพวกเขาจะก่อกบฏเพียงเพราะสัมปทานที่เล็กที่สุด ทำไมเราไม่ควรผลักดันสิ่งที่ใหญ่ที่สุด?""
+austria_federation.6.a: "รักษาฮังการีในประวัติศาสตร์ไว้ภายในสหพันธรัฐ"
+austria_federation.6.b: "[GetCulture('hungarian').GetCustom('getPluralDemonym')] ต้องยอมสละสโลวาเกียเท่านั้น"
+austria_federation.6.c: "แบ่งส่วนโครเอเชียและทรานซิลเวเนียออกจากฮังการี"
+austria_federation.6.d: "ลดขนาดฮังการีให้เหลือเพียงดินแดนที่มีชาวฮังการีเป็นส่วนใหญ่"
+
+austria_federation.7.t: "ดินแดนสโลวีน"
+austria_federation.7.desc: "ชาว [SCOPE.sCulture('slovene_culture').GetName] ซึ่งส่วนใหญ่อาศัยอยู่ในภูมิภาค [SCOPE.sState('slovenia_scope').GetName] เป็นหนึ่งในหลายสัญชาติชาวสลาฟใต้ของจักรวรรดิของเรา เราต้องพิจารณาว่ารัฐ [SCOPE.sCulture('slovene_culture').GetName] จะเป็นหนึ่งในหลายรัฐของชาวสลาฟใต้ หรือจะถูกรวมเข้ากับประชาชนอื่นๆ ที่คล้ายคลึงกัน"
+austria_federation.7.desc_istria: "การอ้างสิทธิ์ของ [SCOPE.sCulture('slovene_culture').GetName] ต่อ [SelectLocalization(SCOPE.sState('istria_scope').IsValid, SCOPE.sState('istria_scope').GetName, 'STATE_ISTRIA')] ทางตอนใต้ของจักรวรรดิของเราขัดแย้งกับการอ้างสิทธิ์ของทั้งชาว [GetCulture('croat').GetName] และชาว [GetCulture('north_italian').GetName] นอกจากนี้ยังมีคำถามว่ารัฐ [SCOPE.sCulture('slovene_culture').GetName] จะเป็นหนึ่งในหลายรัฐของชาวสลาฟใต้ หรือจะถูกรวมเข้ากับประชาชนอื่นๆ ที่คล้ายคลึงกัน"
+austria_federation.7.f: ""ตอนนี้ ถ้าท่านดูที่ชายฝั่ง ท่านจะเห็นว่าทางใต้ส่วนใหญ่เป็นชาวโครเอเชีย และทางเหนือเป็นชาวอิตาลี ส่วนของชาวสโลวีนอยู่ตรงกลาง มันค่อนข้างจะยุ่งเหยิง แต่ข้าพเจ้าคิดว่าเราสามารถคลี่คลายมันได้ก่อนอาหารกลางวัน ซิสติอานาเป็นท่าเรือที่ดีพอใช่หรือไม่?""
+austria_federation.7.a: "รัฐสโลวีนจะขยายไปถึงทะเล"
+austria_federation.7.b1: "สนับสนุนการอ้างสิทธิ์ของโครเอเชียและอิตาลีต่อ [SelectLocalization(SCOPE.sState('istria_scope').IsValid, SCOPE.sState('istria_scope').GetName, 'STATE_ISTRIA')]"
+austria_federation.7.b2: "สร้างรัฐสโลวีนใน [SCOPE.sState('slovenia_scope').GetName]"
+austria_federation.7.c: "มีรัฐสลาฟเพียงพอแล้วในจักรวรรดิของเรา"
+austria_federation.7.d: "อนุมัติสหภาพสโลวีน-โครแอต โดยไม่มีดินแดนเยอรมันและอิตาลี"
+austria_federation.7.e: "รับรองรัฐสำหรับชาวสลาฟใต้ทั้งหมดภายในสหพันธรัฐ"
+
+austria_federation.8.t: "ไตรราชอาณาจักร"
+austria_federation.8.desc: "ดินแดนในพระองค์ที่ชาว [SCOPE.sCulture('croat_culture').GetName] อาศัยอยู่ได้ถูกแบ่งแยกระหว่างเขตอำนาจของ [ROOT.GetCountry.GetNameNoFlag] และ [GetCulture('hungarian').GetName] นับตั้งแต่เราได้ดินแดนเดิมของเวนิสมา หากเราต้องการทำให้ [SCOPE.sCulture('croat_culture').GetCustom('getPluralDemonym')] พึงพอใจ เราต้องรวมชาว [SCOPE.sCulture('croat_culture').GetNameNoFormatting] ทั้งหมดให้อยู่ภายใต้รัฐ [SCOPE.sCulture('croat_culture').GetNameNoFormatting] เดียว"
+austria_federation.8.desc_triune: "การสถาปนา [SelectLocalization(SCOPE.sCountry('croatia_scope').IsValid, SCOPE.sCountry('croatia_scope').GetName, 'CRO')] ได้ตอบสนองข้อเรียกร้องที่มีมานานของ [SCOPE.sCulture('croat_culture').GetName] ในการรวมผู้คนของพวกเขาไว้ภายใต้การปกครองเดียว บัดนี้เราต้องพิจารณาว่ารัฐ [SCOPE.sCulture('croat_culture').GetName] จะเป็นหนึ่งในหลายรัฐของชาวสลาฟใต้ หรือจะถูกรวมเข้ากับประชาชนอื่นๆ ที่คล้ายคลึงกัน"
+austria_federation.8.f: "คำถามเรื่องชาวสลาฟใต้นั้นยากพอที่จะทำให้เป็นโรคกระเพาะได้ ฮังการีเป็นหนามยอกอก [ROOT.GetCountry.GetCapital.GetCityHubName] มานานพอที่จะทำให้นักสำรวจลังเลที่จะเสนอให้มีฝ่ายบริหารที่ทรงอำนาจอีกแห่ง แต่โอกาสที่จะมีอิลลิเรียที่ทั้งทรงพลังและภักดีอย่างไม่เปลี่ยนแปลง... อาจจะ อาจจะ ถ้าทุกอย่างเป็นไปอย่างถูกต้อง"
+austria_federation.8.a: "จำกัดรัฐโครเอเชียไว้ที่โครเอเชียของ [ROOT.GetCountry.GetAdjective]"
+austria_federation.8.b: "รักษาไตรราชอาณาจักรที่มีอยู่ไว้ภายในสหพันธรัฐ"
+austria_federation.8.c: "รวมดินแดนโครแอตภายใต้ไตรราชอาณาจักร"
+austria_federation.8.d: "จัดตั้งสหภาพระหว่างดินแดนสโลวีนและโครแอต"
+austria_federation.8.e: "รับรองรัฐสำหรับชาวสลาฟใต้ทั้งหมดภายในสหพันธรัฐ"
+
+austria_federation.9.t: "ดินแดนโพ้นป่า"
+austria_federation.9.desc: "ดินแดนในพระองค์ที่ชาว [SCOPE.sCulture('romanian_culture').GetName] อาศัยอยู่เป็นหนึ่งในดินแดนที่หลากหลายที่สุดในจักรวรรดิของเรา การจัดตั้งดินแดน [SCOPE.sCulture('romanian_culture').GetNameNoFormatting] ใดๆ ก็ตามจะสร้างความตื่นตระหนกให้กับกลุ่มชาตินิยม [GetCulture('hungarian').GetName] อย่างแน่นอน และกลุ่มชาว [GetCulture('south_german').GetName] ที่กระจัดกระจายทั่วภูมิภาคก็กังวลเกี่ยวกับเอกราช"
+austria_federation.9.f: ""เราต้องการเขตปกครองตนเองอย่างน้อยสามแห่งที่นี่ หรืออาจจะมากกว่านั้น บรรดาชาวเยอรมันเหล่านี้มาจากไหนกันหมด?"\n\n"เราให้พวกเขามาตั้งรกรากที่นี่—เมื่อไม่นานมานี้เอง หลังสงครามครั้งสุดท้ายกับพวกเติร์ก ดูเมื่อพวกเขากำลังกลับมาหลอกหลอนเราเป็นครั้งสุดท้ายแล้วล่ะ""
+austria_federation.9.a: "มอบบานัตและทรานซิลเวเนียทั้งหมดให้แก่รัฐโรมาเนีย"
+austria_federation.9.b: "มอบทุกสิ่งให้แก่รัฐโรมาเนีย ยกเว้นดินแดนเซเกเลอร์"
+austria_federation.9.c: "ทรานซิลเวเนียเป็นของโรมาเนีย แต่บานัตเป็นของเยอรมัน"
+austria_federation.9.d: "ลดขนาดรัฐโรมาเนียให้เหลือเพียงตอนใต้ของทรานซิลเวเนีย"
+austria_federation.9.e: "ทรานซิลเวเนียทั้งหมดเป็นของฮังการีอย่างเพิกถอนไม่ได้"
+
+austria_federation.10.t: "ชายขอบตะวันตก"
+austria_federation.10.desc: "กระแสชาตินิยมที่พัดผ่านคาบสมุทรอิตาลีได้พรากดินแดนอิตาลีส่วนใหญ่ของเราไปแล้ว หากต้องการได้รับการสนับสนุนจากประชากร [SCOPE.sCulture('north_italian_culture').GetName] ที่เหลืออยู่ จะต้องแก้ไขข้อขัดแย้งที่ค้างคาระหว่างดินแดนอิตาลี [GetCulture('slovene').GetName] และ [GetCulture('south_german').GetName]"
+austria_federation.10.desc_lomven: "ชาว [SCOPE.sCulture('north_italian_culture').GetName] เป็นหนึ่งในสัญชาติที่มีอิทธิพลมากที่สุดในจักรวรรดิ เนื่องจากจำนวนประชากรและพลังทางเศรษฐกิจของดินแดนในพระองค์ของอิตาลี หากต้องการได้รับการสนับสนุนจากพวกเขาในการจัดตั้งสหพันธรัฐ จะต้องแก้ไขข้อขัดแย้งที่ค้างคาระหว่างดินแดนอิตาลี [GetCulture('slovene').GetName] และ [GetCulture('south_german').GetName]"
+austria_federation.10.f: ""ข้าพเจ้าได้รับจดหมายจากกองทัพเรือ มันขอให้ข้าพเจ้าใจกว้างต่อชาวอิตาลี ในนามของจำนวนการรับสมัคร"\n\n"ข้าพเจ้าไม่แปลกใจเลย พวกเขาเป็นสถาบันของอิตาลีจริงๆ"\n\n"ข้าพเจ้ายังได้รับจดหมายจากปาแลร์โม ฉบับนั้นขอให้ข้าพเจ้า... เอ่อ ข้าพเจ้าจะไม่พูดซ้ำที่นี่"\n\n"ข้าพเจ้าเกลียดที่จะพูด แต่เรื่องนั้นยิ่งกว่าอิตาลีเสียอีก""
+austria_federation.10.a: "เทรนโตและตรีเยสเตจะเป็นของอิตาลีทั้งคู่"
+austria_federation.10.b: "เทรนโตจะเป็นของอิตาลี แต่ตรีเยสเตเป็นของสลาฟ"
+austria_federation.10.c: "ตรีเยสเตเพียงอย่างเดียวก็เพียงพอแล้ว"
+austria_federation.10.d: "ลอมบาร์ดี-เวเนเทีย ก็เป็นการเป็นตัวแทนที่เพียงพอแล้ว"
+austria_federation.10.e: "ประชากรที่น้อยเช่นนี้ไม่สมควรได้รับรัฐของตนเอง"
+
+austria_federation.11.t: "ดินแดนชายแดน"
+austria_federation.11.desc: "ประชากร [SCOPE.sCulture('ukrainian_culture').GetName] ของ [SelectLocalization(SCOPE.sState('east_galicia_state').IsValid, SCOPE.sState('east_galicia_state').GetName, 'STATE_EAST_GALICIA')] นับตั้งแต่สมัยเครือจักรภพ ถูกปกครองโดยชนชั้นสูง [GetCulture('polish').GetName] ประชากรส่วนใหญ่ที่เป็นชาว [GetCulture('polish').GetNameNoFormatting] ของเมือง [SelectLocalization(SCOPE.sState('east_galicia_state').IsValid, SCOPE.sState('east_galicia_state').GetCityHubName, 'HUB_NAME_STATE_EAST_GALICIA_city_polish')] ได้ร้องขอเอกราชภายใต้รัฐ [GetCulture('polish').GetNameNoFormatting] การยอมรับจะช่วยเอาใจ [GetCulture('polish').GetCustom('getPluralDemonym')] แต่ก็จะปฏิเสธเครื่องมือทางเศรษฐกิจที่สำคัญของรัฐ [SCOPE.sCulture('ukrainian_culture').GetNameNoFormatting]"
+austria_federation.11.f: ""กาลิเซียรึ? ที่นั่นมีพลวัตที่แปลกประหลาดอยู่ บรรดาขุนนางต่างเกลียดชัง [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ทว่าพวกชาวนากลับเทิดทูน[ROOT.GetCountry.GetRuler.GetHerHim] ครั้งล่าสุดที่พวกขุนนาง—ซึ่งส่วนใหญ่เป็นชาวโปแลนด์—พยายามจะก่อกบฏ พวกชาวนาได้บุกเข้าทำลายคฤหาสน์และจับพวกเขาแขวนคอ พวกเราจึงจำเป็นต้องส่งกองทัพเข้าไปเพื่อปกป้องกลุ่มคนที่จะเป็นกบฏเหล่านั้น หากมีใครมาถามข้า ข้าจะบอกว่านั่นคือสิ่งที่ทำให้ชาวรูทีเนียได้รับรัฐของตนเองในตอนนั้นเลยทีเดียว""
+austria_federation.11.a: "มอบกาลิเซียตะวันออกทั้งหมดให้แก่รัฐยูเครน"
+austria_federation.11.b: "สร้างรัฐยูเครนในกาลิเซียตะวันออก โดยให้ลวูฟอยู่ภายใต้อำนาจของโปแลนด์"
+austria_federation.11.c: "เสนอบูโควินาให้แก่ชาวยูเครนเพื่อแลกกับลวูฟของโปแลนด์"
+austria_federation.11.d: "กาลิเซียทั้งหมดเป็นดินแดนของโปแลนด์"
+
+austria_federation.12.t: "ชาวเซิร์บแห่ง [SelectLocalization(SCOPE.sState('vojvodina_state').IsValid, SCOPE.sState('vojvodina_state').GetName, 'STATE_DELVIDEK_serbian')]"
+austria_federation.12.desc: "รัฐ [SCOPE.sState('vojvodina_state').GetName] เป็นศูนย์กลางของวัฒนธรรม [SCOPE.sCulture('serb_culture').GetName] มาช้านาน ประชากร [SCOPE.sCulture('serb_culture').GetNameNoFormatting] ในภูมิภาคได้ร้องขอการก่อตั้งรัฐ [SCOPE.sCulture('serb_culture').GetNameNoFormatting] โดยมีเมืองหลวงอยู่ที่ [SCOPE.sState('vojvodina_state').GetCityHubName] ข้อเสนอนี้ถูกต่อต้านโดยชุมชน [GetCulture('hungarian').GetName] และ [GetCulture('south_german').GetName] ในท้องถิ่น"
+austria_federation.12.f: ""เมื่อคุณเปิดเผยข้อเสนอ จำไว้ว่ามีเพียงชาวฮังการีเท่านั้นที่เรียกที่นี่ว่า อุยวิเดก (Újvidék) คนอื่นๆ ล้วนเรียกว่า โนวิซาด (Novi Sad) ส่วนสำหรับพวกเราคือ นอยซัทซ์ (Neusatz)"\n\nพนักงานรังวัดขีดฆ่าชื่อนั้นออก "เป็นภูมิภาคที่ค่อนข้างยุ่งเหยิงใช่ไหมครับ?"\n\n"ยุ่งเหยิงยิ่งกว่าที่คุณจะจินตนาการได้เสียอีก ครั้งหนึ่งพวกเขาเคยเรียกเมืองนั้นว่า เอเธนส์แห่งเซอร์เบีย—หากเราตัดสินใจเข้าข้างพวกเขา มันก็สามารถกลับมาเป็นเช่นนั้นได้อีกครั้ง""
+austria_federation.12.a: "แบ่งแยก [SCOPE.sState('vojvodina_state').GetNameNoFormatting] ออกจากฮังการีเพื่อเป็นรัฐของเซอร์เบีย"
+austria_federation.12.b: "[SCOPE.sState('vojvodina_state').GetNameNoFormatting] ต้องยังคงอยู่ภายในฮังการี"
+austria_federation.12.c: "รับรองรัฐสำหรับชาวสลาฟใต้ทั้งหมดภายในสหพันธรัฐ"
+
+croats_are_fine_tt: "เนื่องจาก #b ไตรราชอาณาจักร#! ได้รับการสถาปนาแล้ว: #indent_newline:3 \n• [GetCulture('croat').GetName] จะ #b ไม่#! เป็น [Concept('concept_disqualified_culture','$concept_disqualified_culture_short$')] จาก [Concept('concept_integrated_culture','$concept_integrated_culture_process$')] ในอนาคต#!"
+because_hungarian_anger_is_low_tt: "เนื่องจาก #b ฮังการี#! มี [concept_liberty_desire] หรือ [Concept('concept_radical', '$concept_radicalism$')] ต่ำ: #indent_newline:3 \n• [GetCulture('hungarian').GetName] จะ #b ไม่#! เป็น [Concept('concept_disqualified_culture','$concept_disqualified_culture_short$')] จาก [Concept('concept_integrated_culture','$concept_integrated_culture_process$')] ในอนาคต"
+because_hungarian_anger_is_high_tt: "เนื่องจาก #b ฮังการี#! มี [concept_liberty_desire] หรือ [Concept('concept_radical', '$concept_radicalism$')] สูง: #indent_newline:3 \n• [GetCulture('hungarian').GetName] จะเป็น [Concept('concept_disqualified_culture','$concept_disqualified_culture_short$')] จาก [Concept('concept_integrated_culture','$concept_integrated_culture_process$')] ในอนาคต\n• [GetPlayer.MakeScope.ScriptValue('small_radicals')|-=1%] ของ [Concept('concept_pop', '$concept_pops$')] [GetCulture('hungarian').GetName] ใน [ROOT.GetCountry.GetNameNoFlag] และ [concept_personal_union] และ [concept_crown_land] [Concept('concept_subject', '$concept_subjects$')] ที่ไม่ใช่ [GetCulture('hungarian').GetName] จะกลายเป็น [concept_radical] มากขึ้น#!#!"
+because_lombardy_venetia_tt: "เนื่องจาก [ROOT.GetCountry.GetName] ยังคงรักษา #b ลอมบาร์ดี#! หรือ #b เวเนเทีย#!: #indent_newline:3 \n• [GetCulture('north_italian').GetName] จะถูก [Concept('concept_integrated_culture','$concept_integrated_culture_short$')] ได้สำเร็จ กลายเป็น [Concept('concept_primary_cultures','$concept_primary_culture$')] ของ [ROOT.GetCountry.GetNameNoFlag]#!"
+
+promised_slovakia_to_hungary_tt: "เนื่องจาก #b สโลวาเกีย#! ได้ถูกสัญญาว่าจะมอบให้ #b ฮังการี#! แล้ว ผลกระทบของตัวเลือกนี้จะ #r แย่ลง#!"
+promised_bukovina_to_romania_tt: "เนื่องจาก #b บูโควินา#! ได้ถูกสัญญาว่าจะมอบให้ #b ทรานซิลเวเนีย#! แล้ว: #indent_newline:3 \n• [GetCulture('romanian').GetName] จะเป็น [Concept('concept_disqualified_culture','$concept_disqualified_culture_short$')] จาก [Concept('concept_integrated_culture','$concept_integrated_culture_process$')] ในอนาคต\n• [GetPlayer.MakeScope.ScriptValue('large_radicals')|-=1%] ของ [Concept('concept_pop', '$concept_pops$')] [GetCulture('romanian').GetName] จะกลายเป็น [concept_radical] มากขึ้น#!"
+
+danubian_tradition_traits_tt: "[Concept('concept_culture', '$concept_cultures$')] ของ #bold ยุโรป#! ทั้งหมดที่มี [Concept('concept_homeland','$concept_homelands$')] ใน [Concept('concept_state', '$concept_states$')] ของเราใน [Concept('concept_georegion','$concept_georegions$')] [GetGeographicRegion('region_danubia').GetName], [GetGeographicRegion('region_balkans').GetName], [GetGeographicRegion('region_poland').GetName] หรือ [GetGeographicRegion('region_south_germany').GetName] จะยอมรับ [concept_tradition_trait] แบบ #b ดานูบ (Danubian)#!"
+
+danubian_federation_button_cooldown_tt: "#b ไม่ได้#! ผสมผสาน [concept_culture] ในช่วง #v 180 วัน#! ที่ผ่านมา"
+
+not_already_used_this_interaction_tt: "#b ยังไม่ได้#! ใช้ปฏิสัมพันธ์นี้"
+
+capital_is_in_danubian_states_tt: "[concept_capital_state] อยู่ใน [concept_georegion] [GetGeographicRegion('region_danubia').GetName], [GetGeographicRegion('region_balkans').GetName], [GetGeographicRegion('region_poland').GetName] หรือ [GetGeographicRegion('region_south_germany').GetName]"
+
+modifier_greater_austria: "สหภาพบนลุ่มแม่น้ำดานูบ"
+modifier_greater_austria_character: "จักรพรรดิแห่งปวงชน"
+
+je_danubian_federation_czech_button: "จัดการข้อกังวลของ [GetCulture('czech').GetName]"
+je_danubian_federation_czech_button_desc: "การแบ่งแยกร #b าชบัลลังก์โบฮีเมีย#! เก่าออกเป็นดินแดนในพระองค์ของ #b โบฮีเมีย#!, #b โมเรเวีย#!, และ #b ไซลีเชีย#! เป็นประเด็นที่สร้างความไม่พอใจให้กับกลุ่มชาตินิยม [GetCulture('czech').GetName] มาช้านาน นอกจากนี้ การมีอยู่ของชนกลุ่มน้อย [GetCulture('south_german').GetName] จำนวนมากภายในดินแดน [GetCulture('czech').GetNameNoFormatting] ยังเป็นบ่อเกิดของความตึงเครียดทางชาติพันธุ์อย่างต่อเนื่อง เพื่อผสมผสานภูมิภาคนี้เข้ากับสหพันธรัฐให้สำเร็จ เราต้องหาวิธีแก้ปัญหาเพื่อรวมโบฮีเมียเป็นหนึ่งเดียวโดยไม่ทำให้ชนกลุ่มน้อย [GetCulture('south_german').GetNameNoFormatting] กลายเป็นคนชายขอบ"
+je_danubian_federation_czech_button_integrate_tt: "[Concept('concept_culture', '$concept_cultures$')] ต่อไปนี้อาจถูก [Concept('concept_integrated_culture','$concept_integrated_culture_short$')] ผ่านเหตุการณ์นี้:\n• [GetCulture('czech').GetName]\n• [GetCulture('slovak').GetName]"
+je_danubian_federation_czech_button_disqualify_tt: "[Concept('concept_culture', '$concept_cultures$')] ต่อไปนี้อาจเป็น [Concept('concept_disqualified_culture','$concept_disqualified_culture_short$')] ผ่านเหตุการณ์นี้:\n• [GetCulture('hungarian').GetName]"
+je_danubian_federation_slovak_button_integrate_tt: "[Concept('concept_culture', '$concept_cultures$')] ต่อไปนี้อาจถูก [Concept('concept_integrated_culture','$concept_integrated_culture_short$')] ผ่านเหตุการณ์นี้:\n• [GetCulture('slovak').GetName]\n• [GetCulture('czech').GetName]"
+je_danubian_federation_slovak_button_disqualify_tt: "$je_danubian_federation_czech_button_disqualify_tt$"
+je_danubian_federation_polish_button_integrate_tt: "[Concept('concept_culture', '$concept_cultures$')] ต่อไปนี้อาจถูก [Concept('concept_integrated_culture','$concept_integrated_culture_short$')] ผ่านเหตุการณ์นี้:\n• [GetCulture('polish').GetName]"
+je_danubian_federation_polish_button_disqualify_tt: "[Concept('concept_culture', '$concept_cultures$')] ต่อไปนี้อาจเป็น [Concept('concept_disqualified_culture','$concept_disqualified_culture_short$')] ผ่านเหตุการณ์นี้:\n• [GetCulture('ukrainian').GetName]"
+je_danubian_federation_hungarian_button_integrate_tt: "[Concept('concept_culture', '$concept_cultures$')] ต่อไปนี้อาจถูก [Concept('concept_integrated_culture','$concept_integrated_culture_short$')] ผ่านเหตุการณ์นี้:\n• [GetCulture('hungarian').GetName]\n• [GetCulture('szekely').GetName]"
+je_danubian_federation_hungarian_button_disqualify_tt: "[Concept('concept_culture', '$concept_cultures$')] ต่อไปนี้อาจเป็น [Concept('concept_disqualified_culture','$concept_disqualified_culture_short$')] ผ่านเหตุการณ์นี้:\n• [GetCulture('slovak').GetName]\n• [GetCulture('romanian').GetName]\n• [GetCulture('serb').GetName]\n• [GetCulture('croat').GetName]"
+je_danubian_federation_slovene_button_integrate_tt: "[Concept('concept_culture', '$concept_cultures$')] ต่อไปนี้อาจถูก [Concept('concept_integrated_culture','$concept_integrated_culture_short$')] ผ่านเหตุการณ์นี้:\n• [GetCulture('slovene').GetName]\n• [GetCulture('croat').GetName]\n• [GetCulture('serb').GetName]"
+je_danubian_federation_slovene_button_disqualify_tt: "[Concept('concept_culture', '$concept_cultures$')] ต่อไปนี้อาจเป็น [Concept('concept_disqualified_culture','$concept_disqualified_culture_short$')] ผ่านเหตุการณ์นี้:\n• [GetCulture('north_italian').GetName]\n• [GetCulture('hungarian').GetName]"
+je_danubian_federation_croat_button_integrate_tt: "[Concept('concept_culture', '$concept_cultures$')] ต่อไปนี้อาจถูก [Concept('concept_integrated_culture','$concept_integrated_culture_short$')] ผ่านเหตุการณ์นี้:\n• [GetCulture('slovene').GetName]\n• [GetCulture('croat').GetName]\n• [GetCulture('serB').GetName]"
+je_danubian_federation_croat_button_disqualify_tt: "[Concept('concept_culture', '$concept_cultures$')] ต่อไปนี้อาจเป็น [Concept('concept_disqualified_culture','$concept_disqualified_culture_short$')] ผ่านเหตุการณ์นี้:\n• [GetCulture('hungarian').GetName]"
+je_danubian_federation_romanian_button_integrate_tt: "[Concept('concept_culture', '$concept_cultures$')] ต่อไปนี้อาจถูก [Concept('concept_integrated_culture','$concept_integrated_culture_short$')] ผ่านเหตุการณ์นี้:\n• [GetCulture('romanian').GetName]\n• [GetCulture('szekely').GetName]"
+je_danubian_federation_romanian_button_disqualify_tt: "[Concept('concept_culture', '$concept_cultures$')] ต่อไปนี้อาจเป็น [Concept('concept_disqualified_culture','$concept_disqualified_culture_short$')] ผ่านเหตุการณ์นี้:\n• [GetCulture('szekely').GetName]\n• [GetCulture('hungarian').GetName]"
+je_danubian_federation_north_italian_button_integrate_tt: "[Concept('concept_culture', '$concept_cultures$')] ต่อไปนี้อาจถูก [Concept('concept_integrated_culture','$concept_integrated_culture_short$')] ผ่านเหตุการณ์นี้:\n• [GetCulture('north_italian').GetName]"
+je_danubian_federation_ukrainian_button_integrate_tt: "[Concept('concept_culture', '$concept_cultures$')] ต่อไปนี้อาจถูก [Concept('concept_integrated_culture','$concept_integrated_culture_short$')] ผ่านเหตุการณ์นี้:\n• [GetCulture('ukrainian').GetName]\n• [GetCulture('polish').GetName]"
+je_danubian_federation_ukrainian_button_disqualify_tt: "[Concept('concept_culture', '$concept_cultures$')] ต่อไปนี้อาจเป็น [Concept('concept_disqualified_culture','$concept_disqualified_culture_short$')] ผ่านเหตุการณ์นี้:\n• [GetCulture('polish').GetName]\n• [GetCulture('romanian').GetName]"
+je_danubian_federation_serb_button_integrate_tt: "[Concept('concept_culture', '$concept_cultures$')] ต่อไปนี้อาจถูก [Concept('concept_integrated_culture','$concept_integrated_culture_short$')] ผ่านเหตุการณ์นี้:\n• [GetCulture('serb').GetName]\n• [GetCulture('croat').GetName]\n• [GetCulture('slovene').GetName]"
+je_danubian_federation_serb_button_disqualify_tt: "[Concept('concept_culture', '$concept_cultures$')] ต่อไปนี้อาจเป็น [Concept('concept_disqualified_culture','$concept_disqualified_culture_short$')] ผ่านเหตุการณ์นี้:\n• [GetCulture('hungarian').GetName]"
+
+je_danubian_federation_slovak_button: "จัดการข้อกังวลของ [GetCulture('slovak').GetName]"
+je_danubian_federation_slovak_button_desc: "ดินแดนที่ชาว [GetCulture('slovak').GetName] อาศัยอยู่ได้ถูกจัดระเบียบภายใต้มงกุฎ #b $HUN_ADJ$#! มาช้านาน และด้วยเหตุนี้จึงอยู่ภายใต้นโยบายการทำให้เป็นฮังการี (Magyarization) อย่างเข้มข้น ซึ่งขัดขวางการเติบโตของอัตลักษณ์ประจำชาติของพวกเขา นอกจากนี้ กลุ่มชาตินิยม [GetCulture('czech').GetName] และ [GetCulture('slovak').GetNameNoFormatting] ยังคงรักษาความสัมพันธ์ที่ใกล้ชิดในอดีต โดยบางส่วนสนับสนุนการจัดตั้งหน่วยงาน [GetCulture('czech').GetNameNoFormatting]-[GetCulture('slovak').GetNameNoFormatting] เพื่อผสมผสาน [GetCulture('slovak').GetCustom('getPluralDemonym')] เข้ากับสหพันธรัฐให้สำเร็จ จำเป็นต้องแบ่งแยกภูมิภาคนี้ออกจาก #b ฮังการี#! และหาวิธีแก้ปัญหาสำหรับคำถามที่ยังไม่คลี่คลายของสหภาพ [GetCulture('czech').GetNameNoFormatting]-[GetCulture('slovak').GetNameNoFormatting]"
+
+je_danubian_federation_polish_button: "จัดการข้อกังวลของ [GetCulture('polish').GetName]"
+je_danubian_federation_polish_button_desc: "ภูมิภาค #b กาลิเซีย#! มีผู้คนอาศัยอยู่สองกลุ่มคือ [GetCulture('polish').GetCustom('getPluralDemonym')] และ [GetCulture('ukrainian').GetCustom('getPluralDemonym')] ภูมิภาคนี้ ซึ่งถูกมองว่าเป็นพื้นที่เกษตรกรรมล้าหลังมาช้านาน ยังเป็นสถานที่แห่งความขัดแย้งอันยิ่งใหญ่ระหว่างคนสองกลุ่มนี้ด้วย ในขณะที่ทางตะวันตกของ #b กาลิเซีย#! ส่วนใหญ่เป็นชาว [GetCulture('polish').GetName] แต่ทางตะวันออกส่วนใหญ่เป็นชาว [GetCulture('ukrainian').GetName] โดยมีชนชั้นปกครองที่เป็นชาว [GetCulture('polish').GetNameNoFormatting] มาแต่ดั้งเดิม เพื่อผสมผสานดินแดน [GetCulture('polish').GetNameNoFormatting] ให้สำเร็จ เราต้องตัดสินใจว่าจะแบ่งแยก #b กาลิเซีย#! หรือไม่ และจะรักษาชุมชนชาว [GetCulture('polish').GetNameNoFormatting] ในภาคตะวันออกไว้ได้อย่างไร"
+
+je_danubian_federation_hungarian_button: "จัดการข้อกังวลของ [GetCulture('hungarian').GetName]"
+je_danubian_federation_hungarian_button_desc: "ชาว [GetCulture('hungarian').GetName] มีสถานะสูงในจักรวรรดิมาช้านาน โดยที่ #b $HUN$#! ในประวัติศาสตร์ทั้งหมดถูกจัดเป็นดินแดนในพระองค์ขนาดใหญ่เพียงแห่งเดียว ดินแดนดั้งเดิมของ [GetCulture('hungarian').GetNameNoFormatting] รวมถึงผู้คนชาวสลาฟ เยอรมัน และโรมาเนียจำนวนมาก ซึ่งทั้งหมดอยู่ภายใต้นโยบายการทำให้เป็นฮังการี (Magyarization) โดยฝ่ายบริหาร [GetCulture('hungarian').GetNameNoFormatting] ที่คลั่งชาติ เพื่อผสมผสาน #b ฮังการี#! ให้สำเร็จ เราต้องตัดสินใจว่าดินแดนในประวัติศาสตร์จะถูกแบ่งแยกระหว่างผู้คนกลุ่มต่างๆ อย่างไร หรือจะยังคงอยู่เหมือนเดิม โดยต้องแลกมาด้วยชนกลุ่มน้อย"
+
+je_danubian_federation_slovene_button: "จัดการข้อกังวลของ [GetCulture('slovene').GetName]"
+je_danubian_federation_slovene_button_desc: "ดินแดนที่ชาว [GetCulture('slovene').GetName] อาศัยอยู่ตั้งอยู่ใกล้กับใจกลางเศรษฐกิจของ [ROOT.GetCountry.GetNameNoFlag] ภายในดินแดนในพระองค์ของ #b Littoral#!, #b Carniola#!, และ #b Styria#! กลุ่มชาตินิยม [GetCulture('slovene').GetNameNoFormatting] บางส่วนมีความสัมพันธ์กับขบวนการที่กว้างขึ้นเพื่อเอกภาพของชาวสลาฟใต้มานาน โดยเรียกร้องให้มีหน่วยงานปกครองตนเองที่ครอบคลุมดินแดนของ [GetCulture('slovene').GetCustom('getPluralDemonym')], [GetCulture('croat').GetCustom('getPluralDemonym')], และ [GetCulture('serb').GetCustom('getPluralDemonym')] เพื่อผสมผสานภูมิภาคนี้ให้สำเร็จ เราต้องกำหนดขอบเขตของรัฐ [GetCulture('slovene').GetNameNoFormatting] จากดินแดนในพระองค์ที่มีอยู่สามแห่ง และตอบคำถามเกี่ยวกับรัฐสลาฟใต้ที่อาจรวมเป็นหนึ่งเดียว"
+
+je_danubian_federation_croat_button: "จัดการข้อกังวลของ [GetCulture('croat').GetName]"
+je_danubian_federation_croat_button_desc: "ดินแดน [GetCulture('croat').GetName] ถูกแบ่งแยกมานาน - แรกสุดเป็นดินแดนในพระองค์สามแห่งคือ #b $STATE_CROATIA$#!, #b $STATE_SLAVONIA$#!, และ #b $STATE_DALMATIA$#!, จากนั้นจึงถูกแบ่งแยกระหว่างเขตการปกครองย่อยของ #b $AUS_ADJ$#! และ #b $HUN_ADJ$#! [SCOPE.GetRootScope.GetCountry.GetCustom('triune_kingdom_exists_or_not')] ยิ่งไปกว่านั้น ขบวนการชาตินิยม [GetCulture('croat').GetNameNoFormatting] ได้สอดคล้องกับ "ลัทธิอิลลิเรียน" (Illyrianism) มาช้านาน ซึ่งเป็นแนวโน้มที่ต้องการรวม [GetCulture('slovene').GetCustom('getPluralDemonym')], [GetCulture('croat').GetCustom('getPluralDemonym')], และ [GetCulture('serb').GetCustom('getPluralDemonym')] ภายใต้รัฐเดียว เพื่อผสมผสานโครเอเชียเข้ากับสหพันธรัฐ เราต้อง [SCOPE.GetRootScope.GetCountry.GetCustom('triune_kingdom_exists_or_not_goal')]"
+TRIUNE_KINGDOM_NOT_EXISTS: "การสถาปนา "ไตรราชอาณาจักร" ของดินแดน [GetCulture('croat').GetNameNoFormatting] แบบดั้งเดิมทั้งสามแห่งเป็นเป้าหมายที่มีมานานของกลุ่มชาตินิยม [GetCulture('croat').GetNameNoFormatting]"
+TRIUNE_KINGDOM_EXISTS: "การสถาปนา "ไตรราชอาณาจักร" ของดินแดน [GetCulture('croat').GetNameNoFormatting] แบบดั้งเดิมทั้งสามแห่งเมื่อเร็วๆ นี้ ได้ทำให้กลุ่มชาตินิยม [GetCulture('croat').GetNameNoFormatting] พึงพอใจ ซึ่งตอนนี้ต้องการเห็นรัฐของพวกเขาขยายตัว"
+TRIUNE_KINGDOM_NOT_EXISTS_GOAL: "หาวิธีแก้ปัญหาเพื่อทำให้ "ไตรราชอาณาจักร" เป็นจริง ตลอดจนหาข้อสรุปในเรื่องเอกภาพของชาวสลาฟใต้"
+TRIUNE_KINGDOM_EXISTS_GOAL: "มุ่งมั่นที่จะรักษา "ไตรราชอาณาจักร" ไว้ ตลอดจนหาข้อสรุปในเรื่องเอกภาพของชาวสลาฟใต้"
+
+je_danubian_federation_romanian_button: "จัดการข้อกังวลของ [GetCulture('romanian').GetName]"
+je_danubian_federation_romanian_button_desc: "ดินแดน [GetCulture('romanian').GetName] เป็นดินแดนที่ซับซ้อนที่สุดในจักรวรรดิ รวมถึงภูมิภาคที่หลากหลายอย่างยิ่งของ #b บานัต#!, ชุมชนชาว [GetCulture('south_german').GetName] จำนวนมาก, และชุมชนชาว [GetCulture('hungarian').GetName] ขนาดใหญ่ของ #b ดินแดนเซเกลอร์#! มีข้อพิพาทที่ดุเดือดเกี่ยวกับการแบ่งดินแดนระหว่างกลุ่มชาตินิยม [GetCulture('romanian').GetNameNoFormatting] และ [GetCulture('hungarian').GetNameNoFormatting] ตลอดจนชนกลุ่มน้อยอื่นๆ อีกมากมายที่อยู่ในภูมิภาค [SCOPE.GetRootScope.GetCountry.GetCustom('danubian_principalities_exists_or_not')] เพื่อผสมผสานภูมิภาคนี้เข้ากับสหพันธรัฐ เราต้องแก้ไขปัญหาเรื่องพรมแดนของรัฐ [GetCulture('romanian').GetNameNoFormatting] ในอนาคต ตลอดจนชี้แจงสถานะของ #b บานัต#! และชุมชนชาว [GetCulture('south_german').GetNameNoFormatting] และ [GetCulture('hungarian').GetNameNoFormatting] ของภูมิภาค"
+ROMANIA_EXISTS: "นอกเหนือจากข้อพิพาทเหล่านี้ ยังมีแรงผลักดันให้มีการรวมภูมิภาคนี้เข้ากับรัฐอื่นๆ ของ [GetCulture('romanian').GetNameNoFormatting]"
+ROMANIA_NOT_EXISTS: ""
+
+je_danubian_federation_north_italian_button: "จัดการข้อกังวลของ [GetCulture('north_italian').GetName]"
+je_danubian_federation_north_italian_button_desc: "ดินแดนในพระองค์ของ [GetCulture('north_italian').GetName] เป็นหนึ่งในดินแดนที่เจริญรุ่งเรืองที่สุดของจักรวรรดิมานาน โดยเป็นแหล่งการค้าและความเชี่ยวชาญการเดินเรือส่วนใหญ่ของ [ROOT.GetCountry.GetAdjectiveNoFlag] ดินแดนเหล่านี้ยังพิสูจน์ให้เห็นว่าไม่สงบอยู่เสมอ โดยกลุ่มชาตินิยมอิตาลีกดดันอย่างหนักเพื่อรวมชาติกับ [SCOPE.GetRootScope.GetCountry.GetCustom('italy_or_italian_states')] หากต้องการผสมผสานดินแดน [GetCulture('north_italian').GetNameNoFormatting] เข้ากับสหพันธรัฐ จะต้องปราบปรามความรู้สึกชาตินิยมรวมชาติ และปัญหาชนกลุ่มน้อย [GetCulture('north_italian').GetNameNoFormatting] ภายในภูมิภาค [GetCulture('south_german').GetName] และ [GetCulture('slovene').GetName] จะต้องได้รับการแก้ไขในลักษณะที่น่าพอใจสำหรับกลุ่มชาตินิยม [GetCulture('north_italian').GetNameNoFormatting]"
+
+ITALY_EXISTS: "#b อิตาลี#!"
+ITALY_NOT_EXISTS: "รัฐอิตาลีอื่น ๆ"
+
+disqualify_culture_tt: "[SCOPE.sCulture('relevant_culture_scope').GetName] จะถูก [Concept('concept_disqualified_culture','$concept_disqualified_culture_short$')] จาก [Concept('concept_integrated_culture','$concept_integrated_culture_process$')] ในอนาคต"
+
+extra_culture_anger_tt: "เนื่องจากการตัดสินใจนี้จะทรยศต่อ #b คำสัญญาเดิม#! ที่ให้ไว้กับ [concept_culture] [SCOPE.sCulture('relevant_culture_scope').GetName]:"
+extra_culture_anger_separatism_tt: "$extra_culture_anger_tt$ #indent_newline:3 \n• [Concept('concept_subject', '$concept_subjects$')] [SCOPE.sCulture('relevant_culture_scope').GetName] ทั้งหมดจะได้รับ [concept_liberty_desire] #v [GetPlayer.MakeScope.ScriptValue('annex_subject_max_liberty_desire_change')]#! \n• [concept_relations] กับ [Concept('concept_subject', '$concept_subjects$')] [SCOPE.sCulture('relevant_culture_scope').GetName] ทั้งหมดจะ #r แย่ลง#! อย่างมีนัยสำคัญ#!"
+extra_culture_anger_radicals_tt: "$extra_culture_anger_tt$ #indent_newline:3 \n• [GetPlayer.MakeScope.ScriptValue('large_radicals')|-=1%] ของ [Concept('concept_pop', '$concept_pops$')] [SCOPE.sCulture('relevant_culture_scope').GetName] จะกลายเป็น [concept_radical] มากขึ้น#!"
+
+je_danubian_federation_ukrainian_button: "จัดการข้อกังวลของ [GetCulture('ukrainian').GetName]"
+je_danubian_federation_ukrainian_button_desc: "ภูมิภาค #b กาลิเชีย#! ซึ่ง [ROOT.GetCountry.GetNameNoFlag] ยึดมาจาก #b เครือจักรภพโปแลนด์-ลิทัวเนีย#! ถูกแบ่งออกเป็นฝั่งตะวันออกซึ่งส่วนใหญ่เป็นชาว [GetCulture('ukrainian').GetName] และฝั่งตะวันตกซึ่งเป็นชาว [GetCulture('polish').GetName] ภูมิภาคทั้งหมดนี้ถูกปกครองโดยชนชั้นสูง [GetCulture('polish').GetNameNoFormatting] มาช้านาน และยังมีเขตชุมชนชาว [GetCulture('polish').GetNameNoFormatting] อยู่ในเมืองหลัก ๆ ของ #b $STATE_EAST_GALICIA$#! หากดินแดนของชาว [GetCulture('ukrainian').GetNameNoFormatting] จะถูกรวมเข้ากับสหพันธรัฐอย่างราบรื่น #b กาลิเชีย#! จะต้องถูกแบ่งส่วนอย่างเป็นธรรม และต้องบรรลุข้อตกลงเกี่ยวกับเขตชุมชนชาว [GetCulture('polish').GetNameNoFormatting] เหล่านี้"
+
+je_danubian_federation_serb_button: "จัดการข้อกังวลของ [GetCulture('serb').GetName]"
+je_danubian_federation_serb_button_desc: "ประชากร [GetCulture('serb').GetName] ของจักรวรรดิ ซึ่งมีศูนย์กลางอยู่รอบภูมิภาค #b วอยโวดีนา#! ได้อยู่ภายใต้เขตอำนาจของ #b ฮังการี#! มาช้านาน วอยโวดีนามีประชากรที่หลากหลายอย่างยิ่ง และถูกมองโดยกลุ่มชาตินิยม [GetCulture('hungarian').GetName] ว่าเป็นดินแดนหลักของ #b ฮังการี#! ประชากร [GetCulture('serb').GetNameNoFormatting] ส่วนใหญ่เปิดรับการรวมเป็นสหพันธรัฐภายใต้รัฐ [GetCulture('serb').GetNameNoFormatting] หรือรัฐอุดมการณ์รวมสลาฟ - แต่การดำเนินการใด ๆ เพื่อการนั้นย่อมก่อให้เกิดความไม่พอใจในหมู่ประชากรกลุ่มต่าง ๆ ที่ไม่ใช่ [GetCulture('serb').GetNameNoFormatting] ในภูมิภาคอย่างแน่นอน"
+
+no_active_secession_movement_tt: "[ROOT.GetCountry.GetName] ไม่มี [concept_secession] ของ [THIS.GetCulture.GetName] ที่กำลังดำเนินการอยู่"
+not_enemy_of_any_country_with_culture_tt: "[ROOT.GetCountry.GetName] ในขณะนี้ไม่ได้เป็นปฏิปักษ์กับ [concept_subject] [THIS.GetCulture.GetName] ใด ๆ ใน [concept_diplomatic_play]"
+
+has_integrated_5_danubian_cultures_tt: "ได้ผนวกรวม [Concept('concept_culture','$concept_cultures$')] #v 5#! ชาติพันธุ์หรือมากกว่า (ปัจจุบัน [ROOT.GetCountry.MakeScope.Var('count_integrated_cultures').GetValue|v0])"
+has_integrated_5_danubian_cultures_aus_tt: "[SCOPE.sCountry('austria_scope').GetName] ได้ [Concept('concept_integrated_culture','$concept_integrated_culture_short$')] [Concept('concept_culture','$concept_cultures$')] #v 5#! ชาติพันธุ์หรือมากกว่า (ปัจจุบัน [SCOPE.sCountry('austria_scope').MakeScope.Var('count_integrated_cultures').GetValue|v0])"
+has_disqualified_however_many_danubian_cultures_tt: "ได้ [Concept('concept_disqualified_culture','$concept_disqualified_culture_short$')] [Concept('concept_culture','$concept_cultures$')] #v 7#! ชาติพันธุ์หรือมากกว่า (ปัจจุบัน [ROOT.GetCountry.MakeScope.Var('count_disqualified_cultures').GetValue|v0])"
+has_disqualified_however_many_danubian_cultures_aus_tt: "[SCOPE.sCountry('austria_scope').GetName] ได้ [Concept('concept_disqualified_culture','$concept_disqualified_culture_short$')] [Concept('concept_culture','$concept_cultures$')] #v 7#! ชาติพันธุ์หรือมากกว่า (ปัจจุบัน [SCOPE.sCountry('austria_scope').MakeScope.Var('count_disqualified_cultures').GetValue|v0])"
+has_no_way_to_integrate_5_danubian_cultures_tt: "ไม่มีหนทางที่จะ [Concept('concept_integrated_culture','$concept_integrated_culture_present$')] [Concept('concept_culture','$concept_cultures$')] เพิ่มเติมอีก [GetPlayer.MakeScope.ScriptValue('danubian_federation_remaining_cultures_to_integrate')|v0] ชาติพันธุ์ (ศักยภาพการผนวกรวมปัจจุบัน: [ROOT.GetCountry.MakeScope.Var('danubian_federation_potential_points').GetValue|v0])"
+has_no_way_to_integrate_5_danubian_cultures_aus_tt: "[SCOPE.sCountry('austria_scope').GetName] ไม่มีหนทางที่จะ [Concept('concept_integrated_culture','$concept_integrated_culture_present$')] [Concept('concept_culture','$concept_cultures$')] เพิ่มเติมอีก [SCOPE.sCountry('austria_scope').MakeScope.ScriptValue('danubian_federation_remaining_cultures_to_integrate')|v0] ชาติพันธุ์ (ศักยภาพการผนวกรวมปัจจุบัน: [SCOPE.sCountry('austria_scope').MakeScope.Var('danubian_federation_potential_points').GetValue|v0])"
+danubian_federation_final_act_tt: "ได้ลงนามใน #b การจัดตั้งสหพันธรัฐ#! เป็นกฎหมายแล้ว"
+danubian_federation_final_act_aus_tt: "[SCOPE.sCountry('austria_scope').GetName] ได้ลงนามใน #b การจัดตั้งสหพันธรัฐ#! เป็นกฎหมายแล้ว"
+je_danubian_federation_enact_the_federation: "ลงนามในกฎหมายจัดตั้งสหพันธรัฐ"
+je_danubian_federation_enact_the_federation_desc: "เราประสบความสำเร็จในการสร้างแนวร่วมของสัญชาติต่าง ๆ ที่เต็มใจจะร่วมมือกับข้อเสนอการจัดตั้งสหพันธรัฐ บัดนี้ สภาไดเอท (Diet) ของ [ROOT.GetCountry.GetAdjectiveNoFlag] จะต้องลงนามในข้อเสนอนี้ให้เป็นกฎหมาย และรอการอนุมัติจากส่วนอื่น ๆ ของจักรวรรดิของเรา"
+
+all_culture_states_integrated_tt: "[Concept('concept_state', '$concept_states$')] [concept_homeland] ทั้งหมดของ [THIS.GetCulture.GetName] ใน [ROOT.GetCountry.GetName] ได้ [Concept('concept_incorporated_state','$concept_incorporated$')] แล้ว"
+lose_integrated_cultures_tt: "[ROOT.GetCountry.GetName] สูญเสีย [concept_primary_cultures] ทั้งหมดที่เพิ่มโดยบันทึกนี้"
+already_integrated_tt: "[concept_culture] [THIS.GetCulture.GetName] #b ยังไม่#! ถูกผนวกรวม"
+culture_disqualified_tt: "เรา #b ไม่ได้#! ทำการตัดสินใจที่ [Concept('concept_disqualified_culture','$concept_disqualified_culture_verb$')] [concept_culture] [THIS.GetCulture.GetName] จากการถูกผนวกรวม"
+
+all_primary_cultures_integrated_tt: "[concept_primary_cultures] ทั้งหมดได้ [Concept('concept_integrated_culture','$concept_integrated_culture_short$')] เรียบร้อยแล้ว"
+
+federalization_signed_tt: "#b การจัดตั้งสหพันธรัฐ#! จะถูกลงนามเป็นกฎหมายโดยสภาไดเอท (Diet) ของ [ROOT.GetCountry.GetAdjectiveNoFlag]"
+
+federalization_was_signed_tt: "#b การจัดตั้งสหพันธรัฐ#! ได้ถูกลงนามเป็นกฎหมายโดยสภาไดเอท (Diet) ของ [ROOT.GetCountry.GetAdjectiveNoFlag]"
+
+aus_revisit_federation_proposal: "ทบทวนแนวทางการจัดตั้งสหพันธรัฐ"
+aus_revisit_federation_proposal_desc: "ข้อเสนอต่าง ๆ ที่จะปฏิรูปจักรวรรดิให้เป็นรัฐสหพันธรัฐหลากหลายชาติพันธุ์ได้เกิดขึ้นและผ่านไปตลอดหลายปีที่ผ่านมา ด้วยความสนใจในการจัดตั้งสหพันธรัฐที่กลับมาอีกครั้ง ข้อเสนอเหล่านี้อาจถูกนำมาใช้เป็นนโยบายรัฐอย่างเป็นทางการ"
+
+shelve_proposal_for_now_tt: "[concept_journal_entry] #b $je_danubian_federation$#! จะถูกระงับไว้ชั่วขณะ บันทึกนี้อาจถูก #b ทบทวน#! ได้อีกครั้งในภายหลังผ่านทางเมนู $DECISIONS$"
+
+aus_organise_trialism: "ออกแถลงการณ์ไตรราชาธิปไตย"
+aus_organise_trialism_desc: "ระดับอิทธิพลที่ #v $HUN$#! ผู้ไม่เคยว่างเว้นจากการก่อกบฏ มีอยู่ภายในจักรวรรดิของเราได้กลายเป็นเรื่องน่าตระหนก การสร้างอาณาจักรชาวสลาฟใต้ที่ภักดีและมีสถานะเท่าเทียมกัน อาจทำให้เราสามารถกัดกร่อนอำนาจของ $HUN_ADJ$ และเปิดทางสำหรับการขยายอำนาจต่อไปยังคาบสมุทรบอลข่าน"
+
+dp_enforce_trialist_manifesto: "บังคับใช้แถลงการณ์ไตรราชาธิปไตย"
+
+austria_trialism.1.t_display_tt: "[THIS.GetCountry.GetName] ได้รับเหตุการณ์ #v [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetFirstName] ออกแถลงการณ์ไตรราชาธิปไตย#!"
+
+modifier_trialism_rebuked: "การปฏิเสธไตรราชาธิปไตย"
+
+successful_integration_tt: "[SCOPE.sCulture('relevant_culture_scope').GetName] จะ [Concept('concept_integrated_culture','$concept_integrated_culture_short$')] สำเร็จ และกลายเป็น [Concept('concept_primary_cultures','$concept_primary_culture$')] ของ [ROOT.GetCountry.GetNameNoFlag]"
+
+small_radicals_in_subjects_and_country_tt: "[GetPlayer.MakeScope.ScriptValue('small_radicals')|-=1%] ของ [Concept('concept_pop', '$concept_pops$')] [SCOPE.sCulture('relevant_culture_scope').GetName] ใน [ROOT.GetCountry.GetNameNoFlag] และ [Concept('concept_subject', '$concept_subjects$')] ที่เป็น [concept_personal_union] และ [concept_crown_land] ที่ไม่ใช่ [SCOPE.sCulture('relevant_culture_scope').GetName] จะกลายเป็น [concept_radical] มากขึ้น"
+medium_radicals_in_subjects_and_country_tt: "[GetPlayer.MakeScope.ScriptValue('medium_radicals')|-=1%] ของ [Concept('concept_pop', '$concept_pops$')] [SCOPE.sCulture('relevant_culture_scope').GetName] ใน [ROOT.GetCountry.GetNameNoFlag] และ [Concept('concept_subject', '$concept_subjects$')] ที่เป็น [concept_personal_union] และ [concept_crown_land] ที่ไม่ใช่ [SCOPE.sCulture('relevant_culture_scope').GetName] จะกลายเป็น [concept_radical] มากขึ้น"
+large_radicals_in_subjects_and_country_tt: "[GetPlayer.MakeScope.ScriptValue('large_radicals')|-=1%] ของ [Concept('concept_pop', '$concept_pops$')] [SCOPE.sCulture('relevant_culture_scope').GetName] ใน [ROOT.GetCountry.GetNameNoFlag] และ [Concept('concept_subject', '$concept_subjects$')] ที่เป็น [concept_personal_union] และ [concept_crown_land] ที่ไม่ใช่ [SCOPE.sCulture('relevant_culture_scope').GetName] จะกลายเป็น [concept_radical] มากขึ้น"
+very_large_radicals_in_subjects_and_country_tt: "[GetPlayer.MakeScope.ScriptValue('very_large_radicals')|-=1%] ของ [Concept('concept_pop', '$concept_pops$')] [SCOPE.sCulture('relevant_culture_scope').GetName] ใน [ROOT.GetCountry.GetNameNoFlag] และ [Concept('concept_subject', '$concept_subjects$')] ที่เป็น [concept_personal_union] และ [concept_crown_land] ที่ไม่ใช่ [SCOPE.sCulture('relevant_culture_scope').GetName] จะกลายเป็น [concept_radical] มากขึ้น"
+
+small_loyalists_in_subjects_and_country_tt: "[GetPlayer.MakeScope.ScriptValue('small_radicals')|+=1%] ของ [Concept('concept_pop', '$concept_pops$')] [SCOPE.sCulture('relevant_culture_scope').GetName] ใน [ROOT.GetCountry.GetNameNoFlag] และ [Concept('concept_subject', '$concept_subjects$')] ที่เป็น [concept_personal_union] และ [concept_crown_land] ที่ไม่ใช่ [SCOPE.sCulture('relevant_culture_scope').GetName] จะกลายเป็น [concept_loyalist] มากขึ้น"
+medium_loyalists_in_subjects_and_country_tt: "[GetPlayer.MakeScope.ScriptValue('medium_radicals')|+=1%] ของ [Concept('concept_pop', '$concept_pops$')] [SCOPE.sCulture('relevant_culture_scope').GetName] ใน [ROOT.GetCountry.GetNameNoFlag] และ [Concept('concept_subject', '$concept_subjects$')] ที่เป็น [concept_personal_union] และ [concept_crown_land] ที่ไม่ใช่ [SCOPE.sCulture('relevant_culture_scope').GetName] จะกลายเป็น [concept_loyalist] มากขึ้น"
+large_loyalists_in_subjects_and_country_tt: "[GetPlayer.MakeScope.ScriptValue('large_radicals')|+=1%] ของ [Concept('concept_pop', '$concept_pops$')] [SCOPE.sCulture('relevant_culture_scope').GetName] ใน [ROOT.GetCountry.GetNameNoFlag] และ [Concept('concept_subject', '$concept_subjects$')] ที่เป็น [concept_personal_union] และ [concept_crown_land] ที่ไม่ใช่ [SCOPE.sCulture('relevant_culture_scope').GetName] จะกลายเป็น [concept_loyalist] มากขึ้น"
+very_large_loyalists_in_subjects_and_country_tt: "[GetPlayer.MakeScope.ScriptValue('very_large_radicals')|+=1%] ของ [Concept('concept_pop', '$concept_pops$')] [SCOPE.sCulture('relevant_culture_scope').GetName] ใน [ROOT.GetCountry.GetNameNoFlag] และ [Concept('concept_subject', '$concept_subjects$')] ที่เป็น [concept_personal_union] และ [concept_crown_land] ที่ไม่ใช่ [SCOPE.sCulture('relevant_culture_scope').GetName] จะกลายเป็น [concept_loyalist] มากขึ้น"
+
+austria_trialism.1.t: "[SCOPE.sCountry('austria_scope').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('austria_scope').GetRuler.GetFirstName] ออกแถลงการณ์ไตรราชาธิปไตย"
+austria_trialism.1.d: "[SCOPE.sCountry('austria_scope').GetRuler.GetPrimaryRoleTitle] ใน [SCOPE.sCountry('austria_scope').GetCapital.GetCityHubName] ได้ออกแถลงการณ์สนับสนุนการจัดตั้งอาณาจักร [GetCulture('croat').GetName] การจัดตั้งอาณาจักรนี้จะต้องกระทบกระเทือนบูรณภาพแห่งดินแดนหลวง (crownlands) ของ [ROOT.GetCountry.GetAdjectiveNoFlag] และลดทอนสถานะของเราในจักรวรรดิ"
+austria_trialism.1.f: "ผู้ส่งสารทุบประตูห้องประธานสภาไดเอทอย่างหนักหน่วง เขาหยุดก็ต่อเมื่อเลขานุการโผล่ออกมา มือข้างหนึ่งของเขากำปึกกระดาษไว้แน่น ส่วนอีกข้างยันวงกบประตูเพื่อทรงตัว เขาพูดประโยคแรกออกมาท่ามกลางเสียงหอบหายใจ\n\n"ข้าเพิ่งได้ข่าวมา [SCOPE.sCountry('austria_scope').GetRuler.GetCustom('getEmpressEmperor')]-"\n\n"เจ้าหมายถึง [SCOPE.sCountry('austria_scope').GetRuler.GetCustom('getQueenKing')] น่ะสิ?"\n\n"โอ้ ใช่ [SCOPE.sCountry('austria_scope').GetRuler.GetCustom('getQueenKing')] ต้องการฉีกเราเป็นชิ้น ๆ""
+austria_trialism.1.a: "ใช้อำนาจยับยั้งการดูหมิ่น [ROOT.GetCountry.GetNameNoFlag] ครั้งนี้"
+austria_trialism.1.b: "ให้ความผิดพลาดของเราได้รับการชำระแค้น ลงนามในแถลงการณ์"
+possible_dp_with_austria_scope_tt: "#r#b อาจนำไปสู่ [concept_diplomatic_play] กับ [SCOPE.sCountry('austria_scope').GetName]#!#!"
+
+austria_trialism.2.t: "[SCOPE.sCountry('hungary_scope').GetName] ยับยั้งแถลงการณ์ไตรราชาธิปไตย"
+austria_trialism.2.d: "รัฐบาล [SCOPE.sCountry('hungary_scope').GetName] ได้ยับยั้งแถลงการณ์ของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ที่สัญญาว่าจะจัดตั้งราชาธิปไตยที่เท่าเทียมกันสำหรับชาว [GetCulture('croat').GetName] การปฏิเสธของ [SCOPE.sCountry('hungary_scope').GetNameNoFormatting] ได้จุดชนวนความไม่พอใจในหมู่ประชากรสลาฟใต้ของจักรวรรดิทั้งสองฝั่ง"
+austria_trialism.2.f: "เสียงถอนหายใจครั้งใหญ่ดังผ่าน [SCOPE.GetRootScope.GetCountry.GetCustom('country_legislature_name')] พวกเขาไม่มีเหตุผลที่จะมองโลกในแง่ดี แต่กระนั้น มันก็ดูเหมือนใกล้แค่เอื้อม ชั่วขณะหนึ่ง พวกเขาอนุญาตให้ตัวเองมีความหวัง เพียงเพื่อจะถูกแก้ไขความเข้าใจนั้นอย่างเด็ดขาด\n\nแน่นอนว่ามันมีทางแก้ปัญหาอยู่ ทางแก้ที่ไม่มีใครกล้าเอ่ยปากในตอนนี้ จะมีก็แต่ในยามเย็น เมื่อความคิดของพวกเขาเปลี่ยนจากความสิ้นหวังเป็นการแก้แค้น สิ่งนั้นจึงจะถูกแสดงออกมา [SCOPE.sCountry('hungary_scope').GetNameNoFormatting] มีอำนาจยับยั้ง แต่ [ROOT.GetCountry.GetNameNoFormatting] มีปืนใหญ่ที่ทรงอานุภาพ พวกเขาจะกล้าหวังอีกครั้งหรือไม่?"
+austria_trialism.2.a: "เราได้ทำทุกอย่างเท่าที่พอจะทำได้แล้ว"
+austria_trialism.2.b: "ระดมพลกองทัพเพื่อบังคับใช้ข้อกำหนด"
+
+austria_trialism.3.t: "อาณาจักรไตรเอกานุภาพ"
+austria_trialism.3.d_peace: "ด้วยการให้สัตยาบันของ [SCOPE.sCountry('hungary_scope').GetName] ต่อแถลงการณ์ของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] อาณาจักร [SCOPE.sCountry('croatia_scope').GetName] ที่มีสถานะเท่าเทียมกันจึงได้รับการจัดตั้งขึ้นจากดินแดน [GetCulture('croat').GetName] ของจักรวรรดิ ราชาธิปไตยคู่ได้กลายเป็นราชาธิปไตยไตรภาคีแล้ว"
+austria_trialism.3.d_war: "หลังจาก [SCOPE.sCountry('hungary_scope').GetName] ถูกปราบปรามด้วยกำลังทหาร อาณาจักร [SCOPE.sCountry('croatia_scope').GetName] ที่มีสถานะเท่าเทียมกันจึงได้รับการจัดตั้งขึ้นจากดินแดน [GetCulture('croat').GetName] ของจักรวรรดิ ราชาธิปไตยคู่ได้กลายเป็นราชาธิปไตยไตรภาคีแล้ว"
+austria_trialism.3.f: ""เมื่อหนังสือพิมพ์ได้ข่าวเรื่องแถลงการณ์" เจ้าหน้าที่เริ่มกล่าว "มีการเดินขบวนสองครั้งใน [SCOPE.sCountry('croatia_scope').GetCapital.GetCityHubName] ครั้งแรกเพื่อเฉลิมฉลองการสิ้นสุดของราชาธิปไตยคู่ และครั้งที่สองเพื่อนำพาราชาธิปไตยไตรภาคี ข้าคิดว่านั่นเป็นสารที่ชัดเจนที่สุดแล้ว"\n\n"ท่านบอกว่าท่านอยู่ในเหตุการณ์แรกด้วย ท่านเคยห่วงหรือไม่ว่ามันจะบานปลายจนควบคุมไม่ได้"\n\n"ข้าคิดเรื่องนั้นอยู่ ข้ายอมรับ เรื่องเช่นนี้เกิดขึ้นบ่อยจนน่าหดหู่ แต่พวกเขาสามารถชี้นิ้วไปที่พวกฮังการีได้ แทนที่จะเป็นผู้กดขี่พวกเขา เรากลับทำให้ตัวเองเป็นวีรบุรุษของพวกเขา""
+austria_trialism.3.a: "จำกัด [SCOPE.sCountry('croatia_scope').GetNameNoFlag] ให้อยู่เฉพาะในดินแดน [GetCulture('croat').GetName] ทางประวัติศาสตร์"
+austria_trialism.3.b: "มอบสิทธิ์ดูแลดินแดน [GetCulture('slovene').GetName] ส่วนหนึ่งให้"
+austria_trialism.3.c: "[SCOPE.sCountry('croatia_scope').GetNameNoFlag] จะเป็นอาณาจักรสำหรับชาวสลาฟใต้ทั้งมวล"
+
+aus_hun_civil_war_warning_tt: "#r หากไม่มีฝ่ายใดยอมอ่อนข้อ สงครามเปิดจะปะทุขึ้นระหว่างสองส่วนของจักรวรรดิ#!"
+
+change_tag_to_KUK_monarchy_tt: "[ROOT.GetCountry.GetName] จะถูกปฏิรูปเป็น #v $dyn_c_usga$#!"
+change_tag_to_KUK_republic_tt: "[ROOT.GetCountry.GetName] จะถูกปฏิรูปเป็น #v $KUK$#!"
+
+# Technocracy
+
+je_technocracy: "จักรกลใหม่"
+je_technocracy_reason: "การสถาปนา [GetLawType('law_technocracy').GetName] ใน [ROOT.GetCountry.GetName] ถือเป็นก้าวสำคัญอย่างยิ่งในการมุ่งสู่การสร้างสังคมที่มีความสามารถ เป็นระเบียบ และมั่งคั่ง อย่างไรก็ตาม การมีอยู่เพียง [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] และ [SCOPE.GetRootScope.GetCountry.GetCustom('country_legislature_name')] นั้นไม่เพียงพอที่จะลบล้างความผิดพลาดและความไร้ประสิทธิภาพของระเบียบเก่าได้ ยังมีงานอีกมากที่ต้องทำเพื่อพลิกโฉมสังคมของเราให้สำเร็จ และมวลชนยังคงกังขาในโครงการของเรา\n\nเพื่อสร้างความมั่นคงให้กับระบอบใหม่ เราต้องบรรลุวาระของเราให้สำเร็จ และแสดงให้เห็นว่า $law_technocracy$ จะนำพายุคแห่งสันติภาพและความอุดมสมบูรณ์ที่พวกเขาปรารถนามาให้"
+
+je_technocracy_progress_bar: "จักรกลใหม่"
+je_technocracy_progress_bar_desc: "ความคืบหน้า: #v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%]#! ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|1]/[GetPlayer.MakeScope.ScriptValue('technocracy_upper_bound')])"
+je_technocracy_complete_tt: "แถบความคืบหน้า #variable $je_technocracy_progress_bar$#! ถึง #variable 100%#! แล้ว"
+
+technocracy.4.t: "ความก้าวหน้าภายใต้วิทยาศาสตร์"
+technocracy.4.d: "[ROOT.GetCountry.GetName] ได้ประสบกับช่วงเวลาแห่งเสถียรภาพภายในและความก้าวหน้าที่ต่อเนื่องภายใต้การปกครองแบบ [GetIdeology('ideology_technocratic').GetName] ส่วนต่าง ๆ ของสังคมที่เคยเคลือบแคลงสงสัยก่อนหน้านี้ได้ยอมรับอย่างกว้างขวางว่า [GetLawType('law_technocracy').GetName] เป็นรูปแบบการปกครองในอุดมคติ"
+technocracy.4.f: ""ในเทคโนแครซี เราเห็นวิทยาศาสตร์เข้ามาแทนที่เศรษฐกิจแบบขาดแคลนด้วยเศรษฐกิจแบบอุดมสมบูรณ์\nในเทคโนแครซี เราเห็นความสามารถเชิงปฏิบัติเข้ามาแทนที่ความไร้ความสามารถอันแปลกประหลาดและสิ้นเปลือง ข้อเท็จจริงเข้ามาแทนที่การคาดเดา ระเบียบเข้ามาแทนที่ความไร้ระเบียบ การวางแผนอุตสาหกรรมเข้ามาแทนที่ความโกลาหลทางอุตสาหกรรม\nเทคโนแครซีคือความพยายามของวิทยาศาสตร์ที่จะสร้างอารยธรรมที่คู่ควรแก่สติปัญญาของมนุษย์"\n\n— ฮาวเวิร์ด สกอตต์, "เทคโนแครซี: วิทยาศาสตร์ปะทะความโกลาหล""
+technocracy.4.a: "โลกใหม่ไม่เคยอยู่ใกล้เช่นนี้มาก่อน"
+technocracy.4.b: "วิธีการของเราต้องขยายไปสู่ทุกแง่มุมของสังคม"
+
+technocracy_no_supporting_igs_tt: "ไม่มี [Concept('concept_interest_group', '$concept_interest_groups$')] ใน [concept_in_government] ที่สนับสนุน [GetLawType('law_technocracy').GetName]"
+technocracy_economy_laws_tt: "กฎหมาย $lawgroup_economic_system$ ไม่ใช่ทั้ง [GetLawType('law_interventionism').GetName] หรือ [GetLawType('law_command_economy').GetName]" # TODO PRCAL-35135 make this state capitalism
+technocracy_legitimacy_tt: "[concept_legitimacy] สูง"
+technocracy_command_economy_tt: "[concept_law] [GetLawType('law_command_economy').GetName]"
+technocracy_state_capitalism_tt: "[concept_law] [GetLawType('law_interventionism').GetName]" # TODO PRCAL-35135 make this state capitalism
+technocracy_insurrection_tt: "[concept_insurrection] ที่กำลังก่อตัว"
+technocracy_loyalists_tt: "จำนวน [Concept('concept_loyalist','$concept_loyalists$')]"
+
+event_effects_technocracy.4_tt: "ผลกระทบ #b เหตุการณ์#! ที่เป็นไปได้:\n• [SCOPE.gsInterestGroup('intelligentsia_ig').GetName] จะสูญเสีย [concept_ideology] [GetIdeology('ideology_republican').GetName] หรือ [GetIdeology('ideology_constitutionalist').GetName] และได้รับ $concept_ideology$ [GetIdeology('ideology_technocratic').GetName]\n• เลือกหนึ่งในตัวเลือกต่อไปนี้:\n$TAB$• [ROOT.GetCountry.GetNameNoFormatting] ได้รับ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],modifier_technocracy_brave_new_world_tt $modifier_technocracy_brave_new_world$#!\n$TAB$• [ROOT.GetCountry.GetNameNoFormatting] ได้รับ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],modifier_technocracy_scientific_management_tt $modifier_technocracy_scientific_management$#!"
+
+no_revolution_tt: "[ROOT.GetCountry.GetNameNoFlag] #b ไม่มี#! [Concept('concept_political_movement', '$concept_political_movements$')] ที่ [Concept('concept_insurrection', '$concept_insurrectionary$')]"
+
+modifier_technocracy_brave_new_world: "โลกใหม่ที่กล้าหาญ"
+modifier_technocracy_scientific_management: "ยุคแห่งการจัดการ"
+
+modifier_technocracy_brave_new_world_tt: "[GetStaticModifier('modifier_technocracy_brave_new_world').GetName|v]\n[GetStaticModifier('modifier_technocracy_brave_new_world').GetDesc]"
+modifier_technocracy_scientific_management_tt: "[GetStaticModifier('modifier_technocracy_scientific_management').GetName|v]\n[GetStaticModifier('modifier_technocracy_scientific_management').GetDesc]"
+
+dual_monarchy_cannot_form_germany_tt: "@warning! ตราบใดที่ #b ราชาธิปไตยคู่#! ยังคงอยู่ [ROOT.GetCountry.GetNameNoFlag] จะไม่สามารถก่อตั้ง #v $GER$#! ได้"
+no_dual_or_triple_monarchy_tt: "[ROOT.GetCountry.GetNameNoFlag] #b ไม่#! มี [concept_government_type] $gov_dual_monarchy$ หรือ $gov_triple_monarchy$"
+
+austria_germany.1.t: "ไรช์เจ็ดสิบล้าน"
+austria_germany.1.d: "การผนวกรวมอดีต #b จักรวรรดิออสเตรีย#! ทั้งหมดเข้ากับ [ROOT.GetCountry.GetName] ได้ก่อให้เกิดความตื่นตระหนกอย่างมากในหมู่กลุ่มชาตินิยม [GetCulture('north_german').GetName] หลายคนเรียกร้องให้ดินแดนเหล่านี้ได้รับเอกราช เพื่อมิให้ชาวเยอรมันกลายเป็นชนกลุ่มน้อยในรัฐของตนเอง"
+austria_germany.1.d1: "การผนวกรวมอดีต #b จักรวรรดิออสเตรีย#! ทั้งหมดเข้ากับ [ROOT.GetCountry.GetName] ได้ก่อให้เกิดความตื่นตระหนกอย่างมากในหมู่ประชากรที่ไม่ใช่ชาวเยอรมัน หลายคนเกรงกลัวการเลือกปฏิบัติหรือการถูกกลืนชาติโดยบังคับภายใต้รัฐชาตินิยมเยอรมัน"
+austria_germany.1.f: ""ท่านต้องเข้าใจ" ผู้แทนปรัสเซียกล่าว "ว่าผู้คนหวาดกลัว พวกเขากลัวว่าประชากรสี่สิบล้านคนจากอดีตออสเตรียจะมาเจือจางอัตลักษณ์ของชาติเรา และพวกเขากลัวว่าการรวมพวกเขาเข้ามาจะทำให้เยอรมนีไม่ต่างอะไรกับออสเตรียที่ใหญ่ขึ้น"\n\nชาวออสเตรียส่ายหัว "พวกเขาเป็นพลเมืองคาทอลิกที่ดี ว่านอนสอนง่ายเว้นแต่จะถูกปลุกปั่นจากต่างชาติ ข้าขอรับรองว่าความกลัวเหล่านี้ไม่มีมูลความจริงโดยสิ้นเชิง"\n\n"นั่นแหละปัญหา มิใช่หรือ? ที่นี่ไม่ใช่จักรวรรดิคาทอลิก""
+austria_germany.1.a: "ปล่อยภูมิภาคที่ไม่ใช่เยอรมันไปเป็นรัฐในอารักขา"
+austria_germany.1.b: "ให้เอกราชแก่ภูมิภาคที่ไม่ใช่เยอรมัน"
+austria_germany.1.c: "ดำเนินตามแผนเจ็ดสิบล้านต่อไป"
+
+austria_germany_warning_2_tt: "#r การจัดตั้งรัฐเยอรมันยิ่งใหญ่ที่เป็นเจ้าครองความเป็นใหญ่จะสร้างความหวาดกลัวแก่เหล่ามหาอำนาจอื่น ๆ#!"
+austria_germany_warning_tt: "#r การจัดตั้งรัฐเยอรมันยิ่งใหญ่ที่ไม่มีการแบ่งแยกจะสร้างความหวาดกลัวแก่เหล่ามหาอำนาจอื่น ๆ#!"
+
+release_relevant_culture_states_as_puppets_tt: "[concept_puppet] [SCOPE.sCulture('relevant_culture_scope').GetName] จะถูกจัดตั้งขึ้นใน [Concept('concept_state', '$concept_states$')] [concept_homeland] ของ [SCOPE.sCulture('relevant_culture_scope').GetNameNoFormatting] ของเรา"
+
+release_relevant_culture_states_tt: "[concept_country] [SCOPE.sCulture('relevant_culture_scope').GetName] อิสระจะถูกปล่อยใน [Concept('concept_state', '$concept_states$')] [concept_homeland] ของ [SCOPE.sCulture('relevant_culture_scope').GetNameNoFormatting] ของเรา"
+transfer_relevant_culture_states_to_hungary_tt: "[Concept('concept_state', '$concept_states$')] [concept_homeland] ของ [SCOPE.sCulture('relevant_culture_scope').GetNameNoFormatting] ของเราจะถูกโอนไปยัง [SCOPE.sCountry('hungary_scope').GetName]"
+transfer_relevant_culture_states_to_croatia_tt: "[Concept('concept_state', '$concept_states$')] [concept_homeland] ของ [SCOPE.sCulture('relevant_culture_scope').GetNameNoFormatting] ของเราจะถูกโอนไปยัง [SCOPE.sCountry('croatia_scope').GetName]"
+transfer_relevant_culture_states_to_lombardia_tt: "[Concept('concept_state', '$concept_states$')] [concept_homeland] ของ [SCOPE.sCulture('relevant_culture_scope').GetNameNoFormatting] ของเราจะถูกโอนไปยัง [SCOPE.sCountry('lombardy_scope').GetName]"
+transfer_relevant_culture_states_to_galicia_tt: "[Concept('concept_state', '$concept_states$')] [concept_homeland] ของ [SCOPE.sCulture('relevant_culture_scope').GetNameNoFormatting] ของเราจะถูกโอนไปยัง [SCOPE.sCountry('galicia_scope').GetName]"
+
+hungry_forties_triggered_tt: "มีรัฐอย่างน้อย #v 10#! แห่งใน [GetGeographicRegion('geographic_region_europe').GetName] ที่มี [concept_harvest_condition] แบบ $disease_outbreak$"
+
+je_the_hungry_forties: "ทศวรรษ [SCOPE.GetRootScope.GetCountry.GetCustom('getDecadeName')|U] แห่งความหิวโหย"
+je_the_hungry_forties_reason: "คลื่นโรคระบาดในพืชผลได้เข้าจู่โจม [GetGeographicRegion('geographic_region_europe').GetName] ส่งผลให้การเก็บเกี่ยวไม่ได้ผลและเกิดการขาดแคลนอาหาร โรคระบาดนี้ส่งผลร้ายแรงต่อมันฝรั่งเป็นพิเศษ โดยทำให้พวกมันเน่าเปื่อยอย่างรวดเร็วจนกลายเป็นก้อนเละๆ ส่งกลิ่นเหม็นและไม่สามารถรับประทานได้\n\n#b วิกฤตการณ์มันฝรั่งเน่าแห่งยุโรป#!\nในขณะที่ [concept_journal_entry] นี้ทำงานอยู่ อัตราการเกิด [concept_harvest_condition] แบบ $disease_outbreak$ ในรัฐต่างๆ ของยุโรปจะเพิ่มสูงขึ้นอย่างมาก"
+
+modifier_springtime_kick_out_of_insurrection: "สลายการต่อต้าน"
+modifier_revolutionary_cabinet: "คณะรัฐมนตรีปฏิวัติ"
+
+decade_thirties: "สามสิบ"
+decade_forties: "สี่สิบ"
+decade_fifties: "ห้าสิบ"
+decade_sixties: "หกสิบ"
+decade_seventies: "เจ็ดสิบ"
+decade_eighties: "แปดสิบ"
+decade_nineties: "เก้าสิบ"
+decade_centennial: "ศตวรรษ"
+decade_tens: "สิบ"
+decade_twenties: "ยี่สิบ"
+decade_new_age: "ยุคใหม่"
+
+hungry_forties.1.t: "ยุค [SCOPE.GetRootScope.GetCountry.GetCustom('getDecadeName')|U] อันหิวโหย"
+hungry_forties.1.d: "การระบาดของโรคในพืชผลใน [SCOPE.sState('relevant_state').GetName] ได้เริ่มแพร่กระจายไปทั่วมหาทวีปยุโรป ด้วยการเก็บเกี่ยวที่ล้มเหลวซึ่งใกล้เข้ามา ความกลัวถึงภาวะทุพภิกขภัยจึงได้เริ่มก่อตัวขึ้น"
+hungry_forties.1.f: "แพทย์ใช้เครื่องมือของเขาแทงไปที่มันฝรั่ง และเอนตัวหลบเพื่อให้เพื่อนร่วมงานของเขามองเห็น ปลายทู่ของเครื่องมือจมลงไปหนึ่งเซนติเมตรในรอยด่างบนเนื้อของมัน\n\n"ข้าเกรงว่านี่คือโรคระบาด หากข้าตรวจสอบหัวมันอื่น ๆ จากในไร่ ผลลัพธ์ก็คงจะเหมือนกัน เมื่อเป็นเช่นนี้ ข้าขอแนะนำให้ใช้มาตรการพิเศษ""
+hungry_forties.1.a: "หายนะ!"
+hungry_forties.1.b: "จัดตั้งกองทุนเพื่อจัดซื้อธัญพืชจากต่างประเทศ"
+
+hungry_forties.2.t: "ช่วงเวลาที่คลี่คลาย"
+hungry_forties.2.d: "คลื่นของโรคพืชผลที่สร้างความเสียหายแก่มหาทวีปยุโรปตลอดยุค "[SCOPE.GetRootScope.GetCountry.GetCustom('getDecadeName')] อันหิวโหย" ได้ทุเลาลงแล้ว แม้ว่าทุ่งที่เสียหายอาจไม่สามารถเพาะปลูกมันฝรั่งพันธุ์ที่ได้รับผลกระทบได้อีกต่อไป แต่พืชผลอื่น ๆ ก็คาดว่าจะฟื้นตัวได้อย่างสมบูรณ์"
+hungry_forties.2.f: ""ได้ยินหรือไม่? พวกเขากำลังขายเมล็ดมันฝรั่งพันธุ์ใหม่ พันธุ์ที่ไม่เป็นโรค หรืออย่างที่เขาว่ากันน่ะนะ"\n\nชายที่พิงอยู่อีกด้านหนึ่งของรั้วเลิกคิ้ว "สมควรแก่เวลา แม้จะสายเกินไปด้วยซ้ำ ข้าต้องให้ลูก ๆ กินฟางเพื่อผ่านพ้นฤดูหนาว"\n\n"เจ้ารอดมาได้ง่าย ๆ ครอบครัวที่อยู่ถัดไปเสียลูก ๆ ไปแล้ว สายเกินไปจริง ๆ นั่นแหละ""
+hungry_forties.2.a: "ขอบคุณสวรรค์"
+hungry_forties.2.b: "เราจะแน่ใจได้อย่างไรว่ามันจบลงแล้ว?"
+
+modifier_european_potato_famine: "ภาวะทุพภิกขภัยมันฝรั่งในยุโรป"
+modifier_european_potato_famine_relief: "ภาวะทุพภิกขภัยมันฝรั่งในยุโรป"
+modifier_european_potato_famine_relief_costs: "การบรรเทาภาวะทุพภิกขภัยมันฝรั่ง"
+modifier_hungry_forties_over: "การฟื้นตัวภาคการเกษตร"
+modifier_hungry_forties_continued_imports: "ระดับการนำเข้าที่สูงขึ้น"
+
+modifier_ferdinand_the_good: "เฟอร์ดินานด์ผู้ประเสริฐ"
+
+je_metternich: "ยุคแห่งเมตเตอร์นิค"
+je_metternich_reason: "ผลพวงของ #b สงครามนโปเลียน#! ได้สถาปนา [ROOT.GetCountry.GetName] ขึ้นเป็นมหาอำนาจฝ่ายอนุรักษนิยมชั้นนำในยุโรป สถาปนิกผู้สร้างระเบียบหลังยุคนโปเลียน [SCOPE.sCharacter('metternich_scope').GetFullName] ได้ดำรงตำแหน่งอัครเสนาบดีแห่ง [ROOT.GetCountry.GetNameNoFormatting] นับตั้งแต่ปี 1821 อันสับสนอลม่าน วาระของ[SCOPE.sCharacter('metternich_scope').GetHerHis|U]เรียกร้องให้รักษาไว้ซึ่ง[GetLawType('law_autocracy').GetName]ของ[ROOT.GetCountry.GetAdjectiveNoFormatting] การธำรงรักษาสันติภาพแบบอนุรักษนิยมในยุโรป และการส่งเสริมศิลปะและวิทยาศาสตร์\n\n#b วาระของเมตเตอร์นิค:#!\nการบรรลุรายการต่าง ๆ ในวาระของอัครเสนาบดี [SCOPE.sCharacter('metternich_scope').GetLastName] จะช่วยเพิ่มผลกระทบของ[concept_journal_entry]นี้ ความสำเร็จเหล่านี้จะถูกบันทึกเมื่อบันทึกนี้ #b สำเร็จ#!\n• [SCOPE.GetRootScope.GetCountry.GetCustom('metternich_ita_checkbox')] ขัดขวาง #b $ITA_ADJ$#! [Concept('concept_unification', '$concept_unification_short$')]\n• [SCOPE.GetRootScope.GetCountry.GetCustom('metternich_ger_checkbox')] #b $GER$#! ยังไม่ถูก[Concept('concept_unification', 'รวมชาติ')]โดย[concept_country]อื่นใด\n• [SCOPE.GetRootScope.GetCountry.GetCustom('metternich_art_checkbox')] [ROOT.GetCountry.GetNameNoFlag] เป็นผู้ผลิต [GetGoods('fine_art').GetName] ชั้นนำ\n• [SCOPE.GetRootScope.GetCountry.GetCustom('metternich_krakow_checkbox')] [ROOT.GetCountry.GetNameNoFlag] เป็นเจ้าของ [concept_state_region] ทั้งหมดของ [GetStateRegion('STATE_WEST_GALICIA').GetName]\n• [SCOPE.GetRootScope.GetCountry.GetCustom('metternich_tech_checkbox')] [ROOT.GetCountry.GetNameNoFlag] ได้วิจัย [Concept('concept_technology', '$concept_technologies$')] ไปแล้ว [GetPlayer.MakeScope.ScriptValue('metternich_tech_target')|v0] (ปัจจุบัน [GetPlayer.MakeScope.ScriptValue('techs_researched_script')|v0])[SCOPE.GetRootScope.GetCountry.GetCustom('metternich_system_entry')][SCOPE.GetRootScope.GetCountry.GetCustom('metternich_system_cohesion_entry')]\n• [SCOPE.GetRootScope.GetCountry.GetCustom('metternich_movement_checkbox')] [Concept('concept_political_movement','$concept_political_movements$')] #tooltippable;tooltip:[GetPlayer.GetTooltipTag],liberal_movements_list_tt เสรีนิยม#! หรือ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],socialist_movements_list_tt สังคมนิยม#! ทั้งหมดมีการสนับสนุน #b เพียงเล็กน้อย#!\n• [SCOPE.GetRootScope.GetCountry.GetCustom('metternich_laws_checkbox')] [ROOT.GetCountry.GetNameNoFlag] มี[GetLawType('law_autocracy').GetName], [GetLawType('law_censorship').GetName] และ[GetLawType('law_secret_police').GetName]\n• [SCOPE.GetRootScope.GetCountry.GetCustom('metternich_institution_checkbox')] #b $institution_home_affairs$#! และ #b $institution_police$#! [Concept('concept_institution', '$concept_institutions$')] อยู่ที่ระดับ #v 2#! หรือสูงกว่า"
+
+metternich_system_box_tt: "\n• [SCOPE.GetRootScope.GetCountry.GetCustom('metternich_bloc_checkbox')] [ROOT.GetCountry.GetPowerBloc.GetName] มี[Concept('concept_power_bloc_member','$concept_power_bloc_members_extra_short$')]มากกว่า [GetPlayer.MakeScope.ScriptValue('metternich_bloc_target')|v0] (ปัจจุบัน [GetPlayer.MakeScope.ScriptValue('num_power_bloc_members_script')|v0])"
+metternich_system_cohesion_box_tt: "\n• [SCOPE.GetRootScope.GetCountry.GetCustom('metternich_bloc_cohesion_checkbox')] [concept_power_bloc_cohesion] ของ [ROOT.GetCountry.GetPowerBloc.GetName] มากกว่า [GetPlayer.MakeScope.ScriptValue('metternich_bloc_cohesion_target')|v0] (ปัจจุบัน [GetPlayer.MakeScope.ScriptValue('power_bloc_cohesion_script')|v0])"
+
+checkbox_unticked: "@simple_box!"
+checkbox_ticked: "@green_checkmark_box!"
+
+landowners_out_of_government_for_six_months_or_more_tt: "[SCOPE.gsInterestGroup('aristocracy_scope').GetName] ได้[concept_in_opposition]มานานกว่า #v 6#! เดือนติดต่อกัน (ปัจจุบัน #variable [ROOT.GetCountry.MakeScope.Var('landowners_out_var').GetValue]#! เดือน)"
+
+metternich_not_leader_of_landowners_tt: "[SCOPE.sCharacter('metternich_scope').GetFullName] #b ไม่ใช่#! [concept_leader] ของ [SCOPE.gsInterestGroup('aristocracy_scope').GetName]"
+
+franz_joseph_acceded_tt: "[SCOPE.sCharacter('franz_joseph_scope').GetFullName] ได้ขึ้นเป็น [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]"
+
+metternich_retirement_tt: "[SCOPE.sCharacter('metternich_scope').GetFullName] จะ #b ปลดเกษียณ#! อย่างสงบ"
+metternich_memory_text_tt: "[SCOPE.sCharacter('metternich_scope').GetFullName] จะถูกจดจำในฐานะ [SCOPE.GetRootScope.GetCountry.GetCustom('metternich_performance_text')]"
+
+metternich_memory_level_0: "ชายผู้หว่านเมล็ดพันธุ์แห่งความล่มสลายที่ไม่อาจหลีกเลี่ยงได้ของ [ROOT.GetCountry.GetNameNoFormatting] ผ่านความไร้ความสามารถของเขา"
+metternich_memory_level_1:1 "แหล่งที่มาของปฏิกิริยาอันเสื่อมเสีย ซึ่งวิสัยทัศน์ของเขาได้พิสูจน์แล้วว่ากัดกร่อนทุกสิ่งที่สัมผัส"
+metternich_memory_level_2: "รัฐบุรุษผู้โรยราซึ่งยึดติดกับอำนาจเกินกว่าเวลาอันควร"
+metternich_memory_level_3: "ยักษ์ใหญ่ผู้มัวหมองแห่งยุคที่ล่วงลับ ซึ่งความสำเร็จที่แท้จริงของเขาถูกบดบังด้วยความโง่เขลาในภายหลัง"
+metternich_memory_level_4: "ผู้มีวิสัยทัศน์แห่งสังคมเก่า เจ้าของอุดมคติที่ทั้งยั่วยวนและถึงวาระ"
+metternich_memory_level_5: "แชมป์เปี้ยนผู้กล้าหาญแห่งปฏิกิริยา ผู้ถูกเกลียดชังและถูกทำให้โรแมนติกในระดับที่เท่าเทียมกัน"
+metternich_memory_level_6:1 "คู่ต่อสู้ที่คู่ควรของฝ่ายก้าวหน้า สัญลักษณ์แห่งชนชั้นสูงผู้สง่างามที่อาจยังคงอยู่ต่อไป"
+metternich_memory_level_7: "ผู้กังขาผู้ยิ่งใหญ่แห่งยุคสมัยใหม่ แต่กระนั้นก็เป็นหนึ่งในสถาปนิกที่ไม่ได้ถูกกล่าวถึง"
+metternich_memory_level_8: "นักยุทธศาสตร์และผู้มีวิสัยทัศน์ผู้ซึ่ง [ROOT.GetCountry.GetNameNoFormatting] เป็นหนี้บุญคุณความสำเร็จ"
+metternich_memory_level_9: "สุดยอดแห่งรัฐศิลป์สมัยใหม่ ผู้ซึ่งใคร ๆ ก็ใฝ่ฝันที่จะถูกนำไปเปรียบเทียบด้วย"
+metternich_memory_level_10: "บุคคลผู้เทียบเคียงนโปเลียน ซึ่งทุกกระแสการเมืองต่างอ้างว่าเป็นพวกของตน"
+
+LANDOWNERS_INGAME_LINK: "[GetInterestGroupVariant('ig_landowners',GetPlayer).GetNameWithCountryVariant]"
+INTELLIGENTSIA_INGAME_LINK: "[GetInterestGroupVariant('ig_intelligentsia',GetPlayer).GetNameWithCountryVariant]"
+ARMED_FORCES_INGAME_LINK: "[GetInterestGroupVariant('ig_armed_forces',GetPlayer).GetNameWithCountryVariant]"
+
+metternich_resignation_and_flee_tt: "[SCOPE.sCharacter('metternich_scope').GetFullName] จะยื่นใบลาออกของ[SCOPE.sCharacter('metternich_scope').GetHerHis]"
+
+metternich.1.t: "การสิ้นสุดของยุคสมัย"
+metternich.1.d: "ด้วยการขึ้นครองราชย์ของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetFirstName] อัครเสนาบดี [SCOPE.sCharacter('metternich_scope').GetFullName] ผู้ดำรงตำแหน่งมาอย่างยาวนาน ได้ประกาศการปลดเกษียณของ[SCOPE.sCharacter('metternich_scope').GetHerHis] บทหนึ่งของประวัติศาสตร์ที่นิยามโดยรัฐศิลป์ของ[SCOPE.sCharacter('metternich_scope').GetHerHis]ได้ปิดฉากลงแล้ว"
+metternich.1.f: ""แต่ท้ายที่สุดแล้ว ความคิดที่ข้าพเจ้าแอบทะนุถนอมไว้ในใจก็คือ ยุโรปยุคโบราณกำลังอยู่ในจุดเริ่มต้นของจุดจบ ด้วยความมุ่งมั่นของข้าพเจ้าที่จะดับสูญไปพร้อมกับมัน ข้าพเจ้าจะรู้ว่าต้องทำหน้าที่ของตนอย่างไร และนี่ไม่ใช่คำขวัญของข้าพเจ้าเพียงผู้เดียว—แต่เป็นขององค์จักรพรรดิด้วย ในทางกลับกัน ยุโรปยุคใหม่ยังไม่ได้เริ่มต้นการดำรงอยู่ของมันเลย และระหว่างจุดจบและจุดเริ่มต้นนั้น จะเกิดความระส่ำระสายขึ้นอย่างแน่นอน"\n\n— คลีเมนส์ ฟอน เมทเทอร์นิช"
+metternich.1.a: "วาทยกรผู้ยิ่งใหญ่ออกจากเวที"
+
+metternich.2.t: "จุดจบอันน่าอดสู"
+metternich.2.d_revolution: "เนื่องจาก [ROOT.GetCountry.GetNameNoFlag] ถูกทำลายล้างด้วยความวุ่นวายปฏิวัติ และรัฐบาลไม่สามารถรับประกันความปลอดภัยของ[SCOPE.sCharacter('metternich_scope').GetHerHis]ได้อีกต่อไป [SCOPE.sCharacter('metternich_scope').GetFullName] จึงถูกบังคับให้ลาออกจากตำแหน่ง [SCOPE.sCharacter('metternich_scope').GetSheHe|U] ได้หลบหนีออกจาก [ROOT.GetCountry.GetCapital.GetCityHubName] และลี้ภัยไปแล้ว"
+metternich.2.d_gov_change: "การกีดกัน [SCOPE.gsInterestGroup('aristocracy_ig').GetName] ออกจากรัฐบาล ทำให้ [SCOPE.sCharacter('metternich_scope').GetFullName] ไม่มีทางเลือกอื่นนอกจากต้องลาออกจากตำแหน่ง เมื่อปราศจากอิทธิพลในอดีตส่วนใหญ่ของ[SCOPE.sCharacter('metternich_scope').GetHerHis] [SCOPE.sCharacter('metternich_scope').GetSheHe]จึงได้เก็บตัวอยู่ในที่ดินของ[SCOPE.sCharacter('metternich_scope').GetHerHis]"
+metternich.2.f: ""ข้าไม่เป็นใครอีกต่อไป ข้าไม่มีอะไรต้องทำอีกแล้ว ไม่มีอะไรต้องหารืออีก"\n\n— เคลเมนส์ ฟอน เมตเตอร์นิค"
+metternich.2.a: "[SCOPE.sCharacter('metternich_scope').GetSheHe|U] จะไม่เป็นนิยามของพวกเราอีกต่อไป"
+
+metternich.3.t: "รัฐประหารย่อม ๆ"
+metternich.3.d: "นายกรัฐมนตรี [SCOPE.sCharacter('metternich_scope').GetFullName] ได้เสนอแผนการปฏิรูปโครงสร้างของสภารัฐความลับ (Geheime Staatskonferenz) เพื่อปรับปรุงการทำงานขององค์กร พร้อมทั้งสถาปนา[SCOPE.sCharacter('metternich_scope').GetHerselfHimself]ขึ้นเป็นประธานอย่างไม่มีข้อโต้แย้ง ทว่า [SCOPE.sCharacter('kolowrat_scope').GetFullName] ได้ร่วมมือกับพระราชวงศ์เพื่อยับยั้งมาตรการดังกล่าว"
+metternich.3.f: ""มีคนเพียงไม่กี่คนที่จะได้ประโยชน์จากอำนาจเพิ่มเติม น้อยกว่าเมตเตอร์นิค" ผู้ส่งสารเริ่มกล่าว "และข้าขอให้อาร์ชดยุกอภัยให้ข้าที่พูดเช่นนั้น หากท่านว่างภายในสิ้นเดือนนี้..."\n\nอาร์ชดยุกโบกมือให้เขาหยุด สีหน้าระคายเคือง เขาสวมรองเท้าบูตได้เพียงครึ่งเดียว และเขาต้องการให้ความสนใจกับมันอย่างเต็มที่ "สิ้นเดือน? ตอนนี้โคโลวรัตอยู่ที่ไหน?"\n\n"โบฮีเมีย พ่ะย่ะค่ะ เขาส่งข่าวมาว่าป่วยเป็นไข้หวัด""
+metternich.3.a: "การแทรกแซงของโคโลวรัตคุกคามเสถียรภาพของจักรวรรดิ"
+metternich.3.b: "อัครเสนาบดีควรจำกัดตัวเองอยู่แค่เรื่องการต่างประเทศ"
+
+metternich_modifier_t1: "มรดกของเมตเตอร์นิค"
+metternich_modifier_t2: "มรดกของเมตเตอร์นิค"
+metternich_modifier_t3: "มรดกของเมตเตอร์นิค"
+metternich_modifier_t4: "มรดกของเมตเตอร์นิค"
+
+GERMAN_UNIFICATION: "เยอรมนีที่ไม่รวมชาติ"
+RIVAL_GERMAN_UNIFIERS: "[Concept('concept_unification_candidate','$concept_unification_candidates$')] ชาวเยอรมันที่ถูกต้องอื่น ๆ"
+UNSOLVED_SCHLESWIG_HOLSTEIN_QUESTION: "#v $je_schleswig_holstein_question$#! ที่ยังไม่คลี่คลาย"
+
+ITALIAN_UNIFICATION: "อิตาลีที่ไม่รวมชาติ"
+RIVAL_ITALIAN_UNIFIERS: "[Concept('concept_unification_candidate','$concept_unification_candidates$')] ชาวอิตาลีที่ถูกต้องอื่น ๆ"
+SUPPORT_FOR_UNIFIER: "การสนับสนุนสำหรับ [concept_unification_candidate]"
+
+galicia_formation.1.t: "ก้าวแรก"
+galicia_formation.1.d: "ด้วยการรวม [SCOPE.sState('west_galicia_state').GetName] และ [SCOPE.sState('east_galicia_state').GetName] กลับคืนมา เราได้ก้าวหน้าไปไกลจากสถานะเดิมที่เป็นเพียงเสรีนคร อย่างไรก็ตาม มีคำถามที่เร่งด่วน - [ROOT.GetCountry.GetNameNoFlag] จะเป็นฐานสำหรับการรวมชาติของ [GetCulture('polish').GetName] หรือจะยอมรับลักษณะพหุชาติของตน?"
+galicia_formation.1.f: "หากเรามัวแต่สนใจดอกไม้ไฟใน [SCOPE.sState('west_galicia_state').GetCityHubName] คิริลคิด เราก็อาจลืมปัญหาทางตะวันออกไปได้ รัฐเดียวที่เคยอ้างชื่อ "กาลิเซีย" คือราชอาณาจักรฮับส์บูร์กเก่า - แหล่งรวมเจ้าของที่ดินชาวโปแลนด์และข้าราชการชาวเยอรมัน นักชาตินิยมชาวโปลจะเข้ามาแทนที่กลุ่มหลังอย่างแน่นอน แต่จะไว้วางใจพวกเขาได้หรือไม่ว่าจะนำความเสมอภาคมาสู่ประชาชนของเขา? คิริลได้เดินสำรวจทั่วเมืองอย่างละเอียดเมื่อมาถึง และเขาเห็นเพียงเล็กน้อยที่จะทำให้เขามั่นใจ ในความกระตือรือร้นที่จะฟื้นฟูเครือจักรภพ พวกเขาเต็มใจที่จะลืมข้อบกพร่องของมันมากเกินไป"
+galicia_formation.1.a: "[ROOT.GetCountry.GetNameNoFlag] เป็นของ [GetCulture('polish').GetName] และจะเป็นตลอดไป"
+galicia_formation.1.b: "[GetCulture('polish').GetCustom('getPluralDemonym')] และ [GetCulture('ukrainian').GetCustom('getPluralDemonym')] จะค้นพบความสามัคคีภายใต้การปกครองของเรา"
+galicia_formation.1.c: "เราเป็นได้มากกว่านั้น"
+
+ukrainian_culture_remains_krakow_tt: "[GetCulture('ukrainian').GetName] จะยังคงเป็น [Concept('concept_primary_cultures','$concept_primary_culture$')] ของ [ROOT.GetCountry.GetNameNoFlag]"
+ukrainian_culture_loss_warning_krakow_tt: "@warning! [Concept('concept_unification','การจัดตั้ง')] #v $POL$#! จะลบ [GetCulture('ukrainian').GetName] [Concept('concept_primary_cultures','$concept_primary_culture$')]"
+
+ruler_is_romance_tt: "[concept_ruler] ของ [ROOT.GetCountry.GetNameNoFlag] มี [concept_culture] ที่มี [Concept('concept_discrimination_trait','$concept_discrimination_trait_short$')] #v $language_hispanophone$#!"
+
+subjecthood_events.1.t: "จากหลากหลายสู่หนึ่งเดียว"
+subjecthood_events.1.d_1: "การที่รัฐ[ROOT.GetCountry.GetAdjectiveNoFlag]ยอมรับแนวคิดชาตินิยมของ [SCOPE.sCulture('relevant_primary_culture').GetName] ได้ก่อให้เกิดความกลัวการถูกกลืนชาติโดยบังคับในหมู่ชุมชน [SCOPE.sCulture('relevant_minority_culture').GetName] พวกเขาได้ประกาศว่าจะต่อต้านความพยายามใด ๆ ที่จะบังคับใช้ [SCOPE.sLaw('current_law_scope').GetName]"
+subjecthood_events.1.d_2: "การที่รัฐ[ROOT.GetCountry.GetAdjectiveNoFlag]ยอมรับแนวคิดชาตินิยมของ [SCOPE.sCulture('relevant_primary_culture').GetName] และ [SCOPE.sCulture('relevant_primary_culture_2').GetName] ได้ก่อให้เกิดความกลัวการถูกกลืนชาติโดยบังคับในหมู่ชุมชน [SCOPE.sCulture('relevant_minority_culture').GetName] พวกเขาได้ประกาศว่าจะต่อต้านความพยายามใด ๆ ที่จะบังคับใช้ [SCOPE.sLaw('current_law_scope').GetName]"
+subjecthood_events.1.d_3: "การที่รัฐ[ROOT.GetCountry.GetAdjectiveNoFlag]ยอมรับแนวคิดชาตินิยมได้ก่อให้เกิดความกลัวการถูกกลืนชาติโดยบังคับในหมู่ชุมชน [SCOPE.sCulture('relevant_minority_culture').GetName] พวกเขาได้ประกาศว่าจะต่อต้านความพยายามใด ๆ ที่จะบังคับใช้ [SCOPE.sLaw('current_law_scope').GetName]"
+subjecthood_events.1.f:1 "ผู้คนในหมู่บ้านเป็นข้าแผ่นดินผู้ภักดีต่อ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] มาช้านาน แน่นอนว่ามีปัญหาบ้าง - การหลีกเลี่ยงภาษี การกบฏส่วนบุคคล การบ่นพึมพำตามปกติของชาวนาที่ไม่พอใจ - แต่ท้ายที่สุดพวกเขาก็ภักดี แล้วข่าวจาก [ROOT.GetCountry.GetCapital.GetCityHubName] ก็มาถึง และความรู้สึกไม่สบายใจอย่างใหญ่หลวงก็ติดตามมาด้วย บัดนี้รัฐบาลจะออกกฤษฎีกาเป็นภาษา [SCOPE.sCulture('relevant_primary_culture').GetNameNoFormatting] ซึ่งเป็นภาษาที่น้อยคนนักจะพูดได้และยิ่งน้อยคนที่จะอ่านออก ภาษา [SCOPE.sCulture('relevant_minority_culture').GetNameNoFormatting] จะไม่ดีพออีกต่อไป "เรียนรู้" ดูเหมือนจะสื่อเช่นนั้น "พูดภาษาของเรา หรือไม่ก็ไม่ต้องพูดอะไรเลย""
+subjecthood_events.1.a: "เหตุใดพวกเขาจึงดึงดันที่จะต่อต้านความก้าวหน้า?"
+subjecthood_events.1.b: "คน ๆ หนึ่งสามารถเป็นทั้ง [SCOPE.sCulture('relevant_minority_culture').GetName] และ [ROOT.GetCountry.GetAdjectiveNoFlag] ได้"
+
+subjecthood_events.2.t: "พลเมืองในอุดมคติ"
+subjecthood_events.2.d_1: "การอภิปรายเกี่ยวกับธรรมชาติของความเป็นพลเมืองแห่งชาติได้เกิดขึ้นในแวดวงสังสรรค์ของ [SCOPE.sState('relevant_state').GetCityHubName] วิสัยทัศน์เกี่ยวกับความเป็นใหญ่ของ [SCOPE.sCulture('relevant_primary_culture').GetName] ภายใต้ [SCOPE.sLaw('current_law_scope').GetName] ได้ขัดแย้งกับอุดมคติที่เป็นสากลมากกว่า"
+subjecthood_events.2.d_2: "การอภิปรายเกี่ยวกับธรรมชาติของความเป็นพลเมืองแห่งชาติได้เกิดขึ้นในแวดวงสังสรรค์ของ [SCOPE.sState('relevant_state').GetCityHubName] วิสัยทัศน์เกี่ยวกับความเป็นใหญ่ของ [SCOPE.sCulture('relevant_primary_culture').GetName] และ [SCOPE.sCulture('relevant_primary_culture_2').GetName] ภายใต้ [SCOPE.sLaw('current_law_scope').GetName] ได้ขัดแย้งกับอุดมคติที่เป็นสากลมากกว่า"
+subjecthood_events.2.d_3: "การอภิปรายเกี่ยวกับธรรมชาติของความเป็นพลเมืองแห่งชาติได้เกิดขึ้นในแวดวงสังสรรค์ของ [SCOPE.sState('relevant_state').GetCityHubName] วิสัยทัศน์เกี่ยวกับความเป็นใหญ่ของสัญชาติที่เป็นทางการของรัฐภายใต้ [SCOPE.sLaw('current_law_scope').GetName] ได้ขัดแย้งกับอุดมคติที่เป็นสากลมากกว่า"
+subjecthood_events.2.f: ""พันตรี [SCOPE.sCharacter('name_a_scope').GetLastNameNoFormatting] กำลังสมคบคิดอีกแล้ว"\n\n[SCOPE.sCharacter('name_b_scope').GetFirstNameNoFormatting] หันศีรษะตามนิ้วหัวแม่มือของเพื่อน ที่นั่นคือพันตรี สวมเครื่องแบบเดิมเช่นเคย เขากำลังโน้มตัวเข้าไปคุยบางอย่างกับคู่สนทนา เพื่อรักษาท่าทีมากกว่าต้องการความลับจริง ๆ\n\n"เขากำลังทำเช่นนั้นจริง "เกียรติยศและความภักดี" เขามักพูดเสมอ "เกียรติยศและความภักดี" เราคุยกันเมื่อสัปดาห์ก่อนเกี่ยวกับสิ่งที่ทำให้เป็นพลเมืองที่ดี และเขาก็พูดแบบเดียวกัน"\n\n"แล้วเจ้าพูดว่าอะไร?""
+subjecthood_events.2.a: ""การจะเป็นพลเมืองที่ดีได้นั้น ต้องเป็น [SCOPE.sCulture('relevant_primary_culture').GetCustom('getSingularDemonym')] ที่ดีเสียก่อน""
+subjecthood_events.2.b: ""แน่นอนว่าเขาพูดถูก แต่ที่สำคัญที่สุดคือความภักดี""
+subjecthood_events.2.c: ""การเป็น [ROOT.GetCountry.GetAdjectiveNoFormatting] ถือเป็นสัญชาติในตัวของมันเอง""
+
+subjecthood_events.3.t: "[SCOPE.sCharacter('ruler_scope').GetPrimaryRoleTitle] แห่ง [SCOPE.sCulture('relevant_primary_culture').GetCustom('getPluralDemonym')]"
+subjecthood_events.3.d: "ด้วยแรงสนับสนุนจากความพยายามของรัฐบาลที่จะบังคับใช้ [SCOPE.sLaw('current_law_scope').GetName] กลุ่มชาตินิยม [SCOPE.sCulture('relevant_primary_culture').GetName] ได้ถวายพระยศ "[SCOPE.sCharacter('ruler_scope').GetPrimaryRoleTitle] แห่ง [SCOPE.sCulture('relevant_primary_culture').GetCustom('getPluralDemonym')]" แด่ [SCOPE.sCharacter('ruler_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('ruler_scope').GetFullName] อย่างเป็นพิธี การยอมรับพระยศนี้จะเป็นการสร้างความชอบธรรมให้กับการอ้างว่าอำนาจของ[SCOPE.sCharacter('ruler_scope').GetHerHis]นั้นมาจากชาติในท้ายที่สุด"
+subjecthood_events.3.f: ""เมื่อนโปเลียนสวมมงกุฎ พระองค์สาบานว่าจะปกครองเพื่อ "ประโยชน์สุข และเกียรติยศของชาว $french$ แต่เพียงผู้เดียว" นี่คือสิ่งที่มอบอำนาจให้พระองค์ และทำให้พระองค์สามารถเอาชนะศัตรูทั้งปวงได้ หาก [SCOPE.sCharacter('ruler_scope').GetPrimaryRoleTitle] ปรารถนา [SCOPE.sCharacter('ruler_scope').GetSheHe]ก็สามารถทำเช่นเดียวกันได้ โดยคำนึงถึงประชาชนชาว [SCOPE.sCulture('relevant_primary_culture').GetNameNoFormatting]"\n\n[SCOPE.sCharacter('ruler_scope').GetPrimaryRoleTitle] ทรงมองผู้ยื่นคำร้องด้วยสีหน้าครุ่นคิดบนใบหน้าของ [SCOPE.sCharacter('ruler_scope').GetHerHis]\n\n"แล้วเกิดอะไรขึ้นกับนโปเลียน?"\n\n"พระองค์ทรงเป็นอมตะ [SCOPE.sCharacter('ruler_scope').GetCustom('getLadyLordSpouse')|l] ของข้า""
+subjecthood_events.3.a: "ทรงพระเจริญ [SCOPE.sCharacter('ruler_scope').GetPrimaryRoleTitle] แห่ง [SCOPE.sCulture('relevant_primary_culture').GetCustom('getPluralDemonym')]!"
+subjecthood_events.3.b: "อำนาจมาจาก [SCOPE.GetRootScope.GetCountry.GetCustom('GetDivinity')] ไม่ใช่ชาติ"
+
+subjecthood_events.4.t: "จากข้าแผ่นดินสู่พลเมือง"
+subjecthood_events.4.d_1: "การเปลี่ยนแปลงอย่างค่อยเป็นค่อยไปของ [ROOT.GetCountry.GetName] ไปสู่รัฐชาติได้สร้างความต้องการหลักสูตรหน้าที่พลเมืองใหม่ในโรงเรียน หลักสูตรใหม่นี้จะยกระดับประวัติศาสตร์ของประชาชน [SCOPE.sCulture('relevant_primary_culture').GetName] ให้เหนือกว่าชาติอื่น ๆ"
+subjecthood_events.4.d_2: "การเปลี่ยนแปลงอย่างค่อยเป็นค่อยไปของ [ROOT.GetCountry.GetName] ไปสู่รัฐชาติได้สร้างความต้องการหลักสูตรหน้าที่พลเมืองใหม่ในโรงเรียน หลักสูตรใหม่นี้จะยกระดับประวัติศาสตร์ของประชาชน [SCOPE.sCulture('relevant_primary_culture').GetName] และ [SCOPE.sCulture('relevant_primary_culture_2').GetName] ให้เหนือกว่าชาติอื่น ๆ"
+subjecthood_events.4.d_3: "การเปลี่ยนแปลงอย่างค่อยเป็นค่อยไปของ [ROOT.GetCountry.GetName] ไปสู่รัฐชาติได้สร้างความต้องการหลักสูตรหน้าที่พลเมืองใหม่ในโรงเรียน หลักสูตรใหม่นี้จะยกระดับประวัติศาสตร์ของสัญชาติที่เป็นทางการของรัฐให้เหนือกว่าชาติอื่น ๆ"
+subjecthood_events.4.f: ""และครูหมายความว่าอย่างไรเมื่อครูพูดว่า "การเป็น [SCOPE.sCulture('relevant_primary_culture').GetCustom('getSingularDemonym')]"?" ครูถาม\n\nนักเรียนคนหนึ่งลุกขึ้นตอบ "การเป็น [SCOPE.sCulture('relevant_primary_culture').GetCustom('getSingularDemonym')] คือการภาคภูมิใจ คือการมีเกียรติ และคือการปกป้องประชาชนของเรา คือการรับใช้ [SCOPE.GetRootScope.GetCountry.GetCustom('GetDivinity')] และชาติ [SCOPE.sCulture('relevant_primary_culture').GetNameNoFormatting] และเคารพ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] และรัฐมนตรีของ[ROOT.GetCountry.GetRuler.GetHerHis]"\n\nนักเรียนยืนนิ่ง จนกระทั่งจิตรกรวาดภาพเหมือนที่มุมห้องโผล่ออกมาจากหลังผืนผ้าใบ\n\n"ดีมาก [SCOPE.sCharacter('name_a_scope').GetFirstNameNoFormatting] นั่งลงได้""
+subjecthood_events.4.a: "จัดสรรเงินทุนทั้งหมดที่จำเป็นสำหรับการเปลี่ยนแปลงเหล่านี้"
+subjecthood_events.4.b: "กระบวนการที่ช้าลงจะช่วยลดภาระคลังของเรา"
+subjecthood_events.4.c: "ประวัติศาสตร์ของ [SCOPE.sState('claim_state').GetName] สามารถเป็นบทเรียนแรกของพวกเขาได้"
+neighbouring_state_claimable_tt: "[concept_state] ที่อยู่ใกล้เคียงที่ไม่มีเจ้าของใด ๆ ที่เป็น [concept_homeland] ของ [Concept('concept_primary_cultures','$concept_primary_culture$')] [ROOT.GetCountry.GetAdjectiveNoFlag] ใด ๆ"
+
+subjecthood_events.5.t: "ความทรงจำถึงกิโยติน"
+subjecthood_events.5.d: "การปฏิรูปความเป็นพลเมืองของรัฐบาลได้ปลุกปีศาจแห่งความเกินเลยของการปฏิวัติในหมู่ [GetPopType('aristocrats').GetName] และ [GetPopType('clergymen').GetName] พวกเขากลัวว่ายศถาบรรดาศักดิ์ตามประเพณีของพวกเขาจะถูกริบไปเพื่อแลกกับความเป็นพลเมืองที่เท่าเทียมกัน"
+subjecthood_events.5.f: ""มันผิดธรรมชาติอย่างสิ้นเชิง เป็นบาป ข้าขอบอก - เป็นบาป และมัน #italic ต่างชาติ#! บรรพบุรุษของข้าดูแลดินแดนนี้มานับพันปี และพวกชอบยุ่งใน [ROOT.GetCountry.GetCapital.GetCityHubName] ก็ต้องการโค่นล้มระเบียบทั้งหมด พวกเขาต้องการให้ข้าเป็นที่รู้จักในนาม "#italic พลเมือง#! [SCOPE.sCharacter('name_a_scope').GetLastNameNoFormatting]" หรือ? นั่นคือจุดจบของทั้งหมดนี้"\n\nคนขับรถพยักหน้า ดวงตาของเขาจับจ้องไปที่ถนนข้างหน้า บางทีหลุมบ่อต่อไปอาจกลืนพวกเขาทั้งคู่\n\n"ข้าขอบอกว่า" ลอร์ดกล่าวต่อ "ว่า [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ทรงถูกชักนำให้หลงผิดโดยสิ้นเชิงจากรัฐมนตรีใหม่ที่น่าสาปแช่งเหล่านั้น นี่คือสิ่งที่เกิดขึ้นจากการแต่งตั้งสามัญชน!""
+subjecthood_events.5.a: "เป็นเรื่องปกติเกินไปที่พวกเขาจะสลบไสลไปกับภูตผี"
+subjecthood_events.5.b: "พวกเขาเป็นที่หนึ่งในหมู่ชาติ [SCOPE.sCulture('relevant_primary_culture').GetName]"
+subjecthood_events.5.c: "ใช่ ทุกสิ่งเหล่านั้นจะหายไป"
+
+modifier_civic_nationalist_focus: "ชาตินิยมแบบมีส่วนร่วม"
+modifier_angered_minorities_with_nationalism: "ชาตินิยมแบบกีดกัน"
+modifier_empire_of_the_nation: "องค์อธิปัตย์แห่งชาติ"
+modifier_emperor_of_the_nation: "องค์อธิปัตย์แห่งชาติ"
+modifier_upheld_divine_right: "รักษาเทวสิทธิ์"
+modifier_compromised_divine_right: "เทวสิทธิ์ที่ถูกประนีประนอม"
+modifier_nationalist_curriculum: "หลักสูตรชาตินิยม"
+modifier_nationalism_teaching_expenses: "ค่าใช้จ่ายด้านสื่อการสอน"
+modifier_citizenship_compromises: "ยศขุนนางที่ได้รับการคุ้มครอง"
+modifier_first_among_the_nation: "ที่หนึ่งในหมู่ชาติ"
+modifier_clinging_to_privilege: "การยึดติดกับอภิสิทธิ์"
+modifier_cosmopolitan_nation: "อัตลักษณ์สากลนิยม"
+modifier_united_by_blood: "รวมเป็นหนึ่งด้วยสายเลือด"
+modifier_united_by_loyalty: "รวมเป็นหนึ่งด้วยความภักดี"
+modifier_united_by_blood_ig: "รวมเป็นหนึ่งด้วยสายเลือด"
+modifier_united_by_loyalty_ig: "รวมเป็นหนึ่งด้วยความภักดี"
+
+je_eastern_question_russia: "วิกฤตและโอกาส"
+je_eastern_question_russia_reason: "วิกฤตที่กำลังสั่นคลอน #v $dyn_c_ottoman_empire$#! ได้เปิดโอกาสให้เราสามารถรักษาอิทธิพลเพิ่มเติมใน [GetStrategicRegion('region_balkans').GetName] ได้ การดำเนินการให้เกิดการก่อตั้งรัฐ [GetCulture('bulgarian').GetName] จะทำให้เราสามารถลดทอนขอบเขตอิทธิพลของ $dyn_c_ottoman_empire_adj$ และสร้างความน่าเชื่อถือให้กับตัวเราเองในฐานะผู้พิทักษ์ชาว [GetReligion('orthodox').GetName] ทั่วยุโรป"
+bulgaria_is_not_free_tt: "#v $BUL$#! #b ไม่#! มีอยู่"
+bulgaria_is_not_at_war_with_tur_tt: "#v $BUL$#! ไม่ได้อยู่ในภาวะสงครามกับ #v $dyn_c_ottoman_empire$#!"
+ottomans_not_owns_dobruja_tt: "#v $dyn_c_ottoman_empire$#! ไม่ได้เป็นเจ้าของรัฐใด ๆ ใน [GetStateRegion('STATE_DOBRUDJA').GetName]"
+bulgaria_is_independent_tt: "#v $BUL$#! ได้รับการปลดปล่อยให้เป็น [concept_country] ที่เป็นเอกราช"
+
+je_eastern_question_austria: "ปัญหาบอสเนีย"
+je_eastern_question_austria_reason: "กลุ่มล็อบบี้ของเราได้เรียกร้องให้เราเข้ายึดครอง [GetStateRegion('STATE_BOSNIA').GetName] ซึ่งปัจจุบันเป็นดินแดนของ [SCOPE.sCountry('bosnia_owner_scope').GetName] หากดำเนินการตามนั้น ข้อเสนอของพวกเขาจะช่วยในการหยุดยั้งการรุกคืบของอิทธิพล [SelectLocalization(SCOPE.sCountry('relevant_country').IsValid, SCOPE.sCountry('relevant_country').GetAdjectiveNoFlag, 'dyn_c_rsfsr_adj')] ใน [GetStrategicRegion('region_balkans').GetName]\n\nในขณะที่การดำเนินการตามคำร้องขอของพวกเขาได้สำเร็จจะทำให้เราได้รับความนิยมชมชอบจาก [Concept('concept_political_lobby','$concept_political_lobby_short$')] การล้มเหลวที่จะทำเช่นนั้นภายในเวลาที่กำหนดจะทำให้พวกเขาไม่พอใจอย่างมาก"
+
+eastern_question_austria.1.t: "การเคลื่อนย้ายแนวพรมแดน"
+eastern_question_austria.1.d: "ความพยายามของ [SCOPE.sCountry('relevant_country').GetName] ในการขยายอิทธิพลในภูมิภาคบอลข่านได้สร้างความตื่นตระหนกให้กับ [SCOPE.sPoliticalLobby('relevant_lobby').GetName] พวกเขาได้เสนอให้มีการปฏิบัติการเชิงรุกเพื่อต่อต้าน [SCOPE.sCountry('bosnia_owner_scope').GetName] เพื่อป้องกันไม่ให้ [SCOPE.sCountry('relevant_country').GetNameNoFormatting] สามารถรักษาอิทธิพลเหนือ [GetStateRegion('STATE_BOSNIA').GetName] ได้"
+eastern_question_austria.1.f: ""ขออนุญาตให้ข้าพเจ้าได้เสนอข้อเสนอบางอย่าง" [SCOPE.sCharacter('lobby_politician_scope').GetLastNameNoFormatting] เริ่มต้น\n\n[SCOPE.sCharacter('lobby_politician_scope').GetSheHe|U] ได้เข้าหานายพลที่มุมหนึ่งในร้านอาหารที่ [ROOT.GetCountry.GetCapital.GetCityHubName] โดยสัญญาว่าจะจ่ายค่าอาหารทั้งหมดเพื่อแลกกับเวลาครึ่งชั่วโมงของเขา นายพลวางแก้วไวน์ที่แพงที่สุดในเมนูลง และพยักหน้า\n\n"มันเกี่ยวข้องกับชาว [SCOPE.sCulture('relevant_country_culture').GetCustom('getPluralDemonym')] และความพยายามในปัจจุบันของพวกเขา ข้าพเจ้าสันนิษฐานว่าท่านคงได้จับตาดูรายงานต่าง ๆ และทราบถึงสถานการณ์ที่ล่อแหลมของชาวสลาฟ รวมถึงวาทกรรมที่ก้าวร้าวของ [SCOPE.sCountry('relevant_country').GetRuler.GetPrimaryRoleTitle] ในเรื่องนี้...""
+eastern_question_austria.1.a: "เราจะแบกรับภาระในการสร้างอารยธรรมให้กับ [GetStateRegion('STATE_BOSNIA').GetNameNoFormatting]"
+eastern_question_austria.1.b: "ข้อเสนอนี้นำไปสู่สงคราม"
+
+eastern_question_austria.2.t: "รัฐบาลในดินแดนยึดครอง"
+eastern_question_austria.2.d: "เมื่อรักษา [GetStateRegion('STATE_BOSNIA').GetName] ไว้ได้แล้ว ตอนนี้เราอาจตัดสินใจเกี่ยวกับอนาคตของภูมิภาคนี้ การยึดครองที่ยังคงรักษาอำนาจของ [SCOPE.sCountry('bosnia_owner_scope').GetAdjective] ไว้ในนามมีแนวโน้มที่จะได้รับการอนุมัติจากนานาชาติ แต่จะจำกัดผลประโยชน์ในทางปฏิบัติของเรา"
+eastern_question_austria.2.d_2: "เมื่อรักษา [GetStateRegion('STATE_BOSNIA').GetName] ไว้ได้แล้ว ตอนนี้เราอาจตัดสินใจเกี่ยวกับอนาคตของภูมิภาคนี้ การยึดครองที่ยังคงรักษาอธิปไตยของภูมิภาคไว้ในนามมีแนวโน้มที่จะได้รับการอนุมัติจากนานาชาติ แต่จะจำกัดผลประโยชน์ในทางปฏิบัติของเรา"
+eastern_question_austria.2.f: ""ข้าพเจ้าขอแนะนำดังต่อไปนี้" รัฐมนตรีกล่าว "สำหรับการประเมินเบื้องต้นของเรา [SCOPE.sCharacter('name_a_scope').GetLastNameNoFormatting] ใน [SCOPE.sState('bosnia_state_scope').GetCityHubName], [SCOPE.sCharacter('name_b_scope').GetLastNameNoFormatting] ใน [SCOPE.sState('bosnia_state_scope').GetFarmHubName], และ [SCOPE.sCharacter('name_c_scope').GetLastNameNoFormatting] ใน [SCOPE.sState('bosnia_state_scope').GetForestryHubName] เราจะส่งกองกำลังบริหารเฉพาะกิจไปตามข้อบกพร่องเฉพาะของแต่ละภูมิภาค"\n\n[SCOPE.sCharacter('name_b_scope').GetLastNameNoFormatting|U] ซึ่งนั่งอยู่แถวหน้า ยกมือขึ้น "ข้าพเจ้ายังไม่ได้รับรายงานของกองทัพ เราคาดหวังอะไรได้บ้าง"\n\n"ประชากรที่ไม่พอใจ และเจ้าหน้าที่ที่หมกมุ่นอยู่กับการรีดภาษี ปลดพวกเขาออกไปให้มากที่สุดเท่าที่ท่านต้องการ พวกเติร์กไม่เคยสร้างชื่อเสียงในด้านการปกครองที่ดีเลย""
+eastern_question_austria.2.a: "ยึดครองดินแดน และจัดระเบียบการบริหารใหม่"
+eastern_question_austria.2.b: "ผนวก [GetStateRegion('STATE_BOSNIA').GetName] เป็นส่วนหนึ่งที่สมบูรณ์ของจักรวรรดิของเรา"
+eastern_question_austria.2.c: "ดูดกลืน [GetStateRegion('STATE_BOSNIA').GetName] เข้าสู่จักรวรรดิของเราภายใต้การอุปถัมภ์ของกระทรวงการคลังร่วม"
+eastern_question_austria.2.e: "ผนวก [GetStateRegion('STATE_BOSNIA').GetName] เป็นส่วนหนึ่งของ [SCOPE.sCountry('croatia_scope').GetName]"
+
+bosnian_protectorate_tt: "ดินแดน [GetStateRegion('STATE_BOSNIA').GetName] จะถูกจัดตั้งภายใต้ [concept_protectorate] ของชาว [GetCulture('bosniak').GetName]"
+bosnian_puppet_tt: "ดินแดน [GetStateRegion('STATE_BOSNIA').GetName] จะถูกจัดตั้งเป็น [concept_puppet] ของชาว [GetCulture('bosniak').GetName]"
+
+eastern_question_russia.1.t: "ผู้พิทักษ์ชาวสลาฟใต้"
+eastern_question_russia.1.t2: "การฟื้นฟู [SelectLocalization(SCOPE.sCountry('bulgaria_scope').IsValid, SCOPE.sCountry('bulgaria_scope').GetAdjective, 'BUL_ADJ')]"
+eastern_question_russia.1.d: "การมีส่วนร่วมของเราต่อเอกราชของ [SCOPE.sCountry('bulgaria_scope').GetName] ได้ทำให้เรามีความน่าเชื่อถือในฐานะผู้พิทักษ์ของประชาชนชาวสลาฟใต้ ตอนนี้เรามีโอกาสมากมายที่จะประสานอิทธิพลของเราในบอลข่าน"
+eastern_question_russia.1.d2: "เอกราชของ [SCOPE.sCountry('bulgaria_scope').GetName] ได้เปิดเผยรอยร้าวในขอบเขตอิทธิพลของออตโตมัน เราได้รับโอกาสอันเป็นมงคลในการขยายขอบเขตอิทธิพลของเราในบอลข่าน"
+eastern_question_russia.1.f: "เสียงของวงดุริยางค์บรรเลงในขณะที่กองทหาร [SCOPE.sCountry('bulgaria_scope').GetAdjectiveNoFormatting] ที่เพิ่งจัดตั้งขึ้นใหม่เริ่มเดินสวนสนาม ช่างน่าสนใจเสียนี่กระไร [SCOPE.sCharacter('name_a_scope').GetLastNameNoFormatting] คิด ว่าเครื่องแบบ [SCOPE.sCountry('bulgaria_scope').GetAdjectiveNoFormatting] ใหม่นั้นดูเกือบจะเหมือนกับของ [SCOPE.sCharacter('name_a_scope').GetHerHis] เอง ผ้าสีเขียวอมฟ้า, ขลิบสีแดง ช่างน่าเอ็นดู เหมือนเด็กที่เลียนแบบพ่อของเขา\n\nอย่างไรก็ตาม ภารกิจของเขาต้องการมากกว่าความน่าเอ็นดู วันหนึ่ง ทหารเหล่านี้อาจต้องเดินสวนสนามในนามผลประโยชน์ของประเทศของเขาเอง [ROOT.GetCountry.GetNameNoFormatting] ต้องการคำมั่นสัญญาจาก [SCOPE.sCountry('bulgaria_scope').GetRuler.GetPrimaryRoleTitle] มีความร่วมมือทางทหารที่ต้องจัดเตรียม เอกสารของออตโตมันที่ต้องอ้างสิทธิ์ สำหรับความสุขทุกชั่วโมง คือภารกิจที่ต้องทำทั้งวัน"
+eastern_question_russia.1.a: "เสนอคำแสดงความยินดีของเราแก่ [SCOPE.sCountry('bulgaria_scope').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('bulgaria_scope').GetRuler.GetLastName] และสถานทูต"
+eastern_question_russia.1.b: "ยังมีโอกาสอีกมากในที่ที่ไกลออกไป"
+eastern_question_russia.1.c: "เสนอคำแสดงความยินดีของเราแก่ [SCOPE.sCountry('bulgaria_scope').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('bulgaria_scope').GetRuler.GetLastName] และสถานทูต"
+eastern_question_russia.1.e: "บางทีการอยู่ต่ออีกสักหน่อยอาจจะเป็นเรื่องที่เหมาะสม"
+
+focus_on_bosnia: "มุ่งเน้นไปที่บอสเนีย"
+focus_on_bulgaria: "มุ่งเน้นที่บัลแกเรีย"
+
+modifier_protector_of_the_south_slavs: "ผู้พิทักษ์ชาวสลาฟใต้"
+modifier_protector_of_the_south_slavs_twice_dummy: "$modifier_protector_of_the_south_slavs$"
+
+achievement_usga_tt: "สำเร็จ #b $je_danubian_federation$#! [concept_journal_entry] และก่อตั้ง #v $dyn_c_usga$#!"
+achievement_neo_absolutist_tt: "สำเร็จ #b $je_austrian_neo_absolutism$#! [concept_journal_entry]"
+achievement_brotherhood_and_unity_tt: "ได้ก่อตั้ง #v $YUG$#!"
+achievement_teamkiller_1_tt: "ได้เข้าร่วม #b สันนิบาตบอลข่าน#!"
+achievement_teamkiller_2_tt: "สำเร็จ #b $je_spoils_of_war$#! [concept_journal_entry]"
+achievement_david_slays_goliath_tt: "#v $TUR$#! #b ไม่#! มีอยู่"
+achievement_prussia_of_the_balkans_tt: "สำเร็จ #b $je_prussia_of_the_balkans$#! [concept_journal_entry]"
+achievement_sorbia_is_serbia_tt: "คือ #v $SER$#!, #v $dyn_c_serbian_montenegro$#! หรือได้ก่อตั้ง #v $YUG$#! ในฐานะประเทศ $serb$"
+achievement_im_feeling_hungary_tt: "สำเร็จ #b $je_hungarian_revolution$#! [concept_journal_entry]"
+achievement_not_a_subject_tt: "#b ไม่#! ใช่เมืองขึ้นของประเทศอื่น"
+achievement_exactly_100_tt: "[concept_primary_cultures] ใด ๆ ของเรามี [concept_fervor] เท่ากับ #v 100#!"
+achievement_sorbia_is_serbia_2_tt: "เป็นเจ้าของ #b $STATE_SAXONY$#! ทั้งหมด"
+achievement_prussia_of_the_balkans_2_tt: "[THIS.GetCountry.GetName] มี [concept_prestige] ต่ำกว่า [ROOT.GetCountry.GetName]"
+achievement_prussia_of_the_balkans_3_tt: "[GetCulture('bulgarian').GetName] คือ [Concept('concept_primary_cultures','$concept_primary_culture$')] ใน [concept_country] นี้"
+achievement_david_slays_goliath_2_tt: "คือ #v $MON$#!, #v $dyn_c_serbian_montenegro$#! หรือได้ก่อตั้ง #v $YUG$#! จาก #v $MON$#!"
+
+slave_revolt.4.t: "บนแผ่นดินแม่"
+slave_revolt.4.d: "กลุ่ม [GetPopType('slaves').GetName] ที่หลบหนีจากอาณานิคมของเราใน [SCOPE.sState('fleeing_slaves_state').GetName] ได้เดินทางมาถึงแผ่นดินใหญ่ [ROOT.GetCountry.GetAdjectiveNoFlag] ได้สำเร็จหลังจากลอบขึ้นเรือสินค้า โดยกฎหมายแล้ว ทาสทุกคนที่เหยียบแผ่นดิน [ROOT.GetCountry.GetAdjectiveNoFormatting] จะได้รับอิสรภาพ"
+slave_revolt.4.f: "[SCOPE.sCharacter('name_a_scope').GetFirstNameNoFormatting] นั่งอยู่บนขอบท่าเรือ แกว่งเท้าของ[SCOPE.sCharacter('name_a_scope').GetHerHis]เหนือผิวน้ำ แสงอาทิตย์อัสดงย้อมผืนน้ำจนเป็นสีแดง ช่างเหมาะเจาะเหลือเกินเมื่อพิจารณาจากข่าวในวันนี้ [SCOPE.sCharacter('name_a_scope').GetSheHe|U]ได้เห็นมันในหนังสือพิมพ์ บนแผ่นป้ายที่ปิดประกาศตามกำแพง และจากปากของผู้คนรายรอบที่เดินผ่านไปมา\n\nเสียงหนึ่งดังขึ้นมาจากทางด้านหลังของ[SCOPE.sCharacter('name_a_scope').GetHerHim] [SCOPE.sCharacter('name_a_scope').GetSheHe|U]จำเสียงนั้นได้—[SCOPE.sCharacter('name_b_scope').GetFirstNameNoFormatting] เสมียนอีกคนหนึ่งประจำศาลท้องถิ่นนั่นเอง\n\n"เจ้ากำลังคิดอะไรอยู่รึ?"\n\n"ใน [SCOPE.sState('port_state').GetPortHubName] พวกเขาต่างขยะแขยงต่อแนวคิดเรื่องการล่ามโซ่ตรวนมนุษย์ ทว่าพวกเขากลับไม่เคยปันความคำนึงถึงผู้คนผู้ซึ่งอยู่ห่างไกลออกไปพ้นขอบฟ้านั้นเลย สักวันหนึ่ง [SCOPE.GetRootScope.GetCountry.GetCustom('GetDivinity')] จะลงทัณฑ์พวกเราทุกคน""
+slave_revolt.4.a: "พวกเขามีสิทธิ์ในทุกประการของเสรีชน"
+slave_revolt.4.b: "ไม่ว่าจะเป็นอิสระหรือไม่ พวกเขาต้องกลับไปที่ [SCOPE.sState('fleeing_slaves_state').GetName]"
+
+modifier_refused_deporting_slaves: "ปฏิเสธการเนรเทศ"
+modifier_doomed_former_slaves: "อดีตทาสผู้โชคร้าย"
+modifier_deported_slaves: "กลับสู่แดนอาณานิคม"
+
+je_standestaat: "รัฐบรรษัท (Ständestaat)"
+je_standestaat_reason: "การผงาดขึ้นของการเมืองมวลชนใน [ROOT.GetCountry.GetName] ได้กระตุ้นให้เกิดขบวนการต่อต้านในหมู่ชนชั้นดั้งเดิม [SelectLocalization(SCOPE.sPoliticalMovement('corporatist_movement_scope').IsValid, SCOPE.sPoliticalMovement('corporatist_movement_scope').GetName, 'movement_corporatist')] พยายามล้มล้าง [SCOPE.GetRootScope.GetCountry.GetCustom('country_legislature_name')] และประชาธิปไตยแบบหลายพรรคการเมือง เพื่อเปลี่ยนไปสู่ [SCOPE.GetRootScope.GetCountry.GetCustom('social_monarchy_or_corporate_state')] หรือที่เรียกว่า "Ständestaat"\n\nในขณะที่ [concept_journal_entry] นี้ทำงานอยู่ อัตราการปรากฏตัวของตัวละครที่มีแนวคิด [GetIdeology('ideology_corporatist_leader').GetName] จะเพิ่มสูงขึ้น"
+no_interest_group_in_government_is_corporatist_tt: "#b ไม่มี#! [concept_interest_group] [concept_in_government] ใดที่มีอุดมการณ์ [GetIdeology('ideology_corporatist').GetName] หรือ [concept_leader] หรือ [concept_agitator] ที่เป็น #tooltippable;tooltip:[GetPlayer.GetTooltipTag],corporatist_ideologies_list_tt Corporatist#!"
+corporatist_movement_disbanded_tt: "[SCOPE.sPoliticalMovement('corporatist_movement_scope').GetName] ได้สลายตัวแล้ว"
+corporatist_movement_disbanded_dummy_tt: "#v $movement_corporatist$#! ได้สลายตัวแล้ว"
+has_repressed_corporatists_for_some_years_tt: "[concept_political_movement_support] ของ [SCOPE.sPoliticalMovement('corporatist_movement_scope').GetName] อยู่ต่ำกว่า #v 5%#! เป็นเวลา #b 24#! เดือนติดต่อกัน (ปัจจุบัน #v [ROOT.GetCountry.MakeScope.Var('corporatists_suppression_var').GetValue]#!):"
+
+corporatist_ideologies_list_tt: "[Concept('concept_ideology','$concept_ideologies$')] แบบ #bold Corporatist#! ประกอบด้วย:\n• [GetIdeology('ideology_corporatist_leader').GetName]\n• [GetIdeology('ideology_fascist').GetName]\n• [GetIdeology('ideology_integralist').GetName]"
+has_corporatist_ideology_tt: "[ROOT.GetCountry.GetRuler.GetInterestGroup.GetName] มีอุดมการณ์ [GetIdeology('ideology_corporatist').GetName]"
+leader_has_corporatist_ideology_tt: "[concept_leader] ของ [ROOT.GetCountry.GetRuler.GetInterestGroup.GetName] มี [concept_ideology] แบบ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],corporatist_ideologies_list_tt Corporatist#!"
+corporatist_agitator_appears_tt: "[concept_agitator] [GetIdeology('ideology_corporatist_leader').GetName] จะปรากฏตัวใน [ROOT.GetCountry.GetNameNoFlag]"
+no_non_fatherland_front_party_in_government_tt: "ไม่มี [concept_party] ที่ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],anti_corporatist_party_list_tt เข้ากันไม่ได้#! อยู่ใน [concept_in_government]"
+is_fatherland_front_party_tt: "[ROOT.GetCountry.GetRuler.GetInterestGroup.GetName] อยู่ใน [concept_party] ที่ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],pro_corporatist_party_list_tt เข้ากันได้#! กับการจัดตั้ง #b แนวร่วมปิตุภูมิ#!"
+anti_corporatist_party_list_tt: "[Concept('concept_party','$concept_parties$')] ที่เข้ากันไม่ได้กับการกระทำนี้ ประกอบด้วย:\n• $party_sdapo$\n• $party_free_conservative_party$\n• $party_constitutional_party$\n• $party_anarchist$\n• $party_progressive_club$\n• $party_kpo$\n• $party_communist$"
+pro_corporatist_party_list_tt: "[Concept('concept_party','$concept_parties$')] ที่เข้ากันได้กับการกระทำนี้ ประกอบด้วย:\n• $party_christian_social_party$\n• $party_landbund$\n• $party_greater_german_peoples_party$\n• $party_national_peoples_party$\n• $party_catholic_peoples_party$"
+form_fatherland_front_tt: "[SCOPE.sParty('relevant_party').GetName] และพันธมิตรจะถูกจัดตั้งใหม่เป็น #v $party_fatherland_front$#!"
+
+austrian_fascism.1.t: "กลุ่มอนุรักษ์นิยมใหม่"
+austrian_fascism.1.d: "ด้วยแรงบันดาลใจจากความไม่พอใจต่อระบบประชาธิปไตยแบบรัฐสภาของ [ROOT.GetCountry.GetAdjective] บรรดาชนชั้นดั้งเดิมจึงเริ่มหันเหตนเองเข้าหา [SCOPE.sPoliticalMovement('corporatist_movement_scope').GetName] แพลตฟอร์มของพวกเขาอ้างอิงถึงหลักคำสอนทางสังคมของ [GetReligion('catholic').GetName] และการระงับความเคลื่อนไหวของขบวนการแรงงานภายใต้ [SCOPE.GetRootScope.GetCountry.GetCustom('social_monarchy_or_corporate_state')]"
+austrian_fascism.1.f: ""พวกเรายังมีความเป็นอันหนึ่งอันเดียวกันด้วยสิ่งสำคัญประการที่สอง นั่นคือเป้าหมายในทางปฏิบัติร่วมกัน: ความปรารถนาในสิ่งที่ดีที่สุด เพื่อนำพาสังคมมนุษย์ไปสู่สภาวะที่ผาสุกที่สุด\n\nผู้ที่ยืนอยู่ฝ่ายขวาซึ่งมองเห็นแต่ความพินาศในกระทำของนักสังคมนิยมฝ่ายซ้าย เช่นเดียวกับผู้ที่อยู่ฝ่ายซ้ายซึ่งมองเห็นแต่หายนะอันมืดมนในการกระทำของพวกฝ่ายขวา—พวกเขาทุกคนสามารถและต้องยอมรับในความเชื่อมั่นของกันและกันว่า ความทะเยอทะยานอันสูงส่งแบบเดียวกันนี้เองที่เป็นสิ่งนำทางพวกเขา"\n\n— อ็อทมาร์ ชปันน์, #italic รัฐที่แท้จริง (The True State)#!"
+austrian_fascism.1.a: "นี่คืออนาคตของลัทธิอนุรักษ์นิยม"
+austrian_fascism.1.b: "ตอนนี้เรากำลังเผชิญกับปฏิกิริยาที่มืดมนที่สุด"
+
+corporate_state_tt: "[GetLawType('law_corporate_state').GetName]"
+social_monarchy_tt: "[GetLawType('law_social_monarchy').GetName]"
+
+austrian_fascism.2.t: "ออสเตรียตื่นขึ้น"
+austrian_fascism.2.d: "ความพยายามของ [SCOPE.sCharacter('ruler_scope').GetFullName] และ [SCOPE.sParty('fascist_party_scope').GetName] ประсบความสำเร็จในการพลิกโฉม [ROOT.GetCountry.GetName] ให้กลายเป็น [SCOPE.GetRootScope.GetCountry.GetCustom('social_monarchy_or_corporate_state')] เมื่อขบวนการแรงงานถูกปิดปากหรือถูกดึงเข้าร่วม ในที่สุดความสงบสุขทางสังคมก็ได้รับการสถาปนาขึ้น"
+austrian_fascism.2.f: ""ความปรารถนาสูงสุดของชนชั้นแรงงานคือสิทธิในการทำงานเพื่อพระเจ้าและประเทศชาติ นั่นคือสิ่งที่พวกคอมมิวนิสต์กลัวที่สุด"\n\nผู้สรรหาแนวร่วมที่มีผมเรียบแปล้เดินไปมาขณะพูด [SCOPE.sCharacter('name_a_scope').GetFirstNameNoFormatting] ยืนตรง เพื่อนร่วมชั้นของเขาอยู่ข้าง ๆ สี่สิบแปดสายตาจับจ้องทุกการเคลื่อนไหวของเขา\n\n"อาวุธของพวกเขาคือการบ่อนทำลายและความแตกแยก และพวกเขาหว่านมันไปทุกที่ที่ไป นี่คือสิ่งที่คุณจะต่อสู้ คุณเข้ามาในห้องนี้ในฐานะนักเรียน ผู้ที่อยู่แถวหน้าของชั้นเรียน คุณจะจากไปในฐานะกองกำลังพายุ""
+austrian_fascism.2.a: "เอิสเตอไรช์!"
+austrian_fascism.2.b: "เจตจำนงของแนวร่วมจะต้องเป็นกฎหมาย"
+
+austrian_fascism.3.t: "เป็นเพียงความฝัน"
+austrian_fascism.3.d: "[SelectLocalization(SCOPE.sPoliticalMovement('corporatist_movement_scope').IsValid, SCOPE.sPoliticalMovement('corporatist_movement_scope').GetName, 'movement_corporatist')] ล้มเหลวในการยึดอำนาจควบคุม [ROOT.GetCountry.GetName] แม้ว่าภาพหลอนของลัทธิชาตินิยมหัวรุนแรงจะยังคงอยู่ แต่วิสัยทัศน์ของ $gov_corporate_state_austrofascist$ ก็ได้เลือนหายไปในประวัติศาสตร์"
+austrian_fascism.3.f: "[ROOT.GetCountry.GetCapital.GetCityHubName] ดูเหมือนจะหายใจได้คล่องขึ้นในทุกวันนี้ ชายหนุ่มในเครื่องแบบสายตาแข็งกร้าวได้จางหายไปจากมุมถนน และโปสเตอร์สหภาพแรงงานที่ติดด้วยแป้งเปียกก็กลับมาเป็นภาพที่คุ้นตาอีกครั้ง จากที่นั่งบนระเบียงร้านกาแฟ [SCOPE.sCharacter('name_a_scope').GetFirstNameNoFormatting] มองดูกลุ่มคนงานที่เดินผ่านไป มีแวบหนึ่งของใบหน้าที่เขาจำได้ อยู่ตรงกลาง\n\n"คุณ [SCOPE.sCharacter('name_b_scope').GetLastNameNoFormatting] หรือ" ชายที่นั่งตรงข้ามเขาทาย "ผมคิดว่าผมเห็นเขาบนใบปลิว"\n\n"ใบปลิวของใคร"\n\n"คงไม่ใช่คนสำคัญอะไร ผมจำไม่ได้แล้วว่าเห็นพวกเขาครั้งสุดท้ายเมื่อไหร่""
+austrian_fascism.3.a: "[ROOT.GetCountry.GetNameNoFormatting] ปลอดภัยแล้ว!"
+austrian_fascism.3.b: "เราจะไปทางไหนต่อจากนี้"
+
+je_standestaat_eliminate_parliament: "กำจัดรัฐสภา"
+je_standestaat_eliminate_parliament_desc: "[SelectLocalization(SCOPE.sPoliticalMovement('corporatist_movement_scope').IsValid, SCOPE.sPoliticalMovement('corporatist_movement_scope').GetName, 'movement_corporatist')] ได้รับทั้งประธานาธิบดีที่เห็นอกเห็นใจและส่วนแบ่งที่นั่งจำนวนมากใน [SCOPE.GetRootScope.GetCountry.GetCustom('country_legislature_name')] ตอนนี้อาจสามารถวางแผนการยกเลิก [SCOPE.GetRootScope.GetCountry.GetCustom('country_legislature_name')] และสถาปนาตนเองเป็นผู้มีบทบาททางการเมืองที่ถูกกฎหมายเพียงผู้เดียวใน [ROOT.GetCountry.GetNameNoFormatting]"
+
+from_austrian_devout: "ประเพณีสังคมคริสเตียน"
+
+modifier_corporatist_consolidation: "การผนึกกำลังแนวคิดบรรษัท"
+modifier_corporatists_countered: "การต่อต้านแนวคิดบรรษัท"
+modifier_austria_corporate_state: "รัฐที่แท้จริง"
+modifier_austria_corporate_state_vigilance: "Freiwilliges Schutzkorps"
+modifier_resurgent_labor_movement: "ขบวนการแรงงานที่ฟื้นคืน"
+
+austria_events.40.t: "เพื่อรักษาจักรวรรดิ"
+austria_events.40.d: "การขยายสิทธิการเลือกตั้งใน [ROOT.GetCountry.GetName] ได้กระตุ้นให้เกิดปฏิกิริยาที่รุนแรงในหมู่ [SCOPE.gsInterestGroup('armed_forces_ig').GetName] ที่อนุรักษ์นิยมตามประเพณี [GetPopType('officers').GetName] จำนวนมากเริ่มมองว่า [SCOPE.GetRootScope.GetCountry.GetCustom('country_legislature_name')] เป็นภาระต่อเสถียรภาพของจักรวรรดิ"
+austria_events.40.f: ""พวกนักการเมืองพยายามทำให้จักรวรรดิกลายเป็นเรื่องตลก" พันเอกเริ่มกล่าว "การขยายสิทธิ์การเลือกตั้งทุกครั้งทำให้ [SCOPE.GetRootScope.GetCountry.GetCustom('country_legislature_name')] ยิ่งจัดการได้ยากขึ้นเรื่อย ๆ พวกเขาใช้เวลาไปกับการสร้างความสับสนและความล่าช้า และทุกการกระทำที่ล่าช้าก็ทำให้มงกุฎต้องมัวหมอง"\n\nเขาเห็นการพยักหน้าไปทั่ว ชายทุกคนที่โต๊ะเคยสัมผัสกับการตัดงบประมาณในนามของการได้รับการสนับสนุนจากสภาท้องถิ่นบางแห่ง เขากล่าวต่อ\n\n"จักรวรรดิของเราได้เข้าสู่ช่วงปีสุดท้ายแล้ว และนี่คือซากปรักหักพังที่เรายืนอยู่ท่ามกลาง หากสิ่งนี้ยังดำเนินต่อไป - หากมันถูก #italic ปล่อย#! ให้ดำเนินต่อไป - ข้าพเจ้ากลัวว่าเราทุกคนจะถูกกวาดล้างไปจนลืมเลือน""
+austria_events.40.a: "คำพูดของพวกเขาคุกคามระบอบเผด็จการ"
+austria_events.40.b: "เราพูดได้จริงหรือว่าพวกเขาผิด"
+
+modifier_military_absolutist_bonus: "จักรวรรดิเหนือรัฐธรรมนูญ"
+
+is_integrated_tt: "[THIS.GetCulture.GetName] คือ [Concept('concept_integrated_culture','$concept_integrated_culture_short$')]"
+is_disqualified_tt: "[THIS.GetCulture.GetName] คือ [Concept('concept_disqualified_culture','$concept_disqualified_culture_short$')]"
+
+### Federal Project
+je_danubian_federation_observer: "โครงการสหพันธรัฐ"
+je_danubian_federation_observer_reason: "รัฐบาลของ [SCOPE.sCountry('austria_scope').GetName] ได้ให้การรับรองข้อเสนอที่จะจัดระเบียบดินแดนของจักรวรรดิ[SCOPE.sCountry('austria_scope').GetAdjectiveNoFormatting] ใหม่ ให้เป็นสหพันธรัฐที่ประกอบด้วยรัฐที่ปกครองตนเองซึ่งแบ่งตามเชื้อชาติ ข้อเสนอนี้จะยกเลิกเครือข่ายอันซับซ้อนของดินแดนในพระองค์และรัฐร่วมประมุขที่ประกอบกันเป็นจักรวรรดิในปัจจุบัน โดยแทนที่ด้วยโครงสร้างแบบสหพันธรัฐซึ่งท้ายที่สุดจะขึ้นตรงต่อเวียนนา\n\nหาก [SCOPE.sCountry('austria_scope').GetNameNoFlag] ทำ #v $je_danubian_federation$#! [concept_journal_entry] สำเร็จ สิทธิและอภิสิทธิ์ตามธรรมเนียมของ [ROOT.GetCountry.GetName] จะถูกลบล้าง และดินแดนของเราจะถูกผนวกรวมเข้ากับ [SCOPE.sCountry('austria_scope').GetCustom('future_kuk_name')|v] โดยตรง"
+
+has_been_integrated_into_federation_tt: "[SCOPE.sCountry('austria_scope').GetName] ได้ #b ทำสำเร็จ#! #v $je_danubian_federation$#! และก่อตั้ง #v $dyn_c_usga$#! โดยผ่านสิ่งต่อไปนี้: #indent_newline:3 "
+has_been_integrated_into_federation_republic_tt: "[SCOPE.sCountry('austria_scope').GetName] ได้ #b ทำสำเร็จ#! #v $je_danubian_federation$#! และก่อตั้ง #v $KUK$#! โดยผ่านสิ่งต่อไปนี้: #indent_newline:3 "
+austria_has_failed_je_danubian_federation_tt: "[SCOPE.sCountry('austria_scope').GetName] ได้ #b ล้มเหลว#! #v $je_danubian_federation$#! โดยผ่านสิ่งต่อไปนี้: #indent_newline:3 "
+
+has_been_integrated_by_austria_tt: "ได้รับการ[Concept('concept_integrated_culture','$concept_integrated_culture_short$')]เข้าสู่สหพันธรัฐเป็นที่น่าพอใจแล้ว"
+
+austria_federation.13.t: "จักรวรรดิสหพันธรัฐ"
+austria_federation.13.d: "รัฐบาลของ [SCOPE.sCountry('austria_scope').GetName] ได้ให้การรับรองอย่างเป็นทางการต่อข้อเสนอที่จะจัดระเบียบจักรวรรดิใหม่ให้เป็นรัฐสหพันธรัฐ หากบังคับใช้สำเร็จ นี่จะหมายถึงจุดสิ้นสุดของการปกครองตนเองในปัจจุบันของ [ROOT.GetCountry.GetNameNoFlag] และความเป็นไปได้ที่จะสูญเสียดินแดนทางประวัติศาสตร์ของเรา"
+austria_federation.13.f: ""จากมุมมองนี้ นี่จึงไม่ใช่คำถามของ "การล่มสลาย" แต่เป็นการจัดระเบียบใหม่ การเกิดใหม่ของ [SCOPE.sCountry('austria_scope').GetNameNoFormatting] หากเพียงแต่ทุกคนที่ห่วงใยจักรวรรดินี้อย่างจริงใจจะสามารถตระหนักรู้อย่างถ่องแท้ถึงหนทางที่ถูกต้องข้างหน้าได้ แม้จะอยู่ในความปรารถนาอันมืดมนของพวกเขาก็ตาม ประการแรก ไม่เป็นความจริงที่ว่ามีเพียงรัฐชาติเอกราชเท่านั้นที่มีสิทธิ์ดำรงอยู่ $SWI$ ซึ่งเป็นตัวอย่างที่ถูกอ้างถึงบ่อยครั้งและถูกต้องแล้ว คือรูปแบบของรัฐที่คละชาติพันธุ์ และคงไม่มีผู้ใดที่มีเหตุผลพอจะปฏิเสธสิทธิ์ในการดำรงอยู่ของมันได้ ในความเป็นจริง ในจักรวรรดิของเรา กระบวนการทางประวัติศาสตร์เป็นเพียงการต่อสู้ดิ้นรนเพื่อให้ได้มาซึ่งรูปแบบความสัมพันธ์ระหว่างรัฐชาติที่ทันสมัย ซึ่งสอดคล้องกับความต้องการที่เพิ่งถูกปลุกให้ตื่นขึ้นใหม่"\n\n— Aurel Popovici, #italic The United States of Greater Austria#!" # Intentional that this is the same as austria_federation.1 but with a changed scope.
+austria_federation.13.a: "ยังมีที่ยืนสำหรับ [ROOT.GetCountry.GetNameNoFlag] ในสหพันธรัฐ"
+austria_federation.13.b: "หากเราต้องปกป้องอธิปไตยของเรา ก็ให้มันเป็นไป"
+
+austria_federation.14.t: "หนีจากเรือที่กำลังจม"
+austria_federation.14.d: "เอกราชของเราจาก [SCOPE.sCountry('austria_or_danubia_scope').GetName] ได้ยุติความเสี่ยงที่จะถูกแทรกแซงจาก [SCOPE.sCountry('austria_or_danubia_scope').GetCapital.GetCityHubName] ไปตลอดกาล ไม่ว่ารัฐบาล[SCOPE.sCountry('austria_or_danubia_scope').GetAdjectiveNoFlag]จะดำเนินโครงการต่อไปหรือไม่ เราจะไม่เป็นส่วนหนึ่งของมัน"
+austria_federation.14.f: "[ROOT.GetCountry.GetCapital.GetCityHubName] เริ่มเปลี่ยนไปแล้ว มันลึกซึ้งยิ่งกว่าธงผืนใหม่และเศษกระดาษสีตามรางระบายน้ำ—[SCOPE.sCharacter('name_a_scope').GetFirstNameNoFormatting] สามารถมองเห็นมันได้จากเมนูในร้านกาแฟ ใบปลิวที่ปิดประกาศ และบทสนทนาที่[SCOPE.sCharacter('name_a_scope').GetSheHe]ได้ยินตามท้องถนน ในระหว่างการเดินเล่นประจำวัน เขาได้พบกับกลุ่มคนงานที่กำลังทาสีอาคารกระทรวง โดยฝังสีเหลืองเชินบรุนน์แบบเก่าไว้ภายใต้สีแดงสนิมชั้นใหม่\n\n"ที่นี่เคยเป็นเมืองของราชวงศ์ฮับส์บูร์ก" มันดูราวกับต้องการจะบอกเช่นนั้น และพวกเขาก็ได้จัดการกับเรื่องนั้นแล้ว เขาอดยิ้มและสงสัยไม่ได้ว่า พวกเขาจะมาทาสีทับประตูสีน้ำเงินด้วยหรือไม่"
+austria_federation.14.a: "[ROOT.GetCountry.GetName] เอกราช จงเจริญ!"
+austria_federation.14.b: "เราอาจให้อภัยได้จากแดนไกล"
+
+austria_federation.15.t: "รัฐบาล[SCOPE.sCountry('relevant_subject').GetAdjective]ให้คำมั่นว่าจะให้ความร่วมมือ"
+austria_federation.15.d: "รัฐบาลของ [SCOPE.sCountry('relevant_subject').GetName] ได้ให้คำมั่นว่าจะให้ความร่วมมืออย่างเต็มที่กับแผนการจัดตั้งสหพันธรัฐแห่งจักรวรรดิของเรา ประชากร [SCOPE.sCulture('primary_culture_scope').GetName] ส่วนใหญ่ของเรายืนหยัดอยู่เบื้องหลังการตัดสินใจของพวกเขา"
+austria_federation.15.f: ""ท่านรัฐมนตรียิ้มอยู่ เมื่อสักครู่นี้ ได้ยินไหม?"\n\nเสียงของ [SCOPE.sCharacter('name_a_scope').GetFirstNameNoFormatting] แทบไม่ดังไปกว่าเสียงช้อนกระทบเครื่องกระเบื้องของเพื่อนบ้านของเขา เพื่อนร่วมงานคนหนึ่งของเขามองข้ามมา เลิกคิ้วให้กับความคิดเห็นนั้น\n\n"ข้าแทบไม่อยากเชื่อเลย" เขากล่าว "ไปได้ยินมาจากที่ใด?"\n\n"ข้าเห็นด้วยตาตนเอง เขาอยู่ที่ห้องโถง กับพันเอกหรือใครสักคน"\n\n"พวก [SCOPE.sCulture('primary_culture_scope').GetCustom('getPluralDemonym')] ล่ะมั้ง ข้าพนันได้" ชายที่ปลายโต๊ะกล่าว "มีรถม้ามาจาก [SCOPE.sCountry('relevant_subject').GetCapital.GetCityHubName] เมื่อคืนนี้ และพวกเขาไม่ยอมบอกว่าใครอยู่บนรถ มีบางอย่างน่าตื่นเต้นกำลังจะเกิดขึ้น""
+austria_federation.15.a: "จิตวิญญาณแห่งมิตรภาพเบ่งบาน ณ ลุ่มแม่น้ำดานูบ"
+austria_federation.15.b: "ความคิดเห็นของพวกเขาไม่จำเป็น"
+inform_vienna_tt: "[ROOT.GetCountry.GetTopOverlord.GetName] จะมีโอกาส[Concept('concept_integrated_culture','$concept_integrated_culture_present$')] [concept_primary_cultures] ที่เกี่ยวข้องทั้งหมดของเรา"
+
+austria_federation.16.t: "รัฐบาล[SCOPE.sCountry('relevant_subject').GetAdjective]ปฏิเสธการผนวกรวม"
+austria_federation.16.d: "รัฐบาลของ [SCOPE.sCountry('relevant_subject').GetName] ได้ให้คำมั่นว่าจะต่อต้านแผนการจัดตั้งสหพันธรัฐแห่งจักรวรรดิของเรา ประชากร [SCOPE.sCulture('primary_culture_scope').GetName] ส่วนใหญ่ของเรามีแนวโน้มที่จะยืนหยัดอยู่เบื้องหลังพวกเขา"
+austria_federation.16.f: "จดหมายฉบับนั้นเต็มไปด้วยถ้อยคำเดิมๆ อธิปไตยแห่งชาติ การใช้อำนาจเกินขอบเขตของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] สิทธิและอภิสิทธิ์อันเก่าแก่ของดินแดน[SCOPE.sCountry('relevant_subject').GetAdjectiveNoFormatting] นี่ไม่ใช่จดหมายฉบับแรกที่ถูกส่งมา และคงไม่ใช่ฉบับสุดท้าย แต่มันเป็นฉบับที่สร้างความลำบากใจมากที่สุด ราวกับตอร์ปิโดที่พุ่งเข้าใส่แผนการอันยิ่งใหญ่ของรัฐบาล ข้าราชการผู้นั้นวางมันลงในถาดเพื่อส่งต่อไปยังรัฐมนตรี\n\nสายตาของเขาจับจ้องไปที่เพื่อนร่วมงานซึ่งกำลังจิบกาแฟอยู่อีกฟากหนึ่งของห้อง "เรามีแผนอื่นอีกไหม?"\n\n"ข้าก็บอกไม่ได้"\n\n"เพราะท่านไม่รู้ หรือเพราะมันเป็นความลับทางทหาร?"\n\n"ข้าก็บอกไม่ได้""
+austria_federation.16.a: "เราคงต้องดำเนินการต่อไปโดยไม่มีพวกเขา"
+inform_vienna_that_no_tt: "[ROOT.GetCountry.GetTopOverlord.GetName] จะไม่สามารถ[Concept('concept_integrated_culture','$concept_integrated_culture_present$')] [concept_primary_cultures] ที่เกี่ยวข้องใดๆ ของเราได้อีกต่อไป"
+
+modifier_free_and_independent_subject: "วันเอกราช"
+to_complete_je_danubian_federation_tt: "เพื่อให้ [SCOPE.sCountry('austria_scope').GetName] #b ทำสำเร็จ#! #v $je_danubian_federation$#!: #indent_newline:3 "
+to_fail_je_danubian_federation_tt: "เพื่อให้ [SCOPE.sCountry('austria_scope').GetName] #b ล้มเหลว#! #v $je_danubian_federation$#!:"
+no_other_subject_signaling_support_tt: "ไม่มี #v $AUS_ADJ$#! [concept_subject] อื่นใดที่กำลังส่งการสนับสนุน"
+no_other_subject_signaling_opposition_tt: "ไม่มี #v $AUS_ADJ$#! [concept_subject] อื่นใดที่กำลังส่งการต่อต้าน"
+
+je_danubian_federation_observer_pledge_cooperation: "ให้คำมั่นว่าจะให้ความร่วมมือ"
+je_danubian_federation_observer_pledge_cooperation_desc: "เราได้พิจารณาแล้วว่าการจัดตั้งสหพันธรัฐเป็นไปเพื่อผลประโยชน์ของเราและของจักรวรรดิโดยรวม เราจะส่งข้อความไปยัง [ROOT.GetCountry.GetTopOverlord.GetCapital.GetCityHubName] ว่าเราจะให้ความร่วมมืออย่างเต็มที่ในกระบวนการจัดระเบียบจักรวรรดิใหม่"
+
+no_culture_disqualified_tt: "[SCOPE.sCountry('austria_scope').GetName] ยังไม่ได้ดำเนินการใดๆ ที่[Concept('concept_disqualified_culture','$concept_disqualified_culture_present$')] [concept_primary_cultures] ใดๆ ของเรา"
+
+je_danubian_federation_observer_reject_cooperation: "ปฏิเสธการจัดตั้งสหพันธรัฐ"
+je_danubian_federation_observer_reject_cooperation_desc: "เราได้พิจารณาแล้วว่าการจัดตั้งสหพันธรัฐนั้นขัดต่อผลประโยชน์ของเรา เราจะส่งข้อความไปยัง [ROOT.GetCountry.GetTopOverlord.GetCapital.GetCityHubName] ว่าเราจะไม่ให้ความร่วมมือกับกระบวนการจัดระเบียบจักรวรรดิใหม่"
+
+modifier_resisting_federalization: "จุดยืนต่อต้านสหพันธรัฐ"
+modifier_welcoming_federalization: "จุดยืนสนับสนุนสหพันธรัฐ"
+
+notification_danubian_federation_culture_angered_name: "[SCOPE.sCountry('austria_scope').GetName] สร้างความโกรธเคืองให้[Concept('concept_pop', '$concept_pops$')][SCOPE.sCulture('relevant_culture_scope').GetName]"
+notification_danubian_federation_culture_angered_desc: "ในขณะที่กระบวนการจัดตั้งสหพันธรัฐแห่งจักรวรรดิกำลังดำเนินไป รัฐบาล[SCOPE.sCountry('austria_scope').GetAdjective]ได้ตัดสินใจซึ่งนำไปสู่ความไม่พอใจในหมู่ชาว[SCOPE.sCulture('relevant_culture_scope').GetName]\n\n[Concept('concept_pop', '$concept_pops$')][SCOPE.sCulture('relevant_culture_scope').GetName]จำนวนหนึ่งใน [concept_country] ของเราได้กลายเป็น[concept_radical]มากขึ้น"
+notification_danubian_federation_culture_angered_tooltip: "#header $notification_danubian_federation_culture_angered_name$#!\n$TOOLTIP_DELIMITER$\n$notification_danubian_federation_culture_angered_desc$"
+
+notification_danubian_federation_culture_disqualified_name: "[SCOPE.sCountry('austria_scope').GetName] [Concept('concept_disqualified_culture','$concept_disqualified_culture_verb$')] [concept_culture] [SCOPE.sCulture('relevant_culture_scope').GetName]"
+notification_danubian_federation_culture_disqualified_desc: "ในขณะที่กระบวนการจัดตั้งสหพันธรัฐแห่งจักรวรรดิกำลังดำเนินไป รัฐบาล[SCOPE.sCountry('austria_scope').GetAdjective]ได้ตัดสินใจซึ่งนำไปสู่การที่ [concept_culture] [SCOPE.sCulture('relevant_culture_scope').GetName] [Concept('concept_disqualified_culture','$concept_disqualified_culture_short$')]จากการหลอมรวมอย่างถาวร\n\n[SCOPE.sCountry('austria_scope').GetName] จะไม่สามารถทำ #v $je_danubian_federation$#! [concept_journal_entry] ให้สำเร็จได้อีกต่อไป หากไม่ลด [concept_liberty_desire] ของเราให้ต่ำกว่า #v 25#! และเพิ่มความสัมพันธ์ระหว่างเราให้สูงกว่า #v 50#!"
+notification_danubian_federation_culture_disqualified_tooltip: "#header $notification_danubian_federation_culture_disqualified_name$#!\n$TOOLTIP_DELIMITER$\n$notification_danubian_federation_culture_disqualified_desc$"
+
+notification_danubian_federation_culture_angered_primary_name: "[SCOPE.sCountry('austria_scope').GetName] สร้างความโกรธเคืองให้ [concept_culture] [SCOPE.sCulture('relevant_culture_scope').GetName]"
+notification_danubian_federation_culture_angered_primary_desc: "ในขณะที่กระบวนการจัดตั้งสหพันธรัฐแห่งจักรวรรดิกำลังดำเนินไป รัฐบาล[SCOPE.sCountry('austria_scope').GetAdjective]ได้ตัดสินใจซึ่งนำไปสู่ความไม่พอใจในหมู่ชาว[SCOPE.sCulture('relevant_culture_scope').GetName]\n\n[concept_liberty_desire] ของเราได้เพิ่มขึ้นตามนั้น และ [concept_relations] ของเรากับ [SCOPE.sCountry('austria_scope').GetName] ก็แย่ลง"
+notification_danubian_federation_culture_angered_primary_tooltip: "#header $notification_danubian_federation_culture_angered_primary_name$#!\n$TOOLTIP_DELIMITER$\n$notification_danubian_federation_culture_angered_primary_desc$"
+
+notification_danubian_federation_culture_pleased_name: "[SCOPE.sCountry('austria_scope').GetName] เอาใจ [Concept('concept_pop', '$concept_pops$')][SCOPE.sCulture('relevant_culture_scope').GetName]"
+notification_danubian_federation_culture_pleased_desc: "ในขณะที่กระบวนการจัดตั้งสหพันธรัฐแห่งจักรวรรดิกำลังดำเนินไป รัฐบาล[SCOPE.sCountry('austria_scope').GetAdjective]ได้ตัดสินใจซึ่งได้รับความชื่นชมจากชาว[SCOPE.sCulture('relevant_culture_scope').GetName]บางส่วน\n\n[Concept('concept_pop', '$concept_pops$')][SCOPE.sCulture('relevant_culture_scope').GetName]จำนวนหนึ่งใน [concept_country] ของเราได้กลายเป็น[concept_loyalist]มากขึ้น"
+notification_danubian_federation_culture_pleased_tooltip: "#header $notification_danubian_federation_culture_pleased_name$#!\n$TOOLTIP_DELIMITER$\n$notification_danubian_federation_culture_pleased_desc$"
+
+notification_danubian_federation_culture_pleased_primary_name: "[SCOPE.sCountry('austria_scope').GetName] เอาใจ [Concept('concept_pop', '$concept_pops$')][SCOPE.sCulture('relevant_culture_scope').GetName]"
+notification_danubian_federation_culture_pleased_primary_desc: "ในขณะที่กระบวนการจัดตั้งสหพันธรัฐแห่งจักรวรรดิกำลังดำเนินไป รัฐบาล[SCOPE.sCountry('austria_scope').GetAdjective]ได้ตัดสินใจซึ่งได้รับความชื่นชมจากชาว[SCOPE.sCulture('relevant_culture_scope').GetName]บางส่วน\n\n[concept_liberty_desire] ของเราได้ลดลงตามนั้น และ [concept_relations] ของเรากับ [SCOPE.sCountry('austria_scope').GetName] ก็ดีขึ้น"
+notification_danubian_federation_culture_pleased_primary_tooltip: "#header $notification_danubian_federation_culture_pleased_primary_name$#!\n$TOOLTIP_DELIMITER$\n$notification_danubian_federation_culture_pleased_primary_desc$"
+
+notification_danubian_federation_culture_integrated_name: "[SCOPE.sCountry('austria_scope').GetName] [Concept('concept_integrated_culture','$concept_integrated_culture_verb$')] [concept_culture] [SCOPE.sCulture('relevant_culture_scope').GetName]"
+notification_danubian_federation_culture_integrated_desc: "ในขณะที่กระบวนการจัดตั้งสหพันธรัฐแห่งจักรวรรดิกำลังดำเนินไป รัฐบาล[SCOPE.sCountry('austria_scope').GetAdjective]ได้ตัดสินใจซึ่งนำไปสู่การที่ [concept_culture] [SCOPE.sCulture('relevant_culture_scope').GetName] ได้รับการ[Concept('concept_integrated_culture','$concept_integrated_culture_short$')]เข้ากับโครงการสหพันธรัฐอย่างสมบูรณ์\n\n[SCOPE.sCountry('austria_scope').GetName] จะสามารถทำ #v $je_danubian_federation$#! [concept_journal_entry] ให้สำเร็จได้แล้ว โดยไม่จำเป็นต้องลด [concept_liberty_desire] ของเราให้ต่ำกว่า #v 25#! หรือเพิ่มความสัมพันธ์ให้สูงกว่า #v 50#!"
+notification_danubian_federation_culture_integrated_tooltip: "#header $notification_danubian_federation_culture_integrated_name$#!\n$TOOLTIP_DELIMITER$\n$notification_danubian_federation_culture_integrated_desc$"
+
+modifier_hungarian_renaissance: "ยุคฟื้นฟูศิลปวิทยาการฮังการี"
+YUGOSLAV_UNIFICATION: "ชาวสลาฟใต้ที่ไม่เป็นเอกภาพ"
+RIVAL_YUGOSLAV_UNIFIERS: "[Concept('concept_unification_candidate','$concept_unification_candidates$')]ชาวสลาฟใต้ที่มีสิทธิ์อื่นๆ"
+FERVOR_OF_CULTURE_ACTIVISM: "[concept_fervor] ([SCOPE.sCulture('culture').GetCurrentFervor|v0]) ของ [concept_culture] [SCOPE.sCulture('culture').GetName]"
+FERVOR_OF_GERMAN_CULTURE_ACTIVISM: "[concept_fervor] เฉลี่ย ([GetPlayer.MakeScope.ScriptValue('average_german_fervor')|v0]) ของ [Concept('concept_culture','$concept_cultures$')] [GetCulture('north_german').GetName] และ [GetCulture('south_german').GetName]"
+FERVOR_OF_ITALIAN_CULTURE_ACTIVISM: "[concept_fervor] เฉลี่ย ([GetPlayer.MakeScope.ScriptValue('average_italian_fervor')|v0]) ของ [Concept('concept_culture','$concept_cultures$')] [GetCulture('north_italian').GetName] และ [GetCulture('south_italian').GetName]"
+FERVOR_OF_SOUTH_SLAVIC_CULTURE_ACTIVISM: "[concept_fervor] เฉลี่ย ([GetPlayer.MakeScope.ScriptValue('average_south_slavic_fervor')|v0]) ของ [Concept('concept_culture','$concept_cultures$')] [GetCulture('croat').GetName], [GetCulture('serb').GetName], [GetCulture('bosniak').GetName] และ [GetCulture('slovene').GetName]"
+
+NEIGHBOURING_COUNTRY_WITH_REVOLUTION: "[Concept('concept_country','$concept_countries$')][Concept('concept_neighbors','$concept_neighboring$')]ที่มี [SCOPE.GetRootScope.GetPoliticalMovement.GetName] [Concept('concept_insurrection', '$concept_insurrectionary$')]"
+NEIGHBOURING_COUNTRY_WITH_RELIGIOUS_REVOLUTION: "[Concept('concept_country','$concept_countries$')][Concept('concept_neighbors','$concept_neighboring$')]ที่มี [Concept('concept_political_movement','$concept_political_movement_short$')] [Concept('concept_insurrection', '$concept_insurrectionary$')] ของ [concept_religion] ที่เกี่ยวข้อง"
+NEIGHBOURING_COUNTRY_WITH_CULTURE_REVOLUTION: "[Concept('concept_country','$concept_countries$')][Concept('concept_neighbors','$concept_neighboring$')]ที่มี [Concept('concept_political_movement','$concept_political_movement_short$')] [Concept('concept_insurrection', '$concept_insurrectionary$')] ของ [concept_culture] ที่เกี่ยวข้อง"
+
+FASCIST_MOVEMENT_WILL_TO_POWER: "[GetIdeology('ideology_fascist_movement').GetName] [Concept('concept_political_movement', '$concept_political_movement_short$')] [Concept('concept_political_movement_support', '$concept_political_movement_support_short$')]"
+COMMUNIST_MOVEMENT_REVOLUTIONARISM: "[GetIdeology('ideology_communist_movement').GetName] [Concept('concept_political_movement', '$concept_political_movement_short$')] [Concept('concept_political_movement_support', '$concept_political_movement_support_short$')]"
+ANARCHIST_MOVEMENT_REVOLUTIONARISM: "[GetIdeology('ideology_anarchist_movement').GetName] [Concept('concept_political_movement', '$concept_political_movement_short$')] [Concept('concept_political_movement_support', '$concept_political_movement_support_short$')]"
+
+SIMULTANEOUS_INSURRECTIONARY_MOVEMENTS: "[Concept('concept_political_movement_support', '$concept_political_movement_support_short$')] ของ [Concept('concept_political_movement','$concept_political_movements$')] [Concept('concept_insurrection', '$concept_insurrectionary$')] อื่นๆ"
+
+subjecthood_fervor_no_effects_ld_tt: "[concept_fervor] ของ [concept_primary_cultures] ของเราจะไม่ส่งผลต่อการเพิ่ม [concept_liberty_desire] ของเราอีกต่อไป"
+fervor_effects_ld_tt: "[concept_fervor] ของ [concept_primary_cultures] ของเราจะส่งผลต่อการเพิ่ม [concept_liberty_desire] ของเรา"
+
+modifier_polish_organic_statute: "ธรรมนูญแห่งปี 1832"
+modifier_serbian_revolt_aftermath: "มรดกแห่งการปฏิวัติ"
+modifier_greek_revolt_aftermath: "$modifier_serbian_revolt_aftermath$"
+
+tippu_tip_country_spawn_tt: "#b $UTR$#! จะถูกจัดตั้งขึ้นใน [SCOPE.sState('tippu_tip_state').GetName]"
+tippu_tip_country_spawn_subject_tt: "#b $UTR$#! จะถูกจัดตั้งขึ้นใน [SCOPE.sState('tippu_tip_state').GetName] ในฐานะ [concept_tributary] ของ [ROOT.GetCountry.GetName]"
+
+tippu_tip_spawn_tt: "$Hamad$ $al_Murjabi$ จะปรากฏตัวใน [ROOT.GetCountry.GetNameNoFlag] ในฐานะ [concept_agitator] [GetIdeology('ideology_traditionalist').GetName]"
+tippu_tip_general_tt: "$Hamad$ $al_Murjabi$ จะปรากฏตัวใน [ROOT.GetCountry.GetNameNoFlag] ในฐานะ [concept_general]"
+
+aus_integrate_crown_lands_decision: "ผนวกรวมดินแดนในพระองค์"
+aus_integrate_crown_lands_decision_desc: "เมื่อปัญหาของฮังการีคลี่คลายลงแล้ว ก็เป็นที่ชัดเจนว่า $concept_crown_lands$ ที่ปกครองตนเองที่เหลืออยู่ของเรานั้นหมดประโยชน์ใช้สอยมานานแล้ว เพื่อความเจริญรุ่งเรืองของจักรวรรดิอันยิ่งใหญ่ของเรา ภูมิภาคเหล่านี้จะต้องถูกผนวกรวมเข้ากับการบริหารของออสเตรียอย่างสมบูรณ์"
+notification_hungary_dual_monarchy_name: "[SCOPE.sCountry('austria_scope').GetName] จัดตั้งราชาธิปไตยทวิภาคี"
+notification_hungary_dual_monarchy_desc: "[SCOPE.sCountry('austria_scope').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('austria_scope').GetRuler.GetFullName] ได้ยกระดับ [SCOPE.sCountry('hungary_scope').GetName] ให้มีสถานะเท่าเทียมกับ [SCOPE.sCountry('austria_scope').GetName] แล้ว ระดับ [concept_autonomy] ของเราเพิ่มขึ้นเป็น [concept_personal_union]"
+notification_hungary_dual_monarchy_tooltip: "#header $notification_hungary_dual_monarchy_name$#!\n$TOOLTIP_DELIMITER$\n$notification_hungary_dual_monarchy_desc$"
+
+unlocks_actions_to_allow_federalization_tt: "ปลดล็อกการดำเนินการเพื่อ #b ช่วยเหลือ#! การก่อตั้ง #b $dyn_c_usga$#! โดย[Concept('concept_integrated_culture','$concept_integrated_culture_present_verb$')] [concept_primary_cultures] ของเรา"
+unlocks_actions_to_prevent_federalization_tt: "ปลดล็อกการดำเนินการเพื่อ #b ต่อต้าน#! การก่อตั้ง #b $dyn_c_usga$#! โดย[Concept('concept_integrated_culture','$concept_disqualified_culture_present_verb$')] [concept_primary_cultures] ของเราจาก [Concept('concept_integrated_culture','$concept_integrated_culture_process$')]"
+
+UPRISING_DEFEATED: "การลุกฮือพ่ายแพ้"
+pb_ruler_tt: "[concept_interest_group]ของ[concept_ruler]คือ #v $ig_petty_bourgeoisie$#!"
+
+because_subjecthood_is_active_tt: "เนื่องจาก [GetLawType('law_subjecthood').GetName] มีผลบังคับใช้: #indent_newline:3 "
+
+movement_suppressed_after_civil_war_copy: "$movement_suppressed_after_civil_war$"
+modifier_rebellion_horrific_reprisals: "การตอบโต้อันน่าสยดสยอง"

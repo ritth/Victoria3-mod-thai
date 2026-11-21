@@ -1,0 +1,186 @@
+﻿l_english: 
+
+##amenability factors
+amenability_base: "$MANEUVERS_BASE_VALUE$"
+amenability_legitimacy: "[concept_legitimacy] ของ [InterestGroup.GetCountry.GetNameNoFlag] ([InterestGroup.GetCountry.GetGovernmentLegitimacy])"
+amenability_clout: "[concept_clout] ของ [InterestGroup.GetNameNoIcon] ([InterestGroup.GetClout|%1])"
+amenability_pressuring_supporting_movements: "[Concept('concept_political_movement_pressure','$concept_political_movement_pressured_short$')] โดย [Concept('concept_political_movement','$concept_political_movements$')] ที่สนับสนุน [concept_law] นี้"
+
+amenability_pressuring_opposing_movements: "[Concept('concept_political_movement_pressure','$concept_political_movement_pressured_short$')] โดย [Concept('concept_political_movement','$concept_political_movements$')] ที่คัดค้าน [concept_law] นี้"
+amenability_approval: "[concept_approval] ของ [InterestGroup.GetNameNoIcon] ([InterestGroup.GetApprovalValue|0])"
+amenability_law_likely_to_pass: "อย่างไรเสีย [concept_law] ก็มีแนวโน้มที่จะผ่านอยู่ดี"
+amenability_law_worried_to_be_tie_breaker: "อาจเปลี่ยนทิศทางของ [Concept('concept_enactment_of_laws', '$concept_enactment_of_laws_enactment$')] นี้ได้"
+amenability_law_makes_no_difference: "มั่นใจว่าอย่างไรเสียกฎหมายนี้จะล้มเหลวอยู่ดี"
+amenability_in_gov: "การร่วมอยู่ใน [concept_government]"
+amenability_neutral_and_opposing: "[concept_approval] อยู่ในระดับ #v เป็นกลาง#! ทว่าคัดค้านกฎหมาย"
+amenability_angry_and_opposing: "โกรธเคืองและคัดค้านกฎหมาย"
+amenability_strongly_oppose: "คัดค้าน [concept_law] อย่างรุนแรง"
+amenability_ruler_popularity: "[concept_popularity] ของ [concept_ruler]"
+amenability_ig_additional_adds: "#indent_newline:3 ตัวดัดแปลงเพิ่มเติมกับ [InterestGroup.GetName]:\n[InterestGroup.GetModifier.GetDescFor('interest_group_amenability_add')]#!"
+amenability_country_additional_adds: "#indent_newline:3 ตัวดัดแปลงเพิ่มเติม:\n[InterestGroup.GetCountry.GetModifier.GetDescFor('country_amenability_add')]#!"
+amenability_already_letting_go: "ยอมปล่อยให้กฎหมายผ่านแล้วเนื่องจากมี [concept_approval] สูง"
+amenability_too_large_gap: "[Concept('concept_endorse_oppose','$concept_opposes$')] [concept_law] มากกว่า #v 2#! ขั้น"
+
+##modifiers
+ bribed_ig_benefits: "ของกำนัลและเงินอุดหนุน"
+ failed_negotiations_ig: "การเจรจาที่ล้มเหลว"
+ negotiation_bribes: "เงินทุนที่สูญหาย"
+ negotiation_bureaucracy: "การทุจริตในระบบบริหาร"
+ private_construction_contracts: "สัญญาจ้างก่อสร้างของเอกชน"
+ bureaucracy_ig_benefits: "อิทธิพลในการบริหาร"
+ heroes_of_the_people: "วีรบุรุษของสามัญชน"
+ hero_of_the_people: "วีรบุรุษของสามัญชน"
+ active_ig_promise: "ข้อตกลงการเจรจาที่มีผลอยู่"
+ active_ig_promise_country: "สัญญาที่มีอยู่"
+ negotiate_promise_failed_effects: "\n\n ความล้มเหลวจะส่งผลกระทบดังต่อไปนี้:"
+ negotiation_failed_quest: "ถูกหลอกลวง"
+ negotiation_failed_quest_legit: "วาจาไร้ค่า"
+ negotiation_completed_quest:1 "บรรลุข้อผูกพันในการเจรจาแล้ว"
+ negotiation_extended_quest:1 "เลื่อนกำหนดข้อผูกพันในการเจรจาออกไป"
+ negotiation_pushing_for_law: "การผลักดันกฎหมายตามสัญญา"
+
+##Special loc:
+ negotiate_promise_tt:1 "จนกว่าจะบรรลุข้อผูกพัน:"
+ FailurePromiseLine_1: "ความล้มเหลวจะส่งผลให้ [ROOT.GetInterestGroup.GetName] [Concept('concept_radicalized_interest_group', '$concept_radicalize$')|l] เป็นบางส่วน อย่างไรก็ตาม บทลงโทษจะได้รับการลดหย่อนหากเราบรรลุข้อผูกพันได้บางส่วน\n"
+ FailurePromiseLine_2: "ความล้มเหลวจะส่งผลให้ [ROOT.GetInterestGroup.GetName] [Concept('concept_radicalized_interest_group', '$concept_radicalize$')|l] #r อย่างมีนัยสำคัญ#! อย่างไรก็ตาม บทลงโทษจะได้รับการลดหย่อนหากเราบรรลุข้อผูกพันได้บางส่วน\n"
+ FailurePromiseLine_3: "ความล้มเหลวจะส่งผลให้ [ROOT.GetInterestGroup.GetName] [Concept('concept_radicalized_interest_group', '$concept_radicalize$')|l] #r โดยสมบูรณ์#! อย่างไรก็ตาม บทลงโทษจะได้รับการลดหย่อนหากเราบรรลุข้อผูกพันได้บางส่วน\n"
+ will_not_negotiate_again_tt: "จะไม่ยอมเจรจาอีกจนกว่าจะรักษาข้อผูกพันไว้ได้"
+ law_two_years_tt: "บทลงโทษจะได้รับการลดหย่อนหาก [ROOT.GetCountry.GetName] พยายามผลักดันกฎหมาย [SCOPE.sLaw('government_petition_law').GetName] ให้มีผลบังคับใช้อย่างน้อย #v 24 เดือน#! \n#v ผลกระทบจากความล้มเหลวในปัจจุบัน:#!"
+ closer_we_get_neg_tt: "บทลงโทษจะได้รับการลดหย่อนเมื่อเราเข้าใกล้การบรรลุข้อผูกพันมากขึ้น \n#v ผลกระทบจากความล้มเหลวในปัจจุบัน:#!"
+
+ #Names of Amenability Tiers
+ negotiation_tier_3: "ตึงเครียด"
+ negotiation_tier_2: "เน้นผลปฏิบัติ"
+ negotiation_tier_1: "ร่วมมือร่วมใจ"
+
+ #Toast for failing a Commitment
+ notification_neg_failed_quest_toast_name: "ละเลยข้อผูกพัน"
+ notification_neg_failed_quest_toast_desc: "[SCOPE.gsInterestGroup('ig').GetName] ไม่พอใจที่เราไม่สามารถทำตามสัญญาที่ให้ไว้ได้"
+
+###events
+
+#negotiation.1 basic event
+
+ negotiation.1.t: "การเจรจาขั้น[SCOPE.gsInterestGroup('negotiating_interest_group').GetCustom('NegotiationLevelName')|U] กับ [SCOPE.gsInterestGroup('negotiating_interest_group').GetName]"
+ negotiation.1.d: "ท่ามกลางเสียงตะโกนด่าทอ การดูหมิ่น และถ้อยคำที่ไม่น่าอภิรมย์ หนทางหลายประการได้ปรากฏขึ้นซึ่งอาจโน้มน้าวใจให้ [SCOPE.gsInterestGroup('ig').GetName] ยอมปล่อยให้กฎหมาย [SCOPE.sLaw('law').GetName] ผ่านการเห็นชอบได้"
+ negotiation.1.f: ""เมื่อบุรุษผู้หนึ่งกล่าวว่าเขาเห็นชอบในหลักการ นั่นหมายความว่าเขาไม่มีความตั้งใจแม้เพียงนิดที่จะนำมันไปปฏิบัติจริง"\n\n—โอตโต ฟอน บิสมาร์ก"
+  negotiation.1.d2: "[SCOPE.gsInterestGroup('ig').GetName] ตกลงที่จะพบกันที่ตลาดท้องถิ่นเพื่อหารือกันอย่างลับ ๆ เกี่ยวกับการเปลี่ยนท่าทีที่มีต่อกฎหมาย [SCOPE.sLaw('law').GetName]"
+ negotiation.1.f2: "ข้าพเจ้าเดินวนเวียนรอบจัตุรัสอยู่หลายคราก่อนจะตรงเข้าไปยังแผงลอย ข้าพเจ้าเอ่ยรหัสลับออกไป: "ตะเกียงเหล่านี้ช่างงามแท้" ชายสองคนพลันปรี่เข้ามาขนาบข้างข้าพเจ้า ตลอดหลายปีที่รับใช้ราชการมา หัวใจของข้าพเจ้าไม่เคยเต้นระรัวเป็นจังหวะวอลตซ์อันสิ้นหวังเช่นนี้เลย ข้าพเจ้ามั่นใจว่าตนเองคงไม่รอดแน่ จึงปล่อยตัวให้อ่อนเปลี้ยในอ้อมแขนของพวกเขาและถูกหามฝ่าฝูงชนไปยังตัวแทนเจรจา ข้าพเจ้ายอมรับว่าตนได้ตกลงในทุกสิ่งที่มีการเสนอมา และยามนี้ข้าพเจ้ากลับตกอยู่ในสถานการณ์อันล่อแหลมที่ต้องโน้มน้าวผู้บังคับบัญชาของตนให้เห็นชอบกับข้อเสนอเหล่านี้ หาไม่แล้วข้าพเจ้าอาจลงเอยด้วยการถูกควักไส้ดั่งเช่นปลาในแผงค้าพานิชก็เป็นได้"
+ negotiation.1.d3: "แม้จะมีการใช้วาจาอันไม่เป็นสุภาพบุรุษ การตวาดเสียงดัง และการเงื้อหมัดขู่ ทว่า [SCOPE.gsInterestGroup('ig').GetName] ก็ได้ยอมรับข้อประนีประนอมหลายประการ ซึ่งอาจเปลี่ยนมุมมองของพวกเขาที่มีต่อกฎหมาย [SCOPE.sLaw('law').GetName]"
+ negotiation.1.f3: "หลังจากที่ข้าพเจ้าได้ยื่นข้อเสนอของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ข้าพเจ้ารู้สึกซาบซึ้งใจต่อแท่นอ่านหนังสือตรงหน้าเป็นล้นพ้น ซึ่งมันได้กลายมาเป็นโล่ไม้เนื้อแข็งที่ช่วยกำบังข้าพเจ้าจากการสาดคำพ่นด่าและเศษขยะวัตถุต่าง ๆ ที่ระดมปาใส่ตัวข้าพเจ้า \n\n ข้าพเจ้ายกมือขึ้นทว่ายังคงรักษาอารมณ์และน้ำเสียงให้ราบเรียบ "สุภาพบุรุษทุกท่าน โปรดฟังก่อน ข้าพเจ้ายอมรับว่าข้อเสนอนี้อาจมิใช่ทุกสิ่งที่ท่านคาดหวัง ทว่า [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ยืนกรานอย่างหนักแน่นว่า [SCOPE.sLaw('law').GetNameNoFormatting] คืออนาคตแห่งประเทศชาติของเรา""
+  negotiation.1.d4: "หลังจากการติดต่อทางจดหมายอันห้วนสั้นอยู่หลายรอบ [SCOPE.gsInterestGroup('ig').GetName] ได้เข้าพบกับตัวแทนของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] และสรุปข้อเรียกร้องของพวกเขา"
+ negotiation.1.f4: ""นิติบัญญัติทั้งปวง การปกครองทั้งปวง และสังคมทั้งปวง ล้วนตั้งอยู่บนหลักการของการยอมผ่อนปรนให้แก่กัน ความสุภาพ ความเกื้อกูล และความอ่อนน้อม ทุกสิ่งทุกอย่างล้วนมีรากฐานมาจากสิ่งเหล่านี้...ขอให้ผู้ที่ยกตนเองอยู่เหนือมนุษยชาติ เหนือความอ่อนแอ ความทุพพลภาพ ความต้องการ และความจำเป็นของมนุษย์ กล่าวเถิดหากเขาปรารถนา ว่าเขาจะไม่ยอมประนีประนอมเด็ดขาด แต่ขออย่าให้ผู้ใดที่มิได้อยู่เหนือความเปราะบางแห่งธรรมชาติสามัญของเรา แสดงความเหยียดหยามต่อการประนีประนอมเลย"\n\n—เฮนรี เคลย์"
+ negotiation.1.d5: "ภายใต้การกระซิบกระซาบผ่านม่านควันซิการ์ในห้องอาหารส่วนตัวของ [SCOPE.gsInterestGroup('ig').GetLeader.GetFullName] ทางด้าน [SCOPE.gsInterestGroup('ig').GetName] กำลังหารือกันถึงข้อประนีประนอมที่พวกเขาอาจยอมรับได้เพื่อเปลี่ยนจุดยืนที่มีต่อกฎหมาย [SCOPE.sLaw('law').GetName]"
+ negotiation.1.f5: ""มาตรว่าเราจะเป็นฝ่ายอนุรักษนิยม ทว่าเมื่อพิจารณาจากสถานการณ์ในปัจจุบัน เราจำเป็นต้องปรับเปลี่ยนเพื่อความอยู่รอด"\n\n—หลี่ หงจาง"
+  negotiation.1.d6: "[ROOT.GetCountry.MakeScope.Var('supporting_ig').GetInterestGroup.GetName] ได้เปิดการเจรจาลับกับ [SCOPE.gsInterestGroup('ig').GetName] เพื่อแสวงหาข้อตกลงบางประการเกี่ยวกับกฎหมาย [SCOPE.sLaw('law').GetName]"
+ negotiation.1.f6: ""จิตใจอันรุ่มร้อนย่อมขุ่นเคืองต่อการสัมผัสอันเย็นชาและการตรวจสอบอย่างไม่ลดละของตรรกะ"\n\n—วิลเลียม เอลฟอร์ด แกลดสตัน"
+  negotiation.1.d7: "สมาชิกผู้มีอิทธิพลของ [SCOPE.gsInterestGroup('ig').GetName] ได้นัดพบกัน ณ ร้านกาแฟที่หรูหราที่สุดใน [ROOT.GetCountry.GetCapital.GetCityHubName] เพื่อหารือเกี่ยวกับกฎหมาย [SCOPE.sLaw('law').GetName] หากมีสิ่งจูงใจที่เหมาะสม บางทีความคิดเห็นของพวกเขาอาจแปรเปลี่ยนได้"
+ negotiation.1.f7: ""ผู้ที่รับใช้พรรคของตนได้ดีที่สุด คือผู้ที่รับใช้ประเทศชาติได้ดีที่สุด"\n\n—รัทเทอร์ฟอร์ด บี. เฮย์ส ประธานาธิบดีสหรัฐอเมริกาคนที่ 19"
+  negotiation.1.d8: "[SCOPE.gsInterestGroup('ig').GetLeader.GetFullName] ตกลงที่จะเข้าร่วมการประชุมส่วนตัว โดยมีเจตนาแน่ชัดในการแสวงหาหนทางที่จะเป็นประโยชน์ต่อทั้งประเทศชาติและผลประโยชน์ของ [SCOPE.gsInterestGroup('ig').GetName] เหนือกฎหมาย [SCOPE.sLaw('law').GetName]"
+ negotiation.1.f8: ""เราไม่มีพันธมิตรถาวร และเราไม่มีศัตรูชั่วนาตาปี ผลประโยชน์ของเราต่างหากที่เป็นสิ่งถาวรและยั่งยืน และการรักษาผลประโยชน์เหล่านั้นคือหน้าที่ของเรา"\n\n—ลอร์ด พาลเมอร์สตัน"
+  negotiation.1.d9: "[SCOPE.gsInterestGroup('ig').GetName] รินเพียงไวน์ปีที่ดีที่สุดและสูบเพียงยาสูบชั้นเลิศที่สุดระหว่างการหารืออันสุภาพราบรื่นกับตัวแทนของรัฐบาลเกี่ยวกับกฎหมาย [SCOPE.sLaw('law').GetName]"
+ negotiation.1.f9: ""การประนีประนอมเปรียบเสมือนร่มที่ดี ทว่ากลับเป็นหลังคาที่คุ้มแดดคุ้มฝนได้แย่ มันเป็นเพียงแผนการชั่วคราวที่อาจดูชาญฉลาดในแง่การเมืองแบบพรรคพวก แต่แทบจะแน่นอนว่าเป็นเรื่องไร้ปรีชาสามารถในทางรัฐบุรุษ"\n\n—เจมส์ รัสเซลล์ โลเวลล์"
+ negotiation.1.o1: "[SCOPE.gsInterestGroup('negotiating_interest_group').GetCustom('BribeLine')]"
+ bribe_tier_1: "จัดตั้งเงินอุดหนุนพิเศษให้แก่คนดีเหล่านี้อย่างเงียบเชียบ"
+ bribe_tier_2: "บางทีหากเราลองพิจารณาการจัดสรรงบประมาณใหม่..."
+ bribe_tier_3: "มอบหมายให้พวกเขาดูแลกระทรวงการคลัง"
+ negotiation.1.o2: "แต่งตั้งสมาชิกของพวกเขาเข้าดำรงตำแหน่งในระบบบริหาร"
+ ###Many Options are below with their relevant JEs
+ negotiation.1.cancel: "ข้อเสนอเหล่านี้มิได้เป็นไปเพื่อผลประโยชน์ของ [ROOT.GetCountry.GetNameNoFlag]"
+
+
+
+###Promise JEs
+
+
+##Shared Buttons
+ negotiation_go_away_button: "ละทิ้งข้อผูกพัน"
+ negotiation_go_away_button_desc: "เนื่องด้วยสถานการณ์ที่มิอาจคาดการณ์ได้ และด้วยความเสียใจอย่างสุดซึ้งของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle|l] ความพยายามนี้จะถูกเลื่อนออกไปในภายหลัง"
+ has_been_abandoned_neg_tt:1 "ข้อผูกพันนี้ถูก #b ละทิ้ง#! แล้ว"
+ discard_petition_neg_tt: "เราจะละทิ้งข้อผูกพันของเราที่มีต่อ [SCOPE.gsInterestGroup('ig').GetName]"
+ time_runs_out_tt: "หมดเวลา"
+ already_asked_for_extension_neg_tt: "ยังมิได้ประกาศเลื่อนกำหนดการ"
+
+ negotiation_extension_button: "ประกาศเลื่อนกำหนดการ"
+ negotiation_extension_button_desc: "[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle|l] มีความตั้งใจอย่างเต็มเปี่ยมที่จะปฏิบัติตามข้อผูกพันนี้ให้ลุล่วง ทว่าดูเหมือนการเปลี่ยนแปลงกำหนดการอันน่าเสียดายบางประการจะเป็นสิ่งที่มิอาจหลีกเลี่ยงได้"
+
+
+##je_negotiate_army_quest
+
+ negotiation.1.o3: "ให้คำมั่นที่จะขยายขนาดของกองทัพบก"
+ promise_grow_army_tt: "เราจะให้คำมั่นในการเพิ่ม [concept_army_power_projection] ของเราจาก #tooltippable #tooltip:[ROOT.GetCountry.GetTooltipTag],PANEL_MILITARY_ARMY_POWER_PROJECTION_TOOLTIP [ROOT.GetCountry.GetArmyPowerProjection|v0]#!#! เป็น [SCOPE.gsInterestGroup('ig').MakeScope.Var('desired_army_size').GetValue|v0] ภายในเวลา #v 10 ปี#! [SCOPE.gsInterestGroup('ig').GetCustom('FailurePromiseLine')]"
+
+je_negotiate_army_quest: "ข้อผูกพัน: ขยายขนาดกองทัพบก"
+je_negotiate_army_quest_status: "[concept_army_power_projection] คือ #tooltippable #tooltip:[ROOT.GetCountry.GetTooltipTag],PANEL_MILITARY_ARMY_POWER_PROJECTION_TOOLTIP  [ROOT.GetCountry.GetArmyPowerProjection|v0]#!#! / [SCOPE.gsInterestGroup('ig').MakeScope.Var('desired_army_size').GetValue|v0]"
+je_negotiate_army_quest_reason: "We have sworn commitments with the [SCOPE.gsInterestGroup('ig').GetName] to increase the might of our nation's military. \n\nEither by training more troops, or by upgrading their equipment, we will ensure [ROOT.GetCountry.GetName] stands ready to defend its interests."
+
+##Law Promise
+
+ negotiation.1.o4: "ให้สัตย์ปฏิญาณว่าจะผลักดัน [SCOPE.gsInterestGroup('ig').MakeScope.Var('desired_law_var').GetLaw.GetName] ให้ผ่านเป็นลำดับถัดไป"
+ promise_pass_law_tt: "เราต้องผลักดัน [SCOPE.gsInterestGroup('ig').MakeScope.Var('desired_law_var').GetLaw.GetName] ให้ผ่านเห็นชอบภายในเวลา #v 7 ปี 6 เดือน#! [SCOPE.gsInterestGroup('ig').GetCustom('FailurePromiseLine')]"
+ promise_pass_law_extra_help_tt: "[SCOPE.gsInterestGroup('ig').GetName] จะผลักดัน [SCOPE.gsInterestGroup('ig').MakeScope.Var('desired_law_var').GetLaw.GetName] อย่างแข็งขันเป็นพิเศษในระหว่างการประกาศใช้ ซึ่งจะช่วยเพิ่มโอกาสสำเร็จเป็นระยะ"
+
+
+je_government_petition_negotiation_version: "ข้อผูกพัน: สัญญาการบังคับใช้กฎหมาย"
+je_government_petition_negotiation_version_status: "[SCOPE.gsInterestGroup('ig').GetName] ได้รับคำมั่นสัญญาว่าจะได้เห็นการตรากฎหมาย [SCOPE.sLaw('government_petition_law').GetName]"
+je_government_petition_negotiation_months_passed: "การผลักดันกฎหมาย [SCOPE.sLaw('government_petition_law').GetName] ดำเนินต่อเนื่องมาเป็นเวลา #v [SCOPE.gsInterestGroup('ig').MakeScope.Var('law_attempt_months').GetValue|v0]#! เดือน"
+je_government_petition_negotiation_version_reason: "หลังจากที่ได้สนับสนุนความพยายามของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ในการผ่านกฎหมาย [SCOPE.sLaw('law').GetName] ทางด้าน [SCOPE.gsInterestGroup('ig').GetName] ต่างคาดหวังให้ [concept_government] รักษาสัจจะและตรากฎหมาย [SCOPE.sLaw('government_petition_law').GetName]\n\nหากเราล้มเหลวในการบังคับใช้ [SCOPE.sLaw('government_petition_law').GetName] ได้ทันท่วงที [SCOPE.gsInterestGroup('ig').GetName] จะเกิดความไม่พอใจเป็นล้นพ้น ความเชื่อมั่นต่อรัฐบาลของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] จะถูกทำลายย่อยยับ และจะเพิ่มความเสี่ยงต่อการเกิด [concept_revolution] หรือ [concept_coup]"
+je_government_petition_negotiation_version_b: "$je_government_petition_negotiation_version$"
+je_government_petition_negotiation_version_b_reason: "$je_government_petition_negotiation_version_reason$"
+notification_help_from_ig_name: "[SCOPE.gsInterestGroup('ig').GetName] ร่วมผลักดันกฎหมาย [SCOPE.sLaw('government_petition_law').GetName]"
+notification_help_from_ig_desc: "การย้ำเตือนพันธมิตรถึงข้อผูกพันของตนช่วยเพิ่มโอกาสในการบังคับใช้ [concept_law]"
+
+##Promise to build Buildings JE
+
+ negotiation.1.o5: "บางทีหากเราลองลงทุนใน [SCOPE.gsInterestGroup('ig').MakeScope.Var('promised_building_type').GetBuildingType.GetName] ให้มากขึ้น"
+ promise_build_tt: "เราต้องเพิ่มจำนวนของ [SCOPE.gsInterestGroup('ig').MakeScope.Var('promised_building_type').GetBuildingType.GetName] ใน [Concept('concept_state', '$concept_states$')] ของเราจาก [SCOPE.gsInterestGroup('ig').MakeScope.ScriptValue('building_levels_existing')|v0] เป็น [SCOPE.gsInterestGroup('ig').MakeScope.Var('building_level_increase').GetValue|v0] ภายในเวลา #v 10 ปี#! [SCOPE.gsInterestGroup('ig').GetCustom('FailurePromiseLine')]"
+
+ je_negotiate_buildings: "ข้อผูกพัน: การลงทุนอันทรงคุณค่า"
+je_negotiate_buildings_status: "เราได้ก่อสร้างไปแล้ว [SCOPE.gsInterestGroup('ig').MakeScope.ScriptValue('building_levels_existing')|v0] / [SCOPE.gsInterestGroup('ig').MakeScope.Var('building_level_increase').GetValue|v0] [SCOPE.gsInterestGroup('ig').MakeScope.Var('promised_building_type').GetBuildingType.GetName]"
+je_negotiate_buildings_reason: "เราได้ให้สัญญาแก่ [SCOPE.gsInterestGroup('ig').GetName] ว่าจะก่อสร้าง [SCOPE.gsInterestGroup('ig').MakeScope.Var('promised_building_type').GetBuildingType.GetName] เพิ่มเติมภายใน [Concept('concept_state', '$concept_states$')] ของเรา ซึ่งเป็นการกระทำที่จะช่วยยกระดับเศรษฐกิจของ[ROOT.GetCountry.GetAdjective]ได้อย่างแน่นอน"
+
+ negotiation.1.o6: "เราต้องลงทุนใน [SCOPE.gsInterestGroup('ig').MakeScope.Var('promised_building_group').GetBuildingGroup.GetName]"
+ promise_building_group_tt: "เราต้องเพิ่ม [SCOPE.gsInterestGroup('ig').MakeScope.Var('promised_building_group').GetBuildingGroup.GetName] ใน [Concept('concept_state', '$concept_states$')] ของเราจาก [SCOPE.gsInterestGroup('ig').MakeScope.ScriptValue('building_group_levels_existing')|v0] เป็น [SCOPE.gsInterestGroup('ig').MakeScope.Var('building_group_level_increase').GetValue|v0] ภายในเวลา #v 10 ปี#! [SCOPE.gsInterestGroup('ig').GetCustom('FailurePromiseLine')]"
+
+
+
+je_negotiate_building_group: "ข้อผูกพัน: แผนริเริ่มทางเศรษฐกิจ"
+je_negotiate_building_group_status: "[SCOPE.gsInterestGroup('ig').MakeScope.ScriptValue('building_group_levels_existing')|v0] / [SCOPE.gsInterestGroup('ig').MakeScope.Var('building_group_level_increase').GetValue|v0] [SCOPE.gsInterestGroup('ig').MakeScope.Var('promised_building_group').GetBuildingGroup.GetName]"
+je_negotiate_building_group_reason: "เราได้ปฏิญาณตนที่จะชี้นำการลงทุนของ[ROOT.GetCountry.GetAdjective] ไปสู่ [SCOPE.gsInterestGroup('ig').MakeScope.Var('promised_building_group').GetBuildingGroup.GetName] ทางด้าน [SCOPE.gsInterestGroup('ig').GetName] ต่างเฝ้ารอผลลัพธ์ของแผนริเริ่มนี้อย่างจดจ่อ ซึ่งพวกเขายืนกรานว่าจะนำพาไปสู่ชีวิตที่ดีขึ้นของประชาราษฎร์[ROOT.GetCountry.GetAdjective]ทั้งมวล"
+
+ ## to lower taxes:
+
+negotiation.1.o7: "การลดภาษีอาจช่วยกระตุ้นเศรษฐกิจได้"
+ promise_lower_taxes_tt: "[SCOPE.gsInterestGroup('negotiating_interest_group').GetCustom('GetPromisedTaxLevelLoc')] [SCOPE.gsInterestGroup('ig').GetCustom('FailurePromiseLine')]"
+
+tax_tier_low_short: "เราให้คำมั่นที่จะคง [concept_taxes] ไว้ในระดับ #v ต่ำ#! หรือ #v ต่ำมาก#! เป็นเวลา #v 2 ปี#!"
+tax_tier_low: "เราให้คำมั่นที่จะคง [concept_taxes] ไว้ในระดับ #v ต่ำ#! หรือ #v ต่ำมาก#! เป็นเวลา #v 4 ปี#!"
+tax_tier_very_low: "เราให้คำมั่นที่จะคง [concept_taxes] ไว้ในระดับ #v ต่ำมาก#! เป็นเวลา #v 4 ปี#!"
+
+
+je_negotiate_taxes: "ข้อผูกพัน: การลดภาษี"
+je_negotiate_taxes_status: "เหลือเวลาอีก [ROOT.GetCountry.MakeScope.Var('neg_taxes_remaining_months').GetValue|v0] เดือน"
+je_negotiate_taxes_reason: "เราได้ทำข้อตกลงกับ [SCOPE.gsInterestGroup('ig').GetName] ในการลดภาษีเพื่อให้เศรษฐกิจเจริญรุ่งเรือง ยามนี้เราต้องรักษาอัตราภาษีไว้ที่ระดับปัจจุบันโดยไม่คำนึงถึงสถานะทางการคลังของรัฐ มิเช่นนั้นจะเสี่ยงต่อการสร้างความโกรธเคืองให้แก่ [SCOPE.gsInterestGroup('ig').GetNameNoIcon] และสาธารณชนในวงกว้าง"
+
+neg_taxes_remain_low_tt: "[concept_taxes] จะคงอยู่ที่ระดับ [SCOPE.GetRootScope.GetCountry.GetCustom('GetPromisedTaxLevelOneWord')] นานเท่าที่ได้ตกลงกันไว้"
+neg_taxes_change_level_tt: "[concept_taxes] ถูกกำหนดไว้สูงกว่าระดับ [SCOPE.GetRootScope.GetCountry.GetCustom('GetPromisedTaxLevelOneWord')|U]"
+
+neg_taxes_progress_bar: "จำนวนเดือนที่เหลืออยู่"
+neg_taxes_progress_bar_desc: "จำนวนเดือนที่เหลืออยู่: [ROOT.GetCountry.MakeScope.Var('neg_taxes_remaining_months').GetValue|v0]"
+tax_low: "#v ต่ำ#! หรือ #v ต่ำมาก#!"
+tax_very_low: "#v ต่ำมาก#!"
+neg_tax_bar_lowering_desc: "[concept_taxes] ยังคงอยู่ที่ระดับ [SCOPE.GetRootScope.GetCountry.GetCustom('GetPromisedTaxLevelOneWord')]"
+NEGOTIATE_LAW_SUCCESS_CHANCE_INCREASE_TT: "[THIS.GetInterestGroup.GetName] จะสนับสนุน [ROOT.GetCountry.GetLawBeingEnacted.GetName] ส่งผลให้โอกาสสำเร็จของ [Concept('concept_enactment_success', '$concept_enactment_success$')] เพิ่มขึ้น #g [THIS.ScriptValue('law_enactment_change')|=0%]#!"
+NEGOTIATE_LAW_STALL_CHANCE_DECREASE_TT: "[THIS.GetInterestGroup.GetName] จะยุติการคัดค้าน [ROOT.GetCountry.GetLawBeingEnacted.GetName] ส่งผลให้โอกาสหยุดชะงักของ [Concept('concept_enactment_stall', '$concept_enactment_stall$')] ลดลง #g -[THIS.ScriptValue('law_enactment_change')|0%]#!"
+
+
+negotiation.1.o8: "เรามาเพิ่มข้อกำหนดปลีกย่อยเกี่ยวกับ [SCOPE.gsInterestGroup('ig').MakeScope.Var('negotiation_amendment_type').GetAmendmentType.GetName] กันเถิด"
+
+negotiation.1.o9: "ให้สัตย์ปฏิญาณที่จะยกระดับชีวิตความเป็นอยู่ของสามัญชน"
+promise_higher_sol_tt: "เราจะให้คำมั่นในการเพิ่มค่าเฉลี่ยของ [concept_sol] แห่ง [ROOT.GetCountry.GetNameNoFlag] เป็น [SCOPE.gsInterestGroup('ig').MakeScope.Var('promised_sol_level').GetValue|v1] ภายในเวลา #v [SCOPE.gsInterestGroup('ig').GetCustom('SOL_commitment_duration')] ปี#! [SCOPE.gsInterestGroup('ig').GetCustom('FailurePromiseLine')]"
+
+je_negotiate_sol: "ข้อผูกพัน: เพื่อสามัญชน"
+je_negotiate_sol_status: "ค่าเฉลี่ยของ [concept_sol] คือ [ROOT.GetCountry.GetAverageSoLByPopulation|v1] / [SCOPE.gsInterestGroup('ig').MakeScope.Var('promised_sol_level').GetValue|v1]"
+je_negotiate_sol_reason: "เราได้ลั่นวาจาสัตย์ปฏิญาณต่อ [SCOPE.gsInterestGroup('ig').GetName] ว่าจะยกระดับวิถีชีวิตของสามัญชนราษฎร หามีเป้าหมายใดที่จะประเสริฐเลิศล้ำสำหรับผู้ปกครองแผ่นดินนี้ไปกว่าการเพิ่ม [concept_sol] ของพลเมือง[ROOT.GetCountry.GetAdjective]ของเราอีกแล้ว"
+neg_sol_short_time_loc: "7.5"
+neg_sol_long_time_loc: "10"

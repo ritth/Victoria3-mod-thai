@@ -1,0 +1,565 @@
+﻿l_english: 
+
+# Generic Law Passing Events
+
+
+ generic_laws.1.t:0 "สุนทรพจน์ปลุกใจสะกดสาธารณชน"
+ generic_laws.1.d:0 "บ่ายวันนี้ [SCOPE.sCharacter('orator_ig_leader_scope').GetFullName] ผู้นำของ [SCOPE.gsInterestGroup('orator_ig_scope').GetName] ได้กล่าวสุนทรพจน์อันเผ็ดร้อนเพื่อสนับสนุนการประกาศใช้กฎหมาย [SCOPE.sLaw('current_law_scope').GetName]"
+ generic_laws.1.f:0 "ณ จัตุรัสกลางเมือง [SCOPE.sCharacter('orator_ig_leader_scope').GetCountry.GetCapital.GetCityHubName] การปรากฏตัวต่อหน้าสาธารณชนของ [SCOPE.sCharacter('orator_ig_leader_scope').GetFullNameNoFormatting] พร้อมวาทศิลป์อันทรงพลังของ[SCOPE.sCharacter('orator_ig_leader_scope').GetHerHis]ทำให้แม้แต่ฝ่ายตรงข้ามทางการเมืองที่ขมขื่นที่สุดยังต้องประทับใจ บัดนี้ข้อความบางส่วนจากสุนทรพจน์ได้ถูกเผยแพร่ไปทั่ว [ROOT.GetCountry.GetNameNoFormatting] ยิ่งโหมกระพือไฟแห่งการถกเถียงที่ลุกโชนอยู่แล้วให้รุนแรงขึ้นไปอีก"
+ generic_laws.1.a:0 "สิ่งนี้จะช่วยให้เส้นทางสู่การปฏิรูปราบรื่นขึ้นอย่างมาก"
+ generic_laws.1.b:0 "การแสดงออกเช่นนี้สะท้อนภาพลักษณ์ที่ดีของ [SCOPE.sCharacter('orator_ig_leader_scope').GetFullNameNoFormatting] และอุดมการณ์ของ[SCOPE.sCharacter('orator_ig_leader_scope').GetHerHis]"
+ rising_support_for_law_minor:0 "สาธารณชนเอนเอียง"
+ rising_support_for_law_major:0 "สาธารณชนเชื่อมั่น"
+ rising_support_for_ig_minor:0 "การสนับสนุนจากสาธารณะเพิ่มขึ้น"
+ skilled_orator:0 "นักปราศรัยผู้เป็นที่ยอมรับ"
+
+ generic_laws.2.t:0 "การเจรจาลับถูกเปิดโปง"
+ generic_laws.2.d:0 "สมาชิกคนสำคัญของ [SCOPE.gsInterestGroup('corrupt_ig_scope').GetName] รวมถึง [SCOPE.gsInterestGroup('corrupt_ig_scope').GetLeader.GetFullName] ได้ถูกเปิดโปงในคดีอื้อฉาวเกี่ยวกับการทุจริตคอร์รัปชัน จากการแลกเปลี่ยนผลประโยชน์ทางการเมืองกับ "ของกำนัล" ส่วนบุคคล"
+ generic_laws.2.f:1 "แค่ผู้ช่วยคนเดียวก็เกินพอ เด็กหนุ่มที่กำลังบีบสิวบนใบหน้าในถูกที่ถูกเวลา ได้ยินเสียงหัวเราะครื้นเครง ได้กลิ่นยาสูบชั้นดี และเหลือบไปเห็นกระดุมข้อมือทองคำอันใหม่ของ [SCOPE.sCharacter('corrupt_ig_leader_scope').GetFullNameNoFormatting] เพียงแค่คำพูดของคนซื่อสัตย์คนหนึ่งไปเข้าหูคนที่ใช่ และทุกอย่างก็ถูกเปิดโปง"
+ generic_laws.2.a:0 "แล้วอย่างไร? นี่คือธรรมชาติของการเมือง"
+ generic_laws.2.b:0 "โยนพวกเขาให้ฝูงหมาป่า เราต้องจัดการเรื่องวุ่นวายนี้ให้สิ้นซาก"
+ generic_laws.2.c:0 "เราสามารถได้ประโยชน์จากการเข้าไปมีส่วนร่วมด้วย"
+ ignored_corruption:0 "เพิกเฉยต่อการทุจริต"
+ corrupt_connections_exposed:0 "เส้นสายทุจริตถูกเปิดโปง"
+ corrupt_connections_exposed_minor:0 "เส้นสายทุจริตถูกเปิดโปง"
+ dealing_with_corruption:0 "การจัดการกับการทุจริต"
+
+ generic_laws.3.t:1 "สมาชิกฝ่ายค้านยื่นข้อเรียกร้อง"
+ generic_laws.3.d:0 "สมาชิกที่เน้นปฏิบัติของ [SCOPE.gsInterestGroup('opposition_demands_ig_scope').GetName] ซึ่งปัจจุบันคัดค้านการผ่านกฎหมาย [SCOPE.sLaw('current_law_scope').GetName] ได้เสนอที่จะเปลี่ยนจุดยืนหากพวกเขาได้รับสัมปทานทางการเมืองบางอย่าง อย่างไรก็ตาม สัมปทานดังกล่าวจะไม่เป็นที่พอใจของ [SCOPE.gsInterestGroup('opposition_demands_supporting_ig_scope').GetName]"
+ generic_laws.3.f:0 ""การประนีประนอมเป็นเหมือนร่มที่ดี แต่เป็นหลังคาที่แย่ มันเป็นเพียงหนทางชั่วคราว ซึ่งมักจะฉลาดในการเมืองพรรค แต่เกือบจะแน่ใจได้ว่าไม่ฉลาดในด้านรัฐศาสตร์"" # James Russell Lowell
+ generic_laws.3.a:0 "ยอมทำตามข้อเรียกร้องของพวกเขา ร่างกฎหมายนี้ต้องผ่าน"
+ generic_laws.3.b:0 "การประนีประนอมเป็นเครื่องมือของผู้อ่อนแอ"
+ generic_laws.3.c:0 "โอกาสอันดีที่จะทำลายทางตันของร่างกฎหมายนี้"
+ cross_bench_support:0 "การสนับสนุนข้ามพรรค"
+ concessions_obtained:0 "ได้รับสัมปทาน"
+ political_advances_spurned:0 "ความก้าวหน้าทางการเมืองถูกปฏิเสธ"
+ unpopular_compromises:0 "การประนีประนอมที่ไม่เป็นที่นิยม"
+ steadfast_conviction:0 "ความเชื่อมั่นอันแน่วแน่"
+
+
+ generic_laws.4.t:0 "นักเขียนบทละครชื่อดังสนับสนุนการปฏิรูป"
+ generic_laws.4.d:0 "ท่ามกลางการถกเถียงเกี่ยวกับ [SCOPE.sLaw('current_law_scope').GetName] หนึ่งในนักเขียนบทละครชั้นนำของประเทศซึ่งมีความเกี่ยวข้องอย่างยิ่งกับ [SCOPE.gsInterestGroup('playwright_ig_scope').GetName] ได้จัดแสดงละครที่ได้รับการยกย่องอย่างกว้างขวางซึ่งมีเนื้อหาทางการเมืองที่เปิดเผยความปรารถนาของผู้เขียนอย่างชัดเจนว่าต้องการให้กฎหมายนี้ผ่าน"
+ generic_laws.4.f:0 ""มุมมองของชายคนนั้นอาจจะเข้าข้างไปบ้าง แต่ท่านครับ ท่านเถียงกับสำนวนของเขาไม่ได้หรอก!""
+ generic_laws.4.a:0 "ตอนนี้ทุกคนจะพูดถึง [SCOPE.sLaw('current_law_scope').GetNameNoFormatting]"
+ generic_laws.4.b:0 "นี่ทำให้ [SCOPE.gsInterestGroup('playwright_ig_scope').GetNameNoFormatting] ดูดีขึ้นอย่างแน่นอน"
+ generic_laws.4.c:0 "เรามาทำให้แน่ใจว่าละครเรื่องนี้จะได้ผู้ชมที่กว้างขึ้นในระดับนานาชาติ"
+ rising_support_for_ig:0 "การนำเสนอที่น่าชื่นชม"
+ popular_support_for_law:0 "การสนับสนุนกฎหมายจากสาธารณชน"
+ renowned_playwright:0 "นักเขียนบทละครผู้มีชื่อเสียง"
+
+
+ generic_laws.5.t:0 "ความขัดแย้งในระบบราชการ"
+ generic_laws.5.d:0 "ผู้ร่างกฎหมายที่ทำงานเพื่อผลักดันการประกาศใช้ [SCOPE.sLaw('current_law_scope').GetName] พบว่าตนเองต้องจมอยู่กับกระบวนการทางราชการที่ซับซ้อนเป็นพิเศษ ทำให้งานปฏิรูปแทบจะหยุดชะงัก"
+ generic_laws.5.f:2 "โครงสร้างระบบราชการที่พัฒนาอย่างเต็มที่เปรียบเทียบกับองค์กรอื่นๆ ได้เหมือนกับเครื่องจักรเปรียบเทียบกับรูปแบบการผลิตที่ไม่ใช้เครื่องจักร นั่นคือฟันของเฟืองแต่ละซี่จะขบกันอย่างสอดคล้อง มิฉะนั้นเฟืองก็จะขบและหมุนวนจนในที่สุดก็พังลง" # ดัดแปลงจาก Max Weber
+ generic_laws.5.a:0 "สาปส่งระบบกฎหมายที่ซับซ้อนราวกับเขาวงกตนี่เสีย!"
+ generic_laws.5.b:0 "ตัดระเบียบขั้นตอนที่ยุ่งยากออกไปเสียบ้าง"
+ mired_in_bureaucracy:0 "จมปลักในระบบราชการ"
+ mired_in_bureaucracy_minor:0 "อุปสรรคทางราชการ"
+ cutting_red_tape:0 "ทำงานต้านระบบ"
+
+ generic_laws.6.t:0 "[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] เข้าแทรกแซงกระบวนการทางการเมือง"
+ generic_laws.6.d:0 "[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ได้ทรงสนพระทัยเป็นการส่วนตัวในการโต้วาทีที่กำลังดำเนินอยู่เกี่ยวกับ [SCOPE.sLaw('current_law_scope').GetName] และได้ทรงตัดสินพระทัยที่จะใช้พระราชอำนาจของ [ROOT.GetCountry.GetRuler.GetHerHis] เพื่อให้แน่ใจว่ากฎหมายจะผ่าน"
+ generic_laws.6.f:0 "[ROOT.GetCountry.GetRuler.GetFullNameNoFormatting] แทบจะไม่ทรงแทรกแซงเรื่องกฎหมายโดยตรง แต่ทรงอาศัยระบบการมอบหมายและอิทธิพลส่วนพระองค์เพื่อให้การบริหารราชอาณาจักรของ[ROOT.GetCountry.GetRuler.GetHerHis]เป็นไปอย่างมีประสิทธิภาพ แม้ว่าตามกฎหมายแล้ว [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] อาจใช้พระราชอำนาจของ[ROOT.GetCountry.GetRuler.GetHerHis]ได้ตามพระประสงค์ แต่การกระทำดังกล่าวจะสร้างความไม่พอใจให้กับทั้งฝ่ายสาธารณรัฐและฝ่ายตรงข้ามของกฎหมายที่เป็นปัญหาอย่างแน่นอน"
+ generic_laws.6.a:1 "เพียงแค่พระบรมราชานุญาตของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ก็เพียงพอแล้ว"
+ generic_laws.6.b:1 "ให้เป็นไปตามพระราชประสงค์ของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]!"
+ generic_laws.6.c:0 "ถวายคำแนะนำ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ให้ทรงคัดค้าน การกระทำเช่นนี้มีแต่จะส่งผลเสียมากกว่าผลดี"
+ royal_prerogative:0 "ใช้พระราชอำนาจ"
+ backed_by_court:0 "โดยพระบรมราชโองการ"
+ ruler_restrained:0 "ผู้ปกครองถูกยับยั้ง"
+
+
+ generic_laws.7.t:0 "การสนับสนุนกฎหมายจากระดับรากหญ้า"
+ generic_laws.7.d:0 "เจตจำนงและความปรารถนาทางการเมืองของชนชั้นล่างยังคงเป็นเรื่องที่คลุมเครืออยู่เสมอ ไม่ว่าจะด้วยเหตุผลใดก็ตาม การสนับสนุน [SCOPE.sLaw('current_law_scope').GetName] ได้แพร่กระจายไปทั่ว [ROOT.GetCountry.GetNameNoFormatting] ดุจไฟลามทุ่ง โดยได้รับแรงกระตุ้นจากนักปราศรัยผู้มีบารมีและการอภิปรายอย่างมีชีวิตชีวาในสโมสรสังคมเล็กๆ"
+ generic_laws.7.f:0 ""พวกเขาหนุนหลังเรื่องอะไรนะ? ก็ดี ใครจะไปบ่นได้เล่า แม้ว่าการสนับสนุนของพวกเขาจะไม่ใช่เงื่อนไขของความสำเร็จ แต่การมีไว้ก็ไม่เสียหายอะไร""
+ generic_laws.7.a:0 "ความกระตือรือร้นของสาธารณชนช่วยเร่งการปฏิรูป!"
+ generic_laws.7.b:0 "ใช้จุดร่วมนี้เพื่อปลอบประโลมมวลชน"
+ grassroots_support:0 "การสนับสนุนจากระดับรากหญ้า"
+ grassroots_support_for_movement:0 "การสนับสนุนจากระดับรากหญ้า"
+ wave_of_popular_support:0 "คลื่นแห่งการสนับสนุนจากมวลชน"
+
+
+ generic_laws.8.t:0 "การปราศรัยต่อสาธารณชนผิดพลาด"
+ generic_laws.8.d:0 "สิ่งที่ควรจะเป็นการกล่าวสุนทรพจน์ตามปกติเกี่ยวกับข้อดีของ [SCOPE.sLaw('current_law_scope').GetName] โดย [SCOPE.sCharacter('publicaddress_ig_leader_scope').GetFullName] กลับกลายเป็นหายนะด้านการประชาสัมพันธ์สำหรับ [SCOPE.gsInterestGroup('publicaddress_ig_scope').GetName] อย่างรวดเร็ว"
+ generic_laws.8.f:0 "การพูดตะกุกตะกักของ [SCOPE.sCharacter('publicaddress_ig_leader_scope').GetFullNameNoFormatting] ผ่านประเด็นต่างๆ ที่นำเสนอได้ไม่ดีนัก ทำให้ข้อโต้แย้งของ[SCOPE.sCharacter('publicaddress_ig_leader_scope').GetHerHis]ถูกฝ่ายตรงข้ามทางการเมืองหยิบยกมาวิพากษ์วิจารณ์อย่างดุเดือดและน่าเชื่อถือ คำถามที่ทุกคนต่างพูดถึงในตอนนี้คือเหตุการณ์ที่ผิดพลาดนี้เกิดจากความล้มเหลวโดยเนื้อแท้ของ [SCOPE.sLaw('current_law_scope').GetNameNoFormatting] หรือเป็นเพราะความไร้ความสามารถทางการเมืองของ [SCOPE.gsInterestGroup('publicaddress_ig_scope').GetNameNoFormatting]"
+ generic_laws.8.a:0 "เป็นความผิดของข้อเสนอที่ไม่ไตร่ตรองให้ดี!"
+ generic_laws.8.b:0 "[SCOPE.sCharacter('publicaddress_ig_leader_scope').GetFullNameNoFormatting] ต้องรับผิดชอบต่อความล้มเหลวครั้งนี้"
+ generic_laws.8.c:0 "ทิ้งร่างปัจจุบัน แล้วแสดงให้เห็นว่ามีการเขียนขึ้นใหม่"
+ hapless_orator:0 "นักปราศรัยผู้อาภัพ"
+ poorly_formulated_law:0 "กฎหมายที่ร่างมาไม่ดี"
+ poorly_formulated_law_minor:0 "สนับสนุนโดยคนโง่"
+ tainted_by_incompetence:0 "แปดเปื้อนด้วยความไร้ความสามารถ"
+
+ generic_laws.9.t:1 "ข้อเสนอกฎหมายสร้างความโกลาหลในชุมชน [SCOPE.sCulture('non_accepted_culture_scope').GetName]"
+ generic_laws.9.d:2 "ด้วยการอ้างว่าการบังคับใช้ [SCOPE.sLaw('current_law_scope').GetName] จะส่งผลกระทบต่อชาว [SCOPE.sCulture('non_accepted_culture_scope').GetName] ของประเทศในทางลบอย่างไม่ได้สัดส่วน กลุ่มหัวรุนแรงชาว [SCOPE.sCulture('non_accepted_culture_scope').GetName] ได้ปลุกระดมชุมชนของตนให้ต่อต้านข้อเสนอกฎหมายปัจจุบัน"
+ generic_laws.9.f:1 "“ยื่นนิ้วให้พวกมัน แล้วพวกมันจะร่ำร้องเอาแขน\n\nยื่นแขนให้พวกมัน และ—กว่าท่านจะรู้ตัว—พวกมันก็จะเปลี่ยนแขนนั้นเป็นอาวุธ ทุบตีทุกสิ่งที่ท่านรู้จักจนดับสูญ และปล้นชินซากศพเหล่านั้นเพื่อเรียกร้องผลประโยชน์ที่มากยิ่งขึ้นไปอีก!”"
+ generic_laws.9.a:0 "แล้วความคิดของพวกเขาเกี่ยวข้องกับเราอย่างไร? ดันเรื่องนี้ให้ผ่านไป!"
+ generic_laws.9.b:0 "แก้ไขพอเป็นพิธี"
+ generic_laws.9.c:0 "ยอมรับและแก้ไขข้อกังวลของพวกเขา"
+ displeased_establishment:0 "ชนชั้นปกครองไม่พอใจ"
+ forceful_approach:0 "แนวทางที่แข็งกร้าว"
+ minority_protests:0 "การประท้วงของชนกลุ่มน้อย"
+
+ generic_laws.10.t:0 "ความขัดแย้งภายใน [SCOPE.gsInterestGroup('defectors_ig_scope').GetNameNoFormatting]"
+ generic_laws.10.d:0 "กลุ่มผู้มีอิทธิพลภายใน [SCOPE.gsInterestGroup('defectors_ig_scope').GetName] เริ่มไม่พอใจกับความเป็นกลางของสมาชิกในกลุ่มเกี่ยวกับหัวข้อของ [SCOPE.sLaw('current_law_scope').GetName] ด้วยความที่พวกเขาเห็นด้วยกับกฎหมาย ตอนนี้พวกเขาจึงตัดสินใจจัดตั้งกลุ่มการเมืองแยกต่างหากเพื่อมุ่งหวังที่จะผ่านกฎหมายนี้"
+ generic_laws.10.f:0 "“พวกท่านทุกคนสามารถนิ่งดูดายและเฝ้ามองโลกผ่านพ้นไปต่อหน้าต่อตาได้อย่างไรกัน? พวกท่านไม่มีความรู้สึกในเกียรติยศบ้างหรือ?—หรือหน้าที่ต่อเพื่อนมนุษย์ด้วยกัน? ข้าพเจ้าขอปฏิเสธความไร้ซึ่งความทะยานอยากเช่นนั้น และข้าพเจ้ากล้ากล่าวว่าข้าพเจ้าหาได้โดดเดี่ยวในเรื่องนี้ไม่”"
+ generic_laws.10.a:0 "ด้วยการสนับสนุนของพวกเขา ร่างกฎหมายนี้จะต้องผ่าน"
+ generic_laws.10.b:0 "[SCOPE.gsInterestGroup('defectors_support_ig_scope').GetName] ยื่นมือต้อนรับกลุ่มคนที่แตกต่างเหล่านี้"
+ member_flight:0 "สมาชิกหนี"
+ member_exodus:0 "สมาชิกอพยพออก"
+ member_influx:0 "สมาชิกหลั่งไหลเข้า"
+ pro_law_factionalism:0 "การแบ่งแยกที่เป็นประโยชน์"
+ pro_law_factionalism_minor:0 "การแบ่งแยกที่เป็นประโยชน์"
+
+ generic_laws.11.t:0 "ผู้เห็นต่างแยกตัว"
+ generic_laws.11.d:0 "สำหรับผู้สังเกตการณ์ภายนอก [SCOPE.gsInterestGroup('dissenters_ig_scope').GetName] อาจดูเหมือนยึดมั่นในแนวคิดของ [SCOPE.sLaw('current_law_scope').GetName] อย่างเหนียวแน่น แต่เบื้องหลังฉากหน้าของความสามัคคีนี้ ความขัดแย้งได้ก่อตัวขึ้นมานานแล้ว บัดนี้กลุ่มผู้เห็นต่างได้ทนไม่ไหวอีกต่อไป และได้แยกตัวออกจากเพื่อนสมาชิกอย่างเป็นทางการในประเด็นเรื่องการปฏิรูป"
+ generic_laws.11.f:1 ""เรายืนหยัดร่วมกันมานานแค่ไหนแล้ว? กี่ครั้งแล้วที่เรายื่นมือช่วยเหลือท่าน? แต่ข้อกังวลของเรากลับไม่ได้รับคำตอบ และความปรารถนาของเรากลับไม่ได้รับการตอบสนอง หากเราจะไม่ถูกรับฟังที่นี่ เราก็จะไปที่อื่น""
+ generic_laws.11.a:0 "พวกแตกแยก! ขอให้ปีศาจเอาตัวพวกมันไป"
+ generic_laws.11.b:0 "คลายกระเป๋าสตางค์ของเรา บางทีเราอาจจะล่อพวกเขากลับมาได้บ้าง"
+ generic_laws.11.c:0 "เสนอมอบหมายให้พวกเขาดูแลร่างกฎหมายใหม่"
+ political_discord:0 "ความขัดแย้งทางการเมือง"
+ political_discord_minor:0 "ความขัดแย้งทางการเมือง"
+ party_fragmentation:0 "การแตกแยกในพรรค"
+ party_fragmentation_minor:0 "การแตกแยกในพรรค"
+ greasing_palms:0 "การติดสินบน"
+
+ generic_laws.12.t:0 "เส้นสายที่คดโกง"
+ generic_laws.12.d:0 "ด้วยความไม่พอใจกับกระบวนการทางกฎหมายที่ยืดเยื้อเกี่ยวกับ [SCOPE.sLaw('current_law_scope').GetName] [SCOPE.sCharacter('underhanded_instigator_leader_scope').GetFullName] แห่ง [SCOPE.gsInterestGroup('underhanded_instigator_ig_scope').GetName] ได้ติดต่อเราพร้อมข้อเสนอที่จะเร่งรัดกระบวนการ โดยใช้เส้นสายส่วนตัวของ[SCOPE.sCharacter('underhanded_instigator_leader_scope').GetHerHis]ภายในกลไกของรัฐ"
+ generic_laws.12.f:0 ""เพียงแค่ไม่กี่คำพูดในหูที่ถูกต้องคือทั้งหมดที่ข้าพเจ้าขอ ทุกอย่างอยู่ในขอบเขตของกฎหมายแน่นอน แม้ว่าข้าพเจ้าจะไม่สามารถรับประกันได้ว่าฝ่ายตรงข้ามของเราในเรื่องนี้จะมองการกระทำดังกล่าวด้วยความยินดีนัก""
+ generic_laws.12.a:0 "อนุญาตให้ [SCOPE.sCharacter('underhanded_instigator_leader_scope').GetHerHim] เวลาเป็นสิ่งสำคัญ"
+ generic_laws.12.b:0 "ไม่ เราจะทำตามกฎ หรือไม่ก็ไม่ทำเลย"
+ dishonest_methods:0 "วิธีการที่ไม่ซื่อสัตย์"
+ underhanded_tactics:0 "กลยุทธ์ที่ไม่โปร่งใส"
+ by_the_book:0 "ตามกฎระเบียบ"
+
+# Tanzimat Events
+
+ je_sick_man_bureaucracy:0 "แทนซิมัต: การปฏิรูประบบราชการ"
+ sick_man.2.e:0 "จักรวรรดิของเราขับเคลื่อนด้วยกระดาษ"
+ je_sick_man_bureaucracy_reason:0 "ระบบราชการของเราเป็นการปะติดปะต่อของกฎหมายและระบบที่ล้าสมัย โดยมีเบย์ที่ทุจริตและเป็นอิสระซึ่งแทบจะไม่ได้ใช้อำนาจควบคุมจังหวัดต่างๆ ของจักรวรรดิเลย หากเราจะเอาชนะความท้าทายมากมายต่อการปกครองของเรา เราต้องปรับปรุงระบบการบริหารของเราให้ทันสมัย"
+ outmoded_bureaucracy:0 "ระบบราชการที่ล้าสมัย"
+ cizye_tax:0 "ภาษีจิซยะ"
+ ottoman_bureaucracy:0 "ระบบราชการออตโตมัน"
+ sick_man_of_europe:0 "ชายป่วยแห่งยุโรป"
+ dead_man_of_europe: "คนป่วยแห่งยุโรป"
+
+ tanzimat_events.1.t:0 "ระบบอิลติซาม"
+ tanzimat_events.1.d:0 "เป็นเวลาหลายศตวรรษที่การบริหารของเราต้องพึ่งพาการเก็บภาษีแบบเหมาเพื่อหารายได้ แต่ระบบที่ไม่มีประสิทธิภาพสูงนี้ยังมีสิ่งที่ต้องปรับปรุงอีกมาก ข้อเสนอสำหรับการปฏิรูปได้หลั่งไหลมาที่โต๊ะของแกรนด์วิเซียร์ และประเทศชาติกำลังรอคอยการตอบสนองของเราอย่างใจจดใจจ่อ"
+ tanzimat_events.1.f:1 "นับตั้งแต่รัชสมัยของสุลต่านเมห์เหม็ดที่ 2 สิทธิในการเก็บภาษีได้ถูกประมูลให้กับผู้ที่ให้ราคาสูงสุด ซึ่งจะเก็บรายได้ส่วนหนึ่งไว้ใช้ส่วนตัว เมื่อเวลาผ่านไป สิ่งนี้ได้สร้างกลุ่ม [SCOPE.gsInterestGroup('governors').GetNameNoFormatting] ที่มีอำนาจ เป็นอิสระ และมักจะทุจริต ซึ่งลดรายได้ของรัฐลงอย่างมาก\n\nในขณะที่ส่วนใหญ่เห็นด้วยว่าระบบต้องเปลี่ยนแปลง แต่มีเพียงไม่กี่คนที่เห็นด้วยว่าจะทำอย่างไร และยิ่งน้อยคนนักที่ต้องการสร้างความเป็นปรปักษ์กับชนชั้นสูงที่เป็นเจ้าของที่ดิน"
+ tanzimat_events.1.a:0 "ยกเลิกการเก็บภาษีแบบเหมา แต่ให้ [SCOPE.gsInterestGroup('governors').GetNameNoFormatting] ยังคงอยู่"
+ tanzimat_events.1.b:0 "อย่าแกว่งเท้าหาเสี้ยน"
+ tanzimat_events.1.c:0 "ยกเลิกระบบทั้งในนามและในทางปฏิบัติ"
+ iltizam_abolished:0 "ยกเลิกอิลติซาม"
+ new_system_old_faces:0 "ระบบใหม่ หน้าเก่า"
+ retained_taxation_rights:0 "รักษาสิทธิในการเก็บภาษี"
+ rescinded_taxation_rights:0 "เพิกถอนสิทธิในการเก็บภาษี"
+ governors_pleased:0 "การสนับสนุนการปฏิรูปอย่างจำกัดจากผู้ว่าการ"
+ governors_satisfied:0 "การสนับสนุนการปฏิรูปอย่างกว้างขวางจากผู้ว่าการ"
+
+ tanzimat_events.2.t:0 "ประมวลกฎหมายที่ดินออตโตมัน"
+ tanzimat_events.2.d:0 "ระบบการถือครองที่ดินที่มีอยู่ของเรานั้นเก่าแก่ ไม่สอดคล้อง และจำเป็นต้องมีการปฏิรูปอย่างเร่งด่วน ผู้สนับสนุนความทันสมัยเรียกร้องให้มีการดำเนินการ ประตูสูงส่งจะตอบสนองอย่างไร?"
+ tanzimat_events.2.f:0 "การถือครองที่ดินในจักรวรรดิออตโตมันเป็นเรื่องที่ซับซ้อน ประกอบด้วยที่ดินที่ถือครองและที่ดินส่วนรวมที่ทับซ้อนกัน หมู่บ้านที่ได้รับการยกเว้นภาษี ที่ดินที่ได้จากการพิชิต และประเภทที่ดินอื่นๆ อีกมากมาย เมื่อตระหนักถึงผลกระทบเชิงลบของสถานการณ์ปัจจุบันต่อการบริหารและรายได้ของรัฐ บุคคลสำคัญในกรุงคอนสแตนติโนเปิลจึงผลักดันให้มีการปฏิรูป \n\nอย่างไรก็ตาม ด้วยความกลัวการเกณฑ์ทหารและภาษีที่เพิ่มขึ้น ประชากรในชนบทของจักรวรรดิจะต้องไม่เห็นด้วยกับการเปลี่ยนแปลงสถานะที่เป็นอยู่อย่างแน่นอน "
+ tanzimat_events.2.a:0 "ปฏิรูประบบ แต่ยอมรับประเภทที่ดินแบบดั้งเดิม"
+ tanzimat_events.2.b:0 "ระบบเก่ารับใช้เรามาอย่างดี"
+ tanzimat_events.2.c:0 "ประกาศใช้ประมวลกฎหมายที่ดินที่ทันสมัยอย่างแท้จริง"
+ tanzimat.2.tt1:0 "ชาวนาบางคนอาจต่อต้านการปฏิรูป"
+ traditional_land_system_retained:0 "ยังคงรักษาระบบที่ดินแบบดั้งเดิม"
+ reformed_land_code:0 "ประมวลกฎหมายที่ดินที่ปฏิรูปแล้ว"
+ modern_land_code:0 "ประมวลกฎหมายที่ดินสมัยใหม่"
+
+ tanzimat_events.4.t:0 "อิสลาฮัต ฮัตต์-อือ ฮือมายูนู"
+ tanzimat_events.4.d:1 "ด้วยการที่เราก้าวไปสู่ระบบราชการที่เป็นมืออาชีพมากขึ้น ได้มีการเรียกร้องให้ยกระดับสถานะทางกฎหมายของผู้ที่ไม่ใช่มุสลิมในนาม เพื่อให้พวกเขาสามารถรับราชการเป็นข้าราชการพลเรือนได้"
+ tanzimat_events.4.f:0 "การรักษารัฐอันสูงส่งเมื่อเผชิญกับความไม่สงบ การก่อความไม่สงบ และการแทรกแซงจากต่างประเทศ เป็นข้อกังวลหลักของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] หากเราจะบรรลุเป้าหมายนี้ อย่างไรก็ตาม อาจจำเป็นต้องมีขั้นตอนเพื่อเอาใจราษฎรที่เป็นชนกลุ่มน้อยของเรา เกรงว่าพวกเขาจะกลายเป็นเบี้ยของมหาอำนาจต่างชาติที่มุ่งร้าย"
+ tanzimat_events.4.a:0 "สิทธิที่เท่าเทียมกันภายใต้กฎหมาย! อย่างน้อยก็ในทางทฤษฎี"
+ tanzimat_events.4.b:0 "สัญญาสัญญาว่าจะปฏิรูป แต่อย่าเพิ่งหลงระเริงไป"
+ tanzimat_events.4.c:0 "นี่เป็นเพียงสัมปทานที่ปลอมตัวมาเป็นการปฏิรูป ปฏิเสธ!"
+ tanzimat.4.tt1:0 "การยกระดับสถานะของซิมมีอาจทำให้กลุ่มมุสลิมสุหนี่หัวรุนแรงไม่พอใจมากขึ้น"
+ equality_under_the_law:0 "ความเท่าเทียมภายใต้กฎหมาย"
+ promises_of_reform_ott:0 "คำสัญญาแห่งการปฏิรูป"
+ establishment_favours_reform:0 "ชนชั้นปกครองสนับสนุนการปฏิรูป"
+
+ tanzimat_events.5.t:0 "เสียงกระซิบแห่งการกบฏ"
+ tanzimat_events.5.d:1 "บรรยากาศของความหวาดระแวงได้ปกคลุมเมือง [SCOPE.sState('paranoia_state_scope').GetCityHubName] หลังจากที่อิหม่ามท้องถิ่นกล่าวหาชุมชน [SCOPE.sReligion('discriminated_religion_scope').GetName] ว่าสมคบคิดกับ [SCOPE.sCountry('neighbor_country').GetName] เพื่อบ่อนทำลายอำนาจของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]"
+ tanzimat_events.5.f:0 ""ศัตรูของพระเจ้าจะเท่าเทียมกับอิสลามได้หรือ? ปาชาที่ทุจริตบางคนใน [ROOT.GetCountry.GetCapital.GetCityHubName] อาจคิดเช่นนั้น แต่เราผู้ศรัทธาที่แท้จริงรู้ดีกว่านั้น ในขณะที่เราพูดอยู่นี้ ผู้ไม่เชื่อในหมู่พวกเรากำลังวางแผนทำลายล้างเรา สมคบคิดกับเจ้านายต่างชาติของพวกเขาเพื่อแบ่งแยกจักรวรรดิอันยิ่งใหญ่ของเราเหมือนกับที่คนทำขนมแบ่งขนมบาคลาวา""
+ tanzimat_events.5.a:0 "มันก็แค่ข่าวลือ ใช่ไหม?"
+ tanzimat_events.5.b:0 "ปราบปรามผู้ต้องสงสัยว่าเป็นคนทรยศอย่างหนักหน่วง ปลอดภัยไว้ก่อนดีกว่า"
+ tanzimat.5.tt1:0 "กลุ่มมุสลิมสุหนี่หัวรุนแรงอาจจัดการเรื่องนี้ด้วยตนเอง"
+ tanzimat.5.tt2:0 "การกระทำของคุณน่าจะทำให้กลุ่มมุสลิมสุหนี่หัวรุนแรงพอใจ"
+
+ tanzimat_events.6.t:1 "จลาจลในย่าน [SCOPE.sCulture('mob_victim_culture').GetName]"
+ tanzimat_events.6.d:1 "ด้วยความโกรธแค้นต่อการตัดสินใจของประตูสูงส่งที่จะยกระดับสถานะทางกฎหมายของซิมมี และถูกกระตุ้นโดยข่าวลือเรื่องการก่อกบฏที่ได้รับการสนับสนุนจากต่างชาติ กลุ่มผู้ก่อจลาจลชาว [SCOPE.sReligion('mob_religion').GetName] จำนวนมากได้บุกอาละวาดไปทั่วทั้งย่าน [SCOPE.sCulture('mob_victim_culture').GetName] ของ [SCOPE.sState('mob_state_scope').GetCityHubName]"
+ tanzimat_events.6.f:0 "“พวกมันมาหลังจากการสวดมนต์ยามเที่ยง ถือไม้พลองและกระบอง—ไม่ต้องสงสัยเลยว่าถูกยุยงโดยนักเทศน์ท้องถิ่นที่เป็นพวกหัวรุนแรง จนถึงตอนนี้มีเพียงรอยฟกช้ำและความเสียหายทางวัตถุบางส่วน ขอบคุณพระผู้เป็นเจ้า ทว่าข้าพเจ้าไม่ชอบท่าทางของฝูงชนกลุ่มนั้นที่รวมตัวกันอยู่ข้างประตูทิศตะวันตกเลย”"
+ tanzimat_events.6.a:0 "นี่เป็นเรื่องที่ผู้ว่าการท้องถิ่นต้องจัดการ"
+ tanzimat_events.6.b:0 "ระดมพลกองทัพ เข้าแทรกแซงทันที"
+ tanzimat_events.6.c:0 "ปล่อยให้ม็อบดำเนินไปตามทางของมัน"
+ tanzimat.6.tt1:0 "การกระทำของคุณอาจทำให้สถานการณ์บานปลายได้"
+ tanzimat.6.tt2:0 "การกระทำของคุณน่าจะช่วยป้องกันไม่ให้สถานการณ์บานปลาย"
+ tanzimat.6.tt3:0 "การที่คุณไม่ดำเนินการใดๆ มีแนวโน้มที่จะทำให้สถานการณ์บานปลาย"
+ mobilizing_the_militia:1 "การระดมกองกำลังอาสาสมัคร"
+ deploying_the_army:0 "การส่งกองทัพ"
+
+ tanzimat_events.7.t:0 "การสังหารหมู่ที่ [SCOPE.sState('massacre_state_scope').GetCityHubName]"
+ tanzimat_events.7.d:1 "น่าสยดสยอง! ในความโกรธแค้นอย่างโหดเหี้ยม กลุ่มผู้ก่อจลาจลชาว [SCOPE.sReligion('sunni_religion').GetName] จำนวนมากได้หันมาทำร้ายเพื่อนบ้านชาว [SCOPE.sReligion('massacre_victims').GetName] ของตน ถนนใน [SCOPE.sState('massacre_state_scope').GetCityHubName] แดงฉานไปด้วยเลือด และส่วนใหญ่ของเมืองกำลังลุกเป็นไฟ"
+ tanzimat_events.7.f:0 ""แต่ผู้ใดจงใจสังหารผู้ศรัทธาอีกคนหนึ่ง การตอบแทนของเขาคือขุมนรก ที่ซึ่งเขาจะพำนักอยู่ ณ ที่นั้น และพระเจ้าจะทรงประณามเขา และจะทรงปฏิเสธเขา และจะทรงเตรียมความทุกข์ทรมานอันน่าสะพรึงกลัวไว้สำหรับเขา"" # อัน-นิซาอ์ 4:93, อัลกุรอาน
+ tanzimat_events.7.a:0 "สลายฝูงชน แม้จะต้องใช้กระสุนปืนก็ตาม"
+ tanzimat_events.7.b:0 "นั่นน่าจะทำให้พวกคนทรยศในอนาคตอยู่ในระเบียบ"
+
+ tanzimat_events.8.t:0 "ความสงบเรียบร้อยกลับคืนมาใน [SCOPE.sState('orderrestored_state_scope').GetName]"
+ tanzimat_events.8.d:0 "ความรู้สึกปกติกลับคืนสู่ถนนของ [SCOPE.sState('orderrestored_state_scope').GetCityHubName] หน้าร้านกำลังถูกสร้างขึ้นใหม่และเติมสินค้า และคำพูดแห่งความไม่ไว้วางใจและความเกลียดชังก็ค่อยๆ ถูกแทนที่ด้วยคำพูดแห่งการปรองดอง"
+ tanzimat_events.8.f:0 ""พวกสารเลวทำลายร้านของข้าและดูหมิ่นชื่อเสียงของข้า! แต่อย่างน้อยนั่นก็คือความเสียหายทั้งหมดของข้า ลูกชายของข้าเห็นชายอย่างน้อยสองคนที่เข้าร่วมในการจลาจลถูกทหารลากตัวไป เห็นได้ชัดว่าถูกคนในชุมชนของพวกเขาเองชี้ตัว บางทีอาจจะมีความยุติธรรมอยู่บ้างในที่นี้ เอาล่ะ ส่งน้ำตาลมาให้ข้า ชานี้ขมเหมือนมะกอกที่ยังไม่ผ่านการหมัก""
+ tanzimat_events.8.a:0 "อัลลอฮ์ฮูอักบัร!"
+
+ tanzimat_events.9.t:0 "ชาวนาต่อต้านการจดทะเบียนที่ดิน"
+ tanzimat_events.9.d:0 "ด้วยความเป็นไปได้ที่จะมีการขึ้นภาษีและการเกณฑ์ทหารที่ใกล้เข้ามา ชาวนาจาก [SCOPE.sState('peasant_state').GetName] ได้ปฏิเสธที่จะจดทะเบียนที่ดินของตน ทำให้เราขาดรายได้จากภาษีที่จำเป็นอย่างมาก"
+ tanzimat_events.9.f:0 ""เป็นเวลาสองร้อยปีที่ครอบครัวของข้าทำงานบนผืนดินนี้ จ่ายค่าธรรมเนียมตามประเพณี แต่ตอนนี้เหล่าปาชาแห่ง [ROOT.GetCountry.GetCapital.GetCityHubName] ได้คิดค้นระบบที่ร้ายกาจขึ้นมาอีกเพื่อรีดเลือดจากเรา และลูกชายของข้าจะถูกเรียกไปตายในสนามรบอันห่างไกล""
+ tanzimat_events.9.a:0 "ให้ชีคท้องถิ่นซื้อที่ดินของพวกเขาไป ภาษีต้องไหลมา"
+ tanzimat_events.9.b:0 "[SCOPE.sCharacter('peasant_smashing_general').GetFullName] และคนของ[SCOPE.sCharacter('peasant_smashing_general').GetHerHis]จะปราบปรามความไม่สงบนี้"
+ tanzimat_events.9.c:0 "ปล่อยพวกเขาไป ใครจะสน [SCOPE.sState('peasant_state').GetNameNoFormatting] ล่ะ?"
+ peasant_unrest:0 "ชาวนาต่อต้านการจดทะเบียน"
+ expanding_holdings:0 "การขยายการถือครอง"
+
+ tanzimat_events.10.t:0 "การเกณฑ์ทหารชาวซิมมี"
+ tanzimat_events.10.d:0 "ด้วยการจัดตั้งระบบการเกณฑ์ทหาร บัดนี้รัฐจะต้องตัดสินใจเกี่ยวกับบทบาทของคนที่ไม่ใช่มุสลิมในกองทัพของเรา หากมี"
+ tanzimat_events.10.f:0 "ราษฎรที่ไม่ใช่มุสลิมของจักรวรรดิได้รับการยกเว้นจากการรับราชการทหารตามประเพณี โดยแทนที่เลือดของพวกเขาด้วยภาษี 'จิซยะ' พิเศษที่จ่ายให้กับประตูสูงส่ง ผู้เสนอการปรับปรุงกองทัพให้ทันสมัยได้เสนอให้ขยายการเกณฑ์ทหารไปยังราษฎรออตโตมันทุกคน อย่างไรก็ตาม สิ่งนี้จะทำให้คลังหลวงสูญเสียแหล่งรายได้ที่สำคัญไป"
+ tanzimat_events.10.a:0 "ผู้ที่สามารถจ่ายได้อาจจ่ายภาษียกเว้นการเกณฑ์ทหาร"
+ tanzimat_events.10.b:0 "การเกณฑ์ทหารมีผลบังคับใช้กับราษฎรทุกคน โดยไม่คำนึงถึงความเชื่อ"
+ draft_exemption_tax:0 "เบเดล-อิ อัสเกรี"
+
+##################### Production Events
+
+ notification_country_shared_plastics_tech_name:0 "[SCOPE.sCountry('plastic_origin').GetName] แบ่งปันความรู้เรื่องพลาสติกกับเรา"
+ notification_country_shared_plastics_tech_desc:0 "คณะผู้แทนทางวิทยาศาสตร์จาก [SCOPE.sCountry('plastic_origin').GetNameNoFormatting] ได้เดินทางมาถึง [SCOPE.sCountry('plastic_neighbor').GetCapital.GetCityHubName] พร้อมกับพิมพ์เขียวและแผนผังสำหรับการพัฒนาและผลิตพลาสติก"
+ notification_country_shared_plastics_tech_tooltip:1 "#header $notification_country_shared_plastics_tech_name$#!\n$TOOLTIP_DELIMITER$\n$notification_country_shared_plastics_tech_desc$"
+
+ notification_country_shared_radio_tech_name:0 "[SCOPE.sCountry('radio_production_origin').GetName] แบ่งปันความรู้เรื่องวิทยุกับเรา"
+ notification_country_shared_radio_tech_desc:0 "คณะผู้แทนทางวิทยาศาสตร์จาก [SCOPE.sCountry('radio_production_origin').GetNameNoFormatting] ได้เดินทางมาถึง [SCOPE.sCountry('radio_production_neighbor').GetCapital.GetCityHubName] พร้อมกับพิมพ์เขียวและแผนผังสำหรับการพัฒนาและผลิตวิทยุ"
+ notification_country_shared_radio_tech_tooltip:1 "#header $notification_country_shared_radio_tech_name$#!\n$TOOLTIP_DELIMITER$\n$notification_country_shared_radio_tech_desc$"
+
+
+##################### Warlord China
+  
+ notification_warlord_china_explosion_point_add_name:0 "[SCOPE.GetRootScope.GetCountry.GetName] มีเสถียรภาพ"
+ notification_warlord_china_explosion_point_add_desc:0 "การชี้นำประเทศอย่างเชี่ยวชาญของเราได้สร้างความชอบธรรมให้แก่การปกครองของเราในสายตาของประชาชน และค่อยๆ ดึงประเทศกลับมาจากปากเหวแห่งการล่มสลาย"
+ notification_warlord_china_explosion_point_add_tooltip:1 "#header $notification_warlord_china_explosion_point_add_name$#!\n$TOOLTIP_DELIMITER$\n$notification_warlord_china_explosion_point_add_desc$"
+
+ notification_warlord_china_explosion_point_remove_name:0 "[SCOPE.GetRootScope.GetCountry.GetName] ขาดเสถียรภาพ"
+ notification_warlord_china_explosion_point_remove_desc:0 "การจัดการกิจการของ [SCOPE.GetRootScope.GetCountry.GetAdjectiveNoFormatting] ที่ผิดพลาดของเราได้ทำลายความชอบธรรมในการปกครองของเรา ทำให้ประเทศเข้าใกล้การล่มสลายโดยสมบูรณ์มากขึ้นเรื่อยๆ"
+ notification_warlord_china_explosion_point_remove_tooltip:1 "#header $notification_warlord_china_explosion_point_remove_name$#!\n$TOOLTIP_DELIMITER$\n$notification_warlord_china_explosion_point_remove_desc$"
+
+##################### Boxer Rebellion
+
+ je_boxer_rebellion:0 "กบฏนักมวย"
+ je_boxer_rebellion_reason:1 "การสูญเสียดินแดนจีนให้กับ "คนเถื่อน" ต่างชาติอย่างน่าอัปยศอดสู ส่งผลให้มีการจัดตั้งกองกำลังอาสาสมัครที่ได้รับแรงบันดาลใจจากศิลปะการต่อสู้จำนวนมาก โดยมีเจตนาที่จะกวาดล้างอิทธิพลต่างชาติออกจากประเทศ\n\nความล้มเหลวในการบรรลุวิสัยทัศน์ของกองกำลังอาสาสมัครอาจส่งผลกระทบอย่างรุนแรงต่อ [ROOT.GetCountry.GetName]"
+ qing_owns_all_han_states_tt: "เป็นเจ้าของ [GetCulture('han').GetName] [Concept('concept_homeland','$concept_homelands$')] ทั้งหมด และไม่มี [GetCulture('han').GetName] [concept_homeland] ใดเป็น [concept_split_state]"
+ qing_does_not_own_all_han_states_tt: "#b มิได้#! ครอบครอง [Concept('concept_homeland','$concept_homelands$')] ของชาว [GetCulture('han').GetName] ทั้งหมด"
+
+ boxer_rebellion_events.1.t:0 "ขบวนการอี้เหอถวน"
+ boxer_rebellion_events.1.d:1 "ด้วยความโกรธแค้นต่อการมีอยู่ของชาวต่างชาติที่เพิ่มขึ้นใน [ROOT.GetCountry.GetName] ราษฎรชาว [SCOPE.sCulture('han_culture').GetName] กำลังรวมตัวกันเป็นกองกำลังอาสาสมัครต่อต้านต่างชาติ โดยมุ่งมั่นที่จะขับไล่ "คนเถื่อน" กลับลงทะเลไป ขณะนี้หลายคนเรียกร้องให้ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetFullName] สนับสนุนขบวนการนี้ เกรงว่าความกระตือรือร้นของพวกเขาจะหันมาต่อต้านการปกครองของชาว [SCOPE.sCulture('manchu_culture').GetName]"
+ boxer_rebellion_events.1.f:1 "“ยามที่พวกคนเถื่อนต่างชาติเผยแผ่ศาสนาของพวกมัน พวกมันกล่าวว่ากำลังกระตุ้นให้ผู้คนทำความดี ทว่าในความเป็นจริง พวกมันกำลังก่อกวนรัฐบาลของเรา สร้างความระส่ำระสายในระบบของเรา ทำลายล้างขนบธรรมเนียมของเรา และล่อลวงประชาชนของเรา—กล่าวคือ พวกมันปรารถนาจะเปลี่ยนประชาชนชาวจีนให้กลายเป็นคนเถื่อนเช่นกัน”"
+ boxer_rebellion_events.1.a:0 "ฟื้นฟูต้าชิง! ทำลายต่างชาติ!"
+ boxer_rebellion_events.1.b:0 "พวกคลั่งศาสนาเหล่านี้จะนำความพินาศมาสู่เรา"
+
+ boxer_rebellion_events.2.t:0 "อาณัติแห่งสวรรค์"
+ boxer_rebellion_events.2.d:0 "ธงมังกรเหลืองโบกสะบัดอีกครั้งบนหลังคาของเมืองต่างๆ ในอาณาจักรกลาง ตั้งแต่ไข่มุกที่ส่องประกายตามแนวสามเหลี่ยมปากแม่น้ำทางใต้ไปจนถึงมหานครอันยิ่งใหญ่ตามแนวทะเลตะวันออก คราบของจักรวรรดินิยมได้ถูกชะล้างออกจากชายฝั่งของเราแล้ว"
+ boxer_rebellion_events.2.f:0 ""เมื่อในที่สุดปีศาจต่างชาติทั้งปวง\n\nถูกขับไล่ออกไปจนคนสุดท้าย\n\n[ROOT.GetCountry.GetNameNoFormatting] รวมเป็นหนึ่งเดียวกัน\n\nจะนำสันติสุขมาสู่ดินแดนของเรานี้"" # บทกวีของนักมวย
+ boxer_rebellion_events.2.a:1 "ขอให้ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetFullName] ทรงพระเจริญหมื่นปี!"
+ boxer_rebellion_events.2.b:1 "ขอให้ [ROOT.GetCountry.GetName] ยั่งยืนหมื่นปี!"
+ revere_the_emperor:0 "เทิดทูนจักรพรรดิ"
+ united_in_righteousness:0 "รวมเป็นหนึ่งในความชอบธรรม"
+
+ boxer_rebellion_events.3.t:0 "ต้าชิงและชาวฮั่น"
+ boxer_rebellion_events.3.d:1 "ในที่ที่เสียงโห่ร้องอย่างกระตือรือร้นว่า "ฟื้นฟูต้าชิง" เคยดังก้อง บัดนี้คำขวัญต่อต้าน [SCOPE.sCulture('manchu_culture').GetName] ได้เข้ามาแทนที่ ความล้มเหลวของเราในการบรรลุวิสัยทัศน์ของนักมวยได้ทำลายความสัมพันธ์ของเรากับราษฎรชาว [SCOPE.sCulture('han_culture').GetName] ของเราอย่างไม่สามารถแก้ไขได้"
+ boxer_rebellion_events.3.f:0 ""ข้าพเจ้าไม่รังเกียจที่จะพูดซ้ำแล้วซ้ำเล่าว่าภายในประเทศเราเป็นทาสของชาวแมนจูและต้องทนทุกข์ทรมานจากการปกครองแบบเผด็จการของพวกเขา ภายนอกเราถูกมหาอำนาจต่างชาติคุกคาม และเราเป็นทาสสองชั้น"" # โจว หรง
+ boxer_rebellion_events.3.a:0 "ความอัปยศเหล่านี้จะสิ้นสุดลงเมื่อใด?"
+ boxer_rebellion_events.3.b:0 "กองทหารรักษาการณ์ใน [ROOT.GetCountry.GetCapital.GetNameNoFormatting] ก่อกบฏและบุกเข้าสู่พระราชวังต้องห้าม"
+ boxer_rebellion_events.3.tt1:0 "ชาวแมนจูถูกโค่นล้มจากอำนาจ และเอี๋ยนเซิ่งกง ซึ่งเป็นทายาทสายตรงของขงจื๊อ ได้รับการประกาศให้เป็นจักรพรรดิ"
+
+ boxer_rebellion_events.4.t:0 "การล่มสลายของราชวงศ์ชิง"
+ boxer_rebellion_events.4.d:1 "ด้วยปลายปากกา การปกครองของจักรวรรดิสองพันปีได้สิ้นสุดลง ในขณะที่จักรพรรดิ [SCOPE.sCulture('manchu_culture').GetName] องค์สุดท้ายถูกนำตัวออกจากพระราชวังต้องห้าม โลกก็หันมาจับตามองตะวันออก ยุคใหม่นี้จะนำอะไรมาสู่ [ROOT.GetCountry.GetName]?"
+ boxer_rebellion_events.4.f:0 ""เพื่อฟื้นฟูเอกราชของชาติ เราต้องฟื้นฟูชาติจีนก่อน เพื่อฟื้นฟูชาติจีน เราต้องขับไล่ชาวแมนจูคนเถื่อนกลับไปยังเทือกเขาฉางไป๋ซาน เพื่อกำจัดคนเถื่อน เราต้องโค่นล้มรัฐบาลชิงที่กดขี่ข่มเหง เผด็จการ น่าเกลียด และทุจริตในปัจจุบันเสียก่อน"" # ซุน ยัตเซ็น
+ boxer_rebellion_events.4.a:1 "แอกของ [SCOPE.sCulture('manchu_culture').GetName] ได้สิ้นสุดลงแล้วในที่สุด"
+ boxer_rebellion_events.4.b:0 "บัดนี้คือเวลาแห่งการปรองดอง"
+
+##################### Contextual Election Events
+
+ election_contextual_events.1.t:0 "ปากท้อง บัตรเลือกตั้ง" # High Food Prices
+ election_contextual_events.1.d:0 "ด้วยราคาของ [SCOPE.sGoods('basic_foodstuff').GetName] ที่พุ่งสูงขึ้นทั่วประเทศ [SCOPE.sParty('high_food_price_party').GetName] กำลังตกอยู่ภายใต้ความกดดันอย่างหนักจากฝ่ายค้าน—โดยถูกกล่าวหาว่าเล่นสนุกกับสวัสดิภาพของพลเมืองตนเองอย่างประมาทเลินเล่อ"
+ election_contextual_events.1.f:0 ""ราคา [SCOPE.sGoods('basic_foodstuff').GetNameNoFormatting] สูง? ไร้สาระ! สมัยข้าหนุ่มๆ เราอยู่ได้ด้วยของที่น้อยกว่านี้อีก ทำงานหนักกว่าเป็นสองเท่า! ราคาอาหารที่ 'สูงเกินจริง' เหล่านี้ไม่ใช่อะไรนอกจากการเพ้อเจ้อของแม่บ้านที่ตีโพยตีพาย!""
+ election_contextual_events.1.a:0 "งั้นพวกเขาก็ต้องไปกินอย่างอื่นแทน!"
+ election_contextual_events.1.b:0 "ตั้งโรงทาน ชายที่ท้องอิ่มย่อมทำผิดพลาดน้อยลง"
+ alms_for_the_poor:0 "ทานแก่คนยากจน"
+
+ election_contextual_events.2.t:0 "ฉ้อฉลอนาคต" # High Debts
+ election_contextual_events.2.d:0 "การกล่าวอ้างว่านโยบายการกู้ยืมเงินอย่างกว้างขวางของพรรค [SCOPE.sParty('public_debt_party').GetName] ได้สร้างภาระที่ไม่เป็นธรรมให้กับคนรุ่นหลัง ทำให้พรรคสูญเสียคะแนนเสียงเหมือนตะแกรงรั่ว"
+ election_contextual_events.2.f:0 ""จงเป็นสุขเถิดคนหนุ่มสาว เพราะพวกเขาจะได้รับมรดกเป็นหนี้ของชาติ"" # Herbert Hoover (อาจจะลบอันนี้เพราะผิดยุคไปหน่อย แต่คำพูดนี้ตลกดี)
+ election_contextual_events.2.a:0 "เงินกู้เป็นรากฐานของเศรษฐกิจที่แข็งแกร่ง!"
+ election_contextual_events.2.b:0 "หาแพะรับบาป ประชาชนต้องการเครื่องสังเวย"
+ fiscally_irresponsible:0 "ขาดความรับผิดชอบทางการคลัง"
+
+ election_contextual_events.3.t:0 "ผู้รักสันติประณามสงคราม" # Waging a War of Aggression
+ election_contextual_events.3.d:0 "[SCOPE.sCharacter('pacifist_ig_leader').GetFullName] ผู้รักสันติที่มีชื่อเสียงและผู้นำของ [SCOPE.gsInterestGroup('opposition_pacifist_ig').GetName] ได้เปิดฉากโจมตีพรรค [SCOPE.sParty('government_war_party').GetName] ที่เป็นรัฐบาลอย่างรุนแรง โดยอ้างว่าทหาร [ROOT.GetCountry.GetAdjectiveNoFormatting] ที่เข้าร่วมในสงคราม [SCOPE.sWar('pacifist_war').GetNameNoFormatting] ได้กระทำการทารุณกรรมอย่างร้ายแรงภายใต้การดูแลของพวกเขา"
+ election_contextual_events.3.f:1 "“พวกเรา... ข้าพเจ้าได้รับคำสั่งให้รวบรวมตัวประกันขอรับ ใบหน้าเก่า ๆ ใบหน้าหนุ่มสาว—บางคนอายุไม่เกินบุตรชายของข้าพเจ้าเองด้วยซ้ำ พวกที่เรียกกันว่ากลุ่มพลแม่นปืนอิสระได้คอยก่อกวนแนวรบของเรา ‘พวกฆาตกร’ ผู้บัญชาการของข้าพเจ้าเรียกพวกเขาเช่นนั้น ‘พวกโจรป่า’ ที่มีจิตใจมุ่งร้ายและมีปืนไรเฟิลอยู่ในมือ ตัวประกันเหล่านั้นมีไว้เพื่อยับยั้งพวกมัน!\n\nทว่าหลังจากทหารนายที่สามล้มลงในค่ำคืนนั้น ผู้บัญชาการสั่งให้ข้าพเจ้านำตัวประกันไป... เขาบอกให้ข้าพเจ้านำพวกเขาเข้าไปในโรงนา... และ... ข้าแต่พระผู้เป็นเจ้า โปรดประทานอภัยให้ข้าพเจ้าด้วยเถิด”"
+ election_contextual_events.3.a:0 "ทหารของเราทำอะไร!? กับใคร!?"
+ election_contextual_events.3.b:0 "มุมมองที่น่าสนใจ เซ็นเซอร์มันซะ"
+ election_contextual_events.3.c:0 "มุมมองที่น่าสนใจ เซ็นเซอร์มันซะ"
+ principled_pacifist:0 "ผู้รักสันติอย่างมีหลักการ"
+ martyrized_pacifist:0 "ผู้รักสันติผู้พลีชีพ"
+ election_contextual_events.3.tt.1:0 "การใส่ร้ายที่ไม่รักชาติถูกปิดไม่ให้สาธารณชนรับรู้"
+ election_contextual_events.3.tt.2:0 "ข้อมูลรั่วไหลแม้ว่าเราจะพยายามแล้วก็ตาม"
+
+ election_contextual_events.4.t:0 "ระฆังลั่นเพื่อใคร" # Old IG leader
+ election_contextual_events.4.d:0 "[SCOPE.sCharacter('decrepit_leader').GetFullName] ผู้อาวุโส ซึ่งเป็นผู้นำของ [SCOPE.gsInterestGroup('decrepit_leader_ig').GetName] ได้ถึงแก่อนิจกรรมอย่างกะทันหันในระหว่างการหาเสียง—ทำให้นักการเมืองที่เป็นเสาหลักของ [SCOPE.sParty('decrepit_leader_party').GetName] ต้องสูญสิ้นไป คำถามเกี่ยวกับการแต่งตั้งผู้มาแทนที่ของ [SCOPE.sCharacter('decrepit_leader').GetHerHis] บัดนี้จึงปรากฏอยู่บนริมฝีปากของทุกคน"
+ election_contextual_events.4.f:0 "\"ไม่คาดคิดงั้นรึ? บ้าบอ! เจ้ากระดูกผุเฒ่านั่นสมควรจะได้ไปพบพระเจ้าของ [SCOPE.sCharacter('decrepit_leader').GetHerHis] ตั้งนานแล้ว ถึงเวลาแล้วที่พรรคนั้นจะได้เห็นเลือดใหม่เสียที!\""
+ election_contextual_events.4.a:0 "เลือกผู้สมัครที่ได้รับความนิยมแต่ไร้ความสามารถ"
+ election_contextual_events.4.b:0 "คนหนุ่มที่มุ่งมั่นแต่เย่อหยิ่งได้ครองตำแหน่ง"
+ well_connected:0 "เส้นสายดี"
+ imperious_upstart:0 "คนรุ่นใหม่จองหอง"
+
+ election_contextual_events.5.t:0 "ดินแดนแห่งความขัดสน" # Low Standard of Living
+ election_contextual_events.5.d:0 "[SCOPE.sCharacter('low_sol_opposition_leader').GetFullName] ผู้นำของ [SCOPE.gsInterestGroup('low_sol_opposition_ig').GetName] ได้กล่าวโทษ [SCOPE.sParty('low_sol_party').GetName] อย่างรุนแรงเกี่ยวกับการบริหารราชการแผ่นดินที่ผิดพลาด อันนำมาซึ่งมาตรฐานการครองชีพที่ต่ำของประเทศ—โดยอ้างว่ามีเพียง [SCOPE.sParty('low_sol_opposition_party').GetName] เท่านั้นที่มีความมุ่งมั่นเด็ดเดี่ยวในการแก้ไขสิ่งต่าง ๆ ให้ถูกต้อง"
+ election_contextual_events.5.f:0 "“ในระหว่างการเดินทางมาที่นี่ในวันนี้ ข้าพเจ้าได้พบเห็นภาพเหตุการณ์อันแร้นแค้นจนแทบจะหาคำพรรณนาไม่ได้ ข้าพเจ้าเห็นทหารที่ครั้งหนึ่งเคยน่าเกรงขามต้องร้องโหยหาเศษอาหารในกองโคลน —ข้าพเจ้าเห็นครอบครัวที่สิ้นหวังเบียดเสียดกันอยู่บนถนนในย่านบ้านเช่าอันเต็มไปด้วยฝุ่นละออง —ข้าพเจ้าเห็นการขาดสารอาหาร ความยากจน และความสิ้นหวัง\n\nเพื่อนร่วมชาติทั้งหลาย นี่คือมรดกตกทอดของ [SCOPE.sParty('low_sol_party').GetNameNoFormatting]”"
+ election_contextual_events.5.a:0 "ทำไมเราต้องถูกตำหนิ? พวกเขาลองพยายามที่จะจนน้อยลงแล้วหรือยัง?"
+ election_contextual_events.5.b:0 "แค่ไข่เน่าไม่กี่ฟองในฝ่ายบริหาร ไม่มีอะไรมากไปกว่านั้น"
+ indifferent_to_destitution:0 "ไม่แยแสต่อความยากไร้"
+ defender_of_the_downtrodden:0 "ผู้พิทักษ์คนยากไร้"
+
+ election_contextual_events.6.t:0 "ดินแดนแห่งความอุดมสมบูรณ์" # High Standard of Living
+ election_contextual_events.6.d:0 "มาตรฐานการครองชีพที่สูงของประเทศส่งผลให้เกิดความพึงพอใจอย่างกว้างขวางต่อสภาพที่เป็นอยู่ ซึ่งเอื้อประโยชน์ต่อ [SCOPE.sCharacter('high_sol_leader').GetFullName] และพรรค [SCOPE.sParty('high_sol_party').GetName] ที่เป็นรัฐบาลในการเลือกตั้งที่กำลังดำเนินอยู่"
+ election_contextual_events.6.f:0 ""การเปลี่ยนแปลง? ทำไมฉันต้องอยากเปลี่ยนแปลงด้วยล่ะ? ฉันมีท้องที่อิ่ม ภรรยาที่มีความสุข และงานที่ดี ทำไมฉันต้องทิ้งสิ่งเหล่านั้นไปเพื่อไล่ตามสิ่งที่ไม่แน่นอนด้วยล่ะ?""
+ election_contextual_events.6.a:0 "ถ้ามันไม่พัง จะซ่อมไปทำไม?"
+ election_contextual_events.6.b:0 "ยกย่องความสำเร็จของ [SCOPE.sCharacter('high_sol_leader').GetFullNameNoFormatting]"
+ champion_of_prosperity:0 "แชมป์แห่งความเจริญรุ่งเรือง"
+ patrons_of_prosperity:0 "ผู้อุปถัมภ์ความเจริญรุ่งเรือง"
+
+ election_contextual_events.7.t:0 "คูปองแนวร่วม" # Winning a War
+ election_contextual_events.7.d:0 "เมื่อสงคราม [SCOPE.sWar('ongoing_election_war').GetName] ดำเนินไปด้วยดี ประเทศก็ตกอยู่ในความคลั่งไคล้สงคราม พรรค [SCOPE.sParty('ongoing_election_war_party').GetName] ที่เป็นรัฐบาลได้ออกจดหมายรับรองให้กับผู้สมัครสมาชิกรัฐสภาที่พวกเขารู้สึกว่าสนับสนุนความพยายามในสงคราม ซึ่งดึงดูดผู้มีสิทธิเลือกตั้งที่รักชาติมาสู่ฝ่ายของตน"
+ election_contextual_events.7.f:0 ""[SCOPE.sCharacter('pacifist_ig_leader').GetSheHe|U] ไม่ได้รับจดหมายสินะ? คิดดูสิว่าไอ้ขี้ขลาดนั่นเป็นพวกสันติภาพไร้กระดูกสันหลัง ไม่เอาไหน เด็กๆ ของเรากำลังจะตายอยู่ข้างนอกนั่น และ [SCOPE.sCharacter('pacifist_ig_leader').GetSheHe] ทำอะไร? นั่งสับเปลี่ยนกองกระดาษ รอจังหวะที่จะผลาญผลประโยชน์ที่เราแลกมาด้วยเลือด ไม่หรอก คนของเราต้องการคนที่ต่อสู้เพื่อพวกเขา เหมือนที่พวกเขาต่อสู้เพื่อเรา""
+ election_contextual_events.7.a:0 "รวมตัวกันรอบพรรค... เอ่อ ธงชาติ!"
+ election_contextual_events.7.b:0 "ท่านอยู่ฝ่ายเรา หรือฝ่ายศัตรูของเรา?"
+ jingoist_rhetoric:0 "วาทกรรมคลั่งชาติ"
+ dove_of_peace_in_time_of_war:0 "นกพิราบแห่งสันติภาพในยามสงคราม"
+
+ election_contextual_events.8.t:0 "กระแสแห่งยินและเบียร์" # Enacting Temperance Policies
+ election_contextual_events.8.d:0 "นโยบายต่อต้านสุราของ [SCOPE.sParty('temperance_party').GetName] กำลังส่งผลกระทบต่อโอกาสในการเลือกตั้งของพวกเขา ยามที่บรรดาผู้มีสิทธิ์เลือกตั้งที่กระหายหิวต่างพากันเทคะแนนให้แก่ [SCOPE.sParty('anti_temperance_party').GetName]—ด้วยความหวังว่าการเปลี่ยนขั้วรัฐบาลจะช่วยยุติกฎหมายควบคุมสุราของประเทศลงได้"
+ election_contextual_events.8.f:0 ""ต่อต้านสิ่งยั่วยวน? ข้าจะบอกให้ว่าอะไรยั่วยวนข้า: การยัดรองเท้าบู๊ตนี่เข้าไปใน...ของพวกท่านที่ชอบสั่งสอนศีลธรรมไง ข้าอยากดื่ม ข้าก็จะดื่ม และถ้าท่านไม่ให้ข้าดื่ม ข้าก็จะไปหาคนที่จะให้""
+ election_contextual_events.8.a:0 "ไม่มีเบียร์ ไม่มีคะแนน!"
+ election_contextual_events.8.b:0 "จัดแคมเปญใส่ร้ายพวกเสเพลไร้ศีลธรรมเหล่านี้"
+
+##################### Military JEs
+
+ je_rifling:0 "การทำเกลียวลำกล้อง"
+ je_rifling_reason:0 "แม้ว่าแนวคิดเรื่องลำกล้องปืนแบบมีเกลียวจะมีอายุนานหลายศตวรรษแล้ว ทว่าเพิ่งจะมีความก้าวหน้าในภาคอุตสาหกรรมและเทคโนโลยีเมื่อไม่นานมานี้เองที่เอื้อให้เกิดการผลิตและการแจกจ่ายในขนาดใหญ่—ซึ่งช่วยมอบระดับความแม่นยำให้แก่กองทัพของเราในแบบที่ไม่เคยมีผู้ใดได้ยินมาก่อน"
+ je_machine_guns:0 "ปืนกลอัตโนมัติ"
+ je_machine_guns_reason:0 "สามารถใช้งานได้โดยคนเพียงคนเดียว และสามารถยิงกระสุนได้หลายร้อยนัดต่อนาที ปืนกลอัตโนมัติจึงเป็นอุปสรรคที่แทบจะผ่านไม่ได้สำหรับผู้โจมตีที่ต้องเผชิญกับตำแหน่งที่มั่นคง"
+
+ military_tech_events.401.t:1 "การปรับปรุงคลังแสงให้ทันสมัย"
+ military_tech_events.401.d:0 "การเปลี่ยนแปลงการผลิตขนาดใหญ่จากปืนคาบศิลาลำกล้องเรียบเป็นปืนไรเฟิลใน [SCOPE.sBuilding('rifle_factory').GetName] ที่ [SCOPE.sState('rifle_state').GetName] ได้นำไปสู่ยุคใหม่ของการผลิต [SCOPE.sGoods('small_arms_good').GetName] ใน [ROOT.GetCountry.GetNameNoFormatting]"
+ military_tech_events.401.f:0 ""แม้จากระยะหนึ่งพันหลา คุณก็ยังยิงได้\n\nตำแหน่งปืนใหญ่หน้าสามารถถูกก่อกวนได้ การจู่โจมด้วยดาบปลายปืนสามารถหยุดได้ก่อนที่จะเริ่มด้วยซ้ำ\n\nข้อได้เปรียบมีมากมายนับไม่ถ้วน!\n\nเว้นแต่เราจะพัฒนาขีดความสามารถในการผลิตที่เพียงพอเพื่อผลิตอาวุธเหล่านี้ เราจะต้องเผชิญกับหายนะในสนามรบอย่างแน่นอน""
+ military_tech_events.401.a:0 "คลังแสง [SCOPE.sState('rifle_state').GetCityHubName] จะมีชื่อเสียงไปทั่วโลก"
+ military_tech_events.401.b:0 "[ROOT.GetCountry.GetNameNoFormatting] จะเป็นผู้นำด้านนวัตกรรมทางทหาร"
+ modern_rifle_arsenal:0 "คลังแสงปืนไรเฟิลสมัยใหม่"
+ arsenal_proving_ground:0 "สนามทดสอบคลังแสง"
+
+ military_tech_events.402.t:0 "พู่กันของปีศาจ"
+ military_tech_events.402.d:0 "การใช้ทีมปืนกลโดยเฉพาะของ [SCOPE.sCharacter('machine_gun_general').GetPrimaryRoleTitle] [SCOPE.sCharacter('machine_gun_general').GetFullName] ในสงคราม [SCOPE.sWar('machine_gun_war').GetName] ได้ให้ผลลัพธ์ที่เป็นประโยชน์ในสนามรบ ทำให้ทหารข้าศึกทั้งหมวดเสียชีวิตก่อนที่จะมาถึงแนวของเราเสียอีก"
+ military_tech_events.402.f:1 ""หากใครบอกผมว่ามันเป็นไปได้ที่จะสร้างปืนที่สามารถ: ดึงสายกระสุนเข้าที่ ดึงกระสุนที่บรรจุแล้วออกจากสาย ย้ายไปไว้หน้าลำกล้อง ดันเข้าไปในลำกล้อง ปิดท้ายรังเพลิงอย่างเหมาะสม ง้างนกปืน เหนี่ยวไก ยิงกระสุน สกัดปลอกกระสุนเปล่าและโยนออกจากกลไก ป้อนกระสุนใหม่เข้าที่ และทำสิ่งเหล่านี้ทั้งหมดในสิบส่วนของวินาที ผมคงไม่เชื่อ \n\nแต่ตอนนี้ผมได้เห็นมันทำด้วยตาของผมเองแล้ว"" # Francis Pratt
+ military_tech_events.402.a:0 "ศัตรูของเราล้มลงเหมือนหญ้าต่อหน้าเคียว"
+ military_tech_events.402.b:0 "ไม่ว่าจะเกิดอะไรขึ้น เรามีปืนแม็กซิม และพวกเขาไม่มี" # Hilaire Belloc
+ military_tech_events.402.c:0 "ความเชี่ยวชาญของ [SCOPE.sCharacter('machine_gun_general').GetFullName] ในเครื่องมือนี้ไม่มีใครเทียบได้"
+ machine_gun_expertise_low:0 "ผู้เชี่ยวชาญปืนกล"
+ machine_gun_expertise_high:0 "ผู้เชี่ยวชาญปืนกล"
+
+ je_ironclads:0 "เรือหุ้มเกราะ"
+ je_ironclads_reason:0 "เรือพลังไอน้ำหุ้มด้วยโลหะพร้อมปืนขนาดใหญ่ที่สามารถยิงกระสุนระเบิดได้ เรือหุ้มเกราะแสดงถึงการเปลี่ยนแปลงครั้งใหญ่จากยุคแห่งการแล่นเรือรบ"
+ je_monitors:0 "เรือมอนิเตอร์"
+ je_monitors_reason:0 "เรือท้องแบนที่ออกแบบมาเพื่อปฏิบัติการป้องกันชายฝั่งเป็นหลัก เรือมอนิเตอร์เป็นทางออกที่ประหยัดสำหรับประเทศใดๆ ที่ขาดเงินทุนหรืออุตสาหกรรมในการบำรุงรักษากองเรือหุ้มเกราะในทะเลหลวง"
+
+ military_tech_events.403.t:0 "หลักนิยมแห่งเหล็กกล้าและไอน้ำ"
+ military_tech_events.403.d:0 "การนำเรือที่มีตัวเรือหุ้มด้วยโลหะมาใช้ถือเป็นการปฏิวัติในการสงครามทางเรืออย่างแท้จริง ด้วยความที่แทบจะไม่ได้รับความเสียหายจากกระสุนแบบดั้งเดิม [SCOPE.sCharacter('ironclad_admiral').GetPrimaryRoleTitle] [SCOPE.sCharacter('ironclad_admiral').GetFullName] รับรองกับเราว่าอำนาจทางทะเลของ [ROOT.GetCountry.GetAdjectiveNoFormatting] จะเป็นอำนาจเด็ดขาด"
+ military_tech_events.403.f:0 ""แม้ว่าเรือไม้กับคนเหล็กอาจเอาชนะเรือเหล็กกับคนไม้ได้ แต่การมีเกราะอยู่ข้างเราก็ไม่เสียหายอะไร""
+ military_tech_events.403.a:0 "สิ่งนี้จะทำให้แนวรบของเราอยู่ยงคงกระพัน"
+ military_tech_events.403.b:0 "หัวเรือโลหะ? หัวเรือกระแทกโลหะ! จะมีอะไรผิดพลาดได้?"
+ military_tech_events.403.c:0 "[ROOT.GetCountry.GetNameNoFormatting] ครองคลื่น!"
+ ramming_doctrine:0 "ความคลั่งไคล้การพุ่งชน"
+ armoured_doctrine:0 "แนวรบหุ้มเกราะ"
+ armoured_high_seas_fleet:0 "กองเรือทะเลหลวงหุ้มเกราะ"
+
+ military_tech_events.404.t:0 "ทางออกสำหรับเรือท้องแบน"
+ military_tech_events.404.d:0 "ออกแบบมาเพื่อปฏิบัติการป้องกันชายฝั่ง สิ่งที่เรือมอนิเตอร์ขาดในด้านความสามารถในการเดินเรือในมหาสมุทรนั้นถูกชดเชยด้วยความคุ้มค่า [SCOPE.sCharacter('monitor_admiral').GetPrimaryRoleTitle] [SCOPE.sCharacter('monitor_admiral').GetFullName] ได้แจ้งให้กองทัพเรือใน [ROOT.GetCountry.GetCapital.GetCityHubName] ทราบว่ากองเรือของ[SCOPE.sCharacter('monitor_admiral').GetHerHis]จะกันศัตรูให้ห่างจากน่านน้ำของ [ROOT.GetCountry.GetAdjectiveNoFormatting]"
+ military_tech_events.404.f:0 ""ท่านครับ แม้ว่ามันอาจจะดูเหมือน "กล่องชีสบนแพ" จริงๆ แต่ผมรับรองได้ว่าปืน 15 นิ้วที่มันบรรทุกอยู่ในกล่องนั้นไม่ใช่เรื่องตลกเลย""
+ military_tech_events.404.a:0 "ชายฝั่งที่ปลอดภัยหมายถึงการค้าที่ปลอดภัย"
+ military_tech_events.404.b:0 "มาปรับหลักนิยมทางเรือของเรารอบๆ มันกันเถอะ"
+ military_tech_events.404.c:0 "เราไม่ได้ชนะด้วยการมีเรือที่ดีที่สุด เราชนะด้วยการมีเรือมากที่สุด"
+ safer_shores:0 "ชายฝั่งที่ปลอดภัยยิ่งขึ้น"
+ defensive_doctrine:0 "หลักนิยมการป้องกันทางเรือ"
+ quantity_over_quality:0 "ปริมาณเหนือคุณภาพ"
+
+##################### Indonesia
+
+ net_expand_east_indies:0 "ขยายการบริหารอินเดียตะวันออก"
+ net_expand_east_indies_desc:0 "ปัจจุบันเรามีดินแดนในอินเดียตะวันออกซึ่งจะดีกว่าหากบริหารโดยอาณานิคมของเรา"
+ expand_east_indies_tt:1 "โอนการควบคุมดินแดนหรือเมืองขึ้นทั้งหมดในอินเดียตะวันออกไปยังอาณานิคมของเรา"
+ expand_dei_cooldown_tt:0 "ไม่ได้ขยายการบริหารอินเดียตะวันออกเป็นเวลา 2 ปี"
+
+##################### Arabia
+
+ yemenite:0 "เยเมน"
+
+#################### Misc. Journal Entries
+
+ has_activated_dynamite:0 "ได้เปิดใช้งานไดนาไมต์"
+ has_activated_public_trading:0 "ได้เปิดใช้งานการซื้อขายสาธารณะ"
+
+#################### Poland
+
+je_christ_of_nations: "พระคริสต์แห่งประชาชาติ"
+je_christ_of_nations_reason: "#italic ดังที่พระคริสต์ทรงถูกชาวโรมันทรมานจนสิ้นพระชนม์ โปแลนด์ก็เช่นกันที่ต้องทนทุกข์ด้วยน้ำมือของศัตรู และดังที่พระคริสต์ทรงถูกกำหนดให้เสด็จกลับมาอีกครั้งในพระสิริรุ่งโรจน์ โปแลนด์ก็ถูกกำหนดให้ทำเช่นเดียวกัน#!\n\nในขณะที่รัฐอิสระ [SCOPE.sCulture('polish_culture_scope').GetName] สุดท้ายได้หายไปจากแผนที่หลังจากการ #bold แบ่งโปแลนด์สามครั้ง#! ในช่วงปลายศตวรรษที่ 18 ความฝันในการฟื้นฟูยังคงมีชีวิตอยู่ในใจของชาวโปแลนด์จากพอซนานถึงลวูฟ\n\n#bold มรดกแห่งเครือจักรภพ#! \nหากมีการจัดตั้งรัฐโปแลนด์ที่เป็นอิสระอย่างเต็มที่ไม่ทางใดก็ทางหนึ่ง เราจะสามารถเข้าร่วมรัฐของพวกเขากับรัฐของเราได้ หาก [SCOPE.GetRootScope.GetCountry.GetName] เป็นอิสระด้วย"
+
+christ_of_nations_button: "ส่งเสริมกลุ่มหัวรุนแรงชาวโปแลนด์ในต่างแดน"
+christ_of_nations_button_desc: "ทั่วดินแดนของเครือจักรภพเก่า มีกลุ่ม เซลล์ และคณะกรรมการนับไม่ถ้วนที่ทำงานเพื่อการฟื้นฟูการปกครองของ [SCOPE.sCulture('polish_culture_scope').GetName] โดยการทำหน้าที่เป็นที่หลบภัยสำหรับผู้รักชาติชาวโปแลนด์ และผ่านการให้ทุนและการสนับสนุนความพยายามของพวกเขา [SCOPE.GetRootScope.GetCountry.GetNameNoFlag] สามารถเตรียมดินแดนโปแลนด์นอกการควบคุมโดยตรงของเราเพื่อการปลดปล่อยในอนาคต"
+christ_of_nations_button_tt_1: "เลือก [concept_country] ต่างชาติที่มี [SCOPE.sCulture('polish_culture_scope').GetName] [Concept('concept_homeland','$concept_homelands$')] เพื่อส่งเสริม [SCOPE.sCulture('polish_culture_scope').GetName] [Concept('concept_radical','$concept_radicals$')] ใน [Concept('concept_state','$concept_states$')] ของพวกเขา"
+christ_of_nations_button_tt_2: "ไม่ได้ใช้การกระทำนี้ในช่วง #bold 5#! ปีที่ผ่านมา"
+
+poland_events.1.t: "โปแลนด์ยังไม่สิ้นชาติ"
+poland_events.1.d: "ชุมชนชาว [SCOPE.GetRootScope.GetCountry.GetAdjective] ผู้รักชาติชาว [SCOPE.sCulture('polish_culture_scope').GetName] และผู้ลี้ภัยนั้นทั้งใหญ่และมีแรงจูงใจสูง โดยการให้ความช่วยเหลือและชี้แนวทางที่ชัดเจน เราสามารถมั่นใจได้ว่าความกระตือรือร้นของพวกเขาจะไม่สูญเปล่า"
+poland_events.1.f: ""ข่าวจากบ้านเกิด ในที่สุด เราอาจมีโอกาสได้กลับไปเสียที อาหารดีๆ เพลง การเต้นรำ ทุกอย่าง!"\n\n"อย่าหวังเกินกว่าที่เราจะเอื้อมถึง ผู้ส่งสารว่าอย่างไรบ้าง?"\n\n"ลงสู่ท้องถนน เราโห่ร้อง เราเดินขบวน และเราปฏิเสธที่จะทำงาน และถ้าจำเป็น เราก็จะสู้""
+poland_events.1.a: "ให้พวกเขาสร้างความไม่สงบใน [SCOPE.sCountry('polish_agitation_target_1_scope').GetName]"
+poland_events.1.b: "สั่งให้พวกเขาไปที่ [SCOPE.sCountry('polish_agitation_target_2_scope').GetName]"
+poland_events.1.c: "ชาวโปแลนด์ใน [SCOPE.sCountry('polish_agitation_target_3_scope').GetName] ปรารถนาอิสรภาพ"
+poland_events.1.e: "ลักลอบพาพวกเขาข้ามชายแดน [SCOPE.sCountry('polish_agitation_target_4_scope').GetAdjective]"
+poland_events.1.tt: "ตัวเลือกและ [Concept('concept_law','$concept_laws$')] ของประเทศเป้าหมายอาจส่งผลต่อจำนวนกลุ่มหัวรุนแรงที่สร้างขึ้นและระดับการเปลี่ยนแปลงความสัมพันธ์ของเรา"
+funding_polish_radicals: "ให้ทุนสนับสนุนขบวนการต่อต้านของโปแลนด์"
+
+poland_events.2.t: "โปแลนด์ยังไม่สิ้นชาติหรือ?"
+poland_events.2.d: "การประท้วงครั้งใหญ่ได้เกิดขึ้นทั่วชุมชน [SCOPE.sCulture('polish_culture_scope').GetName] ใน [SCOPE.GetRootScope.GetCountry.GetName] เพื่อสนับสนุนการจัดตั้งรัฐโปแลนด์ ที่ปรึกษาเชื่อว่าความไม่สงบอาจเกี่ยวข้องกับการกระทำของกลุ่มที่เกี่ยวข้องกับรัฐบาลใน [SCOPE.sCountry('sent_polish_agitators_country_scope').GetName]"
+poland_events.2.f: "ผู้คนในดินแดนที่ถูกฉีกขาดจะโหยหาเกียรติยศและตัวตนที่พวกเขาเคยมีอย่างหลีกเลี่ยงไม่ได้ นั่นคือภูมิปัญญาของจักรวรรดิในอดีต: ราษฎรที่ถูกพิชิตยังคงรักษาดินแดนและประเพณีของตนไว้ แต่ต้องแลกกับการส่งเครื่องบรรณาการและข้อตกลงที่จะปฏิบัติตามกฎหมายใหม่ ผลที่ตามมาของการปล้นตัวตนของผู้คนก็คือหายนะอย่างหลีกเลี่ยงไม่ได้เช่นกัน"
+poland_events.2.a: "[SCOPE.sCountry('sent_polish_agitators_country_scope').GetCapital.GetCityHubName] ต้องรับผิดชอบเรื่องนี้"
+poland_events.2.b: "แทรกซึมและพยายามสลายกลุ่มของพวกเขา"
+poland_events.2.c: "เรียกร้องให้ตำรวจภูธรจัดการโดยด่วน"
+poland_events.2.tt: "โดยการจัดตั้ง [GetLawType('law_secret_police').GetName] หรือ [GetLawType('law_national_guard').GetName] เราอาจลดผลกระทบของเหตุการณ์ดังกล่าวในอนาคตได้ อย่างไรก็ตาม มีเพียงการกำจัด [SCOPE.sCountry('sent_polish_agitators_country_scope').GetName] ในฐานะหน่วยงานที่ปกครองตนเองเท่านั้นที่จะสามารถขจัดปัญหานี้ได้อย่างแท้จริง"
+
+poland_events.3.t: "สหภาพ [SCOPE.GetRootScope.GetCountry.GetAdjectiveNoFormatting]-[SCOPE.sCountry('polish_union_target_scope').GetAdjectiveNoFormatting]"
+poland_events.3.d: "การเรียกร้องให้มีสหภาพทางการเมืองระหว่างสองรัฐ [SCOPE.sCulture('polish_culture_scope').GetName] ของ [SCOPE.GetRootScope.GetCountry.GetName] และ [SCOPE.sCountry('polish_union_target_scope').GetName] ได้แพร่หลายมากขึ้นในช่วงหลังนี้ ขณะนี้ได้มีข้อเสนออย่างเป็นทางการจาก [SCOPE.sCountry('polish_union_target_scope').GetCapital.GetCityHubName] โดยคณะผู้แทน [SCOPE.sCountry('polish_union_target_scope').GetAdjectiveNoFormatting] กำลังรอคอยการตอบสนองของเราอย่างใจจดใจจ่อ"
+poland_events.3.f: ""ท่านกล่าวหาว่าเราเป็นผู้แอบอ้าง แต่ไม่มีใครในพวกท่านที่เกี่ยวข้องกับราชวงศ์เก่าเลย ปัดโธ่ การปฏิวัติของประชาชนแล้วท่านก็ลืมบุคคลสำคัญไปหลายคน!"\n\n "แต่เราทั้งสองก็นั่งทะเลาะกันเหมือนเด็กทารกแย่งนมแม่เพื่อความชอบธรรม เราควรจะมุ่งเน้นไปที่การต่อสู้ร่วมกัน!" \n\n "#bold เรากำลังต่อสู้ร่วมกัน!#!""
+poland_events.3.a: "ร่วมกันเพื่อโปแลนด์!"
+poland_events.3.b: "นี่ไม่ได้เป็นประโยชน์ต่อ [SCOPE.GetRootScope.GetCountry.GetNameNoFormatting]"
+integrating_polish_modifier: "การรวมการบริหารระดับภูมิภาค"
+
+poland_events.4.t: "การจุติครั้งที่สอง"
+poland_events.4.d: "ท้าทายการแบ่งแยก โปแลนด์ได้กลับคืนสู่เวทีโลกอย่างน่าอัศจรรย์ แต่ในขณะที่สายตาของประเทศกำลังจับจ้องไปที่อนาคต [SCOPE.GetRootScope.GetCountry.GetRuler.GetPrimaryRoleTitle] [SCOPE.GetRootScope.GetCountry.GetRuler.GetLastName] มองไปที่อดีต โปแลนด์ได้ถือกำเนิดขึ้นใหม่ แต่เป็นโปแลนด์แบบใด?"
+poland_events.4.f: "[SCOPE.GetRootScope.GetCountry.GetRuler.GetPrimaryRoleTitle] [SCOPE.GetRootScope.GetCountry.GetRuler.GetLastNameNoFormatting] นั่งอยู่ในความมืดครึ้ม ใบหน้าของ[SCOPE.GetRootScope.GetCountry.GetRuler.GetHerHis]สว่างด้วยแสงเทียนเล่มเดียวที่ใกล้จะมอด หากความหวังมีรสชาติ มันคือชัยชนะ ชัยชนะคือความปลื้มปีติ ในกรณีนี้คือไรย์ที่บ่มมาสามสิบปีในถังไวน์เก่า แต่ก็ไม่อาจลดความวิตกกังวลของอนาคตใหม่ได้ เพื่อรำลึกถึงสมัยของยัดวีกาหรือโบเลสวัฟ [SCOPE.GetRootScope.GetCountry.GetRuler.GetSheHe] คิด คือการวางรากฐานสำหรับร้อยปีข้างหน้าของโปแลนด์ [SCOPE.GetRootScope.GetCountry.GetRuler.GetSheHe|U] จิบไรย์ ขณะที่[SCOPE.GetRootScope.GetCountry.GetRuler.GetSheHe]ครุ่นคิดถึงภาพประวัติศาสตร์พันปี"
+poland_events.4.a: "เช่นเดียวกับในสมัยของเปียสต์ผู้สร้างล้อ โปแลนด์มีไว้สำหรับชาวโปแลนด์"
+poland_events.4.b: "เราคือทายาทของสาธารณรัฐราชาภิเษก ชะตากรรมของเราอยู่ทางตะวันออก"
+jagiellonian_poland_modifier: "แนวคิดยาเกียลลอน"
+piast_poland_modifier: "แนวคิดเปียสต์"
+jagiellonian_poland_ig_modifier: "สนับสนุนวิสัยทัศน์ยาเกียลลอน"
+piast_poland_ig_modifier: "สนับสนุนวิสัยทัศน์เปียสต์"
+
+poland_events.5.t: "การกบฏของ [SCOPE.sCountry('polish_rebel_country_scope').GetAdjectiveNoFormatting]"
+poland_events.5.d: "การกบฏครั้งใหญ่ของ [SCOPE.sCountry('polish_rebel_country_scope').GetAdjective] ได้ปะทุขึ้นเพื่อต่อต้านแอกของ [SCOPE.sCountry('polish_rebel_country_enemy_scope').GetAdjective] พี่น้องชาว [SCOPE.sCulture('polish_culture_scope').GetName] ของเรากำลังร้องขอความช่วยเหลือ เราจะตอบพวกเขาอย่างไร?"
+poland_events.5.f: "#bold การปะทะบนท้องถนน: พรรคพวกโปแลนด์รุกคืบ!#!\nชาวโปแลนด์ได้ออกมาชุมนุมบนท้องถนนใน [SCOPE.sState('polish_rebel_state_scope').GetCityHubName] เพื่อพยายามรวมประเทศโปแลนด์เก่าอีกครั้ง มีผู้เสียชีวิตหลายคนในสงครามอันดุเดือดบนท้องถนน โดยมีเจ้าหน้าที่ตำรวจผู้กล้าหาญหลายนายสละชีวิตและร่างกายเพื่อปราบปรามการกบฏครั้งนี้ เจ้าหน้าที่ใน [SCOPE.sState('polish_rebel_state_scope').GetCityHubName] เชื่อว่าการกบฏอาจจะถูกบดขยี้ในอีกไม่กี่สัปดาห์ (อ่านต่อหน้า 7-8)"
+poland_events.5.a: "ให้การสนับสนุนทางศีลธรรมแก่พวกเขา"
+poland_events.5.b: "ส่งอาสาสมัคร อาวุธ และเสบียงให้พวกเขา"
+poland_events.5.c: "ทุ่มสุดตัว เราจะส่งทุกอย่างที่พวกเขาต้องการ"
+poland_events.5.tt: "หากเราเป็นเมืองขึ้น ผลกระทบของความช่วยเหลือของเราจะลดลงครึ่งหนึ่ง"
+funding_polish_rebels_small_modifier: "ติดอาวุธให้อาสาสมัคร"
+funding_polish_rebels_large_modifier: "ติดอาวุธให้อาสาสมัคร"
+polish_rebel_funding_modifier: "กองทหารอาสาสมัครโปแลนด์"
+
+je_poland_lithuania: "การขยายเครือจักรภพ"
+je_poland_lithuania_reason: "พรมแดนของเครือจักรภพเก่านั้นทอดยาวไปไกลกว่าดินแดนของชาวโปแลนด์และลิทัวเนีย และเข้าไปในดินแดนอันกว้างใหญ่ของรูทีเนีย และมันจะเป็นเช่นนั้นอีกครั้ง"
+je_poland_lithuania_tt: "เราได้ก่อตั้งเครือจักรภพโปแลนด์-ลิทัวเนียแล้ว"
+
+poland_events.6.t: "เครือจักรภพใหม่"
+poland_events.6.d: "เครือจักรภพแห่ง [ROOT.GetCountry.GetName] ได้รับการฟื้นฟูแล้ว เป็นการยกเลิกการกดขี่และการแบ่งแยกมานานหลายทศวรรษ ในขณะที่ชาว [SCOPE.sCulture('polish_culture').GetName] และ [SCOPE.sCulture('lithuanian_culture').GetName] มีอิสรภาพจากการปกครองของรัสเซียและเยอรมันแล้ว เราต้องพิจารณาว่าจะขยายอำนาจของเราเพื่อปลดปล่อยดินแดน [SCOPE.sCulture('ukrainian_culture').GetName] และ [SCOPE.sCulture('byelorussian_culture').GetName] ด้วยหรือไม่"
+poland_events.6.f: "การฟื้นฟูอันยิ่งใหญ่ที่ใช้เวลาสร้างมานานหลายศตวรรษ ฮุสซาร์พร้อมเกราะขัดเงาและปีกผ้าไหมยืนตรงเมื่อรัฐบาลใหม่เข้าสู่ห้องโถงแห่งอำนาจ คำสั่งแรกสำหรับอัศวินแห่งเครือจักรภพใหม่คือ: ปกป้องพรมแดน ไม่ว่าจะต้องแลกด้วยอะไรก็ตาม แต่พวกเขาจะตามพรมแดนไหน?"
+poland_events.6.a: "โปแลนด์และลิทัวเนียก็เพียงพอแล้ว"
+poland_events.6.b: "เราจะฟื้นฟูพรมแดนของเครือจักรภพเก่า"
+plc_discrimination_tt: "หากเรา #bold ไม่มี#! [GetLawType('law_national_supremacy').GetName] หรือ [GetLawType('law_ethnostate').GetName]:"
+plc_discrimination_tt_2: "หากเรา #bold มี#! [GetLawType('law_national_supremacy').GetName] หรือ [GetLawType('law_ethnostate').GetName]:"
+poland_events.7.t: "เครือจักรภพที่ยิ่งใหญ่กว่า"
+poland_events.7.d: "ชาว [SCOPE.sCulture('ukrainian_culture').GetName] และ [SCOPE.sCulture('byelorussian_culture').GetName] ได้ถูกรวมเข้ากับเครือจักรภพของเราในฐานะหุ้นส่วนที่เท่าเทียมกันในสหภาพอันยิ่งใหญ่ของเรา"
+poland_events.7.d2: "ดินแดน [SCOPE.sCulture('ukrainian_culture').GetName] และ [SCOPE.sCulture('byelorussian_culture').GetName] ได้ถูกผนวกเข้ากับจักรวรรดิของเรา ฟื้นฟูสถานะของ [ROOT.GetCountry.GetName] ในฐานะมหาอำนาจที่แท้จริงในยุโรป"
+poland_events.7.f: ""พี่น้องทั้งหลาย! เรามาพร้อมกับข่าวดีสำหรับท่านและบ้านของท่าน ครั้งหนึ่งเราเคยมีอาณาจักรที่ยิ่งใหญ่ร่วมกัน บ้านเกิดแห่งสันติภาพและความเจริญรุ่งเรืองด้วยพระหัตถ์ของพระเจ้า แม้ว่าเราจะพ่ายแพ้ กระจัดกระจาย และถูกจองจำมาก่อน แต่เราก็ยืนหยัดขึ้นอีกครั้ง ในเกียรติยศเก่าที่ได้รับการฟื้นฟู! ในศรัทธาที่ได้รับรางวัล! เรามีเพียงประตูสวรรค์ที่จะได้รับ ลุกขึ้น ลุกขึ้นพร้อมกับเรา และให้เรานำสันติภาพของพระเจ้ามาสู่โลกอีกครั้ง!""
+poland_events.7.f2: ""โปรดทราบ ชาวนา ท่านอาจจะสงสัยว่าทำไมวันนี้ข้าพเจ้าจึงพาชายหนุ่มรูปหล่อพร้อมปืนไรเฟิลมามากมาย มันง่ายมาก: เรามาที่นี่เพื่อปลดปล่อยท่าน ซึ่งเริ่มต้นด้วยภาษีย้อนหลังที่ท่านค้างชำระกับเครือจักรภพ ในเวลาที่เหมาะสม ผู้มีอำนาจอาจพิจารณาบริหารจัดการพื้นที่ของท่านอย่างเหมาะสม อย่าต่อต้าน หรือทำไปเถอะ: นั่นจะช่วยลดกลิ่นมูลสัตว์จากบ่อส้วมนี้ได้มาก""
+poland_events.7.a: "ยินดีต้อนรับ พี่น้อง"
+poland_events.7.b: "จักรวรรดิของเราเติบโตขึ้น"
+
+colonial_administration: "$gov_colonial_administration$"
+
+je_colonial_administration: "จัดตั้งการปกครองอาณานิคม"
+je_colonial_administration_reason: "เพื่อใช้ประโยชน์จากการปกครองของเราเหนือดินแดนแอฟริกาให้ดีที่สุด #bold การปกครองอาณานิคม#! อาจถูกจัดตั้งขึ้นเหนือภูมิภาคที่กำหนดของทวีป #bold การปกครองอาณานิคม#! จะขยายไปยัง [Concept('concept_decentralized_nation', '$concept_decentralized_nations$')] ที่อยู่ใกล้เคียงด้วยตนเอง และอาจได้รับอำนาจเหนือดินแดนในภูมิภาคอื่นๆ ของเรา\n\n#lore การแย่งชิงแอฟริกาที่เรียกกันว่ากำลังดำเนินไปอย่างจริงจัง ทุกมหาอำนาจที่ควรค่าแก่การกล่าวถึงกำลังแสวงหาชิ้นส่วนของทวีปอันยิ่งใหญ่เพื่อเป็นอัญมณีในมงกุฎของตน อุดมไปด้วยทรัพยากรที่ยังไม่ได้ใช้และเต็มไปด้วยผู้คนที่ยังไม่ได้ทำงาน อำนาจและเกียรติภูมิคือรางวัลสำหรับผู้ชนะ อย่าพลาด: เลือดจะหลั่งไหลไปอีกนานก่อนที่การแย่งชิงจะสิ้นสุดลง แอฟริการออยู่.!"
+
+je_colonial_administration_button_senegal: "จัดตั้งอาณานิคมใน [SCOPE.sStateRegion('senegal_region_scope').GetStrategicRegion.GetName]"
+je_colonial_administration_button_senegal_desc: "ทางเหนือและตะวันตกของทวีป เซเนกัลทอดยาวอยู่บนกระดูกของจักรวรรดิที่ผุพังไปนานแล้ว เครื่องเทศและโลหะมีอยู่มากมายในที่แห่งนี้ เช่นเดียวกับโกโก้และกาแฟ"
+je_colonial_administration_button_niger: "จัดตั้งอาณานิคมใน [SCOPE.sStateRegion('niger_region_scope').GetStrategicRegion.GetName]"
+je_colonial_administration_button_niger_desc: "อู่ข้าวอู่น้ำที่แท้จริงของแอฟริกา พื้นที่นี้เคยเป็นที่ตั้งของอาณาจักรที่ยิ่งใหญ่และจักรวรรดิที่ทรงอำนาจ การยึดครองใจกลางแอฟริกาไม่เพียงแต่หมายถึงการยึดอาหารและไม้ แต่ยังช่วยให้เราเข้าถึงทุกที่ทั่วทวีปได้"
+je_colonial_administration_button_ethiopia: "จัดตั้งอาณานิคมใน [SCOPE.sStateRegion('ethiopia_region_scope').GetStrategicRegion.GetName]"
+je_colonial_administration_button_ethiopia_desc: "จะงอยแอฟริกาอุดมสมบูรณ์ไปด้วยอาหาร และที่ราบที่อุดมสมบูรณ์สามารถเลี้ยงดูผู้คนนับล้านได้ การยึดครองส่วนนี้ของแอฟริกาจะทำให้เราเข้าถึงยาและอาหารที่เคยสงวนไว้สำหรับผู้ที่ร่ำรวยที่สุด"
+je_colonial_administration_button_zanj: "จัดตั้งอาณานิคมใน [SCOPE.sStateRegion('zanj_region_scope').GetStrategicRegion.GetName]"
+je_colonial_administration_button_zanj_desc: "ดินแดนทางตะวันออกเฉียงใต้ของทวีป ซันจ์เป็นจุดค้าขายงาช้าง ทองคำ และเนื้อหนังมานาน การควบคุมภูมิภาคนี้จะเปิดประตูระบายน้ำสำหรับตลาดที่แปลกใหม่ของเรา"
+je_colonial_administration_button_southern_africa: "จัดตั้งอาณานิคมใน [SCOPE.sStateRegion('southern_africa_region_scope').GetStrategicRegion.GetName]"
+je_colonial_administration_button_southern_africa_desc: "ภูเขา ทุ่งหญ้า และทะเลทรายต่างปกคลุมแอฟริกาตอนใต้ ในนั้นมีเหล็ก แร่มีค่า เพชร และอื่นๆ อีกมากมาย การยึดครองพื้นที่ส่วนนี้ของทวีปจะช่วยให้อนาคตทางอุตสาหกรรมมั่นคง"
+je_colonial_administration_button_congo: "จัดตั้งอาณานิคมใน [SCOPE.sStateRegion('congo_region_scope').GetStrategicRegion.GetName]"
+je_colonial_administration_button_congo_desc: "ภูมิภาคในและรอบๆ แอ่งคองโกเป็นที่ตั้งของป่าฝนที่ยิ่งใหญ่ที่สุดแห่งหนึ่งของโลก ไม้และอาหารจากภูมิภาคนี้จะช่วยเสริมกำลังทหารของเราได้อย่างมาก"
+je_colonial_administration_button_tt_1: "เมื่อจัดตั้งการบริหารอาณานิคมในท้องถิ่น เราจะสามารถปรับแต่ง [Concept('concept_law', '$concept_laws$')] และ [concept_government] ให้เหมาะสมกับความต้องการของมหานคร และ [Concept('concept_interest_group','$concept_interest_groups$')] ที่เป็นส่วนประกอบ"
+je_colonial_administration_button_tt_2: "ดินแดน [SCOPE.GetRootScope.GetCountry.GetAdjective] ใดๆ ภายใน [concept_strategic_region] ที่เกี่ยวข้องจะถูกโอนไปยัง [concept_subject] อาณานิคมใหม่ของเรา หาก [concept_state] มี [GetDecreeType('decree_greener_grass_campaign').GetName] [concept_decree] รัฐแบบสุ่มที่มีกฤษฎีกานั้นจะถูกกำหนดให้เป็นเมืองหลวง"
+
+je_colonial_administration_button_expand_senegal: "ขยายอาณานิคมของเราใน [SCOPE.sStateRegion('senegal_region_scope').GetStrategicRegion.GetName]"
+je_colonial_administration_button_expand_senegal_desc: "ปัจจุบันเรามีดินแดนใน [SCOPE.sStateRegion('senegal_region_scope').GetStrategicRegion.GetName] ซึ่งจะดีกว่าหากบริหารโดยเมืองขึ้นในอาณานิคมของเรา หากเรามี [concept_subject] ในอาณานิคมมากกว่าหนึ่งแห่งใน [concept_strategic_region] นี้ พวกเขาจะถูกรวมเข้าด้วยกัน"
+je_colonial_administration_button_expand_niger: "ขยายอาณานิคมของเราใน [SCOPE.sStateRegion('niger_region_scope').GetStrategicRegion.GetName]"
+je_colonial_administration_button_expand_niger_desc: "ปัจจุบันเรามีดินแดนใน [SCOPE.sStateRegion('niger_region_scope').GetStrategicRegion.GetName] ซึ่งจะดีกว่าหากบริหารโดยเมืองขึ้นในอาณานิคมของเรา หากเรามี [concept_subject] ในอาณานิคมมากกว่าหนึ่งแห่งใน [concept_strategic_region] นี้ พวกเขาจะถูกรวมเข้าด้วยกัน"
+je_colonial_administration_button_expand_ethiopia: "ขยายอาณานิคมของเราใน [SCOPE.sStateRegion('ethiopia_region_scope').GetStrategicRegion.GetName]"
+je_colonial_administration_button_expand_ethiopia_desc: "ปัจจุบันเรามีดินแดนใน [SCOPE.sStateRegion('ethiopia_region_scope').GetStrategicRegion.GetName] ซึ่งจะดีกว่าหากบริหารโดยเมืองขึ้นในอาณานิคมของเรา หากเรามี [concept_subject] ในอาณานิคมมากกว่าหนึ่งแห่งใน [concept_strategic_region] นี้ พวกเขาจะถูกรวมเข้าด้วยกัน"
+je_colonial_administration_button_expand_zanj: "ขยายอาณานิคมของเราใน [SCOPE.sStateRegion('zanj_region_scope').GetStrategicRegion.GetName]"
+je_colonial_administration_button_expand_zanj_desc: "ปัจจุบันเรามีดินแดนใน [SCOPE.sStateRegion('zanj_region_scope').GetStrategicRegion.GetName] ซึ่งจะดีกว่าหากบริหารโดยเมืองขึ้นในอาณานิคมของเรา หากเรามี [concept_subject] ในอาณานิคมมากกว่าหนึ่งแห่งใน [concept_strategic_region] นี้ พวกเขาจะถูกรวมเข้าด้วยกัน"
+je_colonial_administration_button_expand_southern_africa: "ขยายอาณานิคมของเราใน [SCOPE.sStateRegion('southern_africa_region_scope').GetStrategicRegion.GetName]"
+je_colonial_administration_button_expand_southern_africa_desc: "ปัจจุบันเรามีดินแดนใน [SCOPE.sStateRegion('southern_africa_region_scope').GetStrategicRegion.GetName] ซึ่งจะดีกว่าหากบริหารโดยเมืองขึ้นในอาณานิคมของเรา หากเรามี [concept_subject] ในอาณานิคมมากกว่าหนึ่งแห่งใน [concept_strategic_region] นี้ พวกเขาจะถูกรวมเข้าด้วยกัน"
+je_colonial_administration_button_expand_congo: "ขยายอาณานิคมของเราใน [SCOPE.sStateRegion('congo_region_scope').GetStrategicRegion.GetName]"
+je_colonial_administration_button_expand_congo_desc: "ปัจจุบันเรามีดินแดนใน [SCOPE.sStateRegion('congo_region_scope').GetStrategicRegion.GetName] ซึ่งจะดีกว่าหากบริหารโดยเมืองขึ้นในอาณานิคมของเรา หากเรามี [concept_subject] ในอาณานิคมมากกว่าหนึ่งแห่งใน [concept_strategic_region] นี้ พวกเขาจะถูกรวมเข้าด้วยกัน"
+colonial_transfer_two_subjects_tt: "เรามี [concept_subject] ในอาณานิคมมากกว่าหนึ่งแห่งใน [concept_strategic_region] นี้"
+transfer_stuff_to_subject_tt: "รัฐและเมืองขึ้นที่เป็นเจ้าของทั้งหมดภายในภูมิภาคยุทธศาสตร์นี้จะถูกโอนไปยัง #bold การปกครองอาณานิคม#! ที่กำหนดไว้ของเรา"
+
+colonial_administration_cooldown: "เราสามารถจัดตั้งการปกครองอาณานิคมใหม่ได้ทุกๆ #variable 3#! เดือนเท่านั้น"
+
+colonial_administration_events.1.t: "ธรรมชาติของการปกครอง"
+colonial_administration_events.1.d: "ด้วยการก่อตั้ง [SCOPE.sCountry('newly_formed_colonial_nation_scope').GetName] เราต้องตัดสินทิศทางของการบริหารอาณานิคมใหม่ของเรา"
+colonial_administration_events.1.f: ""เอาล่ะ จดนี่ไว้ แล้วครั้งนี้คุณจำปากกาของคุณได้ไหม? อ่า ดีแล้ว ในแอฟริกามืดมิด ที่เรามาถึงที่ที่ตอนนี้เรียกว่า [SCOPE.sCountry('newly_formed_colonial_nation_scope').GetNameNoFormatting] ซึ่งเราสามารถเริ่มต้นการตั้งถิ่นฐานของอารยธรรมที่แท้จริงได้ จากที่นั่น การใช้ประโยชน์จากทรัพยากรอย่างเหมาะสมเพื่อความรุ่งเรืองของ- พระเจ้าช่วย ขีดฆ่าที่ฉันถามเรื่องปากกาของคุณออกไป! นี่สำหรับบันทึกประวัติศาสตร์!""
+colonial_administration_events.1.a: "มันจะถูกบริหารโดยบริษัทเช่าเหมาลำ [SCOPE.sCountry('newly_formed_colonial_nation_scope').GetAdjectiveNoFormatting]"
+colonial_administration_events.1.b: "คณะเผยแผ่ศาสนา [SCOPE.sPop('majority_religion').GetReligion.GetName] จะยกระดับประชากรในท้องถิ่น"
+colonial_administration_events.1.c: "ในแอฟริกาอันมืดมิด [SCOPE.GetRootScope.GetCountry.GetNameNoFormatting] ใหม่จะถือกำเนิดขึ้น"
+colonial_administration_events.1.e: "แส้จะฟาด และอาณานิคมจะจัดหาให้"
+colonial_administration_events.1_tt_1: "[SCOPE.sCountry('newly_formed_colonial_nation_scope').GetAdjective] [Concept('concept_law', '$concept_laws$')] จะถูกปรับให้เข้ากับ #bold การพาณิชย์#! และ #bold กิจการเอกชน.#!"
+colonial_administration_events.1_tt_2: "[SCOPE.sCountry('newly_formed_colonial_nation_scope').GetAdjective] [Concept('concept_law', '$concept_laws$')] จะถูกปรับให้เข้ากับ #bold การเปลี่ยนศาสนา#! และ #bold การศึกษา.#!"
+colonial_administration_events.1_tt_3: "[SCOPE.sCountry('newly_formed_colonial_nation_scope').GetAdjective] [Concept('concept_law', '$concept_laws$')] จะถูกปรับให้เข้ากับ #bold การอพยพ#! และ #bold การตั้งถิ่นฐานในอาณานิคม.#!"
+colonial_administration_events.1_tt_4: "[SCOPE.sCountry('newly_formed_colonial_nation_scope').GetAdjective] [Concept('concept_law', '$concept_laws$')] จะถูกปรับให้เข้ากับ #bold แรงงานทาส#! และ #bold การแสวงหาผลประโยชน์อย่างโหดเหี้ยม.#!"
+unbridled_profits_modifier: "ผลกำไรที่ไม่ถูกควบคุม"
+civilizing_mission_modifier: "ภารกิจสร้างอารยธรรม"
+colonial_enterprise_modifier: "กิจการอาณานิคม"
+settler_colonialism_modifier: "ก้าวไปข้างหน้า"
+settlement_campaigns_modifier: "แคมเปญการตั้งถิ่นฐานในอาณานิคม"
+resource_extraction_colony_modifier: "การสกัดทรัพยากรทุกวิถีทาง"
+religious_missions_colonial_modifier: "สถานีเผยแผ่ศาสนา"
+resource_extraction_charter_modifier: "บริษัทอาณานิคม"
+
+colonial_administration_events.2.t: "แขนขาที่ถูกตัดขาด"
+colonial_administration_events.2.d: "เมื่อสายสัมพันธ์ทางการบริหารของเรากับเมืองแม่ถูกตัดขาด การประท้วงครั้งใหญ่ได้เกิดขึ้นทั่ว [ROOT.GetCountry.GetName] การประท้วงที่กองกำลังอาณานิคมที่มีกำลังพลน้อยของเราต้องรับมืออย่างยากลำบาก"
+colonial_administration_events.2.f: ""[SCOPE.GetRootScope.GetCountry.GetCustom('GetDivinity')] ได้สร้างเราให้เป็นอิสระ และไม่ได้สร้างเราให้เป็นมรดกหรืออสังหาริมทรัพย์ ดังนั้นโดย [SCOPE.GetRootScope.GetCountry.GetCustom('GetDivinity')] เราจะไม่ถูกยกให้หรือตกเป็นทาสอีกต่อไป"" # Urabi
+colonial_administration_events.2.a:1 "ขอพระผู้เป็นเจ้า [SCOPE.GetRootScope.GetCountry.GetCustom('GetDivinity')] ทรงปกปักษ์รักษา [ROOT.GetCountry.GetNameNoFormatting]."
+colonial_administration_events.2.b: "การปกครองแบบอาณานิคมไม่สามารถดำรงอยู่ได้อีกต่อไป เราจักต้องมีการปกครองโดยเสียงส่วนใหญ่"
+colony_alone_modifier: "อาณานิคมไร้นาย"
+
+most_european_pops_abandon_africa_tt: "[Concept('concept_pop','$concept_pops$')] ชาว #bold ยุโรป#! จำนวนมากจะอพยพออกจาก [ROOT.GetCountry.GetName]"
+some_european_pops_abandon_africa_tt: "[Concept('concept_pop','$concept_pops$')] ชาว #bold ยุโรป#! บางส่วนจะอพยพออกจาก [ROOT.GetCountry.GetName]"
+
+acw_events.9.t_1: "ดาวและแถบ"
+acw_events.9.t_2: "เสรีภาพสำหรับฉัน"
+acw_events.9.d_1: "ด้วยชัยชนะครั้งสุดท้ายนี้ กองทัพ [SCOPE.GetRootScope.GetCountry.GetAdjectiveNoFlag] ได้ล้อม [SCOPE.sState('acw_victory_capital_scope').GetCityHubName] ไว้แล้ว อิสรภาพเป็นของเรา"
+acw_events.9.d_2: "การปฏิวัติถูกปราบปรามแล้ว มีการจับกุมเชลย และนายพล [SCOPE.sCharacter('acw_victory_general_scope').GetLastNameNoFormatting] กำลังดำเนินการพิจารณาคดีในศาลทหาร"
+acw_events.9.f_1: "ทหารหนึ่งหมื่นนายพร้อมดาบปลายปืนพุ่งเข้าสู่ถนนของ [SCOPE.sState('acw_victory_capital_scope').GetCityHubName] พร้อมโห่ร้องและคำรามดั่งกระแสน้ำสีเทาของผู้พิชิต นายทหารคนหนึ่งมาถึงข้างกายนายพล [SCOPE.sCharacter('acw_victory_general_scope').GetLastNameNoFormatting] พร้อมกับสาส์นในมือ มีการยอมจำนนอย่างเป็นทางการที่เขียนด้วยลายมืออย่างรีบร้อน พร้อมกับการยอมรับเอกราชอย่างเต็มที่"
+acw_events.9.f_2: ""ข้อหาของท่านคือการปลุกระดม ฆ่าเพื่อนทหารของกองทัพ [SCOPE.GetRootScope.GetCountry.GetAdjectiveNoFormatting] และการหนีทัพ มีพยานสามคนให้การถึงการกระทำของท่าน ท่านจะให้การว่าอย่างไร?"\n\n"ไม่ผิด ข้าสาบานว่าจะรักษาอุดมการณ์ของประเทศนี้ตามที่บิดาผู้ก่อตั้งตั้งใจไว้: ชีวิต เสรีภาพ และการแสวงหาความสุขสำหรับทุกคน ทุกคน และข้าไม่เชื่ออย่างแท้จริงว่าทาสมีโอกาสนั้น ข้าไม่อาจทรยศประเทศที่ทรยศตัวเองไปแล้วได้"\n\n"ผิดจริงสินะ แขวนคอมันพร้อมกับคนอื่นๆ""
+acw_events.9.a: "ชัยชนะสำหรับระเบียบธรรมชาติ"
+acw_events.9.b: "ผ่านกฎหมายเพื่อเปิดการค้าทาสอีกครั้งทันที"
+acw_slave_trade_restarted_modifier: "การค้าข้ามมหาสมุทรแอตแลนติกใหม่"
+acw_victory_modifier: "ราชาฝ้าย"
+acw_victory_landowners_modifier: "อัศวินแดนใต้"
+acw_slave_trade_rural_folk: "ทุกคนคือเจ้าของทาส"

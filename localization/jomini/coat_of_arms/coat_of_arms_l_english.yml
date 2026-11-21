@@ -1,0 +1,3 @@
+﻿l_english: 
+ COAT_OF_ARMS_IN_COLOR_LIST_TRIGGER: "สีอยู่ในรายการ $NAME$"
+ COAT_OF_ARMS_IN_COLOR_LIST_TRIGGER_NOT: "สีไม่ได้อยู่ในรายการ $NAME$"

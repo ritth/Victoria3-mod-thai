@@ -1,0 +1,99 @@
+﻿l_english: 
+
+#Japan Single-Fire Events
+
+japan_events.31.t: "โรงละครใน [SCOPE.sState('kabuki_theatre_state').GetCityHubName] ถูกไฟไหม้จนราบคาบ"
+japan_events.31.d: "เหตุเพลิงไหม้ได้เผาทำลายโรงละครคาบูกิยอดนิยมใน [SCOPE.sState('kabuki_theatre_state').GetName] ในขณะที่คณะละครกำลังวางแผนที่จะสร้างใหม่ สมาชิก [SCOPE.gsInterestGroup('relevant_ig').GetName]—โดยเฉพาะ [SCOPE.sCharacter('relevant_leader').GetFullName]—มองว่านี่เป็นโอกาสในการจัดระเบียบความบันิงใน [SCOPE.sState('kabuki_theatre_state').GetCityHubName] และบังคับให้ผู้แสดงสร้างโรงละครใหม่นอกเขตเมือง"
+japan_events.31.f: "บนแท่นหอคอยตรวจการอัคคีภัย มียามเฝ้าระวังที่กระวนกระวายใจผู้คอยสอดส่องดูแล [SCOPE.sState('kabuki_theatre_state').GetCityHubName] อย่างขยันขันแข็ง ในช่วงดึกคืนหนึ่ง เขาเหลือบเห็นสัญญาณบ่งชี้ของเหตุเพลิงไหม้จากมุมมองของเขา เมื่อควันโขมงและกลิ่นฉุนของไฟอบอวลไปทั่วชั้นบรรยากาศ เขาจึงรีบวิ่งไปสั่นระฆังเตือนภัย\n\nชาวเมืองที่ไม่สงสัยได้รับแจ้งถึงอันตราย และกองนักดับเพลิงได้เริ่มปฏิบัติการปีนขึ้นไปบนหลังคาเพื่อควบคุมเปลวเพลิง เมื่อไฟดับลง เป็นที่แน่ชัดว่าความเสียหายได้เกิดขึ้นมากแล้ว สิ่งที่หลงเหลืออยู่ของโรงละครคาบูกิชื่อดังแห่งหนึ่งมีเพียงเศษถ่านและเถ้าถ่านในควันหลงของเปลวเพลิงอันทำลายล้างนี้"
+japan_events.31.a: "พวกเขาต้องสร้างใหม่นอกเขตเมือง"
+japan_events.31.b: "อนุญาตให้คณะละครสร้างใหม่ได้"
+
+modifier_kabuki_regulated: "การกวาดล้างโรงละครคาบูกิ"
+modifier_theatre_affronted_official: "ข้าราชการผู้ถูกลบหลู่"
+modifier_shogunate_opposition_ig_approval: "ฝ่ายค้านผู้ฉวยโอกาส"
+
+japan_events.32.t: "ภาพวาดแห่งโลกที่ลอยล่อง"
+japan_events.32.d: "ผลงานของศิลปินภาพอุกิโยเอะผู้รังสรรค์ผลงานมากมายใน [SCOPE.sState('ukiyo_e_state').GetCityHubName] ได้สร้างแรงบันดาลใจให้กับจินตนาการของศิลปินทั้งใน [ROOT.GetCountry.GetName] และต่างประเทศ"
+japan_events.32.f: "ภาพพิมพ์บล็อกไม้ประดับยอดนิยมพรรณนาถึงย่านโรงละครอันมีชีวิตชีวาบริเวณชานเมือง [SCOPE.sState('ukiyo_e_state').GetCityHubName] แสงจันทร์สีเงินสาดส่องลงบนถนนสายหลักที่คราคร่ำไปด้วยผู้คนซึ่งมีเงาของพวกเขาทอดผ่าน ฝั่งตะวันออกของถนนเรียงรายไปด้วยโรงน้ำชาและโรงละครหุ่นกระบอก ตรงกันข้าม ทางทิศตะวันตก มีโรงละครคาบูกิสามแห่งที่มีหอกลองอยู่เหนือแต่ละแห่ง\n\n"มีเพียงมือระดับปรมาจารย์เท่านั้นที่สามารถตวัดฝีแปรงได้อย่างมั่นคง เที่ยงตรง และแรเงาได้อย่างประณีตในจุดที่ควรจะแรเงา และมีเพียงจิตวิญญาณระดับปรมาจารย์เท่านั้นที่สามารถจินตนาการถึงทรวดทรงที่มีการจัดวางอย่างมีท่วงทำนองตลอดทั้งภาพ แข็งแกร่งและในขณะเดียวกันก็งดงามอย่างประณีตยิ่ง"\n— F.W.G., #italic จดหมายข่าวของสถาบันศิลปะแห่งชิคาโก#!""
+japan_events.32.a: "ไม่ต้องสงสัยเลยว่าศิลปะแบบ [ROOT.GetCountry.GetAdjectiveNoFormatting] จะยังคงได้รับความโดดเด่นในระดับโลกต่อไป"
+japan_events.32.b: "ยอดเยี่ยม ส่งเสริมการผลิตเพื่อรังสรรค์ผลงานเหล่านี้เพิ่มเติม"
+
+modifier_ukiyo_e_prestige: "ภาพพิมพ์บล็อกไม้อันอุดมสมบูรณ์"
+modifier_ukiyo_e_production: "การผลิตภาพพิมพ์บล็อกไม้"
+
+japan_events.33.t: "การปลุกปล้ำกับประเพณี"
+japan_events.33.d: "ผลกระทบของการทำให้เป็นตะวันตกต่อวัฒนธรรม [ROOT.GetCountry.GetAdjectiveNoFormatting] นั้นมีนัยสำคัญ เนื่องจากขนบธรรมเนียมเปลี่ยนแปลงอย่างรวดเร็ว [SCOPE.sCharacter('relevant_character').GetPrimaryRoleTitle] [SCOPE.sCharacter('relevant_character').GetFullName] จึงกำลังสนับสนุนการแข่งขันซูโมใน [SCOPE.GetRootScope.GetCountry.GetCapital.GetCityHubName] เพื่อต่อต้านความขัดแย้งของสาธารณชนต่อประเพณีนี้"
+japan_events.33.f: "ฝูงชนเริ่มมารวมตัวกันที่หอซูโมที่สร้างขึ้นใหม่ในบริเวณวัด เต็มไปด้วยความอยากรู้อยากเห็นเกี่ยวกับงานนี้ที่ได้รับการรับรองจาก [SCOPE.sCharacter('relevant_character').GetPrimaryRoleTitle] ในบรรดาผู้ที่มาร่วมงานมีขุนนางและรัฐบุรุษบางคนซึ่งความลุ่มหลงในวัฒนธรรมตะวันตกทำให้พวกเขาเคลือบแคลงใจในการรักษาความสัมพันธ์กับประเพณีนี้ แม้ยุคทองของซูโมจะผ่านพ้นไปนานแล้ว ทว่าการเข้าร่วมของ [SCOPE.sCharacter('relevant_character').GetPrimaryRoleTitle] [SCOPE.sCharacter('relevant_character').GetFullNameNoFormatting] อาจช่วยสถาปนาความสำคัญทางวัฒนธรรมของกีฬาชนิดนี้ขึ้นใหม่ในสายตาของประชาชน"
+japan_events.33.a: "ความพยายามของ [SCOPE.sCharacter('relevant_character').GetPrimaryRoleTitle] จะช่วยฟื้นฟูภาพลักษณ์สาธารณะของกีฬาชนิดนี้"
+japan_events.33.b: "ประเพณีของกีฬาแบบ [ROOT.GetCountry.GetAdjectiveNoFormatting] ชนิดนี้จะมีความยั่งยืนสืบไปอย่างยาวนาน"
+
+modifier_restored_sumo_popularity: "ความนิยมในซูโมที่ได้รับการฟื้นฟู"
+modifier_traditional_sports_movement_support: "กีฬาระดับชาติ"
+
+japan_events.34.t: "ภัยพิบัติการล่าวาฬใน [SCOPE.sState('whaling_state').GetPortHubName]"
+japan_events.34.d: "เรือลำหนึ่งที่แล่นอยู่นอกชายฝั่ง [SCOPE.sState('whaling_state').GetName] ได้เหลือบเห็นวาฬไรท์สองตัว—ตัวแม่และตัวลูก ด้วยความขับข้องใจหลังจากฤดูกาลจับปลาที่ย่ำแย่ กลุ่มล่าวาฬจึงได้เสี่ยงภัยออกสู่ทะเลแม้สภาพอากาศจะเลวร้าย มีรายงานผู้สูญหายมากกว่า 100 คน"
+japan_events.34.f: "กองไฟบนเรือได้หายไปจากสายตานานแล้ว และกองเรือไม่สามารถมองเห็นได้จากพื้นดินอีกต่อไป ส่งผลให้เกิดความวุ่นวายครั้งใหญ่ใน [SCOPE.sState('whaling_state').GetPortHubName]\n\n"ไม่ว่าเวลาจะยากลำบากเพียงใด เรามักหลีกเลี่ยงการล่าแม่วาฬและลูกของมันเสมอ" ชายคนหนึ่งโต้แย้ง "เราควรปล่อยวาฬไป"\n\n"เหลวไหล" ลูกพี่ลูกน้องของเขาตอบ "วาฬคือพรอันประเสริฐ ข้าพเจ้ามั่นใจว่าคณะเดินทางจะกลับมาในไม่ช้าพร้อมกับผลผลิตที่อุดมสมบูรณ์""
+japan_events.34.a: "$bg_whaling$ เป็นอุตสาหกรรมที่สำคัญยิ่งใน [SCOPE.sState('whaling_state').GetNameNoFormatting]"
+japan_events.34.b: "มุ่งเน้นความพยายามในอนาคตของเราไปที่ $bg_fishing$ ใน [SCOPE.sState('whaling_state').GetNameNoFormatting] แทน"
+
+modifier_whaling_deaths: "ผู้เสียชีวิตจากการล่าวาฬ"
+modifier_redouble_on_whaling: "อนาคตในการล่าวาฬ"
+modifier_fishing_not_whaling: "อนาคตในการทำประมง"
+
+japan_events.35.t: "มาตรการต่อต้านการลอบวางเพลิง"
+japan_events.35.d: "[SCOPE.gsInterestGroup('relevant_ig').GetName] มีความกังวลว่าความถี่ของคดีลอบวางเพลิงภายในเขตเมืองของ [SCOPE.sState('relevant_state').GetCityHubName] ได้ผลักดันให้ราคาของ [SCOPE.sGoods('expensive_good').GetName] สูงขึ้นใน [ROOT.GetCountry.GetName] พวกเขาแย้งว่าการเพิ่มมาตรการต่อต้านการลอบวางเพลิงที่เข้มงวดเป็นสิ่งจำเป็น"
+japan_events.35.f: "ระฆังเตือนภัยดังขึ้นจากหอคอยตรวจการอัคคีภัยเพื่อแจ้งเตือนทุกคนถึงอันตรายที่ใกล้เข้ามา ซึ่งเหตุเพลิงไหม้อีกแห่งใน [SCOPE.sState('relevant_state').GetCityHubName] ได้เผาไหม้ที่อยู่อาศัยและธุรกิจต่างๆ เมื่อกองนักดับเพลิงมาถึงเพื่อดับเปลวเพลิง กลุ่ม $strata_commoners_townspeople$ ได้มารวมตัวกันเป็นฝูงชนขนาดใหญ่บนท้องถนน บางคนมองเพื่อนบ้านด้วยความระแวงและคนอื่นๆ เริ่มคาดเดาว่านี่เป็นอุบัติเหตุหรือเป็นฝีมือของคนลอบวางเพลิง สิ่งหนึ่งที่แน่นอนคือ ราคาสำหรับ [SCOPE.sGoods('expensive_good').GetNameNoFormatting] จะเพิ่มทวีคูณในไม่ช้า"
+japan_events.35.a: "มาตรการที่เข้มงวดนั้นมีความชอบธรรม จงประหารชีวิตผู้ต้องสงสัยลอบวางเพลิงเสีย"
+japan_events.35.b: "อภัยโทษอาชญากรรมที่ค้างคาของผู้ที่ช่วยเหลือในการจับกุม"
+
+modifier_arson_measure_strict_ig: "มาตรการลอบวางเพลิงที่เข้มงวด"
+modifier_arson_measure_strict_pop: "การประหารชีวิตคนลอบวางเพลิง"
+modifier_arson_measure_lenient_ig: "มาตรการลอบวางเพลิงที่ผ่อนปรน"
+
+
+# Colonization of Korea Content
+je_colonize_korea: "รัฐบาลแห่งโชเซน"
+je_colonize_korea_reason: "#italic "อุตสาหกรรมและพาณิชยกรรมจะเห็นการพัฒนาที่เด่นชัดภายใต้การปกครองที่ดีและสันติภาพ เรามั่นใจอย่างยิ่งว่าสันติภาพในเอเชียตะวันออกจะมีรากฐานที่แข็งแกร่งกว่าที่เคยเป็นมาด้วยเหตุนี้"\n— บันทึกของจักรพรรดิเมจิ, เล่ม 12#!\n\nถึงเวลาแล้วที่จะจัดตั้งการแสดงตนอย่างถาวรในคาบสมุทรเกาหลี เมื่อนั้นเราจึงจะสามารถรับประกันความเจริญรุ่งเรืองและความปลอดภัยในอนาคตของ [JournalEntry.GetCountry.GetName] และทั้งหมดของ [GetGeographicRegion('geographic_region_east_asia').GetName] เพื่อควบคุมความปลอดภัยอย่างเหมาะสม เราต้องกำกับดูแลการพัฒนาของ [GetGeographicRegion('geographic_region_korea').GetName] และไม่หวั่นไหวในความทะยานอยากของเรา"
+je_colonize_korea_is_owned_by_tt: "ถูกครอบครองโดย [JournalEntry.GetCountry.GetName]"
+je_colonize_korea_culture_percent_seoul_tt: "[Concept('concept_pop','$concept_population$')|l] ชาว [GetCulture('japanese').GetName] ของ $STATE_SEOUL$ มีค่ามากกว่าหรือเท่ากับ #bold [GetPlayer.MakeScope.ScriptValue('je_colonize_korea_state_japanese_culture_min')|0%]#!"
+je_colonize_korea_culture_percent_busan_tt: "[Concept('concept_pop','$concept_population$')|l] ชาว [GetCulture('japanese').GetName] ของ $STATE_BUSAN$ มีค่ามากกว่าหรือเท่ากับ #bold [GetPlayer.MakeScope.ScriptValue('je_colonize_korea_state_japanese_culture_min')|0%]#!"
+je_colonize_korea_culture_percent_yangho_tt: "[Concept('concept_pop','$concept_population$')|l] ชาว [GetCulture('japanese').GetName] ของ $STATE_YANGHO$ มีค่ามากกว่าหรือเท่ากับ #bold [GetPlayer.MakeScope.ScriptValue('je_colonize_korea_state_japanese_culture_min')|0%]#!"
+je_colonize_korea_culture_percent_sariwon_tt: "[Concept('concept_pop','$concept_population$')|l] ชาว [GetCulture('japanese').GetName] ของ $STATE_SARIWON$ มีค่ามากกว่าหรือเท่ากับ #bold [GetPlayer.MakeScope.ScriptValue('je_colonize_korea_state_japanese_culture_min')|0%]#!"
+je_colonize_korea_culture_percent_pyongyang_tt: "[Concept('concept_pop','$concept_population$')|l] ชาว [GetCulture('japanese').GetName] ของ $STATE_PYONGYANG$ มีค่ามากกว่าหรือเท่ากับ #bold [GetPlayer.MakeScope.ScriptValue('je_colonize_korea_state_japanese_culture_min')|0%]#!"
+je_colonize_korea_fail_tt: "#bold [GetGeographicRegion('geographic_region_korea').GetName]#! ไม่อยู่ภายใต้การควบคุมของ [ROOT.GetCountry.GetAdjective] อีกต่อไป"
+
+korea_colinzation_2b_executive_tt: "[concept_executive] ได้รับ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],modifier_peninsula_control_loyal_prominence_tt $modifier_peninsula_control_loyal_prominence$#! เป็นเวลา #v [GetPlayer.MakeScope.ScriptValue('display_moderately_long_modifier_time')]#! ปี"
+korea_colinzation_2b_company_tt: "[concept_company] ได้รับ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],modifier_peninsula_control_company_bonus_tt $modifier_peninsula_control_company_bonus$#! เป็นเวลา #v [GetPlayer.MakeScope.ScriptValue('display_moderately_long_modifier_time')]#! ปี"
+modifier_peninsula_control_loyal_prominence_tt: "[GetStaticModifier('modifier_peninsula_control_loyal_prominence').GetName|v]\n[GetStaticModifier('modifier_peninsula_control_loyal_prominence').GetDesc]"
+modifier_peninsula_control_company_bonus_tt: "[GetStaticModifier('modifier_peninsula_control_company_bonus').GetName|v]\n[GetStaticModifier('modifier_peninsula_control_company_bonus').GetDesc]"
+korea_colinzation_3b_tt: "ใครบางคนต้องรับผิดชอบต่อความล้มเหลวครั้งนี้"
+korea_colinzation_3b_ig_leader_tt: "[concept_leader] ได้รับ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],modifier_peninsula_control_loyal_prominence_loss_tt $modifier_peninsula_control_loyal_prominence$#! เป็นเวลา #v [GetPlayer.MakeScope.ScriptValue('display_moderately_long_modifier_time')]#! ปี"
+korea_colinzation_3b_ig_tt: "[concept_interest_group] ได้รับ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],modifier_peninsula_control_approval_pol_str_loss_tt $modifier_peninsula_control_approval_pol_str_loss$#! เป็นเวลา #v [GetPlayer.MakeScope.ScriptValue('display_moderately_long_modifier_time')]#! ปี"
+modifier_peninsula_control_loyal_prominence_loss_tt: "[GetStaticModifier('modifier_peninsula_control_loyal_prominence_loss').GetName|v]\n[GetStaticModifier('modifier_peninsula_control_loyal_prominence_loss').GetDesc]"
+modifier_peninsula_control_approval_pol_str_loss_tt: "[GetStaticModifier('modifier_peninsula_control_approval_pol_str_loss').GetName|v]\n[GetStaticModifier('modifier_peninsula_control_approval_pol_str_loss').GetDesc]"
+
+korea_colonization.2.t: "อนาคตอันรุ่งโรจน์"
+korea_colonization.2.d: "ยามนี้โลกได้รับรู้แล้วว่า [GetGeographicRegion('geographic_region_korea').GetName] เป็นส่วนหนึ่งของ [ROOT.GetCountry.GetName] และอยู่ภายใต้การควบคุมโดยสมบูรณ์ของประเทศเราอย่างมั่นคง ด้วยการสถาปนาการแสดงตนของเราในคาบสมุทร ความสำเร็จของเราแสดงให้เห็นถึงความโดดเด่นของตำแหน่งเราบนเวทีโลกต่อไป"
+korea_colonization.2.f: "ด้วยวิสัยทัศน์แห่งการรวมกันระหว่างประเทศต่างๆ ที่ปรากฏเป็นจริงแล้ว ความทะยานอยากของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetFullNameNoFormatting] จึงเติบโตขึ้น จากแท่นประทับของ [ROOT.GetCountry.GetRuler.GetHerHis] ใน [ROOT.GetCountry.GetCapital.GetCityHubName] [ROOT.GetCountry.GetRuler.GetSheHe] ได้ประพันธ์บทกวีทังคะเพื่อสะท้อนถึงความสำเร็จของความพยายามนี้และด้วยความยินดีกับการพัฒนาในคาบสมุทร\n\nในขณะเดียวกัน ใน $STATE_SEOUL$ ข้าราชการชาว [GetCulture('korean').GetNameNoFormatting] ได้ปราบปรามเสียงร้องเรียนของสาธารณชนจากพลเรือนที่คัดค้านระเบียบสังคมใหม่ การพูดคุยกับพวกเขาด้วยความสงบนิ่งอย่างยิ่ง เขายืนกรานว่าสหภาพนี้จะช่วยรับประกันความเจริญรุ่งเรืองของทุกคน"
+korea_colonization.2.a: "ความเจริญรุ่งเรืองและความปลอดภัยในอนาคตของคาบสมุทรดูสดใสยิ่ง"
+korea_colonization.2.b: "ธุรกิจเป็นส่วนสำคัญในวาระของเรามาโดยตลอด"
+modifier_peninsula_control_prestige_authority: "เกียรติภูมิแห่งคาบสมุทร"
+modifier_peninsula_control_assimilation_migration: "การกลืนกลายที่เร่งรัด"
+modifier_peninsula_control_loyal_prominence: "การกำกับดูแลอันโดดเด่น"
+modifier_peninsula_control_company_bonus: "การยกย่องบริษัท"
+
+korea_colonization.3.t: "โอกาสที่สูญเสียไป"
+korea_colonization.3.d: "[GetGeographicRegion('geographic_region_korea').GetName] ไม่อยู่ภายใต้การควบคุมของเราอีกต่อไป ผลกระทบทางเศรษฐกิจและการทูตจะถูกรับรู้ใน [ROOT.GetCountry.GetName] ไปอีกหลายปีข้างหน้า"
+korea_colonization.3.f: "เหล่าข้าราชการของ [ROOT.GetCountry.GetAdjectiveNoFormatting] มารวมตัวกัน ความรู้สึกขัดเคืองและไม่พอใจอบอวลไปทั่ว เพื่อหารือเกี่ยวกับความล้มเหลวของรัฐบาลในการรักษาความสงบเรียบร้อยในคาบสมุทร หลายคนปฏิเสธข้อผ่อนปรนใดๆ เกี่ยวกับวิธีการก้าวไปข้างหน้าจากความสูญเสียต่ออำนาจอันมหาศาลที่ [ROOT.GetCountry.GetNameNoFormatting] ได้สะสมมาในช่วงไม่กี่ปีที่ผ่านมา\n\nสุภาพบุรุษคนหนึ่งลุกขึ้นพูดท่ามกลางเสียงอื้ออึงของการหารือ: "แน่นอนว่า [SCOPE.gsInterestGroup('relevant_ig').GetNameNoFormatting] สามารถรับผิดชอบต่อความถดถอยครั้งนี้ได้""
+korea_colonization.3.a: "เราทุกคนต้องร่วมกันแบกรับภาระความล้มเหลวของความพยายามของเรา"
+korea_colonization.3.b: "[SCOPE.sCharacter('relevant_ig_leader').GetFullName] และ [SCOPE.gsInterestGroup('relevant_ig').GetName] ต้องรับผิดชอบต่อความล้มเหลวครั้งนี้"
+modifier_peninsula_control_prestige_loss: "การควบคุมที่ลดน้อยลง"
+modifier_peninsula_control_loyal_prominence_loss: "ความเสื่อมถอยของความโดดเด่น"
+modifier_peninsula_control_approval_pol_str_loss: "อิทธิพลที่เสื่อมถอย"
+
+JE_COLONIZE_KOREA_STATES_HEADER: "[Concept('concept_state', '$concept_states$')] ที่เหลืออยู่:"
+JE_COLONIZE_KOREA_STATES_TT: "$JE_COLONIZE_KOREA_STATES_HEADER$\n[GetScriptedGui('je_colonize_korea_states_sgui').ExecuteTooltip(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+JE_COLONIZE_KOREA_STATES_LIST_ENTRY_OWNED_STATE: "[THIS.GetState.GetCustom('colonize_korea_state_owned_by_japan')] $je_colonize_korea_is_owned_by_tt$"
+JE_COLONIZE_KOREA_STATES_LIST_ENTRY_INCORPORATED_STATE: "[THIS.GetState.GetCustom('colonize_korea_state_is_incorporated')] $TRIGGER_IS_INCORPORATED$"
+JE_COLONIZE_KOREA_STATES_LIST_ENTRY_TURMOIL: "[THIS.GetState.GetCustom('colonize_korea_state_turmoil')] ความไม่สงบต่ำกว่า [THIS.ScriptValue('je_colonize_korea_state_turmoil_max')|v%1] ([THIS.GetState.CalcTurmoil|v%1])"
+JE_COLONIZE_KOREA_STATES_LIST_ENTRY_CULTURE: "[THIS.GetState.GetCustom('colonize_korea_state_is_assimilated')] [THIS.ScriptValue('je_colonize_korea_state_japanese_culture_min')|v%1] [GetCulture('japanese').GetName] [concept_culture] ([THIS.ScriptValue('japanese_culture_fraction')|v%1])"

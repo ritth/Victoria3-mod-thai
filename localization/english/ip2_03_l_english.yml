@@ -1,0 +1,493 @@
+﻿l_english: 
+ je_imperialism_of_promise: "จักรวรรดินิยมแห่งพันธสัญญา"
+ je_imperialism_of_promise_reason: "เรามีหน้าที่ส่งเสริมประโยชน์สุขส่วนรวมด้วยทุกวิถีทางที่จำเป็น เสรีภาพขั้นพื้นฐานและโอกาสที่เท่าเทียมกันมีบทบาทสำคัญในการกำหนดนโยบาย แนวทางแบบ[GetIdeology('ideology_utilitarian_millian').GetName]ต่อการบริหารอาณานิคมให้คำมั่นสัญญาถึงพลังอันแข็งแกร่งเพื่อความก้าวหน้าทั้งใน[ROOT.GetCountry.GetName]และทั่วโลก"
+ je_imperialism_of_promise_status: "กำกับดูแลแนวทางแบบ[GetIdeology('ideology_utilitarian_millian').GetName]ต่อการบริหารอาณานิคมใน[JournalEntry.GetCountry.GetName]"
+ utilitarian_character_trigger: "[concept_agitator]หรือ[concept_leader]คนใดก็ตามมี[concept_ideology]แบบ[GetIdeology('ideology_utilitarian_leader').GetName]"
+ has_any_secessionists_fail_tt: "ประเทศที่แยกตัวออกไปได้แยกตัวออกจาก[ROOT.GetCountry.GetName]แล้ว"
+ bic_collapse_var_tt: "[ROOT.GetCountry.GetName]ไม่ได้เป็น[concept_subject]อีกต่อไป"
+ secession_war_in_progress_tt: "[Concept('concept_political_movement','$movement_cultural_minority$')]กำลัง[Concept('concept_secession','แยกตัวออกไป')]"
+ bureaucrats_no_shortage_trigger: "[concept_bureaucracy] ของ [ROOT.GetCountry.GetAdjectiveNoFlag] มีค่ามากกว่าหรือเท่ากับ #v 0#! และประเทศ #bold ไม่ได้#! กำลังจะเข้าสู่ภาวะขาดดุล [concept_bureaucracy]"
+
+ utilitarian.1.t: "ธรรมาภิบาลเพื่อปวงชน"
+ utilitarian.1.d:1 "หลักการของอุดมการณ์[GetIdeology('ideology_utilitarian_millian').GetName]บัดนี้มีบทบาทสำคัญในการกำหนดนโยบายของ[ROOT.GetCountry.GetAdjective] ฝ่ายบริหารได้รับการปฏิรูปให้ทำงานราวกับเครื่องจักรที่ได้รับการหล่อลื่นอย่างดี"
+ utilitarian.1.f:1 "ความมุ่งมั่นของ[SCOPE.sCharacter('relevant_character').GetFullNameNoFormatting]ต่อลัทธิประโยชน์นิยมได้ลึกซึ้งยิ่งขึ้นด้วยความสำเร็จครั้งนี้ในการชี้นำการพัฒนาของ[ROOT.GetCountry.GetNameNoFormatting] แม้ว่าบางคนยังคงตั้งคำถามถึงคุณค่าของแนวทางของ[SCOPE.sCharacter('relevant_character').GetLastNameNoFormatting]ต่อการบริหารอาณานิคม แต่[SCOPE.gsInterestGroup('relevant_ig').GetNameNoFormatting]ก็ได้ก้าวไปข้างหน้าเพื่อสนับสนุนแนวทางประโยชน์นิยม\n\nในขณะที่ผู้คนในอินเดียดำเนินชีวิตต่อไป กาลเวลาจะเป็นเครื่องพิสูจน์ว่าผลแห่งความพยายามของฝ่ายบริหารจะยั่งยืนและกว้างไกลดังที่ทุกคนหวังไว้หรือไม่ ความสำเร็จนี้เป็นสัญญาณสำหรับอนาคตของการปฏิรูป"
+ utilitarian.1.f2: "ความมุ่งมั่นของฝ่ายบริหารต่อลัทธิประโยชน์นิยมได้ลึกซึ้งยิ่งขึ้นด้วยความสำเร็จครั้งนี้ในการชี้นำการพัฒนาของ[ROOT.GetCountry.GetNameNoFormatting] แม้ว่าบางคนยังคงตั้งคำถามถึงคุณค่าของแนวทางนี้ต่อการบริหารอาณานิคม แต่ผู้สนับสนุนอย่างแข็งขันได้ก้าวไปข้างหน้าเพื่อสนับสนุนแนวทางประโยชน์นิยม\n\nในขณะที่ผู้คนในอินเดียดำเนินชีวิตต่อไป กาลเวลาจะเป็นเครื่องพิสูจน์ว่าผลแห่งความพยายามของฝ่ายบริหารจะยั่งยืนและกว้างไกลดังที่ทุกคนหวังไว้หรือไม่ ความสำเร็จนี้เป็นสัญญาณสำหรับอนาคตของการปฏิรูป"
+ utilitarian.1.a: "อนาคตดูมีความสุขและสดใส"
+
+ utilitarian_bonus: "อิทธิพลของลัทธิประโยชน์นิยม"
+ util_colonial_admin_success: "ความสำเร็จของลัทธิประโยชน์นิยม"
+
+ utilitarian.2.t: "คำสัญญาจอมปลอม"
+ utilitarian.2.d:1 "ความโกลาหลที่ปกคลุม[ROOT.GetCountry.GetName]เป็นเครื่องพิสูจน์ถึงความล้มเหลวของโครงการ[GetIdeology('ideology_utilitarian_millian').GetName] ผู้เสนอโครงการถูกกล่าวหาว่าบ่อนทำลายเสถียรภาพของฝ่ายบริหารอย่างไม่อาจแก้ไขได้"
+ utilitarian.2.f: "พันธสัญญาของแนวทางประโยชน์นิยมต่อการบริหารอาณานิคมไม่บังเกิดผล ความล้มเหลวได้ทำให้ผู้สนับสนุนที่แข็งขันที่สุดของโครงการผิดหวัง พร้อมกับคำเยาะเย้ยที่มุ่งตรงมายังพวกเขา\n\n"ข้ารู้มาตลอดว่าโครงการนี้จะล้มเหลว แนวทางทั้งหมดมีข้อบกพร่องพื้นฐานมาตั้งแต่ต้น ไม่มีที่ว่างสำหรับวาระที่ไร้สาระเช่นนี้""
+ utilitarian.2.a: "พวกเขาไม่มีประโยชน์ที่นี่"
+
+ utilitarian_malus: "คำสัญญาที่แตกสลาย"
+ util_colonial_admin_fail: "อิทธิพลที่อ่อนแอลง"
+
+ utilitarian.3.t: "โครงการที่ไร้ความคืบหน้า"
+ utilitarian.3.d: "แม้ว่าแนวทางแบบ[GetIdeology('ideology_utilitarian_millian').GetName]ต่อการบริหารอาณานิคมจะดูมีอนาคต แต่ก็ไม่สามารถหยั่งรากได้ที่นี่ใน[ROOT.GetCountry.GetName]"
+ utilitarian.3.f: "ความมุ่งมั่นของ[SCOPE.sCharacter('relevant_character').GetFullNameNoFormatting]ต่อลัทธิประโยชน์นิยมได้สั่นคลอนลงเมื่อโครงการสูญเสียแรงผลักดัน [SCOPE.gsInterestGroup('relevant_ig').GetNameNoFormatting]ไม่ได้ให้ความสำคัญกับวาระประโยชน์นิยมอีกต่อไป\n\nชั่วครู่หนึ่ง [SCOPE.sCharacter('relevant_character').GetLastNameNoFormatting]ครุ่นคิดถึงบทเรียนจากความพยายามทั้งหมด "บางทีเราอาจต้องปฏิบัติได้จริงมากขึ้นว่าหลักการของเราจะชี้นำการกำหนดนโยบายของเราอย่างไร" [SCOPE.sCharacter('relevant_character').GetSheHe]ครุ่นคิด"
+ utilitarian.3.f2: "ความมุ่งมั่นของฝ่ายบริหารต่อลัทธิประโยชน์นิยมได้สั่นคลอนลงเมื่อโครงการสูญเสียผู้สนับสนุนที่แข็งขันที่สุดไป\n\nชั่วครู่หนึ่ง ชายคนหนึ่งครุ่นคิดถึงบทเรียนจากความพยายามทั้งหมด "บางทีเราอาจต้องปฏิบัติได้จริงมากขึ้นว่าหลักการของเราจะชี้นำการกำหนดนโยบายของเราอย่างไร" เขาครุ่นคิด"
+ utilitarian.3.a: "ผู้คนของเราจะเจริญรุ่งเรืองไม่ว่าจะอย่างไรก็ตาม"
+
+ utilitarian_partial_malus: "คำสัญญาที่ไม่สมหวัง"
+ util_colonial_admin_partial_success: "ความสำเร็จที่ไม่สมบูรณ์"
+
+ utilitarian.4.t: "อิทธิพลที่ไม่เหมาะสม"
+ utilitarian.4.d: "[SCOPE.gsInterestGroup('relevant_ig').GetName]อ้างว่าความคิดเห็นของสาธารณชนและสื่อใน[SCOPE.sCountry('relevant_overlord').GetName]ส่งอิทธิพลในทางลบต่อนโยบายของ[ROOT.GetCountry.GetAdjective]"
+ utilitarian.4.f:1 ""แน่นอนว่าเดอะไทมส์มีความคิดเห็น ข้าแน่ใจว่าจอห์นคนทำขนมปังและเจนช่างเย็บผ้าก็มีความคิดเห็นเช่นกัน [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]ควรรับฟังพวกเขาทั้งหมด ใครจะสนว่าความคิดของพวกเขาเกี่ยวกับอินเดียจะไร้ข้อมูลเพียงใด? บางทีทุกนโยบายอาจตัดสินโดยการเลือกตั้งทั่วไปก็ได้"\n\n"เมื่อไหร่พวกเขาจะเรียนรู้ว่าการจะปกครองอินเดียได้นั้นต้องอยู่ในอินเดีย?""
+ utilitarian.4.a: "ควบคุมเรื่องราวในสื่อ"
+ utilitarian.4.b: "ความคิดเห็นของสาธารณชนชาว[SCOPE.sCountry('relevant_overlord').GetAdjective]นั้นไม่มีพิษภัย"
+
+ stop_meddlesome_affairs: "ควบคุมความคิดเห็นของสาธารณชนแล้ว"
+ meddlesome_affairs: "ความคิดเห็นของสาธารณชนที่เป็นปัญหา"
+
+ utilitarian.5.t:1 "ภาระของจักรวรรดิ"
+ utilitarian.5.d: "ทัศนคติและการกระทำของผู้บริหารชาว[SCOPE.sCulture('not_discriminated_culture').GetName]ใน[SCOPE.sState('relevant_state').GetName]ที่มีต่อชาว[SCOPE.sCulture('discriminated_culture').GetName]คุกคามภารกิจ[GetIdeology('ideology_utilitarian_leader').GetName]ของเรา"
+ utilitarian.5.f: "[SCOPE.sCharacter('relevant_character').GetFullNameNoFormatting]เป็นพยานให้กับรายงานล่าสุดเกี่ยวกับความรุนแรงต่อชาว[SCOPE.sCulture('discriminated_culture').GetNameNoFormatting]ใน[SCOPE.sState('relevant_state').GetNameNoFormatting]:\n\n"พฤติกรรมที่ไม่ยับยั้งชั่งใจของผู้บริหารชาว[SCOPE.sCulture('not_discriminated_culture').GetNameNoFormatting]ที่มา[ROOT.GetCountry.GetNameNoFormatting]เพื่อแสวงหาโชคลาภบ่อนทำลายความพยายามในภารกิจ[GetIdeology('ideology_utilitarian_leader').GetNameNoFormatting]ของเรา ชาว[SCOPE.sCulture('discriminated_culture').GetNameNoFormatting]จำเป็นต้องได้รับการปกป้องจากความอยุติธรรมที่ผู้แสวงหาโชคลาภชาว[SCOPE.sCulture('not_discriminated_culture').GetNameNoFormatting]กระทำต่อพวกเขา""
+ utilitarian.5.a: "ผู้บริหารเหล่านี้ต้องรู้จักยับยั้งชั่งใจ"
+ utilitarian.5.b: "ทำไมต้องเข้าไปยุ่งตอนนี้?"
+
+ unrestrained_fortune_seekers: "ผู้แสวงหาโชคลาภที่ไม่ยับยั้งชั่งใจ"
+ restrained_fortune_seekers: "ผู้แสวงหาโชคลาภที่ยับยั้งชั่งใจ"
+
+ utilitarian.6.t: "กระชับความสัมพันธ์"
+ utilitarian.6.d: "[SCOPE.sPoliticalLobby('relevant_lobby').GetName]กำลังเพิ่มความพยายามอย่างแข็งขันเพื่อเสริมสร้างความสัมพันธ์ที่[ROOT.GetCountry.GetName]มีกับ[SCOPE.sCountry('relevant_lobby_country').GetName]"
+ utilitarian.6.f: "ภาพเหมือนของ[SCOPE.sCountry('relevant_lobby_country').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('relevant_lobby_country').GetRuler.GetFullNameNoFormatting]ตั้งตระหง่านอยู่เหนือบุคคลสำคัญสองคนที่กำลังโต้เถียงกันจนดึกดื่น\n\n"เราทุกคนเป็นพสกนิกรผู้ภักดีของจักรวรรดิ [SCOPE.sCharacter('relevant_character').GetFullNameNoFormatting] ไม่มีนโยบายใดจะเปลี่ยนแปลงสิ่งนั้นได้ แต่ในขณะที่เราทำงานเพื่อช่วยเหลือพสกนิกรทุกคน ท่านกลับต้องการช่วยเหลือแต่โอกาสของตัวเอง"\n\n"หาก[SCOPE.sCountry('relevant_lobby_country').GetRuler.GetPrimaryRoleTitle]เชื่อใจข้า ข้าจะสามารถขอความช่วยเหลือจาก[SCOPE.sCountry('relevant_lobby_country').GetRuler.GetHerHis]ได้"\n\n"หากประชาชนเชื่อใจท่าน ท่านก็จะไม่ต้องการความช่วยเหลือเลย""
+ utilitarian.6.a: "เราต้องการอิสระในการปกครองตนเองมากกว่านี้ในตอนนี้"
+ utilitarian.6.b: "ดูแลให้ความพยายามของ[SCOPE.sPoliticalLobby('relevant_lobby').GetName]ไม่ถูกรบกวน"
+
+ utilitarian.7.t: "การตัดสินใจที่ล่าช้า"
+ utilitarian.7.d: "จดหมายจาก[SCOPE.sCountry('relevant_overlord').GetCapital.GetCityHubName]ได้มาถึงพร้อมกับแนวทางการปกครองใหม่สำหรับเจ้าพนักงานและข้าราชการของ[ROOT.GetCountry.GetAdjective]"
+ utilitarian.7.f: "บ่อยครั้งที่การกระทำในแต่ละวันของข้าราชการชาว[SCOPE.sCulture('not_discriminated_culture').GetNameNoFormatting]คนนี้แทบไม่ได้รับการตรวจสอบในมุมของ[SCOPE.sState('relevant_state').GetNameNoFormatting]ของเขา การกระทำของเขาไม่ถูกตรวจสอบมานานแล้ว จดหมายจาก[SCOPE.sCountry('relevant_overlord').GetCapital.GetCityHubName]ได้สรุปแนวทางใหม่เกี่ยวกับการรายงานความคลาดเคลื่อนของเอกสาร\n\n"ช่างน่ารำคาญเสียจริง เจ้าหน้าที่ของข้าทำงานหนัก ความคลาดเคลื่อนเล็กๆ น้อยๆ ย่อมสามารถมองข้ามได้""
+ utilitarian.7.a: "เราต้องทำตามคำสั่ง"
+ utilitarian.7.b: "ให้เจ้าหน้าที่ท้องถิ่นใช้วิจารณญาณของตนเอง"
+
+ bic_by_the_book: "ตามกฎระเบียบ"
+
+ utilitarian.8.t: "โอกาสที่เท่าเทียม"
+ utilitarian.8.d: "[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]ได้รับสารอย่างเป็นทางการจาก[SCOPE.sCountry('relevant_overlord').GetName]แนะนำให้ขยายการศึกษาใน[ROOT.GetCountry.GetName]"
+ utilitarian.8.f: "โทรเลขมาถึงตอนดึก หลังจากอ่านแล้ว [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]หวังว่าเขาจะทิ้งมันไว้สำหรับตอนเช้า\n\n"งั้นพวกเขาก็ต้องการให้เราให้การศึกษากับมวลชน? นั่นต้องทำให้เกิดความวุ่นวายแน่ ผู้สืบทอดตำแหน่งของข้าอาจจะมีเสมียนมากมายให้รับใช้ หรือไม่ก็จะมีฝ่ายค้านที่มีข้อมูลดีและพูดจาฉะฉาน เราจะต้องระมัดระวังในการดำเนินการเรื่องนี้""
+ utilitarian.8.a: "[SCOPE.gsInterestGroup('relevant_ig').GetNameNoFormatting]สามารถช่วยบังคับใช้การเปลี่ยนแปลงเหล่านี้ได้"
+ utilitarian.8.b: "การตอบสนองต่อสารฉบับนี้ไม่เป็นผลดี"
+
+ util_law_enactment_progress: "สนับสนุนการเปลี่ยนแปลง"
+ clerk_state_radicals_increase_tt: "[Concept('concept_pop', '$concept_pops$')]ในรัฐที่มีความแข็งแกร่งทางการเมืองของ[SCOPE.gsInterestGroup('relevant_ig').GetName]สูงกว่า 10% จะกลายเป็น[concept_radical]มากขึ้น"
+ no_edu_change_stance_gain_pol_str: "ความชอบที่ยังคงอยู่"
+
+ utilitarian.9.t: "วิสัยทัศน์ที่เรียกร้องอย่างยิ่ง"
+ utilitarian.9.d: "ผู้บริหารอาณานิคมที่ยึดมั่นในปรัชญา[GetIdeology('ideology_utilitarian_leader').GetName]ได้พัฒนาแผนการอันทะเยอทะยานสำหรับการหาเหตุผลมารองรับสังคมของ[ROOT.GetCountry.GetAdjective]ทั้งระบบ นักวิจารณ์เรียกมันว่าเป็นวิสัยทัศน์ที่เป็นไปไม่ได้และเรียกร้องอย่างยิ่ง"
+ utilitarian.9.f: ""นี่เป็นภารกิจที่ยิ่งใหญ่และมีความสำคัญสูงสุด มันจะต้องใช้ความพยายามร่วมกันของพสกนิกรผู้ภักดีทุกคนในขณะที่เราทำงานเพื่อสร้างชาตินี้ให้เป็นระเบียบเรียบร้อย ประชาชนและผู้ที่พวกเขาเคารพนับถือต้องรับฟังคำแนะนำของเรา"\n\n"แต่จะหันไปหาใครก่อนดี? ประชาชนจะเปลี่ยนผู้นำของพวกเขามาสู่แนวทางของเราหรือไม่? หรือเราควรจะอ้อนวอนกับพวกเขาและหวังว่าพวกเขาจะสามารถแสดงให้ผู้ติดตามเห็นถึงคุณค่าในเส้นทางของเราได้? ท้ายที่สุดแล้ว ทุกสิ่งที่เราทำ เราทำเพื่อประโยชน์ของทุกคน""
+ utilitarian.9.a: "เราต้องโน้มน้าวสาธารณชน"
+ utilitarian.9.b: "โน้มน้าวเจ้าหน้าที่ให้เข้าร่วมกับเรามากขึ้น"
+
+ persuasive_util_pamphlet_attract: "การโน้มน้าวสาธารณชน"
+ persuasive_util_pamphlet_pol_str: "ความแข็งแกร่งในนโยบาย"
+
+ utilitarian.10.t: "การศึกษาสังคมอินเดีย"
+ utilitarian.10.d: "ได้มีการเสนอการสำรวจสำมะโนประชากรอย่างเป็นระบบเพื่อสร้างความเข้าใจที่ครอบคลุมเกี่ยวกับประชากรใน[ROOT.GetCountry.GetName]"
+ utilitarian.10.f: ""การศึกษาเรื่องอินเดียต้องเป็นวิชาชีพในตัวเองให้ได้ เช่นเดียวกับกฎหมายหรือการแพทย์"\n\n"การจะปกครองได้นั้นต้องรู้จักผู้ถูกปกครอง นับเป็นปาฏิหาริย์ที่เรามาได้ไกลถึงเพียงนี้โดยไม่เคยทำสำมะโนประชากร แต่การจะไปต่อโดยไม่มีมันคงเป็นเรื่องโง่เขลา ยิ่งกว่านั้น มันคงไม่ต่างกับการเดินในเขาวงกตที่เต็มไปด้วยกับดักโดยถูกปิดตาไว้ ไม่ เราต้องรู้ภาษา วรรณะ ศาสนา และเพศของทุกคน!""
+ utilitarian.10.a: "ดำเนินการสำรวจสำมะโนประชากร"
+ utilitarian.10.b: "มันจะมีประโยชน์อะไร?"
+
+ utilitarian_census_in_progress_cost: "อยู่ระหว่างการสำรวจสำมะโนประชากร"
+ utilitarian_no_census: "ข้อเสนอที่ถูกปฏิเสธ"
+ util_caste_divisions: "เน้นย้ำการแบ่งวรรณะ"
+ util_authority: "ไม่มีสำมะโน ไม่มีปัญหา"
+
+ # India Railway Content
+ je_india_railway: "ผู้นำความเจริญ"
+ je_india_railway_reason: "เครือข่ายทางรถไฟอันยิ่งใหญ่จะเชื่อมโยงเราทุกคนเข้าด้วยกัน มันจะนำความเจริญก้าวหน้าอย่างใหญ่หลวงมาสู่ประเทศและกำหนดอนาคตของชาติเรา!"
+ je_india_railway_status: "สร้างเครือข่าย$building_railway$อันยิ่งใหญ่เพื่อเชื่อมต่ออินเดีย"
+
+ delhi_calcutta_line_possible_tt: "[ROOT.GetCountry.GetNameNoFormatting] มี [Concept('concept_state_region','$concept_state_regions$')] ทั้งหมดเพื่อสร้าง [GetGeographicRegion('geographic_region_delhi_calcutta_line').GetName]"
+ allahabad_bombay_line_possible_tt: "[ROOT.GetCountry.GetNameNoFormatting] มี [Concept('concept_state_region','$concept_state_regions$')] ทั้งหมดเพื่อสร้าง [GetGeographicRegion('geographic_region_allahabad_bombay_line').GetName]"
+ bombay_madras_line_possible_tt: "[ROOT.GetCountry.GetNameNoFormatting] มี [Concept('concept_state_region','$concept_state_regions$')] ทั้งหมดเพื่อสร้าง [GetGeographicRegion('geographic_region_bombay_madras_line').GetName]"
+ gujarat_bombay_line_possible_tt: "[ROOT.GetCountry.GetNameNoFormatting] มี [Concept('concept_state_region','$concept_state_regions$')] ทั้งหมดเพื่อสร้าง [GetGeographicRegion('geographic_region_gujarat_bombay_line').GetName]"
+
+ delhi_calcutta_line_status_tt: "$delhi_calcutta_line_complete_tt$: #indent_newline:3 \n[GetScriptedGui('je_india_railway_delhi_calcutta_sgui').ExecuteTooltip(GuiScope.SetRoot(ROOT.GetCountry.MakeScope).End)]#!"
+ allahabad_bombay_line_status_tt: "$allahabad_bombay_line_complete_tt$: #indent_newline:3 \n[GetScriptedGui('je_india_railway_allahabad_bombay_sgui').ExecuteTooltip(GuiScope.SetRoot(ROOT.GetCountry.MakeScope).End)]#!"
+ bombay_madras_line_status_tt: "$bombay_madras_line_complete_tt$: #indent_newline:3 \n[GetScriptedGui('je_india_railway_bombay_madras_sgui').ExecuteTooltip(GuiScope.SetRoot(ROOT.GetCountry.MakeScope).End)]#!"
+ gujarat_bombay_line_status_tt: "$gujarat_bombay_line_complete_tt$: #indent_newline:3 \n[GetScriptedGui('je_india_railway_gujarat_bombay_sgui').ExecuteTooltip(GuiScope.SetRoot(ROOT.GetCountry.MakeScope).End)]#!"
+
+ delhi_calcutta_line_complete_tt: "[Concept('concept_state_region','$concept_state_regions$')] ทั้งหมดบน [GetGeographicRegion('geographic_region_delhi_calcutta_line').GetName] มี $building_railway$"
+ allahabad_bombay_line_complete_tt: "[Concept('concept_state_region','$concept_state_regions$')] ทั้งหมดบน [GetGeographicRegion('geographic_region_allahabad_bombay_line').GetName] มี $building_railway$"
+ bombay_madras_line_complete_tt: "[Concept('concept_state_region','$concept_state_regions$')] ทั้งหมดบน [GetGeographicRegion('geographic_region_bombay_madras_line').GetName] มี $building_railway$"
+ gujarat_bombay_line_complete_tt: "[Concept('concept_state_region','$concept_state_regions$')] ทั้งหมดบน [GetGeographicRegion('geographic_region_gujarat_bombay_line').GetName] มี $building_railway$"
+
+ INDIAN_RAILWAY_ENTRY: "$checkbox_ticked$ [SCOPE.sStateRegion('state_region_to_display').GetName] มี [GetBuildingType('building_railway').GetName]"
+ INDIAN_RAILWAY_ENTRY_NO: "$checkbox_unticked$ [SCOPE.sStateRegion('state_region_to_display').GetName] มี [GetBuildingType('building_railway').GetName]"
+
+ #tooltippable tooltips for each segment of the railway
+ indian_railway_delhi_calcutta_tt: "สายเดลี-โกลกาตาประกอบด้วย$concept_state_regions$ของ:\n$STATE_WEST_BENGAL$\n$STATE_BIHAR$\n$STATE_AWADH$\n$STATE_AGRA$\n$STATE_DELHI$"
+ indian_railway_allahabad_bombay_tt: "สายอัลลาฮาบัด-บอมเบย์ประกอบด้วย$concept_state_regions$ของ:\n$STATE_AGRA$\n$STATE_BUNDELKHAND$\n$STATE_CENTRAL_PROVINCES$\n$STATE_MALWA$\n$STATE_BOMBAY$"
+ indian_railway_bombay_madras_tt: "สายบอมเบย์-มัทราสประกอบด้วย$concept_state_regions$ของ:\n$STATE_BOMBAY$\n$STATE_HYDERABAD$\n$STATE_KURNOOL$\n$STATE_MADRAS$"
+ indian_railway_gujarat_bombay_tt: "สายคุชราต-บอมเบย์ประกอบด้วย$concept_state_regions$ของ:\n$STATE_BOMBAY$\n$STATE_GUJARAT$"
+
+ india_railway.1.t: "การปล้นรถไฟใน[SCOPE.sState('relevant_state').GetNameNoFormatting]"
+ india_railway.1.d: "สื่อต่างประเทศได้รายงานข่าวการปล้นรถไฟใน[SCOPE.sState('relevant_state').GetNameNoFormatting]ที่นำโดยผู้ปลุกระดมชาว[SCOPE.sCulture('discriminated_culture').GetNameNoFormatting]"
+ india_railway.1.f: ""ถ้าพวกเขาเป็นพวกดาโคอิต คงมีคนตายมากกว่านี้ ชายหนุ่มเหล่านี้กำลังขโมยเงินของเราคืนเพื่อเรา พวกเขาทำผิดพลาดแต่เจตนาของพวกเขานั้นสูงส่ง"\n\n"ถ้าพวกเขาสูงส่งขนาดนั้น แล้วพวกเขาจะโบกปืนใส่เพื่อนร่วมชาติทำไมกัน? ตอนนี้ชายผู้บริสุทธิ์คนหนึ่งต้องตาย ข้าจะไม่มีวันลืมเสียงร้องไห้ของภรรยาของเขาเลย""
+ india_railway.1.a: "ปฏิเสธว่ายามชาว[SCOPE.sCulture('not_discriminated_culture').GetNameNoFormatting]ของเราถูกเอาชนะ"
+ india_railway.1.b: "ไม่มีประโยชน์ที่จะปกปิดความสูญเสียของเรา"
+
+ do_control_the_press: "การควบคุมสื่อ"
+ not_control_the_press: "ข่าวเสีย"
+
+ india_railway.2.t: "การลักขโมยจากราชบัลลังก์"
+ india_railway.2.d: "การพิจารณาคดีได้เริ่มต้นขึ้นแล้วในการพิจารณาคดีปล้นรถไฟ ซึ่งนักปฏิวัติที่ถูกกล่าวหาถูกตั้งข้อหาปล้นและฆาตกรรม"
+ india_railway.2.f: "เสียงคำรามของฝูงชนที่รวมตัวกันนอกห้องพิจารณาคดีทำให้หัวใจของจำเลยอบอุ่น เสียงคำรามเดียวกันทำให้ได้ยินเสียงอัยการได้ยาก เขาพยายามต่อไปอย่างไม่ลดละ\n\n"การจี้รถไฟ การครอบครองอาวุธปืนผิดกฎหมาย และการฆาตกรรม แค่นี้ก็เป็นการกระทำที่เลวร้ายแล้วท่านที่เคารพ แต่ชายไร้ยางอายเหล่านี้ทำทั้งหมดนั้น เพียงเพื่อก่ออาชญากรรมที่ชั่วร้ายยิ่งกว่า พวกเขาพยายามขโมยจากราชบัลลังก์ที่ดูแลพวกเขา ฝูงชนข้างนอกอาจเรียกพวกเขาว่าวีรบุรุษ แต่ข้าเชื่อว่ากฎหมายจะเรียกพวกเขาว่าคนทรยศ""
+ india_railway.2.a: "ทำให้เป็นเยี่ยงอย่าง - สอบสวนพวกเขา"
+ india_railway.2.b: "ปฏิบัติตามกระบวนการและคำสั่งที่ถูกต้อง"
+
+ railway_trial_authority: "มาตรการเชิงอำนาจ"
+ railway_trial_legit: "กระบวนการอันควร"
+
+ india_railway.3.t: "ทุพภิกขภัยในภูมิภาค"
+ india_railway.3.d: "การส่งออกธัญพืชและพืชผลจำนวนมากทำให้ผู้คนใน[SCOPE.sState('relevant_state').GetNameNoFormatting]ตกอยู่ในภาวะเปราะบางในช่วงทุพภิกขภัยในภูมิภาค"
+ india_railway.3.f: "#italic ถึง เอลิซาเบธ\n\nข้ากำลังคุ้มกันของสะสมของราชวงศ์ข้ามอินเดียเมื่อวันก่อน เมื่อข้าเห็นภาพที่น่าสยดสยองอย่างยิ่ง ชายคนหนึ่งผอมบางเหมือนไม้เท้าที่เขาถือ ยืนเฝ้าอยู่หน้าภรรยาและลูกสองคนที่กำลังหิวโหย เมื่อข้าถามเพื่อนว่าเขากำลังเฝ้าอะไรอยู่ พวกเขาอธิบายว่าหมู่บ้านนี้หันมากินเนื้อคนกันเองแล้ว #!"
+ india_railway.3.a: "ใช้การขนส่งทางรถไฟเพื่อจัดหาเสบียงอาหารส่วนเกิน"
+ india_railway.3.b: "เราไม่สามารถจ่ายค่ามาตรการดังกล่าวได้"
+
+ state_grain_expensive_tt: "#variable ธัญพืช#!มีราคาแพงกว่า#variable 70%#!เมื่อเทียบกับ[concept_base_price]"
+
+ railway_famine: "การเสียชีวิตจากทุพภิกขภัยในภูมิภาค"
+ railway_hunger_relief: "ส่งความช่วยเหลือด้านความหิวโหยแล้ว"
+ railway_hunger_no_relief: "ระงับความช่วยเหลือด้านความหิวโหย"
+ railway_ig_disapproval: "ผลประโยชน์ส่วนตนถูกปฏิเสธ"
+ railway_ig_approval: "กลุ่มผลประโยชน์ที่เห็นแก่ตัว"
+
+ india_railway.4.t: "เครื่องประกอบชั้นหนึ่ง"
+ india_railway.4.d: "ในขณะที่ผู้คนจำนวนมากหันมาใช้การเดินทางโดยรถไฟ ความตึงเครียดระหว่างชุมชนก็สูงขึ้นเนื่องจากการแบ่งแยกยังคงมีอยู่อย่างเข้มข้น"
+ india_railway.4.f: "เด็กชายสองคนเอนตัวออกจากประตูรถไฟ ลมที่พัดแรงช่วยให้พวกเขาเย็นลงจากวันที่ร้อนระอุ\n\n"ข้าได้ยินมาว่าชั้นหนึ่งมีพัดลมเพดาน เตียง และเก้าอี้ของพวกเขายัดด้วยผ้าฝ้ายเพื่อให้คุณนั่งได้หลายชั่วโมง!"\n\n"ข้าได้ยินมาว่าพวกเขามีห้องน้ำส่วนตัว"\n\n"เจ้าได้ยินมาผิดแล้ว ท่านสุภาพบุรุษและสุภาพสตรีไม่ต้องการห้องน้ำ"\n\n"นั่นคือเหตุผลที่ตู้โดยสารของเราไม่มีห้องน้ำด้วยหรือเปล่า?""
+ india_railway.4.a: "เรื่องทางสังคมไม่ใช่เรื่องเร่งด่วน"
+ india_railway.4.b: "ร้านน้ำชาที่เพิ่มขึ้นจะช่วยลดความตึงเครียดได้"
+
+ rising_intracommunal_tension: "ความตึงเครียดที่เพิ่มขึ้น"
+
+ india_railway.5.t: "ทางรถไฟเพื่อความเจริญรุ่งเรือง"
+ india_railway.5.d: "ในที่สุดโครงการรถไฟอันยิ่งใหญ่ก็เสร็จสมบูรณ์ ทางรถไฟสายใหม่เปิดโอกาสใหม่ๆ ให้ผู้คนได้เดินทาง ทำงาน และเชื่อมต่อกันทั่วประเทศ"
+ india_railway.5.f: "ด้วยการเสร็จสิ้นของสถานีนี้ อนาคตของบริติชราชจึงมั่นคง เครือข่ายรถไฟของเราจะเป็นกระดูกสันหลังของการค้า การทหาร และรัฐบาลของเรา ไอน้ำและถ่านหินจะไหลเวียนอยู่ในเส้นเลือดของจักรวรรดิ\n\nและสถานีที่สวยงามแห่งนี้ ซึ่งตั้งชื่อตาม[SCOPE.sCountry('relevant_overlord').GetRuler.GetPrimaryRoleTitle]ผู้ยิ่งใหญ่ของเรา จะเป็นหัวใจที่เต้นอยู่ของมัน"
+ india_railway.5.f2: "ด้วยการเสร็จสิ้นของสถานีนี้ อนาคตของบริติชราชจึงมั่นคง เครือข่ายรถไฟของเราจะเป็นกระดูกสันหลังของการค้า การทหาร และรัฐบาลของเรา ไอน้ำและถ่านหินจะไหลเวียนอยู่ในเส้นเลือดของจักรวรรดิ\n\nและสถานีที่สวยงามแห่งนี้ ซึ่งตั้งชื่อตาม[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]ผู้ยิ่งใหญ่ของเรา จะเป็นหัวใจที่เต้นอยู่ของมัน"
+ india_railway.5.a: "งดงามมาก"
+
+ india_railway_reward: "การเชื่อมต่อที่ยิ่งใหญ่"
+
+ # Victoria Terminus Content
+ je_victoria_terminus: "วิกตอเรียเทอร์มินัส"
+ je_victoria_terminus_reason: "พันธมิตรของ[SCOPE.gsInterestGroup('relevant_terminus_ig').GetName]ได้ระดมทุนเพื่อ#tooltippable #tooltip:victoria_terminus_construct_tt #bold การสร้างสถานีปลายทางอันยิ่งใหญ่#! #!#!ใน$STATE_BOMBAY$ สถานีปลายทางที่สง่างามนี้พร้อมด้วยชานชาลารถไฟเพิ่มเติมและสำนักงานบริหารสัญญาว่าจะยกระดับความคิดเห็นของสาธารณชนเกี่ยวกับอินเดีย"
+ je_victoria_terminus_status: "สร้าง$building_victoria_terminus$ใน[Concept('concept_state_region','$concept_state_region$')]ของ$STATE_BOMBAY$"
+
+ victoria_terminus_possible_tt: "[ROOT.GetCountry.GetNameNoFormatting]มี$building_railway$ใน[Concept('concept_state_region','$concept_state_region$')]ของ$STATE_BOMBAY$"
+ victoria_terminus_complete_tt: "[ROOT.GetCountry.GetNameNoFormatting]ได้สร้าง$building_victoria_terminus$ใน[Concept('concept_state_region','$concept_state_region$')]ของ$STATE_BOMBAY$แล้ว"
+ victoria_terminus_populated_tt: "[concept_occupancy]ของแรงงานใน$building_victoria_terminus$มากกว่าหรือเท่ากับ#variable 50%#!"
+ rejected_victoria_terminus_project_tt: "[ROOT.GetCountry.GetNameNoFormatting]ปฏิเสธข้อเสนอในการสร้าง$building_victoria_terminus$"
+ does_not_have_state_bombay_tt: "[ROOT.GetCountry.GetNameNoFormatting]ไม่มี$STATE_BOMBAY$"
+ owns_bombay_province_tt: "ครอบครองเมือง $HUB_NAME_STATE_BOMBAY_city$"
+
+ victoria_terminus.1.t: "สถานีปลายทางที่ไม่เหมือนใคร"
+ victoria_terminus.1.d: "[SCOPE.gsInterestGroup('relevant_terminus_ig').GetName]ได้ยื่นข้อเสนอให้สร้างสถานีปลายทางอันยิ่งใหญ่ใน[SCOPE.sState('relevant_bombay_state').GetName] กลุ่มได้รวบรวมเงินจำนวนมากเพื่อใช้ในการก่อสร้าง"
+ victoria_terminus.1.f: "ควันไปป์เต็มห้องทำงานเล็กๆ ขณะที่กลุ่มเจ้าหน้าที่พิจารณาแบบแปลนสำหรับสถานีรถไฟแห่งใหม่\n\n"นี่กำลังจะกลายเป็นเรื่องที่มีค่าใช้จ่ายค่อนข้างสูง การสร้างสถานีใหม่เป็นการใช้ทรัพยากรของเราที่ดีที่สุดแล้วหรือ?"\n\n"สหายที่รัก นี่คือยุคของหัวรถจักร รายได้ของเราเป็นสัดส่วนกับอัตราการจัดส่ง และอัตราการจัดส่งในปัจจุบันของเราเทียบได้กับเกวียนเทียมม้า""
+ victoria_terminus.1.a: "เริ่มการก่อสร้างทันที"
+ victoria_terminus.1.b: "ควรนำเงินทุนนี้ไปใช้ในที่ที่จำเป็น"
+ victoria_terminus_construct_tt: "$building_victoria_terminus$อาจถูกสร้างขึ้นโดยใช้[concept_political_lens]ใน$STATE_BOMBAY$"
+ dismissed_victoria_terminus_je_tt: "[concept_journal_entry] #bold $je_victoria_terminus$#!จะถูกยกเลิก"
+
+ victoria_terminus_accepted: "ยอมรับการก่อสร้างสถานีปลายทาง"
+ victoria_terminus_rejected: "ปฏิเสธการก่อสร้างสถานีปลายทาง"
+
+ victoria_terminus.2.t: "สถาปัตยกรรมอันน่าทึ่ง"
+ victoria_terminus.2.d: "$building_victoria_terminus$ที่สร้างเสร็จแล้วเป็นการผสมผสานระหว่างอิทธิพลทางสถาปัตยกรรมและเป็นบทใหม่สำหรับทั้ง[SCOPE.sState('relevant_bombay_state').GetName]และอินเดียโดยรวม"
+ victoria_terminus.2.f: "ชายชาวอังกฤษสองคนในชุดสูทยืนอยู่นอกสถานีปลายทางที่สร้างขึ้นใหม่ขณะที่กุลีคนหนึ่งกำลังถือกระเป๋าเดินทางของพวกเขา\n\n"ถ้าไม่ใช่เพราะการเดินทางทางเรือนานหลายเดือน ข้าคงคิดว่าเรากลับมาที่ลอนดอนแล้ว"\n\n"และนั่นคืออัจฉริยภาพของการออกแบบ เพื่อนร่วมชาติของเรามองว่ามันเป็นการขยายวัฒนธรรมอังกฤษ ในขณะที่คนท้องถิ่นมองว่ามันเป็นการสืบสานมรดกโมกุลของพวกเขาอย่างให้เกียรติ ทุกคนมีความสุขและไม่มีใครรู้สึกขุ่นเคือง และที่สำคัญที่สุดคือธุรกิจเฟื่องฟู""
+ victoria_terminus.2.a: "สถานีปลายทางแห่งนี้จะรับใช้ชาวอินเดียทุกคนได้เป็นอย่างดี"
+ victoria_terminus.2.b: "โลกจะประหลาดใจกับความสำเร็จครั้งใหม่ของเรา"
+
+ victoria_terminus_reward_loc: "ชุมทางการคมนาคมในเมืองแห่งใหม่"
+ victoria_terminus_reward_int: "การเติบโตที่เป็นสัญลักษณ์"
+
+ # Sikh Empire Content
+ je_sikh_sovereignty: "อำนาจอธิปไตยของชาวซิกข์"
+ je_sikh_sovereignty_reason:1 "นี่คือช่วงแรกของราชวงศ์ที่จัดตั้งขึ้นใหม่ของเรา อาณาจักรที่กำลังเติบโตของเราประสบความสำเร็จอย่างมากในช่วงหลายปีนับตั้งแต่ #bold เชอร์-เอ-ปัญจาบ#! ได้พิชิตอดีตเมืองหลวงของจักรวรรดิโมกุล\n\nในช่วงเวลานี้เป็นเรื่องสำคัญอย่างยิ่งที่เราต้องปกป้องดินแดนของเราจากการรุกรานจากภายนอกและให้เกียรติต่อหลักความเชื่อของศาสนา[GetReligion('sikh').GetName]ของเรา ขอให้มรดกของราชวงศ์นี้ยืนยง!\n\n#b [concept_empire_stability] และ [concept_court_intrigue]#!\n[ROOT.GetCountry.GetNameNoFormatting]เผชิญกับภัยคุกคามมากกว่าแค่จากภายนอก กองกำลังภายในราชสำนักของเราอาจสมคบคิดเพื่อโค่นล้ม[concept_ruler]ของเราเพื่อสนับสนุนผู้สมัครที่พวกเขาต้องการ หาก #b $sikh_empire_intrigue_bar$#! ของเราถึง #v 100%#! [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ($concept_ruler$) ของเราจะถูกลอบสังหาร #b $sikh_empire_progress_bar$#! จะถูก #bold รีเซ็ต#! เป็น #v 0#! $concept_court_intrigue_short$ จะลดลง และผู้สมัครคนใหม่จะถูกแต่งตั้งขึ้นครองบัลลังก์"
+ je_sikh_sovereignty_complete:1 "[concept_empire_stability]ถึง#v 100%#!"
+
+ sikh_empire_progress_bar: "เสถียรภาพของจักรวรรดิ"
+ sikh_empire_progress_bar_desc: "[concept_empire_stability]: #v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%]#! ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|1]/300)"
+ progress_from_khalsaji_in_government_tt: "[GetInterestGroupVariant('ig_armed_forces',GetPlayer).GetNameWithCountryVariant] [concept_interest_group] [concept_in_government]"
+ progress_from_khalsaji_is_powerful_tt: "[concept_powerful] [GetInterestGroupVariant('ig_armed_forces',GetPlayer).GetNameWithCountryVariant] [concept_interest_group]"
+ progress_from_khalsaji_not_in_government_tt: "[GetInterestGroupVariant('ig_armed_forces',GetPlayer).GetNameWithCountryVariant] [concept_interest_group] ไม่ได้ [concept_in_government]"
+ progress_from_sikh_state_religion_tt: "[GetReligion('sikh').GetName]คือ[concept_state_religion]"
+ progress_from_law_freedom_of_conscience_tt: "[GetLawType('law_freedom_of_conscience').GetName] [concept_law]คือ[Concept('concept_enactment_of_laws','$concept_enactment_of_laws_enacted$')]"
+
+ sikh_empire_intrigue_bar: "อุบายในราชสำนัก"
+ sikh_empire_intrigue_bar_desc: "[Concept('concept_court_intrigue','$concept_court_intrigue_short$')]: #v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%]#! ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|1]/60)"
+ intrigue_from_ranjit_singh_tt: "$RULER_TITLE_MAHARAJA$ ([concept_ruler]) คือ #b $Ranjit$ $Singh$#!"
+ intrigue_from_upset_government_ruthless_igs_tt: "[GetCharacterTrait('ruthless').GetName] [Concept('concept_leader', '$concept_leaders$')] [concept_in_government] ที่มี[concept_approval]ต่ำกว่า #v 0#!"
+ intrigue_from_upset_opposition_ruthless_igs_tt: "[GetCharacterTrait('ruthless').GetName] [Concept('concept_leader', '$concept_leaders$')] [concept_in_opposition] ที่มี[concept_approval]ต่ำกว่า #v 0#!"
+ intrigue_from_upset_government_ambitious_igs_tt: "[GetCharacterTrait('ambitious').GetName] [Concept('concept_leader', '$concept_leaders$')] [concept_in_government] ที่มี[concept_approval]ต่ำกว่า #v 0#!"
+ intrigue_from_upset_opposition_ambitious_igs_tt: "[GetCharacterTrait('ambitious').GetName] [Concept('concept_leader', '$concept_leaders$')] [concept_in_opposition] ที่มี[concept_approval]ต่ำกว่า #v 0#!"
+ intrigue_from_happy_government_ruthless_igs_tt: "[GetCharacterTrait('ruthless').GetName] [Concept('concept_leader', '$concept_leaders$')] [concept_in_government] ที่มี[concept_approval]สูงกว่า #v 5#!"
+ intrigue_from_compliant_igs_tt: "[GetCharacterTrait('compliant').GetName] [Concept('concept_leader', '$concept_leaders$')] [concept_in_government]"
+ ruler_interest_group_powerful_tt: "[concept_powerful] [ROOT.GetCountry.GetRuler.GetInterestGroup.GetName]"
+ ruler_interest_group_marginal_tt: "[concept_marginalized] [ROOT.GetCountry.GetRuler.GetInterestGroup.GetName]"
+ intrigue_from_reckless_tt: "[GetCharacterTrait('reckless').GetName] [concept_ruler]"
+ intrigue_from_low_popularity_tt: "[concept_popularity]ต่ำของ[concept_ruler]"
+ intrigue_legitimacy_tt: "[concept_legitimacy]"
+
+ modifier_favored_by_wazir: "คนโปรดของวาซีร์"
+
+ sikh_empire.1.t: "เป็นมากกว่างานแต่งงาน"
+ sikh_empire.1.d: "ด้วยผลงานอันยอดเยี่ยมด้านการทูตและการเมือง [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]ได้เชิญชนชั้นสูงของประเทศและตัวแทนจากต่างประเทศเข้าร่วมงานแต่งงานอันหรูหราของเจ้าชาย"
+ sikh_empire.1.f: "นักบันทึกเหตุการณ์ในราชสำนักของมหาราชาได้บันทึกรายละเอียดของงานเฉลิมฉลองไว้อย่างละเอียด:\n\n#italic "มีการแสดงดอกไม้ไฟทุกชนิด บัลลังก์เคลื่อนที่และ 'ชาห์ลาบาห์' ซึ่งประดับประดาด้วยดอกไม้นานาชนิด... ถูกแบกบนบ่าของชายประมาณ 100 คน #!"
+ sikh_empire.1.a: "ต้อนรับคณะผู้แทนจากต่างประเทศ"
+ sikh_empire.1.b: "รักษาบทบาทของเราบนเวทีราชวงศ์โลก"
+
+ intrigue_reduced_by_10_tt: "[concept_court_intrigue]จะลดลง #v 10#!"
+ intrigue_reduced_by_20_tt: "[concept_court_intrigue]จะลดลง #v 20#!"
+ intrigue_reduced_by_50_tt: "[concept_court_intrigue]จะลดลง #v 50#!"
+ intrigue_increased_by_10_tt: "[concept_court_intrigue]จะเพิ่มขึ้น #v 10#!"
+
+ SIKH_MILITANCY: "ความแข็งกร้าวของชาวซิกข์"
+
+ wedding_prestige: "งานอภิเษกสมรส"
+
+ notification_sikh_wedding_diplomacy_message_name: "การทูตของราชวงศ์"
+ notification_sikh_wedding_diplomacy_message_desc: "ความสัมพันธ์ระหว่าง[SCOPE.sCountry('pan_scope').GetName]และ[SCOPE.sCountry('bic_scope').GetName]ดีขึ้นตั้งแต่เข้าร่วมงานอภิเษกสมรสใน[SCOPE.sCountry('pan_scope').GetCapital.GetCityHubName]"
+ notification_sikh_wedding_diplomacy_message_tooltip: "#header $sikh_wedding_diplomacy_message_name$#!\n$TOOLTIP_DELIMITER$\n$sikh_wedding_diplomacy_message_desc$"
+
+ sikh_empire.2.t: "การโจมตีของ[SCOPE.sCountry('relevant_country').GetName]"
+ sikh_empire.2.d: "ในขณะที่นายพลของเราเข้าร่วมงานอภิเษกสมรส กองกำลังจาก[SCOPE.sCountry('relevant_country').GetName]ได้พยายามยึดครองดินแดนใน[SCOPE.sState('relevant_state').GetName]"
+ sikh_empire.2.f: "ข้าอยู่ในลาฮอร์เมื่อข่าวการโจมตีป้อมปราการของเอมีร์มาถึงมหาราชา ข้าสามารถบอกเวลาของวันได้เลยเพราะงานเฉลิมฉลองต้องหยุดชะงักลงทันที ชั่วขณะหนึ่ง ทั้งเมืองก็เงียบสงบ\n\nแล้วข้าก็ได้ยินเสียงดังและทรงอำนาจตะโกนคำขวัญสงครามที่เคยสร้างความหวาดกลัวให้กับศัตรูของชาวซิกข์มานานหลายทศวรรษ "โจ โบเล โซ นิฮาล"; ผู้ที่กล่าวจะได้รับพร และทหารทุกคนในคาลซาจิก็ตอบกลับด้วยคำตอบที่คุ้นเคย "สัต ศรี อกาล" พระเจ้าคือความจริงสูงสุด"
+ sikh_empire.2.a: "สนับสนุนให้ทหารเข้าร่วมกองกำลังของเรามากขึ้น"
+ sikh_empire.2.b: "ให้คาลซาจิเป็นผู้วางกลยุทธ์ในก้าวต่อไปของเรา"
+
+ sikh_conscription: "ความแข็งแกร่งในจำนวน"
+ show_of_strength: "ความแข็งแกร่งในกลยุทธ์"
+
+ notification_pan_encroaching_neighbor_message_name: "การรักษาความปลอดภัยชายแดน"
+ notification_pan_encroaching_neighbor_message_desc: "[SCOPE.sCountry('relevant_country').GetName]ได้พยายามยึดครองดินแดนใน[SCOPE.sState('relevant_state').GetName] เราต้องตอบโต้"
+ notification_pan_encroaching_neighbor_message_tooltip: "#header $notification_pan_encroaching_neighbor_message_name$#!\n$TOOLTIP_DELIMITER$\n$notification_pan_encroaching_neighbor_message_desc$"
+ 
+ sikh_empire.3.t: "การสิ้นพระชนม์ของเชอร์-เอ-ปัญจาบ"
+ sikh_empire.3.d: "มหาราชาสวรรคตอย่างกะทันหันขณะบรรทมใน [SCOPE.sCharacter('relevant_ruler').GetHerHis] ทั่วทั้งชาติร่วมอาลัยต่อการสูญเสียของเรา"
+ sikh_empire.3.f: "ในราชสำนักของ[SCOPE.sCountry('relevant_country').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('relevant_country').GetRuler.GetFullNameNoFormatting] ข่าวการสิ้นพระชนม์ของ[SCOPE.sCharacter('relevant_ruler').GetFullNameNoFormatting]ได้รับการเฉลิมฉลอง "ราชสีห์ตายแล้ว" เหล่าเสนาบดีโห่ร้อง "ปัญจาบจะเป็นของเรา"\n\nแต่หลายคนสังเกตเห็นว่า[SCOPE.sCountry('relevant_country').GetRuler.GetPrimaryRoleTitle]ไม่ได้เข้าร่วมด้วย "ราชสีห์แห่งปัญจาบได้ทิ้งลูกสิงโตที่แข็งแกร่งไว้ข้างหลัง แต่พวกมันจะยืนหยัดต่อสู้กับบริษัทได้หรือไม่?" ภรรยาคนหนึ่งของ[SCOPE.sCountry('relevant_country').GetRuler.GetHerHis]ได้ยิน[SCOPE.sCountry('relevant_country').GetRuler.GetHerHim]ครุ่นคิด "หรือในไม่ช้าเราจะมีอังกฤษมาเคาะประตูบ้านเรา?""
+ sikh_empire.3.a: "ขอให้มรดกของมหาราชาสืบต่อไป"
+ ranjit_singh_death_tt: "[SCOPE.sCharacter('relevant_ruler').GetFullName]สิ้นพระชนม์"
+
+ notification_eic_encroaching_pan_message_name: "ท่าทีของ[SCOPE.sCountry('pan_scope').GetAdjective]ที่ชายแดน"
+ notification_eic_encroaching_pan_message_desc: "หน่วยทหารของ[SCOPE.sCountry('pan_scope').GetAdjective]ได้แสดงท่าทีเป็นปรปักษ์ต่อเราหลังจากการสิ้นพระชนม์ของรันจิต ซิงห์"
+ notification_eic_encroaching_pan_message_tooltip: "#header $notification_eic_encroaching_pan_message_name$#!\n$TOOLTIP_DELIMITER$\n$notification_eic_encroaching_pan_message_desc$"
+
+ sikh_empire.4.t: "ภัยคุกคามจากการกบฏ"
+ sikh_empire.4.d: "[SCOPE.sCharacter('relevant_general').GetFullName] ได้แสดงความไม่พอใจ[SCOPE.sCharacter('relevant_general').GetHerHis]อย่างเปิดเผยต่อการปกครองของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetFullName]"
+ sikh_empire.4.f: "เป็นเวลาหลายชั่วโมงที่ผู้คนถกเถียงกันเรื่องรายงานจากชายแดนซิกข์ในสำนักงานของบริษัทอินเดียตะวันออกของอังกฤษในเดลี ประธานคณะกรรมการเริ่มเหนื่อยล้า แต่แล้วความคิดหนึ่งก็ผุดขึ้นมา\n\n"หรือบางที... เราไม่ทำอะไรเลย" เขาเสนอ\n\n"ไม่ทำอะไรเลย?" ชายหนุ่มคนหนึ่งถาม\n\n"ดังที่เราเพิ่งได้เรียนรู้ มีเพียงไม่กี่ช่วงเวลาที่น่าเป็นห่วงสำหรับจักรวรรดิมากกว่าการเปลี่ยนผ่านอำนาจ นี่ก็เป็นจริงสำหรับชาวซิกข์เช่นกัน หัวหน้าฝูงของพวกเขาตายแล้ว ลูกสิงโตต้องพิสูจน์ตัวเองอีกมาก และหมาในก็กำลังกัดกินที่เท้าของพวกเขาอยู่แล้ว ทำไมเราต้องเปิดไพ่ของเราด้วย? ปล่อยให้พวกเขาสู้กันเองจนหมดแรง""
+ sikh_empire.4.a: "ระงับคำวิจารณ์ของ[SCOPE.sCharacter('relevant_general').GetHerHis]"
+ sikh_empire.4.b: "ปล่อยให้[SCOPE.sCharacter('relevant_general').GetHerHim]แสดงความไม่พอใจของ[SCOPE.sCharacter('relevant_general').GetHerHis]"
+
+ sikh_empire.5.t: "จุดจบก่อนเวลาอันควร"
+ sikh_empire.5.d:1 "ความเจ็บป่วยลึกลับและทำให้ร่างกายอ่อนแอได้ทำให้[SCOPE.sCharacter('relevant_ruler').GetFullName]ไม่สามารถรักษาบัลลังก์ของ[SCOPE.sCharacter('relevant_ruler').GetHerHis]ไว้ได้ การคาดเดาอย่างเข้มข้นเกี่ยวกับสถานการณ์กำลังแพร่สะพัดในหมู่ชนชั้นปกครอง"
+ sikh_empire.5.f: "ข้ารับใช้หนุ่มในวังกลับบ้านไปพบว่าครอบครัวของเขาอยู่กันพร้อมหน้า ทุกคนต่างมีคำถามสำหรับเขา\n\n"ท่าน [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ดื่มเหล้าจน [SCOPE.sCharacter('relevant_ruler').GetHerselfHimself] สิ้นพระชนม์ใช่หรือไม่?" มารดาผู้ช่างตัดสินของเขาถาม\n\n"มันต้องเป็นการลอบสังหารแน่ๆ" บิดาผู้คลั่งไคล้ของเขาประกาศก้อง\n\nแต่ชายหนุ่มไม่สนใจคำถามเหล่านี้หรือคำถามของพี่น้อง ลุง หรือป้าของเขา เขาปรารถนาเพียงจะหลับใหลและไม่ตื่นขึ้นมาอีกเลย เมื่อนั้นจิตใจของเขาจึงจะหยุดถามตัวเองว่า - #italic ในเครื่องดื่มที่วาซีร์ให้เขานำไปส่งนั้นมีอะไรอยู่? #!"
+ sikh_empire.5.a: "ประชาชนจะโศกเศร้ากับการสูญเสียครั้งนี้"
+ kharak_singh_death_tt:1 "[SCOPE.sCharacter('relevant_ruler').GetFullName]ถูกบังคับให้สละราชสมบัติ"
+
+ notification_pan_encroaching_eic_message_name: "ความกลัวการรุกรานของ[SCOPE.sCountry('bic_scope').GetName]"
+ notification_pan_encroaching_eic_message_desc: "ด้วยการสละราชสมบัติอันน่าอัปยศของ$Kharak$ $Singh$ ทำให้เกิดความกลัวถึงความเป็นไปได้ที่จะเกิดความเป็นปรปักษ์กับ[SCOPE.sCountry('bic_scope').GetName]"
+ notification_pan_encroaching_eic_message_tooltip: "#header $notification_pan_encroaching_eic_message_name$#!\n$TOOLTIP_DELIMITER$\n$notification_pan_encroaching_eic_message_desc$"
+
+ sikh_empire.6.t: "การบาดเจ็บสาหัส"
+ sikh_empire.6.d: "[SCOPE.sCharacter('relevant_ruler').GetPrimaryRoleTitle] [SCOPE.sCharacter('relevant_ruler').GetFullName]ถูกก้อนอิฐหล่นทับขณะเดินทางกลับจากงานศพของบิดาของ[SCOPE.sCharacter('relevant_ruler').GetHerHis] วาซีร์ยืนยันว่า[SCOPE.sCharacter('relevant_ruler').GetPrimaryRoleTitle]บาดเจ็บสาหัสและไม่สามารถทำอะไรได้"
+ sikh_empire.6.f: "ผู้คนรวมตัวกันบนท้องถนน ความคิดเดียวกันวิ่งผ่านในใจของพวกเขาทุกคน การสิ้นพระชนม์ของมหาราชารันจิตเป็นเรื่องน่าเศร้า แต่พระองค์ก็ชราแล้ว การสิ้นพระชนม์ของคารักเป็นเรื่องน่าเป็นห่วง แต่พระเจ้าคงประสงค์เช่นนั้น แต่ถ้า[SCOPE.sCharacter('relevant_ruler').GetFirstNameNoFormatting]สิ้นพระชนม์หนึ่งวันหลังจากบิดาของ[SCOPE.sCharacter('relevant_ruler').GetHerHis] ก็ถึงเวลาแห่งความสิ้นหวังแล้ว เด็กจะปกป้องพวกเขาได้อย่างไร? พวกเขาจะตกเป็นของอัฟกานิสถานหรือบริษัทก่อนกัน?"
+ sikh_empire.6.a: "ฟังวาซีร์"
+ sikh_empire.6.b: "ทำทุกอย่างเพื่อช่วยมหาราชา"
+ nau_nihal_dies_tt: "[SCOPE.sCharacter('relevant_ruler').GetFullNameNoFormatting]สิ้นพระชนม์จากอาการบาดเจ็บของ[SCOPE.sCharacter('relevant_ruler').GetHerHis]"
+ nau_nihal_lives_tt: "[SCOPE.sCharacter('relevant_ruler').GetFullNameNoFormatting]รอดชีวิตอย่างหวุดหวิด"
+
+ notification_neighbor_encroaching_pan_message_name: "ความกลัวการรุกรานของ[SCOPE.sCountry('relevant_country').GetName]"
+ notification_neighbor_encroaching_pan_message_desc: "เหตุการณ์ที่ทำให้ผู้ปกครองของเราบาดเจ็บสาหัสทำให้ประเทศของเราอ่อนแอ มีความกลัวว่า[SCOPE.sCountry('relevant_country').GetName]จะเริ่มการรณรงค์ต่อต้านเรา"
+ notification_neighbor_encroaching_pan_message_tooltip: "#header $notification_neighbor_encroaching_pan_message_name$#!\n$TOOLTIP_DELIMITER$\n$notification_neighbor_encroaching_pan_message_desc$"
+
+ nau_nihal_survives: "รอดชีวิตจากการตกของเสา"
+
+ sikh_empire.7.t: "จุดจบของราชวงศ์"
+ sikh_empire.7.t2: "มรดกของราชสีห์ล่มสลาย"
+ sikh_empire.7.d: "จักรวรรดิของเราไม่ได้เป็นเอกราชอีกต่อไป สิ่งที่เชอร์-เอ-ปัญจาบสร้างขึ้นได้สูญสิ้นไปแล้ว"
+ sikh_empire.7.d2: "ความตายหลอกหลอนอยู่ในโถงของราชสำนักของเรา บัดนี้ ด้วยการสิ้นพระชนม์ของ[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]ของเราเมื่อไม่นานมานี้ สิ่งที่เชอร์-เอ-ปัญจาบสร้างขึ้นอาจสูญสิ้นไปแล้วก็ได้"
+ sikh_empire.7.f: ""พวกเขาเรียก รันจิต ซิงห์ ว่า เชอร์-เอ-ปัญจาบ ราชสีห์แห่งปัญจาบ" นายพลชาวอังกฤษกล่าวพร้อมยิ้มเยาะ "ข้าคิดว่านั่นเป็นความผิดพลาดครั้งแรกของพวกเขา"\n\nเขาไล้นิ้วไปบนเอกสารการผนวกดินแดน ซึ่งมีตราแผ่นดินของอังกฤษประทับอยู่ด้านบน "พวกเขาควรจะรู้ว่าสิงโตไม่แบ่งปันอาณาเขต""
+ sikh_empire.7.f2: ""พวกเขาเรียก รันจิต ซิงห์ ว่า เชอร์-เอ-ปัญจาบ ราชสีห์แห่งปัญจาบ" นายพลกล่าวพร้อมยิ้มเยาะ "พวกเขาไม่รู้หรือ?"\n\nเขาไล้นิ้วไปบนรายชื่อเจ้าชายและนายพลซิกข์ทุกคนที่เสียชีวิตจากการต่อสู้กันเอง "ความรุ่งเรืองมาก่อนความล่มสลาย""
+ sikh_empire.7.a: "อนิจจา มรดกของราชสีห์ไม่มีอีกแล้ว"
+
+ sikh_empire.8.t: "มรดกของราชสีห์"
+ sikh_empire.8.d: "ประเทศของเราผ่านพ้นช่วงเวลาแห่งความวุ่นวายมานานหลายปีและไม่ได้เป็นเมืองขึ้นของชาติอื่น มรดกของเชอร์-เอ-ปัญจาบจะยังคงอยู่ต่อไป"
+ sikh_empire.8.f: ""ข้าสงสัยว่ามหาราชารันจิต ซิงห์ จะพูดอะไรถ้าพระองค์มาเห็นเราตอนนี้" ทหารหนุ่มในคาลซาจิถาม "พระองค์จะภูมิใจในความแน่วแน่ของเราหรือไม่? หรือพระองค์จะผิดหวังในความสำเร็จของเรา?"\n\n"ประชาชนของเรามีบ้านและมีอนาคต หวังว่าจะเป็นอนาคตที่สงบสุข" กัปตันตอบ "ข้าคิดว่าราชสีห์จะภูมิใจที่ผลงานของพระองค์ได้สร้างบ้านที่มั่นคงสำหรับลูกหลานของพระองค์""
+ sikh_empire.8.a: "วันแห่งความรุ่งโรจน์ยังรออยู่ข้างหน้า"
+ sikh_sovereignty_success: "จักรวรรดิได้รับชัยชนะ"
+ lions_legacy: "มรดกของราชสีห์"
+
+ sikh_empire.9.t: "มหาราชาองค์สุดท้าย"
+ sikh_empire.9.d: "[SCOPE.sCharacter('duleep_character').GetFullName]หนุ่มผู้ถูกปลดหลังจากจักรวรรดิซิกข์ล่มสลาย ได้ปรากฏตัวขึ้นอีกครั้ง"
+ sikh_empire.9.f: "ราชสำนักกำลังคึกคักกับการมาถึงของเจ้าชายผู้ไร้แผ่นดิน แม้ว่าพวกเขาจะไม่กล้าเรียกเขาเช่นนั้นต่อหน้าก็ตาม เด็กหนุ่มรูปงามและสุภาพและได้รับความเห็นใจจากราชสำนัก เขาถูกเลี้ยงดูมาโดยไม่มีพ่อแม่ เป็นเจ้าชายที่ไม่มีอะไรจะปกครอง แต่เขาดูเหมือนจะไม่เคยปล่อยให้เรื่องนี้มารบกวนเขาเลย แต่แล้ว บางคนก็สงสัยว่าเขาเข้าใจถึงขอบเขตที่แท้จริงของทุกสิ่งที่เขาสูญเสียไปหรือไม่"
+ sikh_empire.9.a: "บางทีเขาอาจจะค้นพบเป้าหมายของเขา"
+ sikh_empire.9.b: "เขาจะต้องได้รับการต้อนรับอย่างอบอุ่นที่ไหนสักแห่งแน่นอน"
+ duleep_goes_to_gbr_tt: "ไปอาศัยอยู่ที่$GBR$"
+
+ sikh_empire.10.t: "ปลิวไปกับลม"
+ sikh_empire.10.d1: "[SCOPE.sCharacter('relevant_ruler').GetFullName]ถูกลอบสังหารขณะตรวจสอบอาวุธของ[SCOPE.sCharacter('assassin_scope').GetFullName] ขณะที่[SCOPE.sCharacter('relevant_ruler').GetPrimaryRoleTitle]มองลงไปที่ลำกล้องปืนลูกซองของ[SCOPE.sCharacter('assassin_scope').GetHerHis] [SCOPE.sCharacter('assassin_scope').GetFirstName]ก็เหนี่ยวไก"
+ sikh_empire.10.d2: "[SCOPE.sCharacter('relevant_ruler').GetFullName]ถูกลอบสังหารโดยข้าราชบริพารที่กำลังสาธิตปืนลูกซองนำเข้า ขณะที่[SCOPE.sCharacter('relevant_ruler').GetPrimaryRoleTitle]มองลงไปที่ลำกล้องปืนลูกซอง ข้าราชบริพารก็เหนี่ยวไก"
+ sikh_empire.10.f: ""วาเฮกูรู วาเฮกูรู วาเฮกูรู" เป็นเสียงเดียวที่ได้ยินไปทั่วบริเวณพระราชวัง เสียงคร่ำครวญของผู้ที่ภักดีต่อ[SCOPE.sCharacter('relevant_ruler').GetFullNameNoFormatting]ที่ตอนนี้ไร้ใบหน้าแล้ว ที่เหลือเงียบสนิท ผู้ที่เกลียดชังชายผู้นั้นกลัวผลที่จะตามมา ผู้ที่ภักดีต่อดิวลีป กังวลเรื่องความปลอดภัยของเขา และที่เหลือก็เหนื่อยล้า เหนื่อยล้ากับความตายที่ไม่สิ้นสุดที่ดูเหมือนจะตามหลอกหลอนพวกเขา"
+ sikh_empire.10.a: ""ช่างเป็นการทรยศอะไรเช่นนี้!""
+ sher_singh_death_tt: "[SCOPE.sCharacter('relevant_ruler').GetFullName]สิ้นพระชนม์"
+
+ sikh_empire.11.t: "จบลงก่อนเวลาอันควร"
+ sikh_empire.11.d: "อุบายในราชสำนักอันโหดร้ายที่กัดกิน[ROOT.GetCountry.GetName]ได้คร่าชีวิตเหยื่อไปอีกราย [SCOPE.sCharacter('relevant_ruler').GetPrimaryRoleTitle]ผู้ครองราชย์ได้ไม่นาน [SCOPE.sCharacter('relevant_ruler').GetFullName]ถูกพบว่าเสียชีวิตในห้องของ[SCOPE.sCharacter('relevant_ruler').GetHerHis] [SCOPE.GetRootScope.GetCountry.GetCustom('sikh_ruler_death_reason')]"
+ sikh_empire.11.f: ""หมายความว่ายังไง ไม่มีใครอยากทำงานที่นี่?" พ่อครัวในวังตะโกน คนรับใช้ของเขาซึ่งเป็นแม่ลูกสองมองตาเขาอย่างไม่สะทกสะท้าน "พวกเขาคิดว่าที่นี่ต้องคำสาป" เธอตอบ "และก็คงจะโทษพวกเขาไม่ได้หรอกนะ ทองคำเท่าไหร่ก็ล้างกลิ่นคาวเลือดที่คละคลุ้งอยู่บนก้อนหินเหล่านี้ไม่ได้หรอก"\n\nพ่อครัวถอนหายใจยาว "ไม่ได้ ไม่ได้จริงๆ แล้วเจ้าแนะนำให้เราทำอะไรดีล่ะ? ปล่อยให้กษัตริย์องค์ใหม่อดอยากหรือ?"\n\n"ทุกคนสามารถกินที่ลังการ์ได้ ไม่ว่าจะเป็นกษัตริย์หรือชาวนา" หญิงสาวตอบ "ถ้าอาหารไม่มาหากษัตริย์ บางทีกษัตริย์ก็ไปหาอาหารได้""
+ sikh_empire.11.a: "จุดจบก่อนเวลาอันควร"
+
+ sikh_ruler_death_stab: "ถูกแทงด้วยกริช"
+ sikh_ruler_death_poison: "เป็นเหยื่อของยาพิษ"
+ sikh_ruler_death_ceiling_drop: "ถูกเพดานที่ถล่มลงมาทับ"
+ sikh_ruler_death_fire: "ขาดอากาศหายใจจากควัน"
+ sikh_ruler_death_drowned: "หน้าคว่ำในอ่างอาบน้ำ"
+
+ five_deaths_in_a_row_tt: "$RULER_TITLE_MAHARAJA$ชาว[ROOT.GetCountry.GetAdjective]#v 5#! คนสิ้นพระชนม์โดยไม่สำเร็จ[concept_journal_entry]นี้ (ปัจจุบัน [ROOT.GetCountry.MakeScope.Var('sikh_dead_maharajas_var').GetValue|V0])"
+
+ # Sikh Empire IGs and IG traits
+ ig_granthis: "กรันถิ"
+ ig_granthis_desc: "กรันถิเป็นเจ้าหน้าที่ทางศาสนาในศาสนาซิกข์ ซึ่งเป็นศาสนาเอกเทวนิยมที่เชื่อว่าการแสวงหาทางโลกเป็นสิ่งเบี่ยงเบนความสนใจจากความเป็นหนึ่งเดียวของพระเจ้า"
+
+ ig_trait_rehat: "เรหัต"
+ ig_trait_rehat_desc: "นับตั้งแต่สมัยของปัญจ เปียเรคนแรก ศรัทธาของเราได้กระตุ้นให้นักรบที่ยิ่งใหญ่ที่สุดเข้าร่วมในอุดมการณ์อันชอบธรรมของเรา ในช่วงเวลาที่ท้าทายเหล่านี้ ทหารต่างก็ถูกกระตุ้นด้วยศรัทธาให้มารับใช้ภายใต้ร่มธงของเราอีกครั้ง"
+
+ ig_khalsaji: "คาลซาจิ"
+ ig_khalsaji_desc: "กองกำลังรบที่โดดเด่นของจักรวรรดิซิกข์ คาลซาจิผสมผสานประเพณีซิกข์คาลซากับหลักการของฝรั่งเศส-อังกฤษที่ทันสมัย"
+
+ ig_trait_khalsa: "คาลซา"
+ ig_trait_khalsa_desc: "เรามีหน้าที่ฝึกฝนอาวุธและปกป้องผู้บริสุทธิ์ ในฐานะนักรบ เราต้องต่อสู้อย่างกล้าหาญโดยไม่คำนึงถึงโอกาสและดำเนินชีวิตตามประเพณีเรหัต"
+
+ ig_jats: "จัต"
+ ig_jats_desc: "ชาวจัตเป็นเกษตรกรและชาวนาแบบดั้งเดิมของภูมิภาคปัญจาบ มีต้นกำเนิดมาจากการเลี้ยงสัตว์ ผลประโยชน์ของพวกเขาส่วนใหญ่อยู่ในภาคเกษตรกรรม"
+
+ ig_trait_khalsa_panth: "คาลซาปันธ์"
+ ig_trait_khalsa_panth_desc: "การใช้ชีวิตอย่างสัตย์จริงและการทำงานหนัก เราดำเนินชีวิตตามวิถีแห่งความศักดิ์สิทธิ์ หลีกเลี่ยงความสุดโต่ง และเดินบนทางสายกลาง สินค้าที่เราผลิตไปถึงผู้คนที่ต้องการ"
+
+ # Princely States
+ princely_state_decision: "แสวงหาอำนาจอธิปไตย"
+ princely_state_decision_desc: "เป็นเวลานานเกินไปแล้วที่อังกฤษประเมินค่าและบ่อนทำลายอำนาจของเราต่ำเกินไป เริ่มการรณรงค์เพื่อรักษาความเป็นเอกราช"
+
+ je_princely_states: "การต่อสู้เพื่ออำนาจอธิปไตย"
+ je_princely_states_reason: "[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]ผู้ยิ่งใหญ่ของเรา [ROOT.GetCountry.GetRuler.GetFullNameNoFormatting]อาจปกครอง[ROOT.GetCountry.GetNameNoFormatting] แต่เรายังคงอยู่ภายใต้ความต้องการและความโง่เขลาของ[SCOPE.sCountry('top_overlord_scope').GetNameNoFormatting] อำนาจของ[SCOPE.sCountry('overlord_scope').GetNameNoFormatting]เติบโตขึ้นทุกวัน แต่เรายังสามารถกำหนดชะตากรรมของเราได้\n\nกระแสลมกำลังเข้าข้างเราในการเพิ่มอิสระของ[ROOT.GetCountry.GetNameNoFormatting]และดำเนินตามเส้นทางสู่ความเป็นเอกราช เกรงว่าชาว[SCOPE.sCountry('top_overlord_scope').GetAdjectiveNoFormatting]จะเข้าควบคุมโดยสมบูรณ์"
+ je_princely_states_status: "ได้รับเอกราชสำหรับ[JournalEntry.GetCountry.GetNameNoFormatting]"
+ has_been_annexed_tt: "[ROOT.GetCountry.GetNameNoFormatting]ถูกผนวกดินแดนแล้ว"
+
+ modifier_increase_autonomy: "การแสวงหาเอกราชอย่างแข็งขัน"
+
+ notification_struggle_for_sovereignty_message_name: "รัฐมหาราชา: ต่อต้านเจ้าเหนือหัว"
+ notification_struggle_for_sovereignty_message_desc: "[SCOPE.sCountry('princely_state_scope').GetRuler.GetPrimaryRoleTitle] แห่ง [SCOPE.sCountry('princely_state_scope').GetNameNoFormatting] ได้ทรงแสดงเจตจำนงของ [SCOPE.sCountry('princely_state_scope').GetRuler.GetHerHis] ให้เป็นที่ประจักษ์ว่า [SCOPE.sCountry('princely_state_scope').GetNameNoFormatting] กำลังแสวงหาเอกราชจาก [SCOPE.sCountry('overlord_scope').GetNameNoFormatting]"
+ notification_struggle_for_sovereignty_message_tooltip: "#header $notification_struggle_for_sovereignty_reaction_message_name$#!\n$TOOLTIP_DELIMITER$\n$notification_struggle_for_sovereignty_message_desc$"
+
+ princely_states.1.t: "โชคชะตาที่แตกต่าง"
+ princely_states.1.d: "ความปรารถนาในเอกราชสามารถสัมผัสได้ในทุกมุมของ[ROOT.GetCountry.GetName] [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetFullNameNoFormatting]ต้องตัดสินใจว่าจะดำเนินการอย่างไรในสถานการณ์นี้"
+ princely_states.1.f: "ความปรารถนาที่จะปลดแอกจากการปกครองของ[SCOPE.sCountry('overlord_scope').GetNameNoFormatting]กำลังเพิ่มขึ้นอย่างต่อเนื่อง มันอยู่ในใจของชาว[ROOT.GetCountry.GetAdjectiveNoFormatting]จากทุกชนชั้น ความกระสับกระส่ายในหมู่ประชาชนทำให้เกิดคำถามว่า[ROOT.GetCountry.GetNameNoFormatting]จะสามารถควบคุมชะตากรรมของตนเองได้อย่างไร\n\nนักเดินทางที่ผ่าน[ROOT.GetCountry.GetCapital.GetCityHubName]ไม่สามารถหนีพ้นเสียงกระซิบที่ว่าประชาชนไม่ต้องการอยู่ภายใต้การปกครองของ[SCOPE.sCountry('overlord_scope').GetNameNoFormatting]อีกต่อไป"
+ princely_states.1.a: "[ROOT.GetCountry.GetNameNoFormatting]จะต้องเป็นอิสระในวันหนึ่ง"
+ princely_states.1.b: "ต้องมีใครสักคนยืนหยัดต่อสู้กับ[SCOPE.sCountry('overlord_scope').GetNameNoFormatting]"
+ liberty_desire_boost: "การกบฏของรัฐมหาราชา"
+ improve_relations_every_princely_state: "[concept_relations]ของ[ROOT.GetCountry.GetNameNoFormatting]กับ[concept_princely_state]ทุกแห่งจะเพิ่มขึ้น #g [SCOPE.ScriptValue('basic_princely_state_relations_change')]#!"
+
+ princely_states.2.t: "ไม่ใช่รัฐมหาราชาอีกต่อไป"
+ princely_states.2.d: "หลังจากการต่อสู้เพื่อเอกราชอย่างหนัก [ROOT.GetCountry.GetNameNoFormatting]ก็ไม่ใช่แค่รัฐมหาราชาอีกต่อไป ประชาชนเฉลิมฉลอง และ[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]มองหาการขยายอำนาจของ[ROOT.GetCountry.GetNameNoFormatting]"
+ princely_states.2.f: "มูบารัก โฮ!\n\nในวันที่ [TimeKeeper.GetCurrentDate.GetString] [ROOT.GetCountry.GetRuler.GetFullNameNoFormatting]ได้เฉลิมฉลองอำนาจใหม่ของ[ROOT.GetCountry.GetRuler.GetHerHis]ด้วยขบวนพาเหรดที่หรูหราซึ่งจบลงด้วยการยิงสลุต มีความรื่นเริงโดยทั่วไปในอากาศขณะที่มีการแจกจ่ายอาหารให้กับประชาชน ซึ่งเป็นสัญญาถึงยุคใหม่แห่งความอุดมสมบูรณ์ มีเพียงกาลเวลาเท่านั้นที่จะบอกได้ว่า[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]จะทำตามสัญญาของ[ROOT.GetCountry.GetRuler.GetHerHis]หรือไม่!"
+ princely_states.2.a: "เรามีอนาคตที่สดใสภายใต้การนำของ[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]"
+ princely_states.2.b: "ความสำเร็จของ[ROOT.GetCountry.GetNameNoFormatting]จะยิ่งใหญ่!"
+
+ increase_autonomy_prestige_success: "ผู้นำที่ได้รับความไว้วางใจ"
+ increase_autonomy_auth_success: "อำนาจที่แท้จริง"
+
+ annex_neighbor_princely_state: "รัฐมหาราชาเพื่อนบ้านที่มีลักษณะ #bold มรดกทางวัฒนธรรม#! ร่วมกัน และมีความสัมพันธ์ระดับ #green #bold ฉันมิตร#!#! หรือดีกว่า จะถูกผนวกรวมโดย [ROOT.GetCountry.GetName]"
+ 
+ princely_states.3.t: "การขาดแคลนสัตว์บรรทุก"
+ princely_states.3.d: "[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]วางแผนที่จะส่งอูฐที่ดีที่สุดของเราบางส่วนไปช่วยเหลือชาว[SCOPE.sCountry('top_overlord_scope').GetAdjective] ซึ่งกำลังประสบปัญหาการขาดแคลนสัตว์บรรทุก"
+ princely_states.3.f: "ราชสำนักใช้เวลาถกเถียงเรื่องนี้เป็นเวลาหลายชั่วโมง [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]รับฟังอย่างเงียบๆ แสดงสีหน้าเคร่งขรึมและพยักหน้าตามข้อโต้แย้งของที่ปรึกษาของ[ROOT.GetCountry.GetRuler.GetHerHis] แต่สำหรับ[ROOT.GetCountry.GetRuler.GetHerHim]แล้ว ทางเลือกนั้นเป็นเพียงภาพลวงตาสำหรับผู้ที่ปฏิเสธความจริงว่าใครคือผู้มีอำนาจที่แท้จริง การช่วยเหลืออังกฤษหรือไม่นั้นไม่ใช่ทางเลือกระหว่างความภักดีต่ออดีตพันธมิตรกับเงิน แต่เป็นทางเลือกระหว่างการดิ้นรนกับการเจริญรุ่งเรือง"
+ princely_states.3.a: "ตราบใดที่พวกเขาจ่ายเงินให้เรา ก็ไม่เป็นไร"
+ princely_states.3.b: "การต่อสู้ของพวกเขาไม่ใช่การต่อสู้ของเรา"
+ prince_negative_popularity: "ความเป็นผู้นำที่ขาดความกระตือรือร้น"
+ princely_states_camel_stipend: "อูฐให้ยืม"
+ prince_positive_popularity: "ความเป็นผู้นำที่น่าชื่นชม"
+ princely_states_ld_action: "ไม่สนับสนุนเจ้าเหนือหัว"
+
+ notification_pack_animal_loan_message_name: "อูฐให้ยืม"
+ notification_pack_animal_loan_message_desc: "ความสัมพันธ์ระหว่าง[ROOT.GetCountry.GetName]และ[SCOPE.sCountry('top_overlord_scope').GetName]ดีขึ้นตั้งแต่[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]ส่งอูฐไปช่วยชาว[SCOPE.sCountry('top_overlord_scope').GetAdjective]"
+ notification_pack_animal_loan_message_tooltip: "#header $notification_pack_animal_loan_message_name$#!\n$TOOLTIP_DELIMITER$\n$notification_pack_animal_loan_message_desc$"
+
+ princely_states.4.t: "เครื่องราชอิสริยาภรณ์อันสูงส่งยิ่งแห่งดาราแห่งอินเดีย"
+ princely_states.4.d: "[SCOPE.sCountry('top_overlord_scope').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('top_overlord_scope').GetRuler.GetFullNameNoFormatting]จะให้เกียรติ[SCOPE.sCharacter('award_winner_scope').GetFullName]โดยแต่งตั้ง[SCOPE.sCharacter('award_winner_scope').GetHerHim]เป็นอัศวินมหาเสนาบดีแห่งเครื่องราชอิสริยาภรณ์จักรวรรดิอินเดีย"
+ princely_states.4.f: "[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]เดินไปตามห้องโถงของพระราชวังของครอบครัว[ROOT.GetCountry.GetRuler.GetHerHis] ภาพวาดของบรรพบุรุษของ[ROOT.GetCountry.GetRuler.GetHerHis]ปรากฏอยู่รอบตัว[ROOT.GetCountry.GetRuler.GetHerHim] พวกเขาจะทำอย่างไรหากอยู่ในสถานการณ์เดียวกับ[ROOT.GetCountry.GetRuler.GetHerHis]? ชายและหญิงผู้ดุร้ายเหล่านี้ที่ไม่ยอมรับอำนาจใดนอกจากอำนาจของพระเจ้า? พวกเขาจะบอกให้[ROOT.GetCountry.GetRuler.GetHerHim]ก้มหัวหรือไม่? หรือพวกเขาจะเตือน[ROOT.GetCountry.GetRuler.GetHerHim]ว่าต้องมีใครสักคนเริ่มต้น ต้องมีใครสักคนก้าวไปข้างหน้าและพูดว่าไม่"
+ princely_states.4.a: "แสงสวรรค์นำทางเรา"
+ princely_states.4.b: "เกียรติยศเช่นนี้ไม่มีความหมาย"
+ rejected_overlord_gesture: "ปฏิเสธรางวัล"
+
+ princely_states.5.t: "[SCOPE.sCountry('bic_scope').GetName]ผนวกรัฐมหาราชา"
+ princely_states.5.d: "โดยการใช้หลักการสิทธิ์ขาด[SCOPE.sCountry('bic_scope').GetName]ได้เข้ายึดครองรัฐมหาราชาอีกแห่ง"
+ princely_states.5.f: "ในวัยเยาว์ พระอาจารย์ของ[ROOT.GetCountry.GetRuler.GetHerHis]ได้สนับสนุนให้[ROOT.GetCountry.GetRuler.GetHerHim]เล่นหมากรุก เมื่อมองย้อนกลับไป เกมนี้ได้สะท้อนแง่มุมหนึ่งของการเป็นผู้ปกครองได้เป็นอย่างดี ผู้ปกครองไม่เคยสามารถเดินได้มากกว่าหนึ่งก้าวในแต่ละครั้ง ทว่า หาก[ROOT.GetCountry.GetRuler.GetSheHe]ล้มลง ผู้อื่นก็ไร้ความหมาย ในวันนี้ เมื่อประเทศเพื่อนบ้านอีกรายของ[ROOT.GetCountry.GetRuler.GetHerHis]ต้องตกเป็นของ [SCOPE.sCountry('bic_scope').GetNameNoFormatting] ทาง [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] รู้สึกราวกับเป็นขุนบนกระดานหมากรุก ที่ถูกห้อมล้อมด้วยศัตรูแต่ไม่อาจขับเคลื่อนอะไรได้มากนัก แต่ถึงกระนั้น [ROOT.GetCountry.GetRuler.GetSheHe]ก็ยังเหลือหมากให้เดินอีกหนึ่งตา [ROOT.GetCountry.GetRuler.GetSheHe|U]เพียงต้องแน่ใจว่ามันเป็นตาเดินที่ถูกต้อง"
+ princely_states.5.a: "นโยบายนี้น่ารังเกียจ!"
+ princely_states.5.b: "บางทีอาจมีภูมิปัญญาในเรื่องนี้"
+
+ doctrine_of_lapse_upset: "ความไม่พอใจในภูมิภาค"
+ overlord_lackey: "ลูกไล่ของเจ้าเหนือหัว"
+
+ notification_doctrine_of_lapse_reaction_message_name: "หลักการสิทธิ์ขาด"
+ notification_doctrine_of_lapse_reaction_message_desc: "ความสัมพันธ์ระหว่าง[ROOT.GetCountry.GetName]และ[SCOPE.sCountry('bic_scope').GetName]แย่ลงตั้งแต่[SCOPE.sCountry('bic_scope').GetName]ใช้หลักการสิทธิ์ขาดเพื่อผนวกรัฐมหาราชา"
+ notification_doctrine_of_lapse_reaction_message_tooltip: "#header $notification_doctrine_of_lapse_reaction_message_name$#!\n$TOOLTIP_DELIMITER$\n$notification_doctrine_of_lapse_reaction_message_desc$"
+
+ # Caste System Content
+
+ notification_caste_hierarchy_appears_name: "ลำดับชั้นทางสังคมใหม่ได้รับการยอมรับ"
+ notification_caste_hierarchy_appears_desc: "ระบบวรรณะเป็น[concept_social_hierarchy]ที่ได้รับการยอมรับใน[SCOPE.sCountry('relevant_country_scope').GetName]"
+ notification_caste_hierarchy_appears_tooltip: "#header $notification_caste_hierarchy_appears_name$#!\n$TOOLTIP_DELIMITER$\n$notification_caste_hierarchy_appears_desc$"
+
+ notification_caste_hierarchy_disappears_name: "ลำดับชั้นทางสังคมไม่ได้รับการยอมรับอีกต่อไป"
+ notification_caste_hierarchy_disappears_desc: "เนื่องจากการเปลี่ยนแปลงทางวัฒนธรรมและสังคมล่าสุด ระบบวรรณะจึงไม่เป็น[concept_social_hierarchy]ที่ได้รับการยอมรับใน[SCOPE.sCountry('relevant_country_scope').GetName]อีกต่อไป"
+ notification_caste_hierarchy_disappears_tooltip: "#header $notification_caste_hierarchy_disappears_name$#!\n$TOOLTIP_DELIMITER$\n$notification_caste_hierarchy_disappears_desc$"
+ 
+ # Dravidian Movement
+ 
+ je_dravidian_movement: "ขบวนการดราวิเดียน"
+ je_dravidian_movement_reason: "ผู้ที่ไม่ใช่พราหมณ์ของ[ROOT.GetCountry.GetName]ได้ตอบสนองต่อการมีตัวแทนและอำนาจทางการเมืองที่ไม่สมส่วนของพราหมณ์ หลังจากการประชุมของผู้ที่ไม่ใช่พราหมณ์หลายครั้ง ขบวนการดราวิเดียนได้ก่อตั้งขึ้นและกำหนดวาระใหม่เพื่อต่อต้านการครอบงำของพราหมณ์ พวกเขาพยายามที่จะแก้ไขความเสียหายจากความแตกต่างทางวรรณะในรัฐบาล"
+ dravidian_movement_fail_tt: "ได้ผ่านพระราชบัญญัติการปกครองตนเองของอินเดียแล้ว"
+
+ caste_conflict.1.t: "โอกาสที่ไม่เท่าเทียม"
+ caste_conflict.1.d: "ความตึงเครียดระหว่างวรรณะมีความชัดเจนมากขึ้นนับตั้งแต่การสำรวจสำมะโนประชากรล่าสุดเปิดเผยถึงการมีตัวแทนที่ไม่สมส่วนของพราหมณ์ในงานราชการ และเน้นให้เห็นถึงคุณสมบัติที่จำกัดสำหรับผู้ที่ไม่ใช่พราหมณ์"
+ caste_conflict.1.f: "ประวัติย่อของประวีน ปริญญาโทสองใบของเขาในสาขาเศรษฐศาสตร์และกฎหมาย ขยำอยู่ในมือของเขาขณะที่เขาเดินจากไปอย่างโกรธเกรี้ยวจากการถูกปฏิเสธอีกครั้ง\n\nเขารู้ว่าเขาไม่ควรโกรธหรือประหลาดใจขนาดนี้ เขารู้ว่าเมื่อเขาย้ายไปที่[ROOT.GetCountry.GetCapital.GetCityHubName] เขาจะอยู่ห่างไกลจากการสนับสนุนของมหาวิทยาลัยที่มีความคิดก้าวหน้าของเขา แต่การแบ่งแยกที่โจ่งแจ้งทำให้เขาตกใจ แม้ว่าเขาจะมีคุณสมบัติ แต่เขาก็ต้องดิ้นรนเพื่อหาเลี้ยงชีพ ในขณะที่คนอื่นๆ ที่มีการศึกษาเท่ากันกลับเพลิดเพลินกับการดื่มชาในคฤหาสน์ สิ่งที่ทำให้เขาโกรธที่สุดคือการที่ยามขวางทางเขา ราวกับว่าพวกเขาดีกว่าเขาในสายตาของเจ้านายที่พวกเขาเฝ้าอย่างสุดใจ"
+ caste_conflict.1.a: "[SCOPE.gsInterestGroup('rural_folk_ig_scope').GetName]จะสนับสนุนการเปลี่ยนแปลง"
+ caste_conflict.1.b: "[SCOPE.sCountry('top_overlord_scope').GetName]มีเหตุผลที่จะสนับสนุนเรื่องนี้"
+ rural_folk_pol_str_gain: "ต่อต้านการครอบงำของพราหมณ์"
+ current_system_supported: "สนับสนุนการครอบงำของพราหมณ์"
+ liberty_desire_hit: "วาระของเจ้าเหนือหัว"
+ erode_venkatappa_ramasamy_appears_tt: "อี. วี. รามสามี ปรากฏตัวใน[ROOT.GetCountry.GetNameNoFormatting]"
+ an_agitator_appears_tt: "[concept_agitator]ปรากฏตัวใน[ROOT.GetCountry.GetNameNoFormatting]"
+
+ caste_conflict.2.t: "ความเสมอภาคในท้ายที่สุด"
+ caste_conflict.2.d: "ความสำเร็จของวาระของขบวนการดราวิเดียนได้นำไปสู่การบังคับใช้กฎหมายใหม่และคุณภาพชีวิตที่ดีขึ้นสำหรับผู้ที่ไม่ใช่พราหมณ์"
+ caste_conflict.2.f: "การต่อสู้ยังอีกยาวไกล ประวีน ปัลลาร์รู้เรื่องนี้ดี แต่เขาก็อดไม่ได้ที่จะยิ้มเมื่อเขานั่งลงในสำนักงานราชการที่เรียบง่าย พัดลมเหนือศีรษะช่วยระบายความร้อนจากเหงื่อที่หลังของเขาอย่างแผ่วเบา\n\nตรงข้ามเขา เขาเห็นคุณอิเยร์ และทางซ้ายของเขาคือนั่งคุณอกัสตยะ ทั้งสองเป็นพราหมณ์วรรณะสูง และนี่คือเขา ปัลลาร์ ที่ดำรงตำแหน่งและได้รับเงินเดือนเท่ากับพวกเขา ทั้งสองดูเหมือนจะไม่สบตาเขา ใช่ ยังมีงานที่ต้องทำอีกมาก แต่สำหรับวันนี้ แค่นี้ก็พอแล้ว เขาขอบคุณพันธมิตรของเขาที่เดินขบวนและประท้วงกับเขาและเปิดแฟ้มแรกของเขา"
+ caste_conflict.2.a: "[SCOPE.gsInterestGroup('rural_folk_ig_scope').GetName]ได้พิสูจน์ความสามารถของพวกเขาแล้ว"
+ caste_conflict.2.b: "อนาคตของผู้ที่ไม่ใช่พราหมณ์สดใส"
+ tides_of_change: "กระแสแห่งการเปลี่ยนแปลง"
+ rural_folk_ig_strong: "ข้อพิสูจน์แห่งอำนาจ"
+ future_minds: "ความคิดแห่งอนาคต"
+
+ notification_verge_of_collapse_name: "[SCOPE.sCharacter('rural_folk_leader_scope').GetFullNameNoFormatting]ลาออก"
+ notification_verge_of_collapse_desc: "วาระของขบวนการดราวิเดียนได้สูญเสียแรงผลักดัน [SCOPE.sCharacter('rural_folk_leader_scope').GetFullName]ได้ลาออกจากตำแหน่งหัวหน้า[SCOPE.gsInterestGroup('rural_folk_ig_scope').GetName]"
+ notification_verge_of_collapse_tooltip: "#header $notification_verge_of_collapse_name$#!\n$TOOLTIP_DELIMITER$\n$notification_verge_of_collapse_desc$"
+
+ caste_conflict.4.t: "แถลงการณ์ของผู้ที่ไม่ใช่พราหมณ์"
+ caste_conflict.4.d: "แถลงการณ์ของผู้ที่ไม่ใช่พราหมณ์ได้แพร่สะพัดใน[ROOT.GetCountry.GetCapital.GetCityHubName] ทำให้เกิดความตึงเครียดระหว่าง[SCOPE.gsInterestGroup('rural_folk_ig_scope').GetName]และ[SCOPE.gsInterestGroup('intelligentsia_ig_scope').GetName]"
+ caste_conflict.4.f: "ผู้นำพรรคทั้งสองนั่งตรงข้ามกัน และผู้ช่วยของพวกเขาก็ตั้งใจฟังขณะที่ความคิดทั้งสองปะทะกันเป็นชั่วโมงที่สองแล้ว\n\n"ได้โปรด ท่านต้องทำให้พรรคยุติธรรมเข้าใจเหตุผล" [SCOPE.sCharacter('intelligentsia_leader_scope').GetFullNameNoFormatting]ร้องขอ "เราต้องต่อสู้ด้วยกัน มิฉะนั้นเราจะล้มเหลว!"\n\n"ท่านจะให้เราเผชิญหน้ากับไม้กระบองของอังกฤษเคียงข้างท่าน แต่บอกข้าทีว่า เมื่อพรุ่งนี้มาถึง ท่านจะให้เราปกครองเคียงข้างท่านด้วยหรือไม่? อังกฤษไม่ได้ทำผิดต่อข้ามากไปกว่าที่ท่านทำเลย แท้จริงแล้ว การกระทำหลายอย่างของพวกเขาก็ได้รับการชี้นำจากมือของท่าน""
+ caste_conflict.4.a: "แถลงการณ์นั้นไม่รักชาติ!"
+ caste_conflict.4.b: "บางทีแถลงการณ์อาจมีประเด็นที่ถูกต้อง"
+ argument_to_be_made: "ข้อโต้แย้งที่ต้องยกขึ้นมา"
+
+ caste_conflict.5.t: "ผู้ที่แตะต้องไม่ได้และผู้ถูกขับไล่"
+ caste_conflict.5.d: "เพื่อยืนยันสิทธิ์ของตน ชุมชนทลิตได้ดื่มน้ำจากแท็งก์น้ำสาธารณะที่พวกเขาถูกปฏิเสธไม่ให้เข้าถึง การประท้วงโดยสันตินี้นำโดย[SCOPE.sCharacter('character_scope').GetFullName]และในทางกลับกันก็ได้รับการประท้วงจากนักบวชพราหมณ์"
+ caste_conflict.5.f: "เด็กหญิงทลิตชื่อมีนา เฝ้าดูขบวนจากระยะไกล ซ่อนตัวอยู่หลังต้นไม้ใหญ่ เธอมาที่นี่เมื่อวันก่อนกับแม่ของเธอ และพวกเขาก็ดื่มน้ำจากแท็งก์น้ำ ดูเหมือนจะเป็นงานใหญ่ แม้ว่าเธอจะมาเพื่อโดดงานในวันนั้นก็ตาม แต่สิ่งที่เธอเห็นตอนนี้ทำให้เธอสยองขวัญ นักบวชเหล่านี้กำลังเทปัสสาวะวัวและมูลวัวลงในน้ำ มีนาได้ดื่มน้ำปัสสาวะวัวหรือ? ไม่ว่าอย่างไรก็ตาม เธอจะไม่มีวันดื่มจากแท็งก์ที่ปนเปื้อนนี้อีก"
+ caste_conflict.5.a: "การกระทำของนักบวชเป็นสิ่งที่ยอมรับไม่ได้"
+ caste_conflict.5.b: "ปล่อยให้พวกเขาทำให้กันและกันวอกแวก"
+
+ opposition_to_untouchability: "การต่อต้านระบบจัณฑาล"
+ priestly_polluted_water: "แท็งก์น้ำที่ปนเปื้อน"

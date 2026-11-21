@@ -1,0 +1,126 @@
+﻿l_english: 
+
+# Journal Entries
+ je_the_first_carlist_war: "สงครามคาร์ลิสต์"
+ je_the_first_carlist_war_reason: "@information! ในระหว่าง [concept_guerilla_war] ชัยชนะจะไม่มอบคะแนนการยึดครอง แต่ทั้งสองฝ่ายจะสะสมคะแนนสำหรับการรบแต่ละครั้งที่ได้รับชัยชนะแทน โดยจะได้รับตัวแก้ไขเชิงบวกเมื่อเริ่มต้น #b กองทัพหลวงเดินทางไกล#! ซึ่งความรุนแรงจะขึ้นอยู่กับคะแนนที่ทำได้ในช่วง $concept_guerilla_war$ ตามลำดับ #b หลังจากนั้น $concept_guerilla_war$ จะเปลี่ยนสภาพเป็นสงครามปกติ#!.\n$TOOLTIP_DELIMITER$\nการสวรรคตของ #b พระเจ้าเฟอร์ดินานด์ที่ 7 ในปี ค.ศ. 1833#! ทำให้สเปนตกอยู่ท่ามกลางวิกฤตการณ์สืบราชบัลลังก์ #b พระราชกฤษฎีกาปี 1830#! ได้ปูทางสู่ราชบัลลังก์ให้แก่พระราชธิดาของพระองค์ #b อิซาเบลลา#! ในราชอาณาจักรสเปน ซึ่งแต่เดิมการสืบราชสันตติวงศ์จะยึดตามกฎหมายซาลิก\nการดำเนินการนี้สร้างความไม่พอใจแก่กลุ่มอนุรักษ์นิยมในหมู่ขุนนางผู้ที่ชูให้พระอนุชาของกษัตริย์ #b คาร์ลอส#! เป็นรัชทายาทที่ชอบธรรมแทน\n\nในไม่ช้า สิ่งนี้ได้ก่อตัวขึ้นเป็นกบฏย่อยๆ หลายกลุ่มภายใต้ชื่อ #b ลัทธิคาร์ลิสต์#! ซึ่งพบฐานอำนาจหลักทางตอนเหนือของประเทศ โดยเฉพาะในหมู่พวก #b ขุนนางบาสก์#! แห่ง #b ราชอาณาจักรนาวาร์#! ที่ได้ต่อสู้กับการรวมศูนย์อำนาจของรัฐและการกลืนกลายขนบธรรมเนียมของพวกเขามานานหลายทศวรรษ\nภายใต้การนำของ [concept_bio_tomas_de_zumalacarregui] กลุ่มกบฏเหล่านี้ได้รับการฝึกฝนจนกลายเป็นกำลังรบที่น่าเกรงขาม และอาจคุกคามเมืองหลวงได้หากปล่อยให้พวกเขารวมตัวกับพันธมิตรในมาเอสตราซโกและคาตาลูญญา"
+ je_the_first_carlist_war_status: "สงครามอยู่ในช่วง [concept_guerilla_war]"
+ je_the_first_carlist_war_status_royal_expedition: "#b กองทัพหลวงเดินทางไกล#! ได้เริ่มต้นขึ้นแล้ว!"
+ je_the_first_carlist_war_complete: "ชนะสงครามคาร์ลิสต์แล้ว"
+
+# Progress Bars
+ je_the_first_carlist_war_score_bar: "ช่วงสงครามกองโจร"
+ je_the_first_carlist_war_score_bar_desc: "คะแนนฝ่ายกริสตีโน: [GetGlobalVariable('spa_carlist_war_score').GetValue|v0]"
+ je_the_first_carlist_war_score_bar_second_desc: "คะแนนฝ่ายคาร์ลิสต์: [GetGlobalVariable('spc_carlist_war_score').GetValue|v0]"
+
+# Scripted Buttons
+ je_the_first_carlist_war_royal_expedition: "เริ่มกองทัพหลวงเดินทางไกล"
+ je_the_first_carlist_war_royal_expedition_desc: "สถานการณ์ของกองกำลังที่ระสับระส่ายของเรานั้นไม่อาจยื้อไว้ได้อีกต่อไป - ทุกวันที่ผ่านไป ฝ่ายกริสตีโนยิ่งแข็งแกร่งขึ้น องค์พระมหากษัตริย์ต้องรวบรวมกองกำลังที่กระจัดกระจาย และพิจารณาว่าจะเข้าโจมตีศัตรูเพื่อทวงคืนเมืองหลวงเมื่อใด"
+ je_the_first_carlist_flush_them_out: "กวาดล้างพวกมันออกมา"
+ je_the_first_carlist_flush_them_out_desc: "แรงขับเคลื่อนของพวกกบฏถูกทำลายลงแล้ว และถึงเวลาแล้วที่จะเป็นฝ่ายเปิดฉากโจมตี"
+# Character Bios
+ concept_bio_tomas_de_zumalacarregui: "โตมัส เด ซูมาลาการ์เรกิ"
+ concept_bio_tomas_de_zumalacarregui_desc: "#tooltip_header โตมัส ซูมาลาการ์เรกิ อีมัซ#!\n$TOOLTIP_DELIMITER$\nเกิดเมื่อวันที่ #v 29 ธันวาคม ค.ศ. 1788#! ที่เมืองออร์ไมซเตกิ แคว้นกิปุซโกอา\nเสียชีวิตเมื่อวันที่ #v 24 มิถุนายน ค.ศ. 1835#! ที่เมืองเซกามา แคว้นกิปุซโกอา\n\nโตมัส เด ซูมาลาการ์เรกิ อี อีมัซ หรือที่ทหารของเขาเรียกว่า "ลุงโตมัส" เป็นนายทหารชาวบาสก์ และในฐานะผู้บัญชาการทหารสูงสุดของกองกำลังคาร์ลิสต์ในนาวาร์และแคว้นบาสก์ เขาเป็นผู้รับผิดชอบในการจัดระเบียบกองทัพตลอดจนชัยชนะในช่วงแรกๆ ที่เด็ดขาดของฝ่ายคาร์ลิสต์\nการเสียชีวิตอย่างกะทันหันของเขาเนื่องจากบาดแผลจากกระสุนปืนในสนามรบในช่วงต้นฤดูร้อนปี 1835 ส่งผลให้ความทะเยอทะยานของดอน คาร์ลอส ต้องหยุดชะงักลงอย่างมาก"
+
+# Concepts
+ concept_guerilla_war: "สงครามกองโจร"
+ concept_guerilla_war_desc: "$concept_guerilla_war$ เป็นรูปแบบพิเศษของ [concept_war] ซึ่งอยู่ภายใต้กฎเกณฑ์ที่แตกต่างจากสงครามทั่วไป โดยรายละเอียดอาจแตกต่างกันไปในแต่ละ $concept_guerilla_war$\n\nกฎทั่วไปต่อไปนี้จะถูกนำมาใช้ในระหว่าง $concept_guerilla_war$:\n#indent_newline:2 $EFFECT_LIST_BULLET$ [Concept('concept_battle', '$concept_battles$')] จะมีขนาดเล็กลงมากและเกิดขึ้นในอัตราที่ช้าลง#!\n#indent_newline:2 $EFFECT_LIST_BULLET$ [Concept('concept_battle_condition', '$concept_battle_conditions$')] ต่อไปนี้สามารถเกิดขึ้นได้: [GetBattleCondition('battle_condition_guerilla_skirmish').GetName], [GetBattleCondition('battle_condition_guerilla_ambush').GetName] และ [GetBattleCondition('battle_condition_guerilla_disarray').GetName]#!\n#indent_newline:2 $EFFECT_LIST_BULLET$ ชัยชนะจะไม่มอบคะแนน [concept_occupation]#!\n#indent_newline:2 $EFFECT_LIST_BULLET$ $concept_guerilla_war$ อาจทวีความรุนแรงจนกลายเป็น $concept_war$ ตามปกติได้ หากบรรลุเงื่อนไขเฉพาะของความขัดแย้ง"
+
+# Battle Conditions
+ battle_condition_guerilla_skirmish: "การปะทะย่อย"
+ battle_condition_guerilla_skirmish_desc: "ผู้บัญชาการคนนี้กำลังนำกองกำลังพันธมิตรในการปะทะย่อยๆ หลายครั้งกับศัตรู"
+ battle_condition_guerilla_ambush: "การซุ่มโจมตี"
+ battle_condition_guerilla_ambush_desc: "ผู้บัญชาการคนนี้กำลังดำเนินการซุ่มโจมตีศัตรูที่เตรียมการมาอย่างรอบคอบ"
+ battle_condition_guerilla_disarray: "ระสับระส่าย"
+ battle_condition_guerilla_disarray_desc: "ผู้บัญชาการคนนี้ถูกจู่โจมโดยไม่ทันตั้งตัวจากการปะทะที่ปะทุขึ้นอย่างกะทันหัน"
+
+ GUERILLA_WAR_SKIRMISH_MAX_BATTLE_SIZE_REACHED: "ถึงขนาดการรบสูงสุดในระหว่าง $concept_guerilla_war$ แล้ว"
+ CARLIST_WAR_TEST_OCCUPATION_SCORE: "ไม่สามารถรับคะแนนการยึดครองในระหว่าง $concept_guerilla_war$"
+
+# Modifiers
+ captured_royal_arsenals: "คลังแสงหลวงที่ถูกยึด"
+ ad_hoc_manufacturing: "การผลิตเฉพาะกิจ"
+ ad_hoc_manufacturing_negative: "$ad_hoc_manufacturing$"
+ carlist_war_guerilla_warfare: "สงครามกองโจร"
+ carlist_war_spa_reward: "ราชบัลลังก์ที่มั่นคง"
+ carlist_war_spc_reward: "จารีตประเพณีที่ได้รับการฟื้นฟู"
+ the_last_stand: "การสู้จนตัวตาย"
+ galvanized_forces: "กองกำลังที่ได้รับการปลุกใจ"
+ national_guard_preoccupied: "กองทหารรักษาการณ์แห่งชาติไม่ว่างเว้น"
+ pyrenean_smuggling: "การลักลอบขนส่งแถบเทือกเขาพิเรนีส"
+
+ character_battle_condition_guerilla_ambush_mult: "[GetBattleCondition('battle_condition_guerilla_ambush').GetName]$modifier_character_battle_condition_suffix$"
+ character_battle_condition_guerilla_ambush_mult_desc: "$modifier_character_battle_condition_desc_prefix$[GetBattleCondition('battle_condition_guerilla_ambush').GetName]$modifier_character_battle_condition_desc_suffix$"
+
+ spa_carlist_terror: "ความหวาดกลัวจากคาร์ลิสต์"
+ spa_carlist_terror_expenses: "$spa_carlist_terror$"
+ spc_secure_port: "ท่าเรือสำคัญที่ปลอดภัย"
+ spc_raided_grain_storages: "คลังเก็บธัญพืชที่ถูกปล้น"
+ spc_state_fueros_restored: "สิทธิพิเศษฟูเอรอสของบาสก์ได้รับการฟื้นฟู"
+ spc_church_restitution: "การคืนทรัพย์สินให้ศาสนจักร"
+ spc_church_compensation: "การชดเชยให้ศาสนจักร"
+
+# Events
+ carlist_war.1.t: "การยาตราทัพหลวง"
+ carlist_war.1.d: "[SCOPE.sCharacter('spc_carlos').GetFullName] ได้รวมกำลังพลของตน และกำลังเรียกร้องให้มีการรุกคืบครั้งใหญ่และเด็ดขาดไปยังเมืองหลวง ฝ่ายคริสตินอส (Cristinos) ซึ่งคาดการณ์ถึงการโจมตีนี้ไว้แล้ว ได้เตรียมความพร้อมเสร็จสรรพ อนาคตของ $SPA$ จะถูกตัดสิน ณ ที่แห่งนี้และในเพลานี้ ณ ประตูเมืองของ [SCOPE.sState('capital_scope').GetStateRegion.GetCityHubName]"
+ carlist_war.1.f: "ขบวนแถวยาวเหยียดไปไกลสุดลูกหูลูกตาเท่าที่ฆาเวียร์จะมองเห็น คดเคี้ยวไปตามโขดหินที่ถล่มลงมาและพุ่มไม้ที่แห้งกรัง กลุ่มควันฝุ่นอันน่าอึดอัดที่พวยพุ่งขึ้นมาจากการย่ำเท้าของคนนับหมื่นได้ย้อมเครื่องแบบทั้งหมดของพวกเขาให้เป็นสีเทา ทับถมร่องรอยสุดท้ายของสีน้ำเงินและสีขาวในหมู่พวกเขาจนหมดสิ้น ที่ท้ายขบวนมีเหล่าบาทหลวงและพวก #italic ojalateros#! ขี่ม้าตามมา พร้อมด้วยความอยากอาหารอันหิวกระหายและข้อร้องเรียนที่มีมาไม่สิ้นสุด เบื้องหน้าของพวกเขาคือพวกเสรีนิยม และสรรพกำลังเหล็กกล้ากับดินปืนทั้งหมดที่พวกนั้นจะรวบรวมได้\n\nเขาได้ตรวจดูสายกระสุนของตนในตอนเช้า และพบว่าเหลือกระสุนอยู่เพียงห้านัด สิ่งเดียวที่เขาหวังได้ก็คือพวกเสรีนิยมจะมีเหลือเพียงสี่นัดเท่านั้น"
+ carlist_war.1.a: "เพื่อบัลลังก์และปิตุภูมิ!"
+ carlist_war.1.a.spc: "Dios, Patria, Rey!"
+
+ carlist_war.2.t_1: "อ้อมกอดแห่งเบร์การา"
+ carlist_war.2.t_2: "รัชทายาทผู้ชอบธรรม"
+ carlist_war.2.d_1: "เมื่อกองทัพหลวงเดินทางไกลพ่ายแพ้และกองทัพ [GetIdeology('ideology_carlist').GetName] ถูกตีแตกกระเจิง [SCOPE.sCharacter('vergara_general').GetPrimaryRoleTitle] [SCOPE.sCharacter('vergara_general').GetFullName] จึงได้ลงนามในสนธิสัญญาสันติภาพกับกองกำลังคาร์ลิสต์ที่หลงเหลืออยู่ ณ เมืองเบร์การาของชาวบาสก์ ในที่สุด ความสงบอันเปราะบางก็ได้กลับคืนสู่ [ROOT.GetCountry.GetName]"
+ carlist_war.2.d_2: "เมื่อรัฐบาลเสรีนิยมต้องลี้ภัยอย่างกระจัดกระจาย และเหล่าอาสาสมัครชาวบาสก์เดินสวนสนามผ่านท้องถนนใน [SCOPE.sState('capital_scope').GetCityHubName] [SCOPE.sCharacter('country_ruler').GetPrimaryRoleTitle] [SCOPE.sCharacter('country_ruler').GetFullName] ก็อาจได้ขึ้นครองบัลลังก์อันชอบธรรมของ[SCOPE.sCharacter('country_ruler').GetHerHis]ในที่สุด อย่างไรก็ดี เงาของนโปเลียนยังคงทอดเงาทับถมพวกเรา และยังมีสิ่งต่างๆ อีกมากที่ต้องทำเพื่อทวงคืนความรุ่งโรจน์ในอดีตของเรา"
+ carlist_war.2.f_1:1 "ในขณะที่เหล่าเสนาธิการทหารขี่ม้าออกไปเจรจา กองทัพทั้งสองฝ่ายต่างยืนเผชิญหน้ากันทั่วทั้งสมรภูมิ ฝ่ายเสรีนิยมได้จัดวางกองกรมที่สมบูรณ์ที่สุดไว้ด้านหน้า ฮาเวียร์สังเกตเห็นว่าแถวหน้าล้วนสวมหมวกทรงสูง (shakos) ฉลองพระองค์เครื่องแบบสีน้ำเงินแกมเขียว และมีแถบถักสีเหลืองของกองกรมประจำมณฑล แน่นอนว่าผู้บังคับบัญชาของเขาเองก็กระทำเช่นเดียวกัน เขายืนเคียงบ่าเคียงไหล่กับสหายร่วมรบชาว #italic เอเรเกเต (erreketes)#! พลางจ้องมองไปยังฝ่ายตรงข้ามจากระยะห่างห้าสิบเมตร\n\nทันใดนั้น เขาก็เหลือบเห็นบุรุษผู้นั้นอยู่บนหลังม้าสีดำอันสง่างาม สวมเครื่องแต่งกายประดับทองคำเลอค่ามากกว่าทองทั้งหมดที่จะหาได้ในเครื่องแบบของกองกรมของเขาทั้งกองรวมกัน [SCOPE.sCharacter('vergara_general').GetPrimaryRole.GetName] [SCOPE.sCharacter('vergara_general').GetLastNameNoFormatting] เขาจะสามารถเล็งเป้า ลั่นไกปืน เผาผลาญสมรภูมิแห่งนี้ และยับยั้งสันติภาพอันลวงโลกนี้ได้หรือไม่? ไม่เลย เขาคิดในใจ เขามิอาจทำสิ่งใดได้มากกว่านี้อีกแล้ว สิ่งเดียวที่หลงเหลืออยู่คือการกลับบ้าน"
+ carlist_war.2.f_2: "ความประทับใจแรกของฆาเวียร์ต่อ [SCOPE.sState('capital_scope').GetCityHubName] ก็คือ เมื่อเปรียบเทียบกับซุนบิลแล้ว ที่นี่คือมหานครแห่งอนาคต ตะเกียงแก๊สส่องสว่างตามท้องถนนใกล้กับใจกลางเมือง เผยให้เห็นปริมาณขยะและมูลม้าที่น่าตกใจอย่างแท้จริง กำแพงซึ่งครั้งหนึ่งเคยเป็นสีขาวบัดนี้ถูกย้อมเป็นสีน้ำตาลและสีเทาจากอากาศที่เน่าเสีย และอาคารที่พักอาศัยอันซอมซ่อก็ผุดขึ้นรอบๆ โรงงานที่พ่นควันและฝุ่นละอองขึ้นสู่ท้องฟ้า\n\nเมื่อได้เห็นสิ่งนี้ เขาจึงตัดสินใจว่าตนเองไม่ได้โปรดปรานอนาคตนี้สักเท่าใดนัก อากาศบนภูเขาอันบริสุทธิ์และน้ำหนักของเคียวในมือยังดีเสียกว่า เขามาที่ [SCOPE.sState('capital_scope').GetCityHubName] พร้อมอาวุธในมือ เขาคิด เพื่อที่เขาจะได้ไม่ต้องนึกถึง [SCOPE.sState('capital_scope').GetCityHubName] อีกต่อไป"
+ carlist_war.2.a: "โดยไม่หยุดพักแม้เพียงครู่เดียว"
+
+ carlist_war.3.t: "องค์ราชันและกฎบัตรฟูเอรอส"
+ carlist_war.3.d: "แคว้นบาสก์ถูกลดฐานะเป็นเพียงมณฑลหนึ่งโดยรัฐบาลของมาเรีย กริสตีนา และถูกยึดครองภายใต้กฎอัยการศึกโดยกองกำลังของเธอในปี ค.ศ. 1833 ส่งผลให้แคว้นบาสก์กลายเป็นฐานที่มั่นของฝ่ายคาร์ลิสต์อย่างรวดเร็ว เมื่อบัลลังก์ของดอน [SCOPE.sCharacter('don_carlos_scope').GetFirstName] ได้รับการคุ้มครองอย่างมั่นคงแล้ว ยามนี้จึงถึงเวลาที่จะต้องปฏิบัติตามคำสัญญาในการฟื้นฟูสิทธิพิเศษดั้งเดิมของชาวบาสก์"
+ carlist_war.3.f:1 "มือของฮาเวียร์สั่นระริกขณะที่เขาคว้าลูกบิดประตูแล้วผลักมันเปิดออก นางอยู่ที่นั่น นั่งอยู่บนเตียงโดยไขว้ขาไว้ บนตักและในมือสาละวนอยู่กับเครื่องทอมือที่เช่ามา นางเงยหน้าขึ้นมองเมื่อได้ยินเสียง ปัดเครื่องทอผ้าไปด้านข้าง แล้ววิ่งตรงมาหาเขา\n\nครั้งสุดท้ายที่เขาอยู่ที่นี่ เขาคิดในใจ ราวกับมีบางสิ่งแฝงตัวอยู่ตามมุมห้อง วิญญาณร้ายในชุดประดับทองคำที่เคยขับเคลื่อนให้เขาต้องหยิบอาวุธขึ้นสู้ บัดนี้มันได้มลายหายไปแล้ว บัลโดเมโร เอสปาร์เตโร (Baldomero Espartero) อสูรกายแห่งนาวาร์ ถูกขับไล่ไปตลอดกาลด้วยกระสุนที่ลั่นออกไปอย่างแม่นยำของทหาร #italic เอเรเกเต (errekete)#! เขาโอบแขนรอบเอวของนาง และปล่อยให้น้ำตาหลั่งไหลออกมาในที่สุด"
+ carlist_war.3.a: "[SCOPE.sCharacter('don_carlos_scope').GetPrimaryRoleTitle] ทรงเคารพต่อพสกนิกรของพระองค์ทุกคน"
+ carlist_war.3.b: "บางทีเราไม่ควรยั่วยุพวกเสรีนิยมไปมากกว่านี้..."
+
+ carlist_war.4.t: "สิ่งศักดิ์สิทธิ์ทั้งปวง"
+ carlist_war.4.d: "นโยบายอันโหดร้ายทารุณที่บังคับใช้โดยกลุ่มหัวรุนแรงในคณะบริหารของฝ่ายอิซาเบลลาได้นำไปสู่การลบหลู่ศาสนจักรอย่างต่อเนื่อง ตั้งแต่การยึดที่ดินทำกินขนาดเล็ก #italic minifundias#! ในกาลิเซีย ไปจนถึงการเผาโบสถ์วิหารในซารากอซา ไม่มีสิ่งใดได้รับการละเว้น และไม่มีสิ่งใดศักดิ์สิทธิ์อีกต่อไป"
+ carlist_war.4.f: "บาทหลวงในชุดไว้ทุกข์เดินกลับไปกลับมาทั่วโถงทางเดิน ในที่สุดเขาก็หันหน้าไปทางนายทหารที่กำลังรออยู่\n\n"โตเรโนและเมนดิซาบัล—พวกนอกรีตนั่น—ได้ขโมยภาษีทศางค์ ยึดที่ดินของเรา และขับไล่คณะเยสุอิต ใครสักคนต้องยุติความบ้าคลั่งนี้เสียที! ข้าพเจ้าขอวิงวอนท่าน ส่งข้าพเจ้าไปยังมาดริด แล้วข้าพเจ้าจะนำความพิโรธของพระผู้เป็นเจ้าไปลงทัณฑ์พวกมัน ไอพวกสุนัขรับใช้แห่งสภากอร์เตสนอกรีต... ข้าพเจ้ายจำชื่อและใบหน้าของพวกมันได้ ทุกตัวคน""
+ carlist_war.4.a: "มีเพียงการคืนทรัพย์สินเท่านั้นที่จะชะล้างบาปเหล่านี้ได้"
+ carlist_war.4.b: "การบริจาคจำนวนมากน่าจะเพียงพอแล้ว"
+ carlist_war.4.c: "ท่านก็เห็นนี่ว่าสงครามได้สร้างความเสียหายอย่างหนักต่อท้องพระคลัง..."
+
+ carlist_war.5.t: "การปิดล้อมบิลบาโอ"
+ carlist_war.5.d: "จนถึงเวลานี้ ความพยายามทั้งหมดในการพิชิตท่าเรือสำคัญอย่างบิลบาโอต่างล้มเหลว ในขณะที่สงครามกำลังดำเนินไปถึงจุดสูงสุด เราอาจมีโอกาสอีกเพียงครั้งเดียวที่จะชิงชัยชนะที่นี่ การโจมตีอย่างเด็ดขาดต่อกองทหารรักษาการณ์เสรีนิยมในบิลบาโอไม่เพียงแต่จะช่วยเพิ่มขวัญกำลังใจ แต่ยังเปิดเส้นทางส่งกำลังบำรุงสายใหม่ที่สำคัญยิ่งไปยังผู้สนับสนุนต่างชาติของเราด้วย"
+ carlist_war.5.f: ""ที่นี่คือสถานที่ซึ่งซูมาลาการ์เรกิหลั่งเลือดเพื่อองค์ราชัน บางทีนี่อาจเป็นที่ที่เราสามารถพลิกกระแสสงครามได้อีกครั้ง""
+ carlist_war.5.a: "เตรียมปืนใหญ่ให้พร้อม!"
+ carlist_war.5.b: "เราไม่สามารถแบกรับภาระการปิดล้อมอีกครั้งได้"
+
+ carlist_war.6.t: "ลัทธิคาร์ลิสต์ที่ชายแดน"
+ carlist_war.6.d: "แม้ว่าอันดาลูซิอาจะอยู่ห่างไกลจากสมรภูมิหลักของสงคราม แต่ความยากจนในพื้นที่ก็เป็นบ่อเกิดของความตึงเครียดอย่างต่อเนื่องหลังแนวรบของฝ่ายกริสตีโน การชุกชุมของกลุ่มโจรและความไร้ขากฎหมายอาจถูกนำมาใช้ให้เป็นประโยชน์แก่เราได้"
+ carlist_war.6.f: ""เป็นเพียงกลุ่มโจรพเนจรน่ะรึ? อาจจะใช่ แต่ก็นับเป็นสิ่งเบี่ยงเบนความสนใจที่มีประโยชน์อย่างยิ่งอยู่ดี""
+ carlist_war.6.a: "ส่งกองกำลังย่อยไปช่วยสร้างความระสับระส่าย"
+ carlist_war.6.b: "นี่เป็นการเสียเวลาเปล่า องค์ราชันไม่มีพันธมิตรอยู่ที่นี่"
+
+ carlist_war.7.t: "สงครามคาร์ลิสต์"
+ carlist_war.7.d:1 "หลังจากถูกราชสำนักกีดกันเพื่อเปิดทางให้แก่ [SCOPE.sCharacter('isabella_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('isabella_scope').GetFirstName] และถูกเนรเทศตามพระบรมราชโองการของพระเชษฐาผู้ล่วงลับอย่างพระเจ้าเฟอร์ดินานด์ ดอน [SCOPE.sCharacter('don_carlos_scope').GetFirstName] ได้ทรงปฏิเสธพินัยกรรมของพระเชษฐา และทรงก้าวออกมาเพื่ออ้างสิทธิ์ในราชบัลลังก์ อุดมการณ์ของ [GetIdeology('ideology_carlist_movement').GetName] ได้รับการสนับสนุนจากกลุ่มจารีตนิยมและบรรดาผู้ที่โกรธเคืองต่อแนวโน้มการรวมศูนย์อำนาจของรัฐบาล"
+ carlist_war.7.f:1 "ฮาเวียร์ ลาร์ราญากา นั่งผินหน้าไปทางดวงตะวัน ที่สีข้างแต่ละด้านของเขา มีแนวเต็นท์ทอดยาวไปตามสันเขา สหายร่วมรบของเขากระจัดกระจายอยู่รอบๆ บ้างกำลังก่อไฟ ขัดลำกล้องปืนคาบศิลา หรือเช็ดตัวให้แห้งหลังจากลงเล่นน้ำในลำธารบนภูเขา เสียงปืนดังสะท้อนมาแต่ไกล เหล่าอาสาสมัครหน้าใหม่ที่ยังอ่อนประสบการณ์กำลังหัดจับอาวุธเป็นครั้งแรกในชีวิตของพวกเขา\n\nA whistle sounded. เขาพยุงตัวลุกขึ้นยืนด้วยท้ายปืนคาร์ไบน์ของตน พลางทอดสายตาไปทางทิศใต้ ที่ตรงนั้น ณ ฟากฝั่งตรงข้ามของแม่น้ำเอโบร คือรางวัลขององค์ราชาของเขา เพื่อนร่วมชาติจำนวนสามหมื่นนายกำลังจับอาวุธยืนหยัดเพื่ออ้างสิทธิ์ในรางวัลนั้น ขอความเมตตาของพระผู้เป็นเจ้านำพาพวกเขาไปสู่ชัยชนะเถิด เพราะพระราชินีผู้แย่งชิงบัลลังก์จะมิยอมละเว้นผู้ใดเลย"
+ carlist_war.7.a: "อนาคตของสเปนจะถูกตัดสินกันบนเนินเขาเหล่านี้"
+ carlist_war_startup_tt: "@information! สงครามคาร์ลิสต์จะเริ่มต้นในรูปแบบของ [concept_guerilla_war]"
+
+# Two Spains Tie In
+ two_spains_fueros_conservative_drift_tt: "[concept_journal_entry] #b $je_the_two_spains$#! จะเอนเอียงไปทาง #italic อนุรักษ์นิยม#! จำนวน #v [GetPlayer.MakeScope.ScriptValue('two_spains_fueros_conservative_drift')]#!"
+ two_spains_church_restitution_conservative_drift_tt: "[concept_journal_entry] #b $je_the_two_spains$#! จะเอนเอียงไปทาง #italic อนุรักษ์นิยม#! จำนวน #v [GetPlayer.MakeScope.ScriptValue('two_spains_church_restitution_conservative_drift')]#!"
+ two_spains_church_compensation_conservative_drift_tt: "[concept_journal_entry] #b $je_the_two_spains$#! จะเอนเอียงไปทาง #italic อนุรักษ์นิยม#! จำนวน #v [GetPlayer.MakeScope.ScriptValue('two_spains_church_compensation_conservative_drift')]#!"
+ country_two_spains_conservative_drift_add: "ความคืบหน้าฝ่ายอนุรักษ์นิยมของ #b $je_the_two_spains$#!"
+ country_two_spains_conservative_drift_add_desc: "การเพิ่มขึ้นหรือลดลงของความคืบหน้ารายเดือนไปสู่ฝ่าย #b อนุรักษ์นิยม#! ใน [concept_journal_entry] #b $je_the_two_spains$#!"
+ country_two_spains_liberal_drift_add: "ความคืบหน้าฝ่ายเสรีนิยมของ #b $je_the_two_spains$#!"
+ country_two_spains_liberal_drift_add_desc: "การเพิ่มขึ้นหรือลดลงของความคืบหน้ารายเดือนไปสู่ฝ่าย #b เสรีนิยม#! ใน [concept_journal_entry] #b $je_the_two_spains$#!"
+
+# Triggers
+ CARLIST_WAR_ROYAL_EXPEDITION_MINIMUM_SCORE: "มีค่า #b คะแนน#! ขั้นต่ำอย่างน้อย [SCOPE.ScriptValue('carlist_war_royal_expedition_min_score')|v0]"
+
+ the_two_spains_tt: "ในไม่ช้าเราจะต้องเผชิญหน้ากับความเป็นจริงของ #b $je_the_two_spains$#!"
+
+# Notifications
+ notification_carlist_war_carlist_terror_name: "$spa_carlist_terror$"
+ notification_carlist_war_carlist_terror_desc: "กลุ่มผู้สนับสนุนคาร์ลิสต์และกลุ่มโจรในท้องถิ่นกำลังแพร่กระจายความหวาดกลัวใน [SCOPE.sState('upper_andalusia_scope').GetName] และ [SCOPE.sState('lower_andalusia_scope').GetName]!\n$notification_carlist_War_carlist_terror_TT_HAS_HAPPENED$"
+ notification_carlist_war_carlist_terror_tooltip: "#header $notification_carlist_war_carlist_terror_name$#!\n$TOOLTIP_DELIMITER$\n$notification_carlist_war_carlist_terror_desc$"
+ notification_carlist_War_carlist_terror_TT_HAS_HAPPENED: "ได้เกิดขึ้นแล้ว:\n#indent_newline:3 $EFFECT_LIST_BULLET$เพิ่ม [concept_devastation] จำนวน [SCOPE.ScriptValue('carlist_war_carlist_terror_devastation')|n0] และตัวแก้ไข #tooltippable;tooltip:[GetRawTextTooltipTag(GetStaticModifier('spa_carlist_terror').GetDesc)] [GetStaticModifier('spa_carlist_terror').GetName]#! ให้แก่ [SCOPE.sState('upper_andalusia_scope').GetName] and [SCOPE.sState('lower_andalusia_scope').GetName]#!"

@@ -1,0 +1,419 @@
+﻿l_english: 
+
+mon_build_biljarda: "สร้างบิลิยาร์ดา"
+mon_build_biljarda_desc: "สร้างพระราชวังที่คู่ควรแก่อชาติเอกราชของเรา"
+
+treaty_name_mon_orthodox_donations: "การเข้าถึงความช่วยเหลือและการค้าอย่างเอื้อเฟื้อ"
+
+#MODIFIERS
+
+modifier_women_work_men_fight: "เศรษฐกิจนักปล้นสะดม"
+modifier_lonely_mountain: "แม้แต่นักบวชก็ไม่รู้หนังสือ"
+modifier_no_minting: "การผลิตเหรียญกษาปณ์?"
+mon_taxes_what_are: "ประเพณีการสังหารคนเก็บภาษี"
+modifier_montenegrin_raiding: "การปล้นสะดม"
+modifier_montenegrin_disobedience: ""มัวแต่ปล้นสะดม""
+modifier_montenegrin_victory: "ดาวิดสังหารโกลิอัท"
+modifier_montenegrin_defeat: "ภูผาที่ถูกปราบปราม"
+modifier_mon_mourn_together: "การเคารพแด่ภราดรผู้ล่วงลับ"
+modifier_mon_rebuild: "การสร้างใหม่หลังการโต้กลับ"
+modifier_montenegrin_aid: "ความช่วยเหลือจากรัสเซีย"
+modifier_montenegrin_recognition: "ภูผาเสรี"
+modifier_mon_gold_reserves_plus: "คลังของรัฐ"
+modifier_mon_to_the_death: ""ยอมตายดีกว่าสันติ!""
+modifier_mon_no_passing_laws: "ไร้ผู้ปกครอง ก็ไร้กฎหมาย"
+modifier_visited_st_basils: "ความยำเกรงแห่งออร์โธดอกซ์"
+mon_saint_nephew: "มรดกแห่งนักบุญ"
+mon_saint_nephew_ii: "มรดกของเพทาร์ที่ 2"
+modifier_mon_pilgrims: "สุสานนักบุญ"
+modifier_mon_military_saints: "ดาบแห่งนักบุญ"
+modifier_mon_vision: "ความฝันของนักบุญ"
+modifier_mon_trade: "สดใหม่จากภูเขาสีดำ"
+modifier_mon_aus_military: "ปืนไรเฟิลออสเตรีย"
+modifier_mon_ser_united: "ชาติเซอร์เบียผู้ยิ่งใหญ่"
+mon_danilo_monarch: "ทรงพระเจริญ เจ้าชายดานิโล"
+modifier_another_saint: "นักบุญอีกองค์"
+mon_monarchy_enact_1: "ฉลองพระองค์ใหม่ของเจ้าชาย"
+mon_monarchy_enact_2: "ข่าวการอภิเษกสมรส"
+mon_monarchy_enact_3: "ผู้ปกครองผู้ไร้ศรัทธา"
+mon_monarchy_enact_4: "ผู้ปกครองผู้อธรรม"
+mon_devout_angry_2: "ไม่ได้โกรธ แค่ผิดหวัง"
+mon_devout_angry_3: "ผิดหวังอย่างมาก"
+mon_devout_angry_4: "พูดไม่ออก"
+mon_devout_angry_5: "ขาดหายไปอย่างเห็นได้ชัด"
+mon_wealthy_in_laws: "ญาติเขยผู้มั่งคั่ง"
+biljarda_modifier: "บิลิยาร์ดา"
+newly_built_biljarda_modifier: "สถานที่สำหรับปกครอง"
+mon_state_formation_9_effects_summary: "[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] จะเลือกว่าสถาปัตยกรรมของพระราชวังควรเน้นการทูต, ศาสนจักรและประชาชน, หรือแสนยานุภาพทางการทหาร"
+biljarda_table: "โต๊ะบิลเลียดอันยิ่งใหญ่"
+biljarda_relic: "กะโหลกของนักบุญฮาราลัมโบ"
+modifier_saints_skull: "นักบวชในพระราชวัง"
+biljarda_heads: "ศีรษะที่ใช้เป็นของตกแต่ง"
+mon_founded_schools: "บทเรียนที่เขียนมาอย่างดี"
+mon_trained_teachers: "ครูพิเศษ"
+mon_trained_fighters: "ฝึกฝนตั้งแต่เกิด"
+mon_ease_taxes: "ผ่อนปรนการเก็บภาษี"
+mon_convinced: "เจรจากับชนเผ่า"
+mon_threatened: "บีบบังคับชนเผ่า"
+mon_slow_taxes: "ยิ้มและพยักหน้าให้ชนเผ่า"
+mon_axes: "ขวานจามคนรวย ขวานจามคนจน"
+mon_changed_mind: "เอากลับคืนไป"
+mon_nice_save: "เปลี่ยนใจ"
+mon_good_guns: "ปืนดี"
+mon_cheap_guns: "ปืนถูก"
+mon_many_guns: "ปืนเยอะ"
+raid_target: "การปล้นสะดมของมอนเตเนโกร"
+goliath_slays_david_modifier: "โกลิอัทสังหารดาวิด"
+put_down_rebels_modifier: "กบฏถูกปราบปราม"
+put_down_rebels_savage: "กบฏป่าเถื่อน"
+saints_are_nice: "นักบุญช่างดี"
+mon_strong_backs: "แผ่นหลังอันแข็งแกร่ง"
+mon_solo: "ภูผาเดียวดาย"
+modifier_reliable_supply: "แหล่งอาวุธล้ำค่า"
+mon_appeals: "สตรีในอันตราย"
+modifier_montenegrin_aid_plus: "อ้อ การผลิตเหรียญกษาปณ์!"
+mon_can_fix_him: "นางสามารถแก้ไขเขาได้"
+biljarda_more_heads: "ศีรษะที่ใช้เป็นของตกแต่งมากขึ้น"
+mon_status_quo_confidence: "ความเป็นชายชาตรี"
+mon_boiz: "หนึ่งในพวกพ้อง"
+mon_freedom: "นักสู้เพื่อเสรีภาพมอนเตเนโกร"
+mon_war_forever: "สงครามไม่เคยสิ้นสุด"
+mon_freedom_all: "บทเพลงแห่งเสรีภาพ"
+mon_paradise: "ความปลาบปลื้มยินดีแห่งมอนเตเนโกร"
+mon_new_king: "กษัตริย์ผู้โด่งดัง"
+mon_new_king_legit: "ทรงพระเจริญ กษัตริย์"
+mon_new_king_prestige: "ราชอาณาจักรใหม่ผู้โด่งดัง"
+mon_new_king_morale: "เพื่อกษัตริย์และปิตุภูมิ"
+mon_disobedient_court: "ราชสำนักที่ไม่เชื่อฟัง"
+unemployement_birth_rate_countermodifier: "การว่างงานกลับสู่ภาวะปกติ"
+
+
+#Fixing bad merge
+modifier_scandalous_lover: "ชู้รักอื้อฉาว"
+modifier_well_known_tragedy: "โศกนาฏกรรมอันเลื่องลือ"
+modifier_withdrawn_from_the_public: "ถอนตัวจากที่สาธารณะ"
+modifier_royal_customs_respected: "ธรรมเนียมราชสำนักได้รับการเคารพ"
+modifier_xenophobic_backlash: "กระแสตีกลับจากการเกลียดกลัวชาวต่างชาติ"
+
+mon_no_dissidents: "ไม่ทนต่อคนทรยศ"
+
+#law_women_in_the_fields law variant
+law_women_in_the_fields: "สตรีในท้องทุ่ง"
+law_women_in_the_fields_desc: "การจัดการบทบาททางเพศที่หาได้ยาก โดยสตรีมีหน้าที่รับผิดชอบแรงงานและการเกษตรส่วนใหญ่ ทำให้บุรุษมีเวลาว่างมากขึ้นสำหรับสงครามและการปล้นสะดม"
+#law_chiefs_distribute_aid  law variant
+law_chiefs_distribute_aid: "ระบบอุปถัมภ์แบบเชฟ"
+law_chiefs_distribute_aid_desc: "ระบบที่หัวหน้าชนเผ่าแจกจ่ายเงินทุนให้กับสมาชิกครอบครัวที่ขัดสน ตลอดจนถึงศาสนจักรและกลุ่มติดอาวุธของพวกเขา"
+
+#custom loc
+custom_suitor: "ผู้หมายปอง"
+custom_suitors: "เหล่าผู้หมายปอง"
+custom_woman: "สตรี"
+custom_women: "เหล่าสตรี"
+
+#DIPLOMATIC PACTS:
+
+raiding_pact: "การปล้นสะดม"
+raiding_pact_desc: "ทหารจากประเทศหนึ่งจะปล้นสะดมอีกประเทศหนึ่งเพื่อทรัพยากร"
+raiding_pact_action_notification_name: "การปล้นสะดม!"
+raiding_pact_action_notification_desc: "พวกอนารยชนเหล่านั้นเอาอีกแล้ว!"
+raiding_pact_action_propose_name: "การปล้นสะดม"
+raiding_pact_action_break_name: "หยุดการปล้นสะดม"
+raiding_pact_pact_desc: "กลุ่มเล็ก ๆ จาก [SCOPE.GetRootScope.GetDiplomaticPact.GetFirstCountry.GetName] ทำการปล้นชิงและขโมยในอาณาเขตของ [SCOPE.GetRootScope.GetDiplomaticPact.GetSecondCountry.GetName] เป็นประจำ"
+raiding_pact_action_notification_break_name: "หยุดการปล้นสะดมแล้ว"
+raiding_pact_action_notification_break_desc: "พวกอนารยชนได้สติกลับคืนมาแล้ว"
+
+disapproval_pact: "ความไม่พอใจ"
+disapproval_pact_desc: "การปล้นสะดมและการล่าศีรษะของ #v มอนเตเนโกร#! เป็นเรื่องที่ #v $RUS$#! ยอมรับได้ยาก แม้ว่าชาติเล็ก ๆ นี้อาจรับใช้ผลประโยชน์ของรัสเซียในด้านอื่นก็ตาม"
+disapproval_pact_action_notification_name: "ความไม่พอใจ"
+disapproval_pact_action_notification_desc: "#v $RUS$#! ไม่พอใจการปล้นสะดมของ #v มอนเตเนโกร#!"
+disapproval_pact_action_propose_name: "ความไม่พอใจ"
+disapproval_pact_action_break_name: "ยุติความไม่พอใจ"
+disapproval_pact_pact_desc: "การปล้นสะดมและการล่าศีรษะของ #v มอนเตเนโกร#! เป็นเรื่องที่ #v $RUS$#! ยอมรับได้ยาก แม้ว่าชาติเล็ก ๆ นี้อาจรับใช้ผลประโยชน์ของรัสเซียในด้านอื่นก็ตาม"
+disapproval_pact_action_notification_break_name: "ยุติความไม่พอใจแล้ว"
+disapproval_pact_action_notification_break_desc: "#v $RUS$#! ยินดีที่เห็นการเคารพพรมแดนอย่างศิวิไลซ์มีผลบังคับใช้"
+treaty_name_rus_mon:1 "การคุ้มครองชาวคริสต์ออร์โธดอกซ์"
+
+
+#JE RAIDING and related
+
+#je_montenegrin_raiding text
+je_montenegrin_raiding: "การปล้นสะดม"
+je_montenegrin_raiding_reason: "ด้วยพื้นที่เพาะปลูกอันน้อยนิดและไม่มีอุตสาหกรรมใด ๆ ชนเผ่ามอนเตเนโกรจึงหันไป [concept_raiding] ดินแดนออตโตมันเพื่อความอยู่รอด \n\nในขณะที่ชนเผ่ามอนเตเนโกรจัดแสดงศีรษะที่ถูกตัดของชาวออตโตมันอย่างภาคภูมิใจ [SelectLocalization(SCOPE.sCountry('russia').IsValid, SCOPE.sCountry('russia').GetName, 'RUS')] ก็เริ่มมองกิจกรรมดังกล่าวในแง่ลบ \n\nในขณะเดียวกัน หากเราปล้นสะดมมากเกินไป [SelectLocalization(SCOPE.sCountry('ottoman').IsValid, SCOPE.sCountry('ottoman').GetName, 'dyn_c_ottoman_empire')] อาจใช้สิ่งนี้เป็นข้ออ้างในการดำเนินการเชิงรุกของตนเอง \n\n[concept_raiding]:\nเรากำลังได้รับ #v @money![GetPlayer.MakeScope.ScriptValue('raiding_income')]#! เนื่องจาก [concept_power_projection] ของกองทัพเราอยู่ที่ #v [SCOPE.GetRootScope.GetCountry.GetArmyPowerProjection|0]#! และ [concept_raiding_frequency] ที่ #v [Country.MakeScope.Var('raiding_intensity').GetValue]%#!.\n\nยิ่งเรามีรายได้จากการปล้นสะดมมากเท่าไหร่ [SelectLocalization(SCOPE.sCountry('ottoman').IsValid, SCOPE.sCountry('ottoman').GetName, 'dyn_c_ottoman_empire')] ก็ยิ่งมีแนวโน้มที่จะโต้กลับมากขึ้นเท่านั้น เว้นแต่พวกเขาจะอยู่ในภาวะสงคราม"
+je_montenegrin_raiding_amount: "[SCOPE.GetRootScope.GetCountry.GetCustom('je_montenegrin_raiding_amount')]"
+je_montenegrin_raiding_amount_display_max: "[concept_raiding] ทำให้เราได้รับ #g @money!+[GetPlayer.MakeScope.ScriptValue('raiding_income')]#! (สูงสุด)"
+je_montenegrin_raiding_amount_display: "[concept_raiding] ทำให้เราได้รับ #g @money!+[GetPlayer.MakeScope.ScriptValue('raiding_income')]#!"
+
+je_montenegrin_raiding_reason_rus1: "[SelectLocalization(SCOPE.sCountry('russia').IsValid, SCOPE.sCountry('russia').GetName, 'RUS')]"
+je_montenegrin_raiding_reason_rus2: "$RUS$"
+
+#JE raiding progress bar
+montenegrin_raiding_progress_bar: "ความกระตือรือร้นในการปล้นสะดม"
+montenegrin_raiding_progress_bar_desc: "[concept_raiding_frequency]: #v [JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)]%#!"
+#[SCOPE.GetRootScope.GetCountry.GetCustom('american_outlaw_gang')]
+montenegrin_raiding_stop_tt:1 "#b $MON$#! จะหยุด [concept_raiding]"
+#"The question is not whether to raid or not to raid, but rather how often we should raid, and how many heads should we bring back?"
+
+#JE raiding buttons
+je_montenegrin_raiding_increase_button: ""เอาศีรษะมาให้ข้าอีก!""
+je_montenegrin_raiding_increase_button_desc: "อนุญาตให้ชนเผ่าปล้นสะดมบ่อยขึ้น เพิ่ม [concept_raiding_frequency] ซึ่งจะเพิ่มรายได้ของเรา แต่จะทำลาย [concept_relations] กับ #v [SelectLocalization(SCOPE.sCountry('russia').IsValid, SCOPE.sCountry('russia').GetName, 'RUS')]#! และโดยเฉพาะอย่างยิ่ง #v [SelectLocalization(SCOPE.sCountry('ottoman').IsValid, SCOPE.sCountry('ottoman').GetName, 'dyn_c_ottoman_empire')]#!"
+mon_more_raiding_tt: "เราต้องรออย่างน้อยหนึ่งปีเพื่อเพิ่มการปล้นสะดมอีกครั้ง"
+mon_more_heads_tt: "เพิ่ม [concept_raiding_frequency] 25%"
+je_montenegrin_raiding_decrease_button: "ขัดขวางการปล้นสะดม"
+je_montenegrin_raiding_decrease_button_desc: "บังคับให้ชนเผ่าลดการปล้นสะดม ลด [concept_raiding_frequency] ลง 25% #v [SelectLocalization(SCOPE.sCountry('russia').IsValid, SCOPE.sCountry('russia').GetName, 'RUS')]#! จะชื่นชมก้าวนี้ที่นำไปสู่ความศิวิไลซ์กับ #v [SelectLocalization(SCOPE.sCountry('ottoman').IsValid, SCOPE.sCountry('ottoman').GetName, 'dyn_c_ottoman_empire')]#!"
+mon_less_raiding_tt: "เราต้องรออย่างน้อยหกเดือนเพื่อลดการปล้นสะดมอีกครั้ง"
+mon_discourage_raiding_tt: "ลด [concept_raiding_frequency] 25%"
+
+#If not longer bordering notification that raiding stops
+ notification_je_montenegrin_raiding_fail_name: "เรายุติการปล้นสะดม"
+ notification_je_montenegrin_raiding_fail_desc: "เนื่องจากไม่มีดินแดนติดกับออตโตมัน ชนเผ่าของเราจึงถูกบังคับให้หยุดการปล้นสะดม"
+ notification_je_montenegrin_raiding_fail_tooltip: "#header $notification_je_montenegrin_raiding_fail_name$#!\n$TOOLTIP_DELIMITER$\n$notification_je_montenegrin_raiding_fail_desc$"
+
+
+
+#JE RAIDING EVENTS
+
+#montenegrin_raiding.1
+montenegrin_raiding.1.t: "การตายของภราดร"
+montenegrin_raiding.1.d: "Smail-aga Čengić แห่ง [SelectLocalization(SCOPE.sCountry('ottoman').IsValid, SCOPE.sCountry('ottoman').GetName, 'dyn_c_ottoman_empire')] ได้ลวงนักปล้นของเราไปติดกับ! ภราดรของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetFullName] อยู่ในหมู่ผู้ล่วงลับนับไม่ถ้วนของเรา"
+#https://www.rastko.rs/knjizevnost/umetnicka/njegos/mountain_wreath.html#wreath Petar II Petrovic Njegos, The Mountain Wreath, Translated into English by Vasa D. Mihailovich
+montenegrin_raiding.1.f: "#italic ผู้คนของข้าหลับใหลลึกและไร้ชีวิต \nไร้มือผู้เป็นบิดามาเช็ดน้ำตาให้ข้า\nเหนือศีรษะข้า สรวงสวรรค์ปิดสนิท\nไม่ได้ยินเสียงร่ำไห้หรือคำอธิษฐานของข้าเลย#!\n\n–เพทาร์ที่ 2 เปโตรวิช-เนกอช, #italic The Mountain Wreath#!"
+montenegrin_raiding.1.a: "เราจะรวมเป็นหนึ่งในความโศกเศร้า"
+montenegrin_raiding.1.b: "ปล่อยให้คนตายฝังคนตาย เราต้องสร้างใหม่"
+mon_lost_men_tt: "#v [GetPlayer.MakeScope.ScriptValue('barracks_burned')]#! [GetBuildingType('building_barracks').GetName] จะถูกทำลาย และส่วนที่เหลือจะตกอยู่ในความระส่ำระสาย"
+
+#montenegrin_raiding.2
+montenegrin_raiding.2.t: "การโต้กลับของออตโตมัน"
+montenegrin_raiding.2.d: "ทหารจาก [SelectLocalization(SCOPE.sCountry('ottoman').IsValid, SCOPE.sCountry('ottoman').GetName, 'dyn_c_ottoman_empire')] มาถึงเพื่อก่อกวนผู้คนของเราและยุติการปล้นสะดมของเรา"
+montenegrin_raiding.2.f: ""จู่โจมโดยตรง ลูกชาย ไม่ต้องกลัว ไม่หยุดยั้ง นั่นเป็นวิธีเดียวที่จะหยุดพวกมัน" \n\n"ตรงเข้าไปในปืนใหญ่ของพวกมัน? ด้วยความเคารพ ท่านเชฟ มันจะดีกว่าถ้าล่อพวกมันเข้ามาในยอดเขา แล้วเซโรวิชจะลอบผ่านช่องเขาและปล้นขบวนสัมภาระของพวกมัน" \n\n"ไม่ พวกมันจะปล้นทุกอารามและฟาร์มที่ขวางหน้า พระเจ้าอาจอภัยให้เจ้าที่ปล่อยให้เรื่องนั้นเกิดขึ้น แต่ข้าไม่" \n\n"ท่านเชฟ ท่านอยากให้แผ่นดินหรือผู้คนหลั่งเลือดมากกว่ากัน?"" #\n\n–บทสนทนาระหว่างนายพลมอนเตเนโกรสองคน"
+montenegrin_raiding.2.a: "เผชิญหน้าพวกมันโดยตรง"
+montenegrin_raiding.2.b: "ใช้ผืนดินให้เป็นประโยชน์"
+montenegrin_raiding.2.c: "สิ้นหวังแล้ว! ยอมจำนนต่อราชสำนักออตโตมัน"
+
+#JE REBELS TO STATE
+
+#je_mon_state_formation
+je_mon_state_formation: "จากกบฏสู่ชาติ"
+je_mon_state_formation_reason: "ตระกูล Njegoš มุ่งมั่นที่จะสร้างชาติจากชนเผ่าที่รุนแรงที่ตั้งอยู่บนภูเขาเพื่อท้าทาย [SelectLocalization(SCOPE.sCountry('ottoman').IsValid, SCOPE.sCountry('ottoman').GetName, 'dyn_c_ottoman_empire')] โชคดีที่ [SelectLocalization(SCOPE.sCountry('russia').IsValid, SCOPE.sCountry('russia').GetName, 'RUS')] เตรียมพร้อมที่จะช่วยเพื่อนชาวคริสต์ออร์โธดอกซ์ โดยส่งความช่วยเหลือทางการเงิน ยิ่งเรารักษา [concept_relations] ได้ดีเท่าไร เราก็ยิ่งสามารถพึ่งพา [concept_russian_aid] ได้มากขึ้นเท่านั้น \n\nหากสามารถก่อตั้งรัฐเพียงในนามได้ และควบคุมการปล้นสะดมของชนเผ่าได้ มหาอำนาจอาจบังคับให้ [SelectLocalization(SCOPE.sCountry('ottoman').IsValid, SCOPE.sCountry('ottoman').GetName, 'dyn_c_ottoman_empire')] สละดินแดนและยอมรับเราเป็นชาติเอกราช"
+je_montenegrin_russian_aid_income: "เราได้รับ #g @money!+[GetPlayer.MakeScope.ScriptValue('russian_aid_income')]#! ใน [concept_russian_aid]"
+mon_rus_aid_stop_tt: "เราจะไม่ได้รับ [concept_russian_aid] อีกต่อไป"
+has_taxation_law_tt: "[ROOT.GetCountry.GetNameNoFlag] มี [concept_law] [GetLawGroup('lawgroup_taxation').GetName] ใด ๆ นอกเหนือจาก [GetLawType('law_consumption_based_taxation').GetName]"
+has_police_law_tt: "[ROOT.GetCountry.GetNameNoFlag] มี [concept_law] [GetLawGroup('lawgroup_policing').GetName] ใด ๆ"
+montenegrin_compromise_tt: "เหล่ามหาอำนาจจะเจรจากับ [SelectLocalization(SCOPE.sCountry('ottoman').IsValid, SCOPE.sCountry('ottoman').GetName, 'dyn_c_ottoman_empire')] เพื่อมอบดินแดนให้เรามากขึ้น แม้ว่าเราอาจต้องหยุดการปล้นสะดมก็ตาม"
+je_montenegrin_visit_moscow: "เยือนมอสโก"
+je_montenegrin_visit_moscow_desc: "[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] จะไปเยือน #v $RUS$#! เพื่อพัฒนา [concept_relations] และร้องขอการสนับสนุนเพิ่มเติมสำหรับแนวทางของเรา เราจะไม่สามารถผ่านกฎหมายใด ๆ ได้ในขณะที่ [ROOT.GetCountry.GetRuler.GetSheHe] ไม่อยู่"
+je_montenegrin_make_saint: "สถาปนาบรรพบุรุษเป็นนักบุญ"
+je_montenegrin_make_saint_desc: "ด้วยการสถาปนาเพทาร์ที่ 1 บรรพบุรุษของ [ROOT.GetCountry.GetRuler.GetHerHis] ให้เป็นนักบุญ [ROOT.GetCountry.GetRuler.GetFullName] สามารถสร้างความชอบธรรมให้กับการปกครองของ [ROOT.GetCountry.GetRuler.GetHerHis] และการผ่านกฎหมายได้ดีขึ้น"
+mon_visited_moscow_tt: "[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] จะได้รับประโยชน์จากการเยือนรัสเซียเพียงทศวรรษละครั้งเท่านั้น"
+mon_visiting_moscow_tt: "[ROOT.GetCountry.GetRuler.GetFullName] ไม่ควรอยู่ต่างประเทศ หรือติดภารกิจอื่นใด"
+biljarda_built_tt: "[ROOT.GetCountry.GetNameNoFlag] [Concept('concept_decision', 'สร้างบิลิยาร์ดาแล้ว')]"
+
+#mon_state_formation.1
+mon_state_formation.1.t: "ชีวิตใหม่"
+mon_state_formation.1.d: "เหล่ามหาอำนาจได้เจรจาให้ [SelectLocalization(SCOPE.sCountry('ottoman').IsValid, SCOPE.sCountry('ottoman').GetName, 'dyn_c_ottoman_empire')] คืนดินแดนมาตุภูมิบางส่วนแก่เรา หากเราตกลงที่จะหยุดการปล้นสะดม"
+mon_state_formation.1.f: ""เขาใฝ่ฝันถึงการสถาปนาจักรวรรดิแห่งชาติอันยิ่งใหญ่ โดยมีศูนย์กลางอยู่ที่มอนเตเนโกร... ความทะเยอทะยานเช่นนี้ไม่ถือเป็นความบ้าคลั่งดอกหรือ? คนวิกลจริตจะจุดประกายไฟที่อาจแผดเผาทั้งโลกให้ลุกเป็นไฟโดยไม่ต้องรับโทษได้อย่างไร?"\n\n–ผู้ไม่ประสงค์ออกนาม, #italic Ost Deutsche Post #!"
+mon_state_formation.1.a: "รับข้อตกลง"
+mon_state_formation.1.b: ""ยอมตายดีกว่าสันติ!""
+mon_state_formation.1.c: "แน่นอน เราจะ #italic หยุด#! การปล้นสะดม (อย่างแน่นอน)"
+mon_stop_raiding_deal_tt: "เราตกลงที่จะหยุดการปล้นสะดม ลดรายได้ของเราลง #r @money!-[GetPlayer.MakeScope.ScriptValue('raiding_income')]#!"
+mon_stop_aid_deal_tt: "เพื่อทดแทน [concept_russian_aid] #v $RUS$#! จะให้เงินทุนในการก่อตั้งคลังของรัฐของเรา โดยมอบ #g @money!1000#! จาก [concept_budget_minting] ให้เราอย่างถาวร:"
+mon_stop_aid_nodeal_tt: "#v $RUS$#! จะยุติ [concept_russian_aid] แต่เราจะไม่หยุด [concept_raiding]"
+mon_stop_aid_liars_tt: "เราจะ #v ไม่#! หยุดการปล้นสะดม"
+russia_no_longer_guarantor_tt: "$RUS$ จะไม่รับประกันเอกราชของเราอีกต่อไป"
+no_more_raids_for_a_while: "[SelectLocalization(SCOPE.sCountry('ottoman').IsValid, SCOPE.sCountry('ottoman').GetName, 'dyn_c_ottoman_empire')] ไม่ควรโต้กลับการปล้นสะดมของเราอีกเป็นเวลาอย่างน้อย #v 10#! ปี"
+
+#Russian Visit
+mon_state_formation.2.t: "การเยือนรัสเซีย"
+mon_state_formation.2.d: "หลังจากรอวีซ่านานพอสมควร [ROOT.GetCountry.GetRuler.GetFullName] ก็ได้รับอนุญาตให้เยือนมอสโก ที่ซึ่ง [ROOT.GetCountry.GetRuler.GetSheHe] สามารถรวบรวมความเห็นใจต่ออุดมการณ์ของเราได้"
+#Russian Envoy Ozeretskovsky, report to St Petersburg. pg 202 Realm of the Black Mountain
+mon_state_formation.2.f: ""วุฒิสมาชิก, กัปตัน, Gvardija, Perjanici, ทั้งหมดรอการพยักหน้าของ [ROOT.GetCountry.GetRuler.GetHerHis] ข้าไม่เชื่อว่าจะมีประเทศอื่นใดในโลกที่คำสั่งของผู้ปกครองจะถูกปฏิบัติตามอย่างแม่นยำและรวดเร็วเช่นนี้ ตั้งแต่ระดับต่ำสุดไปจนถึงสูงสุด" \n\n–ทูตรัสเซีย Ozeretskovsky, รายงานไปยังเซนต์ปีเตอร์สเบิร์ก \n\n"ข้าได้ยินมาว่า เป็นนักบวชที่ไม่ค่อยเหมือนนักบวชเท่าไหร่" \n"ข้าชื่นชม [ROOT.GetCountry.GetRuler.GetHerHim] ไม่มีบิชอปคนไหนที่มีเพลงดาบที่ยอดเยี่ยมกว่านี้อีกแล้ว" \n"ใช่ เหล่าสตรีที่โรงเตี๊ยมก็พูดเช่นนั้น"" #\n\n\–ข่าวลือในถนนมอสโก"
+mon_state_formation.2.a: "ภารกิจทางการทูตล้วน ๆ"
+mon_state_formation.2.b: "อย่างน้อยก็ไปเยือนเซนต์บาซิล"
+
+#make Saint
+mon_state_formation.3.t: "นักบุญองค์ใหม่"
+mon_state_formation.3.d: "เพทาร์ที่ 1 ได้รับการสถาปนาเป็นนักบุญอย่างเป็นทางการตามคำสั่งของ [ROOT.GetCountry.GetRuler.GetFullName] และศาสนจักรออร์โธดอกซ์เซอร์เบีย"
+mon_state_formation.3.f: ""เขาทำปาฏิหาริย์อะไรกันแน่?" \n"ตอนที่พ่อข้าถูกชาวเติร์กตัดหัว เพทาร์ที่ 1 ชุบชีวิตเขากลับมา" \n"เขาไม่ได้ทำ!" \n"อืม อาจจะไม่ใช่พ่อข้า แต่เป็นเพื่อนของเขา" \n"มันไม่สำคัญหรอก เราไม่ใช่ชาวอิตาลีที่ชอบเล่นใหญ่ นักบุญของเราไม่ต้องการปาฏิหาริย์" \n"แต่ปาฏิหาริย์ก็ดีนะ" \n"ลุงข้าเห็นเขาในความฝัน นับไหม? มีจักรวรรดิเซอร์เบียอันยิ่งใหญ่ ยึดคอนสแตนติโนเปิลกลับคืนมา" \n"จักรวรรดิเหรอ? ให้ข้ามีอาหารดี ๆ กินวันละมื้อก่อน แล้วค่อยมาคุยเรื่องจักรวรรดิ" \n"เอาจริง ๆ นะ ท่านเชฟ เราไม่ได้ถูกปกครองโดยพวกเติร์ก นั่นยังไม่เป็นปาฏิหาริย์พออีกหรือ?"""
+mon_state_formation.3.a: "ต้อนรับผู้แสวงบุญสู่สุสานของเขา"
+mon_state_formation.3.b: "เน้นย้ำถึงวิสัยทัศน์ของเขาที่มีต่อ [ROOT.GetCountry.GetNameNoFlag]"
+mon_state_formation.3.c: ""ปาฏิหาริย์ที่ยิ่งใหญ่ที่สุดอยู่บนสนามรบ""
+
+
+#Regain Austrian Coast JE
+
+je_mon_austria_alliance: "เปลี่ยนแนวทาง"
+je_mon_austria_alliance_reason: "[SelectLocalization(SCOPE.sCountry('austria').IsValid, SCOPE.sCountry('austria').GetName, 'AUS')] ยอมรับว่าถือครองดินแดนชายฝั่งที่เป็นของเราโดยชอบธรรม อย่างไรก็ตาม พวกเขายืนกรานที่จะกันอิทธิพลของ [SelectLocalization(SCOPE.sCountry('russia').IsValid, SCOPE.sCountry('russia').GetAdjective, 'russian')] ออกไปจากทะเลเมดิเตอร์เรเนียน \n\nหากเราสามารถโน้มน้าวชาวออสเตรียว่าเราได้แตกหักกับภราดรออร์โธดอกซ์ [SelectLocalization(SCOPE.sCountry('russia').IsValid, SCOPE.sCountry('russia').GetAdjective, 'russian')] ของเราแล้ว พวกเขาอาจถูกชักจูงให้คืนชายฝั่งอันล้ำค่าของเรา"
+je_mon_austria_status_desc: "[concept_relations] กับ [SelectLocalization(SCOPE.sCountry('austria').IsValid, SCOPE.sCountry('austria').GetName, 'AUS')] อยู่ที่ [SCOPE.sCountry('austria').GetRelationsWithDesc( GetPlayer )]"
+raiding_income_greater_tt: "รายได้ของเราจาก [concept_raiding] ต้องน้อยกว่า @money!+700"
+
+ notification_je_mon_austria_alliance_fail_name: "[SelectLocalization(SCOPE.sCountry('austria').IsValid, SCOPE.sCountry('austria').GetName, 'AUS')] ถอนข้อเสนอ"
+ notification_je_mon_austria_alliance_fail_desc: "หลังจากเหตุการณ์ล่าสุด [SelectLocalization(SCOPE.sCountry('austria').IsValid, SCOPE.sCountry('austria').GetNameNoFlag, 'AUS')] ไม่เต็มใจที่จะพิจารณาคืนท่าเรือของเราให้เราอีกต่อไป"
+ notification_je_mon_austria_alliance_fail_tooltip: "#header $notification_je_mon_austria_alliance_fail_name$#!\n$TOOLTIP_DELIMITER$\n$notification_je_mon_austria_alliance_fail_desc$"
+
+#Austria hands back coast event
+mon_state_formation.4.t: "ชายฝั่งมอนเตเนโกร"
+mon_state_formation.4.d: "เรือของมอนเตเนโกรล่องเรือในทะเลเมดิเตอร์เรเนียนอีกครั้งจากเมืองท่า #v Cattaro#! ซึ่งพันธมิตรใหม่ของเรา [SelectLocalization(SCOPE.sCountry('austria').IsValid, SCOPE.sCountry('austria').GetName, 'AUS')] คืนให้เรา"
+mon_state_formation.4.f: ""ช่างใจกว้างเสียนี่กระไร ที่สหายของเราคืนสิ่งที่เป็นของเรามาโดยตลอด?" \n\n"ดื่มฉลอง! ข้าสาบานว่าข้าเป็นชายเพียงคนเดียวจากภูเขาที่รู้วิธีผูกเงื่อน และให้ตายสิ มันดีจริง ๆ ที่ได้มีประโยชน์"\n"รีบรินมาเลย เจ้าก็รู้ว่ามีชาวเซิร์บดี ๆ หลายพันคนอยู่ภายใต้การยึดครองของออสเตรีย ใช่หรือไม่? ตอนนี้พวกเขาอยู่กับเราแล้ว พร้อมกับเรือของพวกเขา"\n"อืม ใช่ เพื่อพวกเขา! และเพื่อสุขภาพของเจ้า!"\n"เพื่อมอนเตเนโกร! และเพื่อเจ้าจะได้ไม่เที่ยวอวดอ้างตัวเองว่าเป็นกะลาสีเพียงคนเดียวของเรา"\n"อืมม ไม่ใช่คนเดียว ไม่ใช่หรอก แค่เป็นคนที่รู้สึกขอบคุณที่สุดเท่านั้น""
+mon_state_formation.4.a: "ต้อนรับพ่อค้าทั่วโลกสู่ [ROOT.GetCountry.GetNameNoFlag]"
+mon_state_formation.4.b: "สรรเสริญ [SelectLocalization(SCOPE.sCountry('austria').IsValid, SCOPE.sCountry('austria').GetName, 'AUS')] ในระดับนานาชาติ"
+mon_state_formation.4.c: "ขออาวุธจากสหายใหม่ของเรา"
+
+#Serbia and Mon join JE
+je_mon_serb_unity: "เซอร์เบียและมอนเตเนโกร"
+je_mon_serb_unity_reason: "ผู้คนของ [SCOPE.sCountry('montenegro').GetNameNoFlag] มองว่าตนเองเป็นชาวเซิร์บที่พลัดพรากจากภราดรใน [SelectLocalization(SCOPE.sCountry('serbia').IsValid, SCOPE.sCountry('serbia').GetName, 'SER')] อย่างน่าเศร้าโดย [SelectLocalization(SCOPE.sCountry('ottoman').IsValid, SCOPE.sCountry('ottoman').GetName, 'dyn_c_ottoman_empire')] ผู้กดขี่ \n\nหากทั้งสองรัฐเป็นอิสระและมีพรมแดนร่วมกัน พวกเขาสามารถรวมเป็นหนึ่งชาติเซอร์เบียผู้ยิ่งใหญ่ได้"
+mon_serb_unite_tt: "[SCOPE.sCountry('montenegro').GetNameNoFlag] และ [SelectLocalization(SCOPE.sCountry('serbia').IsValid, SCOPE.sCountry('serbia').GetName, 'SER')] จะมีโอกาสรวมเป็นชาติเดียว เราจะต้องเลือกว่าจะใช้กฎหมายและผู้นำของชาติใด"
+
+mon_state_formation.5.t: "เซอร์เบียและมอนเตเนโกร"
+mon_state_formation.5.d: "ด้วยพรมแดนที่ใช้ร่วมกัน รัฐอิสระของเรามีโอกาสที่จะรวมชาวเซิร์บเป็นชาติเดียวกันอีกครั้ง"
+mon_state_formation.5.f: "“พวกเขากล่าวว่ามอนเตเนโกรก่อตั้งโดยอัศวินชาวเซิร์บที่หลงทางท่ามกลางการสังหารหมู่ในสมรภูมิโคโซโว เดินทางมายังภูเขาสีดำ และยึดมันไว้จากพวกเติร์ก ลูกหลานของพวกเขาสู้ต่อ และลูกหลานของพวกเขา และลูกหลานของพวกเขา... ดังนั้นชาวมอนเตเนโกรจึงยึดภูเขามานานหลายศตวรรษ ไม่เคยกลัวที่จะลงมาช่วยเหลือเพื่อนชาวคริสต์ บัดนี้ ในที่สุด การต่อสู้ก็พลิกผัน และอัศวินผู้กล้าหาญเหล่านั้นผู้ไม่เคยยอมแพ้ สามารถกลับเข้าร่วมกับกองทัพหลักได้อีกครั้ง บางทีอาจเพื่อนำทัพ จนกว่าการต่อสู้จะจบลงด้วยความตายหรือชัยชนะ!”"
+mon_state_formation.5.a: "เราคือมอนเตเนโกร"
+mon_annexes_ser_tt: "เราจะใช้ผู้ปกครองและกฎหมายของ [SCOPE.sCountry('montenegro').GetNameNoFlag]"
+mon_state_formation.5.b: "เราคือเซอร์เบีย"
+ser_annexes_mon_tt: "เราจะใช้ผู้ปกครองและกฎหมายของ [SelectLocalization(SCOPE.sCountry('serbia').IsValid, SCOPE.sCountry('serbia').GetName, 'SER')]"
+mon_state_formation.5.c: "เราคือเซอร์เบียและมอนเตเนโกร"
+mon_annexes_ser_mon_tt: "เราจะใช้ผู้ปกครองและกฎหมายของเรา แต่เปลี่ยนชื่อชาติเป็น #v เซอร์เบียและมอนเตเนโกร#!"
+mon_state_formation.5.e: "หนึ่งประชาชน แต่สองรัฐ"
+mon_annexes_not_tt: "เราจะยังคงเป็นชาติที่แยกจากกัน"
+
+
+mon_state_formation.6.t: "การสิ้นพระชนม์ของเจ้าชายกวี"
+mon_state_formation.6.d: "[SelectLocalization(SCOPE.sCharacter('petar').IsValid, SCOPE.sCharacter('petar').GetFirstName, 'Petar2')] สิ้นพระชนม์ด้วยวัณโรค [SCOPE.sCharacter('danilo').GetFullName] ขึ้นครองบัลลังก์ แม้ว่า [SCOPE.sCharacter('betrayer').GetFirstName] ลุงของเขาจะพยายามขัดขวางการสืบราชบัลลังก์ก็ตาม"
+mon_state_formation.6.d2: "[SelectLocalization(SCOPE.sCharacter('petar').IsValid, SCOPE.sCharacter('petar').GetFirstName, 'Petar2')] สิ้นพระชนม์ [SCOPE.sCharacter('danilo').GetFullName] ขึ้นครองบัลลังก์ แม้ว่า [SCOPE.sCharacter('betrayer').GetFirstName] ลุงของเขาจะพยายามขัดขวางการสืบราชบัลลังก์ก็ตาม"
+mon_state_formation.6.d3: "[SelectLocalization(SCOPE.sCharacter('petar').IsValid, SCOPE.sCharacter('petar').GetFirstName, 'Petar2')] สิ้นพระชนม์ด้วยวัณโรค [SCOPE.sCharacter('danilo').GetFullName] ขึ้นครองบัลลังก์"
+mon_state_formation.6.d4: "[SelectLocalization(SCOPE.sCharacter('petar').IsValid, SCOPE.sCharacter('petar').GetFirstName, 'Petar2')] สิ้นพระชนม์ [SCOPE.sCharacter('danilo').GetFullName] ขึ้นครองบัลลังก์"
+mon_state_formation.6.f: "#italic โอ้ ขอเพียงดวงตาคู่นี้ของข้าได้เห็น \nมอนเตเนโกรได้สิ่งที่สูญเสียไปกลับคืนมา! \nเมื่อนั้นข้าคงประจักษ์แก่ใจ... \nดวงวิญญาณของข้าคงเปี่ยมสุขโดยแท้ \nดุจดั่งอรุณรุ่งอันเงียบสงบในฤดูใบไม้ผลิ \nเมื่อสายลมทะเลและแม้แต่เมฆาทมิฬ \nหลับใหลอยู่บนอกแห่งท้องทะเล#! \n\n เพทาร์ที่ 2 เปโตรวิช-เนกอช, #italic The Mountain Wreath#!"
+mon_state_formation.6.a: "สถาปนา [SCOPE.sCharacter('petar').GetFirstName] เป็นนักบุญ"
+mon_state_formation.6.b: "[SCOPE.sCharacter('danilo').GetFirstName] จะสถาปนาตนเองเป็นกษัตริย์"
+mon_state_formation.6.c: "ขอให้เรารวมเป็นหนึ่งในความโศกเศร้า"
+mon_state_formation.6.e: "เราจะไม่ให้ที่พักพิงแก่ผู้เห็นต่างในเวลานี้ หรือตลอดไป"
+forgive_betrayer_tt: "[SCOPE.sCharacter('betrayer').GetFirstName] ได้รับการอภัยโทษ"
+danilo_dresses_like_a_prince_tt: "[SCOPE.sCharacter('danilo').GetFirstName] จะดูแลเป็นการส่วนตัวให้ [concept_law] [GetLawType('law_monarchy').GetName] ผ่าน หากเราเริ่มบังคับใช้"
+
+
+mon_state_formation.7.t: "เป็นบิชอปน้อยลง เป็นเจ้าชายมากขึ้น"
+mon_state_formation.7.d: "[SCOPE.sCharacter('danilo').GetFullName] ปรารถนาที่จะเป็นที่รู้จักในฐานะกษัตริย์ แต่ [SCOPE.gsInterestGroup('devout').GetName] ยืนกรานที่จะเรียกเขาว่าบิชอป เขาสงสัยว่าจะพิสูจน์ว่าพวกเขาคิดผิดได้อย่างไรดีที่สุด"
+mon_state_formation.7.f: ""ท่านพ่อ เป็นไปได้หรือไม่ที่จะสารภาพบาปแทนผู้อื่น?" \n"ดานิโลไปทำอะไรมาอีกแล้วล่ะ?" \n"คือ... เริ่มจากเขาขาดพิธีบวชของตัวเอง–" \n"อีกแล้วเหรอ? พรุ่งนี้ข้าจะลากเขาไปที่แท่นบูชาด้วยตัวเอง" \n"โอ้ ท่านพ่อ ท่านไม่เข้าใจ เขาไม่ได้หยุดแค่นั้น""
+mon_state_formation.7.a: "บิชอปไม่ลืมที่จะสวมชุดประกอบพิธี"
+mon_state_formation.7.b: "บิชอปไม่แต่งงาน"
+mon_state_formation.7.c: "บิชอปไม่อุปถัมภ์สตรีทำงาน"
+mon_state_formation.7.e: "บิชอปไม่ดื่มเลือดจากศีรษะเติร์กที่ถูกตัด"
+mon_state_formation.7.g: "บิชอปไม่วางแผนที่จะทำทั้งหมดนี้ในวันเดียวกัน"
+danilo_will_get_married_tt: "[SCOPE.sCharacter('danilo').GetFullName] เริ่มค้นหาเจ้าสาวที่เหมาะสม"
+
+
+mon_state_formation.8.t: "[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ต้องการภรรยา"
+mon_state_formation.8.d: "พิธีอภิเษกสมรสกำลังจะเริ่มขึ้น และทั่วทั้ง [ROOT.GetCountry.GetNameNoFlag] ต่างสงสัยว่า [SCOPE.sCharacter('danilo').GetFullName] ได้เลือกผู้ใดเป็นเจ้าสาวของเขา"
+mon_state_formation.8.d2: "บัดนี้ [SCOPE.sCharacter('danilo').GetFullName] เป็น [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] แล้ว ก็ถึงเวลาที่ [ROOT.GetCountry.GetRuler.GetHerHim] จะต้องเลือกภรรยา"
+mon_state_formation.8.f: ""จอมพล มาร์มูลา! งานแต่งงานนั่นเป็นอย่างไรบ้าง? พวกชนเผ่าบนภูเขาแสดงฝีมือได้ดีหรือไม่?"\n\n"แม่สาวน้อยผู้น่าสงสารคนนั้นหน้าซีดเผือดราวกับผีตอนที่เราคุ้มกันเธอขึ้นมาจากท่าเรือ และใครล่ะจะไปโทษเธอได้? ลองจินตนาการถึงการเป็นเจ้าหญิงท่ามกลางฝูงหมาป่าเหล่านี้สิครับ ทว่าหลังจากกล่าวคำปฏิญาณเสร็จได้ไม่นาน เธอก็เริ่มพูดภาษาของพวกเขา สั่งให้คนไปขนข้าวของของเธอ ดื่มเหล้ายังกับอูฐ และสบถสาปแช่งราวกับกะลาสีเรือ ผู้ชายบางคนไม่ชอบใจนัก แต่เธอไม่ยอมอ่อนข้อให้ใครเลย หาก [SCOPE.sCharacter('danilo').GetFirstNameNoFormatting] ไม่ระวังตัวล่ะก็ ไม่ช้าเธอคงจะได้คุมค่ายแห่งนี้ และในที่สุดพวกเราก็จะได้มีใครสักคนที่คุยด้วยเหตุผลรู้เรื่องเสียที""
+mon_state_formation.8.f2: ""ข้าไม่เคยเห็นความป่าเถื่อนเช่นนี้มาก่อน! [SCOPE.sCharacter('danilo').GetPrimaryRoleTitle] [SCOPE.sCharacter('danilo').GetFirstNameNoFormatting] ปรากฏตัว แต่งกายสำหรับสงครามมากกว่างานแต่งงาน อวดอ้างเกี่ยวกับบ้านที่เขาไปเยือนเมื่อคืนก่อน ทหารม้านำศีรษะที่เพิ่งถูกตัดสด ๆ จากการปล้นพวกเติร์กมาให้เขา และดานิโลก็ตะโกนว่า 'อย่างที่ข้าสัญญาไว้!' จากนั้นเขาก็ – สวรรค์โปรดอภัย – ดื่มจากคอที่หยดเลือด ท่ามกลางเสียงหัวเราะของคนของเขา ในที่สุดสายตาก็จับจ้องไปที่หญิงสาวผู้น่าสงสารที่เราพาขึ้นมาจากท่าเรือเพื่อแต่งงานกับอสูรตนนี้ เธอกล้าหาญกว่าชายใด ๆ ของข้า ก้าวไปข้างหน้า และนักบวช – ทั้งที่ถูกปืนจ่อและคัดค้านตลอดเวลา – ก็ทำพิธีแต่งงานให้พวกเขาก่อนที่สายพระเนตรอันละอายของพระเจ้า... ข้าหวังเป็นอย่างยิ่งว่าจะไม่ถูกส่งกลับไปยังคาบสมุทรบอลข่านอีก""
+mon_state_formation.8.a: "แต่งงานกับเจ้าหญิงคลีโอพัตรา คาราดอร์เดวิช จากเซอร์เบีย เพื่อหน้าที่"
+mon_state_formation.8.b: "แต่งงานกับบารอนเนสอนาสตาเซีย วอน ซินา จากเวียนนา เพื่อเงิน"
+mon_state_formation.8.c: "แต่งงานกับดารินกา คเวคิช จากตริเอสเต เพื่อความรัก"
+
+
+mon_state_formation.9.t: "การสร้างบิลยาร์ดา (Biljarda)"
+mon_state_formation.9.d: "[ROOT.GetCountry.GetRuler.GetFullName] ได้สั่งให้ก่อสร้างที่พักอาศัยขนาด 25 ห้อง พร้อมด้วยหอคอยป้องกันทรงกลม เหล่าปรมาจารย์ผู้สร้างต้องการทราบว่าจะเน้นสิ่งใดในการตกแต่งพระราชวัง"
+mon_state_formation.9.f: ""บนโขดหิน เหนือคอนแวนต์ทันที มีหอคอยทรงกลม เจาะช่องยิงปืน แต่ไม่มีปืนใหญ่ บนนั้นข้านับศีรษะของชาวเติร์กได้ยี่สิบหัว ปักอยู่บนเสา รอบเชิงเทิน ถ้วยรางวัลแห่งชัยชนะของมอนเตเนโกร... ช่างเป็นภาพที่แปลกประหลาดในดินแดนคริสเตียน และในบริเวณใกล้เคียงกับคอนแวนต์และพระราชวังของบิชอป"\n\n–จอห์น การ์ดเนอร์ วิลคินสัน, ผู้มาเยือนมอนเตเนโกร"
+mon_state_formation.9.a: "ให้ชายฉกรรจ์บางคนแบกโต๊ะบิลเลียดขึ้นมาจากทะเล"
+mon_state_formation.9.b: "อวยพรโบสถ์ด้วยชิ้นส่วนกะโหลกของนักบุญฮาราลัมโบส"
+mon_state_formation.9.c: "ทำไมถึงปักหัวไว้แค่บนหอคอย? เอาไปไว้ในทุกห้องเลย!"
+
+mon_state_formation.10.t: "[SCOPE.sCharacter('danilo').GetPrimaryRoleTitle] [SCOPE.sCharacter('danilo').GetFullName] ถูกลอบสังหาร"
+mon_state_formation.10.d: "[ROOT.GetCountry.GetRuler.GetFullName] ถูกยิงเสียชีวิตขณะเสด็จเยือนชายฝั่ง [SCOPE.sCharacter('nikola').GetFullName] ขึ้นครองบัลลังก์"
+mon_state_formation.10.f: ""โทดอร์ คาดิช เป็นมือสังหาร ยิงเขาทีนั่น ภรรยาของเขานำเขาเข้าไปข้างในและพยายามพยาบาลเขาให้หาย โดยไม่ไว้วางใจผู้ใด เขาหายไปหลายวัน พวกเราจึงไปที่ท่าเรือ รู้ไหม? ถามว่าพวกมันทำบ้าอะไรกับเชฟของเรา เมื่อในที่สุดเรารู้ว่าเขาตายแล้ว พวกออสเตรียก็ยิงปืนใหญ่สลุต และทั้งเมืองก็ออกมาตามท้องถนนเพื่อฟังข่าว บ้างก็ว่านี่เป็นสัญญาณว่าผู้บุกรุกกำลังมา บ้างก็เชื่อว่าศัตรูอยู่ที่นี่แล้ว""
+mon_state_formation.10.a: "ศัตรูอยู่ภายใน ให้ผู้ภักดีพิสูจน์ตนเอง!"
+mon_state_formation.10.b: "เป็นฝีมือของ [SelectLocalization(SCOPE.sCountry('austria').IsValid, SCOPE.sCountry('austria').GetName, 'AUS')] อย่างชัดเจน"
+mon_state_formation.10.c: ""[SCOPE.sCharacter('danilo').GetFirstName] ตายอย่างคนบาป แต่ยังมีความหวังสำหรับ [SCOPE.sCharacter('nikola').GetFirstName]""
+
+#First Schools Event
+mon_state_formation.11.t: "โรงเรียนแห่งแรก"
+mon_state_formation.11.d: "[ROOT.GetCountry.GetRuler.GetFullName] ได้ดูแลการจัดตั้งโรงเรียนแห่งแรกในมอนเตเนโกรเป็นการส่วนตัว"
+mon_state_formation.11.f: ""ข้าจำได้เมื่อ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ต้อนรับเราเข้าสู่ชั้นเรียน เราไม่รู้ด้วยซ้ำว่าหนังสือคืออะไร ไม่ต้องพูดถึงโรงเรียน แม้แต่นักบวชก็อ่านไม่ออก แต่ชายผู้นี้ สำหรับการพูดถึงความกล้าหาญและสงครามทั้งหมดของเขา เขาก็ชอบจินตนาการว่าตัวเองเป็นกวี – หรือลูกชายของกวี เขาพูดถึงสิ่งต่าง ๆ เช่นชาติ ความภาคภูมิใจ ข้าไม่รู้ว่าเกิดอะไรขึ้น แต่ข้าจำได้ว่ารู้สึกว่ามีบางอย่างกำลังเริ่มต้นขึ้น ที่ข้าได้เป็นส่วนหนึ่งของสิ่งที่ยิ่งใหญ่กว่า หน่ออ่อนแรกของต้นไม้ในสวนที่จะไม่มีวันตาย""
+mon_state_formation.11.a: "[ROOT.GetCountry.GetRuler.GetSheHe|U] ควรจัดหลักสูตร"
+mon_state_formation.11.b: "[ROOT.GetCountry.GetRuler.GetSheHe|U] สามารถฝึกฝนครูเพิ่มเติมได้เป็นการส่วนตัว"
+mon_school_helper: "สิ่งนี้จะเพิ่มอัตราการรู้หนังสือของชาติอย่างมีนัยสำคัญเมื่อเวลาผ่านไป"
+mon_state_formation.11.c: "[ROOT.GetCountry.GetRuler.GetSheHe|U] จะดูแลให้เด็ก ๆ เรียนรู้ที่จะต่อสู้"
+#Taxes?
+
+#Taxes?
+mon_state_formation.12.t: "ภาษี?"
+mon_state_formation.12.d: "หลังจากสังหารคนเก็บภาษีออตโตมันมาหลายปี ผู้คนของ [ROOT.GetCountry.GetNameNoFlag] ก็ต่อต้านแนวคิดเรื่องการเสียภาษี แม้ว่าเงินจะไปเข้า [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ก็ตาม"
+mon_state_formation.12.f: ""งั้น [ROOT.GetCountry.GetRuler.GetSheHe] ก็กำลังปล้นเราน่ะสิ?" \n"ไม่ [ROOT.GetCountry.GetRuler.GetSheHe] กำลัง #italic เก็บภาษี#! เรา" \n"มันต่างกันยังไง?" \n"อืม ภาษีจะถูกใช้เพื่อประโยชน์ของเรา" \n"งั้นพวกเขาจะให้แป้งเรา หรือซ่อมหลังคาให้เราเหรอ?" \n"ไม่... นี่แน่ะ ถ้าเราไม่จ่าย ทหารติดอาวุธจะมาและ–" \n"งั้น [ROOT.GetCountry.GetRuler.GetSheHe] #italic ก็กำลัง#! ปล้นเราน่ะสิ!""
+mon_state_formation.12.a: "ตกลงที่จะค่อย ๆ ผ่อนปรนภาษี"
+mon_state_formation.12.b: "รับฟังข้อกังวลของทุกคน"
+mon_state_formation.12.c: "ข่มขู่ทุกคนที่ต่อต้าน"
+mon_state_formation.12.e: ""ไม่ ไม่ใช่ภาษี ข้าบอกว่าขวาน!""
+#first arms
+
+#first arms
+mon_state_formation.13.t: "เป้าหมายที่แท้จริง"
+mon_state_formation.13.d: "ผู้คนของ [ROOT.GetCountry.GetNameNoFlag] ภูมิใจอย่างยิ่งกับ [SCOPE.sBuilding('arms').GetName] แห่งแรกของพวกเขา"
+mon_state_formation.13.f: "#italic เจเฟอร์ดาร์ของข้า เก่าแต่ดี ข้าคร่ำครวญมากกว่า \nแขนของข้าเองหากมันถูกตัดออกไป \nข้าคร่ำครวญถึงมันดั่งลูกชายคนเดียวของข้า \nข้าคร่ำครวญถึงมันดั่งพี่น้องของข้าเอง \nเพราะมันเป็นปืนเหนือปืนทั้งปวง \nมันนำโชคดีมาให้ และมันก็ร้ายกาจนัก \nไม่ต้องทำความสะอาดหรือดูแลมันเลย \n มันเป็นเหมือนกระจกเงาที่ส่องประกายอยู่เสมอ \n เมื่อมันถูกยิง เจ้าจะจำมันได้ \n แม้ท่ามกลางปืนกระบอกอื่นนับพัน#! \n\n–เพทาร์ที่ 2 เปโตรวิช-เนกอช, #italic The Mountain Wreath#!"
+mon_state_formation.13.a: "สร้างปืนดี ๆ"
+mon_state_formation.13.b: "สร้างปืนราคาถูก"
+mon_state_formation.13.c: "สร้างปืนจำนวนมาก"
+
+
+je_tur_raided: "ภูผาที่ไม่เชื่อฟัง"
+je_tur_raided_reason: "ชาวมอนเตเนโกรเชื่อว่าตนเองเป็นรัฐอิสระ ทั้งที่จริง ๆ แล้วพวกเขาเป็นอาณาเขตในปกครองของเราที่ได้รับเอกสิทธิ์ในการปกครองตนเองในระดับหนึ่งเพื่อที่จะได้มีเสรีภาพในการนับถือศาสนา เราอดทนกับพวกเขามานานเกินไปแล้ว พวกเขาฆ่าคนเก็บภาษีของเราและทำร้ายประชาชนของเรา \n\nหากเราจัดการพวกเขาด้วยคมดาบ มันจะเป็นการส่งสารไปยังกบฏอื่น ๆ ในดินแดนของเรา อย่างไรก็ตาม เราต้องระมัดระวัง เกรงว่ามหาอำนาจจะเข้ามาเกี่ยวข้อง และ [SelectLocalization(SCOPE.sCountry('montenegro').IsValid, SCOPE.sCountry('montenegro').GetNameNoFlag, 'MON')] เล็ก ๆ นี้จะกลายเป็นไม้ขีดไฟที่จุดชนวนดินปืนของยุโรป \n\n#v การปล้นสะดม:#! \n[Concept('concept_state', '$concept_states$')] ที่ถูกปล้นสะดมจะได้รับบทลงโทษต่อ [concept_taxes] และผลกระทบที่เลวร้ายยิ่งกว่าจาก [concept_turmoil]"
+je_tur_raided_target: "[SelectLocalization(SCOPE.sCountry('montenegro').IsValid, SCOPE.sCountry('montenegro').GetNameNoFlag, 'MON')] กำลังปล้นสะดม [GetGlobalVariable('mon_raid_state').GetState.GetName]!"
+je_tur_raided_no_target: "ชาวมอนเตเนโกรหยุดการปล้นสะดมแล้ว สำหรับตอนนี้..."
+je_montenegrin_tur_raid_back: "เปิดฉากโต้กลับ"
+je_montenegrin_tur_raid_back_desc: "โจมตีกองทัพมอนเตเนโกรเพื่อหยุดยั้งการปล้นสะดมของพวกเขาชั่วคราว"
+je_montenegrin_tur_raid_back_condition_tt: "มอนเตเนโกรกำลังปล้นสะดมรัฐใดรัฐหนึ่งของเราอย่างจริงจัง"
+je_montenegrin_tur_raid_back_effects_tt: "กองทัพมอนเตเนโกรกำลังสับสนอลหม่าน ขัดขวางการปล้นสะดมของพวกเขาไประยะหนึ่ง"
+counterraided_recently_tt: "เราไม่สามารถใช้ปฏิสัมพันธ์นี้ได้บ่อยกว่าทุก ๆ #v 3 ปี#!"
+
+#Turkey Conquers
+mon_state_formation.14.t: "โกลิอัทสังหารดาวิด"
+mon_state_formation.14.d: "ในที่สุดกบฏในมอนเตเนโกรก็ถูกปราบปราม"
+mon_state_formation.14.f: "#italic นี่มันอะไรกัน พี่น้องมอนเตเนโกร? \nใครเป็นผู้โหมกระพือเปลวไฟแห่งความแตกแยกอันน่าเกลียดนี้? \nความคิดอันโชคร้ายนี้มาจากไหน \nเกี่ยวกับการพูดคุยเรื่องการเปลี่ยนความเชื่อของเรา? \nเราไม่ใช่พี่น้องกันหรอกหรือ แม้จะแตกต่างกัน? \nเราไม่ได้ต่อสู้ในสมรภูมิเดียวกันร่วมกันหรือ? \nเราแบ่งปันสิ่งดีและร้ายดั่งพี่น้อง \nเส้นผมของหญิงสาวชาวตุรกีและเซอร์เบีย \nไม่ได้ปกคลุมหลุมศพของวีรบุรุษผู้ล่วงลับด้วยความโศกเศร้าหรอกหรือ?#! \n\n–เพทาร์ที่ 2 เปโตรวิช-เนกอช, #italic The Mountain Wreath#!"
+mon_state_formation.14.a: "ขอให้สิ่งนี้เป็นบทเรียนแก่ผู้ที่ต่อต้าน"
+mon_state_formation.14.b: "ลงโทษชาว [SCOPE.sCulture('serbian').GetName] ทั้งหมดสำหรับบาปของมอนเตเนโกร"
+mon_state_formation.14.c: "การทำผิดเป็นเรื่องของมนุษย์ การให้อภัย..."
+
+mon_state_formation.15.t: "รัฐมอนเตเนโกร"
+mon_state_formation.15.d: "[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetFullName] พยายามที่จะหลอมรวมชาติจากชนเผ่าบนภูเขาสีดำอันเป็นกบฏ"
+mon_state_formation.15.f: "ศาสตราจารย์ที่รัก... ใช่ ข้าคือบาร์โตโลเมโอ บิอาโซเลตโต ผู้ติดตามออกุสตุสที่ 2 เข้าไปในภูมิภาคนี้ ช่วยเหลือการศึกษาด้านพฤกษศาสตร์ของเขา แต่ข้าจำอะไรไม่ค่อยได้เกี่ยวกับดอกฟีนิกซ์เซอร์เบีย พืชพรรณเป็นเรื่องที่ข้ากังวลน้อยที่สุด ข้าได้ก้าวเข้าไปในดินแดนที่สตรีทำงานหนักในทุ่งนา ขณะที่บุรุษลับมีดและต่อสู้ – ท่ามกลางพวกเขากันเองหากไม่มีการปล้นสะดม ศีรษะชาวเติร์กบนยอดแหลมเป็นสุดยอดของสถาปัตยกรรม และผู้คนที่ผอมโซ ไม่รู้หนังสือ และยากจน ก็นึกถึงเพียงมื้อต่อไปของพวกเขา \n\n เจ้าชาย-บิชอปเอง ภายใต้คำสั่งจากซาร์ ได้สละห้องของพระองค์เองเพื่อกษัตริย์ของข้า ดวงตาของชายผู้นั้นแทบจะเรืองแสงเป็นสีเขียว ด้วยความอิจฉา ข้าบอกได้เลย แม้ในตอนนั้น ชายหนุ่มผู้นี้มีความทะเยอทะยานที่จะรวบรวมกบฏเหล่านี้บนเนินเขา แต่งกายให้หัวหน้าของพวกเขาในสิ่งที่ดูเหมือนรัฐบาล และหลอมรวมชาติที่สามารถเขย่าโลกได้"
+mon_state_formation.15.a: "เขย่าโลก หรือตายขณะพยายาม"
+law_women_in_the_fields_is_in_effect_tt: "ในขณะที่ [concept_law] [GetLawType('law_women_in_the_fields').GetName] มีผลบังคับใช้ มอนเตเนโกรจะมีทหารและคนงานมากขึ้น แต่ประชาชนจะต้องทนทุกข์"
+
+mon_state_formation.16.t: "อนารยชน!"
+mon_state_formation.16.d: "ชื่อเสียงด้านความรุนแรงและก้าวร้าวของ [ROOT.GetCountry.GetName] ได้บีบให้มหาอำนาจถอนการสนับสนุน บัดนี้ต้องอาศัยความแข็งแกร่งของตนเองในการจัดตั้งชาติเซอร์เบีย"
+mon_state_formation.16.f: "#italic โลกได้กลายเป็นนรกสำหรับข้าแล้ว \nผู้คนกลายเป็นวิญญาณนรก \nโอ้ วันอันมืดมิดของข้า! โอ้ ชะตากรรมอันดำมืดของข้า! \nโอ้ ชาติเซอร์เบียผู้น่าสงสารของข้าดับสูญแล้ว! \nข้ามีชีวิตยืนยาวกว่าปัญหามากมายของเจ้า \nแต่ข้าต้องต่อสู้กับสิ่งที่เลวร้ายที่สุด!#! \n\n เพทาร์ที่ 2 เปโตรวิช-เนกอช, #italic The Mountain Wreath#!"
+mon_state_formation.16.a: "เรามีทุกสิ่งที่เราต้องการที่นี่ ในใจของเรา!"
+mon_state_formation.16.b: "ก็ได้ แต่ [SelectLocalization(SCOPE.sCountry('austria').IsValid, SCOPE.sCountry('austria').GetName, 'AUS')] จะพิจารณาคืนท่าเรือของเราหรือไม่?"
+
+mon_state_formation.17.t: "ถูกพิชิต!"
+mon_state_formation.17.d: "[ROOT.GetCountry.GetName] อันล้ำค่าของเราได้ตกเป็นเมืองขึ้นของเจ้าเหนือหัว [SCOPE.sCountry('overlord').GetAdjective]"
+mon_state_formation.17.f: "#italic ขอพระเจ้าลงโทษเจ้า พวกเสื่อมทรามที่น่ารังเกียจ \nทำไมเราถึงต้องการความเชื่อของเติร์กในหมู่เรา? \nเจ้าจะทำอย่างไรกับคำสาปของบรรพบุรุษ? \nเจ้าจะไปปรากฏตัวต่อหน้ามิโลส \nและต่อหน้าวีรบุรุษชาวเซิร์บคนอื่น ๆ ได้อย่างไร \nผู้ซึ่งชื่อจะคงอยู่ตราบเท่าที่ดวงอาทิตย์ส่องแสง?#! \n\n เพทาร์ที่ 2 เปโตรวิช-เนกอช, #italic The Mountain Wreath#!"
+mon_state_formation.17.a: "เราต้องร้องขอต่อชาติอื่น"
+mon_state_formation.17.b: "ถ้าเจ้าเอาชนะพวกเขาไม่ได้ ก็เข้าร่วมกับพวกเขา"
+mon_get_back_land: "เราจะได้รับดินแดนออตโตมันทั้งหมดในรัฐ [SCOPE.sStateRegion('state').GetName]"
+
+mon_state_formation.18.t: "การตกแต่งใหม่"
+mon_state_formation.18.d: "ภรรยาสาวผู้ศิวิไลซ์ของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ของเรากำลังแนะนำให้เราเอาศีรษะที่ถูกตัดลงจากบิลิยาร์ดา"
+mon_state_formation.18.f: ""พวกเขาตกแต่งที่ที่นางจากมาอย่างไร ท่านเชฟ?" \n"ข้าไม่รู้ มีร์โค เสา รูปปั้น ดอกไม้ และขยะพวกนั้น" \n"ดูน่าเบื่อ" \n"น่าเบื่อมาก! เสาจะช่วยข้าสู้กับพวกเติร์กได้อย่างไร?" \n"ใช่ มันน่าฮึกเหิมมากที่ได้ชี้ไปที่บิลิยาร์ดาแล้วพูดว่า 'หัวนั้น หัวนั้นเป็นของข้า'" \n"แต่กลิ่น..." \n"ใช่ เปลี่ยนเป็นหัวใหม่ ๆ ดีกว่า" \n"จริง... คำตอบคือต้องมีหัวเพิ่มขึ้นเสมอ""
+mon_state_formation.18.a: "ถึงเวลาแล้วที่ [SelectLocalization(SCOPE.sCountry('montenegro').IsValid, SCOPE.sCountry('montenegro').GetNameNoFlag, 'MON')] จะต้องศิวิไลซ์"
+mon_state_formation.18.b: "ไม่! [SCOPE.sCharacter('danilo').GetFirstName] จะเสียหน้าต่อหน้าคนของเขาไม่ได้"
+mon_state_formation.18.c: "ถ้าจะให้พูด เราต้องแขวนศีรษะ #italic เพิ่ม#! ต่างหาก"
+
+mon_state_formation.19.t: "ความปลาบปลื้มยินดีของ [ROOT.GetCountry.GetAdjectiveNoFormatting]"
+mon_state_formation.19.d: "ชาติของเราอยู่รอดนานกว่าศัตรูที่ยิ่งใหญ่ที่สุดของเรา $dyn_c_ottoman_empire$ ไม่มีอีกต่อไปแล้ว!"
+mon_state_formation.19.f: "#italic ฟังนะทุกคน ถอดหมวกออก! \nข้าต้องการจัดพิธีรำลึก \nถึงดวงวิญญาณของ \nวีรบุรุษผู้ยิ่งใหญ่ของชาติเรา \nวันนี้จะเป็นวันล้ำค่าที่สุดสำหรับพวกเขา#! \n\n เพทาร์ที่ 2 เปโตรวิช-เนกอช, #italic The Mountain Wreath#!"
+mon_state_formation.19.a: "ให้ [SelectLocalization(SCOPE.sCountry('montenegro').IsValid, SCOPE.sCountry('montenegro').GetNameNoFlag, 'MON')] กลายเป็นสวรรค์บนดิน"
+mon_state_formation.19.b: "ให้เราเป็นแรงบันดาลใจให้ยุติการปกครองแบบทรราชย์ทั้งหมด!"
+mon_state_formation.19.c: "ทั้งหมดที่เรารู้คือสงคราม"
+all_nations_freedom_tt: "[concept_subject] ทุกแห่ง #v ทั่วโลก#! ไม่ว่า [concept_overlord] จะเป็นใคร จะได้รับ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],modifier_mon_freedom_tt $mon_freedom$#!"
+
+modifier_mon_freedom_tt: "[GetStaticModifier('mon_freedom').GetName|v]\n[GetStaticModifier('mon_freedom').GetDesc]"
+
+mon_state_formation.20.t: "[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetFirstName] หรือ กษัตริย์ [ROOT.GetCountry.GetRuler.GetFirstName]"
+mon_state_formation.20.d: "[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetFullName] ได้เสนอให้เปลี่ยนชาติของเราเป็นราชอาณาจักรอย่างเป็นทางการ"
+### https://en.wikisource.org/wiki/Translation:There,_Over_There
+mon_state_formation.20.f: "#italic ที่นั่น ที่โน่น... ไกลโพ้นเนินเขาเหล่านั้น \nมีป่าเขียวขจี พวกเขากล่าวว่า \nภายใต้ซึ่งอารามศักดิ์สิทธิ์เดชานีตั้งตระหง่าน \nคำอธิษฐานที่กล่าวภายในนั้น สวรรค์อ้างสิทธิ์ \n\nที่นั่น ที่โน่น... ไกลโพ้นเนินเขาเหล่านั้น \nที่ซึ่งท้องฟ้าสีครามโค้งลงมา \nสู่ทุ่งนาของชาวเซิร์บ สู่สมรภูมิ \nที่นั่น พี่น้องเอ๋ย เตรียมพร้อมเดินทัพ!#! \n\nนิโคลาที่ 1 เปโตรวิช-เนกอช, #italic Onamo, 'namo!#!"
+mon_state_formation.20.a: "จงแจ้งให้ประชาชนทราบ"
+mon_state_formation.20.b: "จงแจ้งให้ทุกชาติทราบ!"
+mon_state_formation.20.c: "จงแจ้งให้ทหารทราบ"
+mon_state_formation.20.e: "อย่าแจ้งให้ผู้ใดทราบ"
+mon_change_to_kingdom: "ชาติของเราจะกลายเป็น #v ราชอาณาจักร#!"
+mon_no_change_tt: "ชาติของเราจะไม่เปลี่ยนแปลง"

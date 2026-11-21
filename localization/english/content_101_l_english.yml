@@ -1,0 +1,940 @@
+﻿l_english: 
+ technology_events.1.t:0 "ยานยนต์ไร้การควบคุม"
+ technology_events.1.d:0 "เนื่องจากอุบัติเหตุที่เกิดขึ้นหลายครั้ง จึงมีเสียงเรียกร้องให้มีการควบคุมยานยนต์ "
+ technology_events.1.f:0 "มีรายงานว่า [SCOPE.GetRootScope.GetCountry.GetCustom('automobile_accident_type')]"เร็วกว่าม้าและหนักเป็นสองเท่า หากผู้คนไม่เห็นว่ามันอันตราย ข้าพเจ้าก็ไม่รู้จะพูดอะไรแล้ว""
+ technology_events.1.a:0 "กฎหมายที่เข้มงวดยิ่งขึ้นทำให้ท้องถนนปลอดภัยขึ้น"
+ technology_events.1.b:0 "ผู้คนเพียงแค่ต้องปรับตัว"
+ technology_events.1.c:0 "ยานยนต์ควรมีสิทธิในการใช้ทาง"
+
+ custom_automobile_accident_type_crash:0 "รถยนต์สองคันชนกันด้วยความเร็วสูง ทำให้ผู้โดยสารได้รับบาดเจ็บสาหัส"
+ custom_automobile_accident_type_wall_crash:0 "รถยนต์ที่ควบคุมไม่ได้คันหนึ่งพุ่งชนกำแพงด้วยความเร็วสูง ทำให้คนขับเสียชีวิต"
+ custom_automobile_accident_type_wall_person_hit:0 "รถยนต์คันหนึ่งพุ่งชนชายที่กำลังข้ามถนน ทำให้เขาเสียชีวิต"
+ custom_automobile_accident_type_river:0 "รถยนต์คันหนึ่งเสียหลักตกถนนและตกลงไปในแม่น้ำใกล้เคียง"
+
+ technology_events.10.t:0 "ชุมสายโทรศัพท์ระหว่างประเทศ"
+ technology_events.10.d:0 "มีข้อเสนอแนะว่าการจัดตั้งชุมสายโทรศัพท์ข้ามพรมแดนกับ [SCOPE.sC('telephone_neighbour').GetName] จะช่วยให้เราพัฒนาความสัมพันธ์ได้ง่ายขึ้น"
+ technology_events.10.f:0 ""มันช่วยลดความเข้าใจผิดได้อย่างแน่นอน เมื่อเราสามารถยกหูโทรศัพท์และสอบถามเรื่องราวที่เกิดขึ้นข้ามพรมแดนได้""
+ technology_events.10.a:0 "ฟังดูเป็นความคิดที่ยอดเยี่ยม"
+ technology_events.10.b:0 "ข้าพเจ้าไม่คิดเช่นนั้น"
+
+ technology_events.20.t:0 "สนทนาข้างเตาผิง"
+ technology_events.20.d:0 "[SCOPE.sCharacter('radio_ruler').GetPrimaryRoleTitle] [SCOPE.sCharacter('radio_ruler').GetFullName] ตัดสินใจใช้เทคโนโลยีวิทยุใหม่ที่น่าตื่นเต้นเพื่อเชื่อมต่อกับประชาชนโดยตรงยิ่งขึ้น"
+ technology_events.20.f:0 ""ราวกับว่า [SCOPE.sCharacter('radio_ruler').GetSheHe] อยู่ในห้องกับข้าพเจ้า เป็นการยากที่จะไม่คล้อยตาม""
+ technology_events.20.a:0 "มันควรแสดงถึงอำนาจ"
+ technology_events.20.b:0 "มันควรทำให้เราดูดี"
+ technology_events.20.c:0 "ให้ข้าพเจ้าเล่าให้ท่านฟังเกี่ยวกับยามหัศจรรย์ตัวใหม่นี้"
+
+ modifier_radio_authority:0 "ประกาศวิทยุแบบอำนาจนิยม"
+ modifier_radio_ig:0 "การประชาสัมพันธ์ทางวิทยุที่ดี"
+ modifier_radio_opium:0 "การรับรองฝิ่น"
+
+ technology_events.30.t:0 "อาวุธสงคราม"
+ technology_events.30.d:0 "บทความหนึ่งได้รับการตีพิมพ์โดย [SCOPE.GetRootScope.GetCountry.GetCustom('generic_newspaper_type')] ของ [ROOT.GetCountry.GetAdjectiveNoFormatting] เกี่ยวกับอาวุธบางชนิดที่ประเทศของเราใช้ในสงคราม [SCOPE.sWar('ongoing_war').GetName] ที่กำลังดำเนินอยู่"
+ technology_events.30.f:1 "[SCOPE.GetRootScope.GetCountry.GetCustom('war_weapons_article')] ประชาชนกำลังเรียกร้องให้จำกัดการใช้อาวุธดังกล่าว\n\n"เครื่องมืออันชั่วร้ายแห่งความเจ็บปวดและทรมานเช่นนี้ไม่มีที่ยืนบนโลก""
+ technology_events.30.a:0 "อย่าจำกัดการใช้งาน"
+ technology_events.30.b:0 "ปกปิดการใช้งาน"
+
+ custom_weapon_article_machine_gun:0 "บทความนี้เน้นเรื่องปืนกล ซึ่งเป็นอาวุธที่น่าสะพรึงกลัวที่ฉีกกระชากเนื้อและกระดูกด้วยอัตราที่แทบจะผิดมนุษย์"
+ custom_weapon_article_chemical_weapons:0 "บทความนี้เน้นเรื่องการใช้ก๊าซคลอรีน ซึ่งเป็นอาวุธที่น่าสะพรึงกลัว"
+
+ technology_events.40.t:0 "ภาพถ่ายของ [ROOT.GetCountry.GetName]"
+ technology_events.40.d:0 "มีข้อเสนอแนะให้เราถ่ายและเผยแพร่ภาพถ่ายสถานที่สำคัญที่มีชื่อเสียงที่สุดของประเทศ"
+ technology_events.40.f:0 ""สถานที่มหัศจรรย์มากมายทั่วประเทศของเรา! ดูเหมือนเป็นเรื่องที่ถูกต้องแล้วที่โลกจะได้เห็นพวกมันด้วย""
+ technology_events.40.a:0 "เราควรเผยแพร่ไปทั่วโลก"
+ technology_events.40.b:0 "เราควรเผยแพร่ภายในประเทศ"
+
+ modifier_international_photographs:0 "ภาพถ่ายที่เผยแพร่ในระดับนานาชาติ"
+ modifier_domestic_photographs:0 "ภาพถ่ายที่เผยแพร่ในประเทศ"
+
+ technology_events.50.t:0 "ทัศนคติแบบ 'ทำได้อยู่แล้ว'"
+ technology_events.50.d:0 "เหล่าทหารกำลังบ่นว่าพวกเขาไม่มีวิธีเปิดอาหารกระป๋อง"
+ technology_events.50.f:0 ""แน่นอนว่าอาหารดีขึ้นเล็กน้อย แต่จะมีประโยชน์อะไรถ้าเราเปิดมันไม่ได้ ใช่ไหม? บางคนใช้ก้อนหิน บางคนใช้มีด สิ่งเดียวที่แน่นอนคือมันน่ารำคาญสิ้นดีเวลาจะกิน""
+ technology_events.50.a:0 "ใช้เงินเพื่อพัฒนาวิธีเปิด"
+ technology_events.50.b:0 "เดี๋ยวพวกเขาก็คิดออกเอง"
+
+ modifier_can_anger:0 "ขาดเทคโนโลยีเปิดกระป๋อง"
+ modifier_developing_can_opener:0 "กำลังพัฒนาที่เปิดกระป๋อง"
+
+ modifier_weapons_regulated:0 "การใช้อาวุธถูกควบคุม"
+ modifier_weapons_unregulated:0 "การใช้อาวุธไร้การควบคุม"
+
+ expedition_events.501.t:0 "คณะสำรวจแม่น้ำไนล์"
+ expedition_events.501.d:0 "แม้จะค้นหามานานหลายร้อยปี แต่ต้นกำเนิดของแม่น้ำไนล์ยังคงเป็นปริศนาสำหรับเรา เราจะส่งคณะสำรวจไปพยายามทำแผนที่เส้นทางของแม่น้ำหรือไม่?"
+ expedition_events.501.f:1 ""สุภาพบุรุษทุกท่าน ข้าพเจ้าขอเสนอแผนที่ที่ไม่สมบูรณ์ฉบับนี้ต่อหน้าท่าน หลายท่านที่มีความถนัดด้านการเดินเรืออาจจำดินดอนสามเหลี่ยมปากแม่น้ำนี้ได้ มันคือหนึ่งในแหล่งกำเนิดอารยธรรมที่เราคุ้นเคย แต่เรากลับรู้เรื่องนี้น้อยมาก สิ่งที่ข้าพเจ้าเสนอช่างเรียบง่าย: เราจะบุกเข้าไปยังใจกลางทวีปแอฟริกาและค้นหาความลับที่คนอื่น ๆ มากมายได้ตามหา""
+ expedition_events.501.a:1 "ข้าพเจ้ารู้จักคนที่เหมาะกับงานนี้"
+ expedition_events.501.b:0 "ยังไม่ใช่ตอนนี้"
+ 
+ expedition_events.502.a:0 "[SCOPE.sCharacter('expedition_leader_1').GetPrimaryRoleTitle] [SCOPE.sCharacter('expedition_leader_1').GetFullName]"
+ expedition_events.502.b:0 "[SCOPE.sCharacter('expedition_leader_2').GetPrimaryRoleTitle] [SCOPE.sCharacter('expedition_leader_2').GetFullName]"
+ expedition_events.502.c:0 "[SCOPE.sCharacter('expedition_leader_3').GetPrimaryRoleTitle] [SCOPE.sCharacter('expedition_leader_3').GetFullName]"
+
+ expedition_events.504.t:0 "คณะสำรวจออกเดินทาง"
+ expedition_events.504.d:0 "หลังจากการเตรียมการและเดินทางเป็นเวลาสองสามสัปดาห์ คณะสำรวจที่นำโดย [SCOPE.sCharacter('expedition_leader').GetFullName] ได้เดินทางมาถึงแซนซิบาร์ จากที่นี่พวกเขาจะเริ่มต้นการเดินทางเพื่อค้นหาต้นกำเนิดอันลึกลับของแม่น้ำไนล์"
+ expedition_events.504.f:1 "ชายฝั่งมีผืนทรายน้อยกว่าที่คาดการณ์ไว้ บนเนินเขาที่ทอดตัวสู่ตัวเมือง กลุ่มชาวพื้นเมืองได้มารวมตัวกันเพื่อเฝ้าดูคณะสำรวจของเรา โดยแสดงท่าทีขบขันมากกว่าจะสนใจใคร่รู้ พวกเขาตะโกนใส่เราด้วยภาษาที่เราไม่อาจเข้าใจ ชายคนหนึ่งในกลุ่มของเราได้ส่งสัญญาณมือตอบกลับไป และด้วยการยิงปืนขึ้นฟ้าหนึ่งนัด ข้อพิพาทก็เป็นอันยุติ\n\nที่อีกฟากหนึ่งของท้องทะเล เม็ดทรายทอประกายระยิบระยับ—ราวกับชั้นของแสงตะวันอันหมดจด"
+ expedition_events.504.a:0 "มุ่งหน้าต่อไป!"
+
+ expedition_events.511.t:0 "คณะสำรวจประสบความสำเร็จ"
+ expedition_events.511.d:0 "[SCOPE.sCharacter('expedition_leader').GetFullName] ได้กลับมาอย่างผู้มีชัย ต้นกำเนิดของแม่น้ำไนล์ได้ถูกค้นพบแล้ว ปรากฏว่าต้นกำเนิดนั้นคือทะเลสาบใหญ่แห่งแอฟริกา "
+ expedition_events.511.f:1 "เสียงกึกก้องของสายน้ำทำให้ข้าพเจ้านึกถึงวัยเยาว์ เส้นแบ่งอันห่างไกลและพร่าเลือนที่ไม่อาจข้ามผ่านไปได้อีกตลอดกาล ในฝันร้าย ข้าพเจ้ามักจะจมน้ำ กระแสน้ำยังคงไหลบ่าต่อไปเรื่อย ๆ ราวกับบาดแผลเปิดที่โลหิตไหลรินไม่หยุดยั้ง หัวใจของแอฟริกาถูกเปิดเปลือยต่อหน้าเรา การชำแหละทวีปด้วยความระมัดระวังอย่างพิถีพิถัน\n\nในฝันร้าย ข้าพเจ้ายังคงจมน้ำอยู่เช่นเดิม"
+ expedition_events.511.a:0 "ข่าวดีเยี่ยม!"
+
+ expedition_events.512.t:0 "คณะสำรวจล้มเหลว"
+ expedition_events.512.d:0 "หลังจากไม่ได้รับรายงานใด ๆ เป็นเวลาหลายเดือน ก็เป็นที่แน่ชัดแล้วว่าคณะสำรวจสู่ใจกลางแอฟริกานั้นล้มเหลว และ [SCOPE.sCharacter('expedition_leader').GetFullName] ได้สูญหายไปพร้อมกับคณะ"
+ expedition_events.512.f:1 ""เรานั่งอยู่บนยอดเขา เราหยุดพักครู่หนึ่ง น้ำใกล้จะหมดแล้ว อาหารก็เช่นกัน ป่าดงดิบนี้คงไม่มีวันสิ้นสุด มันไม่ใช่ธรรมชาติของมัน ต้นไม้ขนาดมหึมาบดบังเศษเสี้ยวสุดท้ายของท้องฟ้า เราเหนื่อยเหลือเกิน เหนื่อยเหลือเกิน""
+ expedition_events.512.a:0 "พับผ่าสิ!"
+
+ central_africa_expedition:0 "คณะสำรวจเพื่อค้นหาต้นกำเนิดแม่น้ำไนล์"
+ central_africa_expedition_desc:0 "ใจกลางทวีปแอฟริกากุมความลับของต้นกำเนิดแม่น้ำไนล์ไว้"
+ central_africa_expedition_tooltip:0 "ข้อกำหนด:"
+
+ modifier_central_africa_expedition_complete:0 "ค้นพบต้นกำเนิดแม่น้ำไนล์แล้ว"
+
+ expedition_events.520.t:0 "ภาษีท้องถิ่น"
+ expedition_events.520.d:0 "ผู้ปกครองท้องถิ่นได้ร้องขอให้ท่านจ่าย 'ฮองโก' เพิ่มเติม ซึ่งเป็นภาษีชนิดหนึ่งสำหรับการเดินทางผ่านดินแดนของพวกเขา"
+ expedition_events.520.f:1 ""ทุกส่วนของดินแดนที่เราผ่าน เราต้องจ่ายภาษีอีก หากเราจ่ายภาษีพิเศษให้ผู้ปกครองคนหนึ่ง เราจะต้องจ่ายให้พวกเขาทุกคน หากเราไม่จ่าย... เรื่องราวอาจจะเลวร้ายลง""
+ expedition_events.520.a:0 "จ่ายภาษี"
+ expedition_events.520.b:0 "ไม่จ่าย"
+
+ expedition_events.530.t:0 "ล่อที่หายไป"
+ expedition_events.530.d:0 "ล่อบรรทุกสัมภาระตัวหนึ่งที่เรานำมาด้วยได้พลัดหลงเข้าไปในพงหญ้า เราอาจใช้เวลาตามหามันหรือเพียงแค่เดินทางต่อไป"
+ expedition_events.530.f:0 ""พระเจ้าช่วย ล่อหายไปแล้ว! แยกย้ายกันไปตามหา แต่อย่าไปไกลเกินหนึ่งชั่วโมง ถ้าเราหามันไม่เจอ ก็อาจหวังว่าคนท้องถิ่นบางคนจะนำสัตว์ตัวนั้นมาไถ่คืน และจงอยู่ในระยะที่ได้ยินเสียงนกหวีดของเรา!""
+ expedition_events.530.a:0 "ใช้เวลาตามหาล่อ"
+ expedition_events.530.b:0 "มันก็แค่ล่อตัวเดียว ปล่อยมันไป"
+
+ expedition_events.540.t:0 "พบเห็นแรด"
+ expedition_events.540.d:0 "มีผู้พบเห็นแรดในบริเวณใกล้เคียง เราสามารถหยุดการสำรวจชั่วคราวเพื่อพยายามเอานอของมันมาเป็นรางวัล"
+ expedition_events.540.f:1 ""สัตว์ร้ายตัวนั้นเกือบจะงองุ้ม: ร่างกายที่เหี่ยวย่นและการเคลื่อนไหวที่เชื่องช้าของมันคล้ายกับชายชรา\n\n"ถ้าเราได้มันมาตอนนี้ ลองจินตนาการถึงโชคลาภที่พวกเขาจะจ่ายให้เราเมื่อกลับไปที่ [ROOT.GetCountry.GetNameNoFormatting] สิ มันอยู่ตัวเดียวโดยสิ้นเชิง"\n\nเมื่อท้องฟ้ามืดลงในยามเย็น ประกายที่สมบูรณ์แบบและไร้ที่ติยังคงอยู่ สะท้อนความซีดเซียวของนอของมัน""
+ expedition_events.540.a:0 "เราจะล่ามัน"
+ expedition_events.540.b:0 "อย่าให้เราต้องวอกแวก"
+
+ expedition_events.541.t:0 "ล่าแรดสำเร็จ"
+ expedition_events.541.d:0 "เราล่าแรดได้สำเร็จ และนำนอของมันกลับมาเป็นของรางวัล"
+ expedition_events.541.f:0 ""แม้จะประสบความสำเร็จและเป็นกีฬาที่ยอดเยี่ยม แต่ไม่มีคนท้องถิ่นคนไหนยอมกินเนื้อแรด ข้าพเจ้าไม่เข้าใจว่าทำไม ดูเหมือนน่าเสียดายที่จะทิ้งมันไป""
+ expedition_events.541.a:0 "เราจะเดินทางต่อไป"
+
+ expedition_events.542.t:0 "การล่าแรดล้มเหลว"
+ expedition_events.542.d:0 "สมาชิกคนหนึ่งของคณะสำรวจได้รับบาดเจ็บในการล่าแรดที่ล้มเหลว และจะต้องใช้เวลาพักฟื้นให้พวกเขากลับมามีสุขภาพดี"
+ expedition_events.542.f:1 ""โชคร้ายที่ปืนไรเฟิลของข้าพเจ้าขัดข้องในจังหวะสำคัญ และสมาชิกคนหนึ่งในกลุ่มล่าก็... อืม ข้าพเจ้าคิดว่าคำว่า 'ถูกเสียบ' คงเป็นศัพท์ที่ถูกต้อง ไอ้โง่ที่น่าสงสารนั่นคงต้องใช้เวลาพักฟื้นสองสามวัน""
+ expedition_events.542.a:0 "ช่างเป็นหายนะ"
+
+ expedition_events.550.t:0 "ด้วงหนึ่งตัวในมือ มีค่ามากกว่าสองตัวในหู"
+ expedition_events.550.d:1 "ด้วงตัวหนึ่งคลานเข้าไปในหูของ [SCOPE.sCharacter('expedition_leader').GetFullName] หากไม่ได้รับการช่วยเหลือทางการแพทย์ทันที อาจเป็นอุปสรรคต่อความคืบหน้าของคณะสำรวจได้"
+ expedition_events.550.f:1 ""เสียงหึ่ง ๆ อาการคันไม่หยุดหย่อน "ออกไป ออกไป ออกไป" ข้าพเจ้าส่ายหัวและกรีดร้องด้วยความเจ็บปวด "เอามันออกไป ออกไป" ข้าพเจ้ารู้สึกได้ถึงปีกของมันที่ขยับอยู่ข้างในหู พยายามคลานลึกเข้าไป "[SCOPE.sCharacter('expedition_leader').GetCustom('getSirMadam')]!" สมาชิกคณะสำรวจคนหนึ่งพยายามคว้ามือข้าพเจ้าไว้เมื่อข้าพเจ้าเอื้อมไปหยิบมีด\n\n"ออกไป! ออกไป!!"""
+ expedition_events.550.a:0 "เราจะหยุดและขอความช่วยเหลือที่เหมาะสม"
+ expedition_events.550.b:0 "เราหยุดไม่ได้ ส่งมีดให้ [SCOPE.sCharacter('expedition_leader').GetHerHim]"
+ sir_loc:0 "ท่านครับ"
+ madam_loc:0 "ท่านคะ"
+ mr_loc: "นาย"
+ ms_loc: "นางสาว"
+
+ expedition_event_delayed_tt:0 "คณะสำรวจล่าช้าเล็กน้อย"
+
+ expedition_events.560.t:0 "เสบียง [SCOPE.sCharacter('expedition_leader').GetCustom('drug_type')] ใกล้หมด"
+ expedition_events.560.d:2 "[SCOPE.sCharacter('expedition_leader').GetFullName] กำลังเรียกร้องให้เราหยุดการสำรวจและรอเสบียง [SCOPE.sCharacter('expedition_leader').GetCustom('drug_type')] เพิ่มเติม "
+ expedition_events.560.f:0 ""คือท่านไม่ได้ยินจากปากข้าพเจ้านะ แต่ [SCOPE.sCharacter('expedition_leader').GetSheHe] รื้อค่ายไปครึ่งหนึ่งเพื่อหา [SCOPE.sCharacter('expedition_leader').GetCustom('drug_type')] เพิ่ม เมื่อ [SCOPE.sCharacter('expedition_leader').GetSheHe] หามันไม่เจอ [SCOPE.sCharacter('expedition_leader').GetSheHe] ก็ยืนกรานให้เราส่งคนไปเอามา ไม่ว่าจะนานแค่ไหนก็ตาม""
+ expedition_events.560.a:0 "เราจะหยุดและรอให้มาเพิ่ม"
+ expedition_events.560.b:0 "เราจะไปต่อโดยไม่มีมัน"
+
+ custom_alcohol:0 "แอลกอฮอล์"
+ custom_opium:0 "ฝิ่น"
+ custom_cocaine:0 "โคเคน"
+
+ NO_EFFECT:0 "#italic ไม่มีอะไรเกิดขึ้น#!"
+
+ expedition_events.570.t:0 "การศึกษาทางภูมิศาสตร์"
+ expedition_events.570.d:0 "มีข้อเสนอแนะให้เราหยุดและทำการศึกษาทางภูมิศาสตร์ของพื้นที่เพื่อเพิ่มความรู้ในท้องถิ่นของเรา"
+ expedition_events.570.f:1 "แสงอาทิตย์แรกจับขอบฟ้าทอดลำแสงตั้งฉากลงมาจากฟากฟ้าสู่ผืนดินอันแห้งผากที่กึ่งมืดกึ่งสว่าง แสงนั้นระยิบระยับเหนือผิวน้ำในลำธาร ขยับสายน้ำราวกับกิ่งไม้ที่เปราะบางของต้นไม้ที่เหี่ยวเฉา\n\nประกายแสงอันริบหรี่ซึมลึกเข้าไปในหมู่ก้อนหิน ทัศนียภาพอันแปลกตาที่ซึ่งชีวิตดูช่างแตกต่าง ช่างแปลกแยก—และช่างเปี่ยมด้วยชีวิตชีวา"
+ expedition_events.570.a:0 "ความคิดที่ดี"
+ expedition_events.570.b:0 "เราไม่มีเวลา"
+
+ modifier_expedition_geographic_study:0 "ดำเนินการศึกษาทางภูมิศาสตร์"
+ modifier_expedition_geographic_study_desc:0 "ในขณะที่พยายามระบุต้นกำเนิดของแม่น้ำไนล์ ได้ใช้เวลาบางส่วนเพื่อศึกษาพื้นที่ทางภูมิศาสตร์"
+
+ expedition_event_peril_tt:0 "สิ่งนี้อาจส่งผล#tooltippable;negative_value;TOOLTIP:expedition_peril_explanation_tt กระทบในทางลบ #!ต่อผลลัพธ์ของคณะสำรวจ"
+
+ expedition_peril_explanation_tt:0 "เมื่อท่านเสี่ยงภัยมากขึ้นในการสำรวจ มันจะยิ่งอันตรายมากขึ้นเรื่อย ๆ นำไปสู่โอกาสที่จะล้มเหลวมากขึ้น"
+
+ modifier_expedition_rhino_hunt:0 "ถ้วยรางวัลจากการล่าแรด"
+
+ crime_events.1.t:1 "การปล้นรถไฟครั้งใหญ่แห่ง [SCOPE.sState('train_robbery_state').GetNameNoFormatting]"
+ crime_events.1.d:1 "การปล้นรถไฟหลายครั้งได้เกิดขึ้นโดยแก๊งโจรใจกล้าทั่วทั้ง [SCOPE.sState('train_robbery_state').GetName] ซึ่งคุกคามกฎหมาย ความสงบเรียบร้อย และทรัพย์สินของคนรวยทั่วทั้งรัฐ"
+ crime_events.1.f:1 "พวกมันเดินวางท่าเข้ามาในรถม้า ข้าพเจ้าจำหนึ่งในนั้นได้จากใบประกาศจับ ไม่ผิดแน่ว่านี่คือ [SCOPE.GetRootScope.GetCountry.GetCustom('outlaw_gang_type')] ของ [SCOPE.sCharacter('name_a_scope').GetLastNameNoFormatting]"
+ crime_events.1.a:1 "นายอำเภอของเราจะจัดการพวกเขาอย่างรวดเร็ว"
+ crime_events.1.b:0 "ใครจะสนรถไฟแค่ขบวนสองขบวนกัน?"
+
+ custom_gang:0 "แก๊ง"
+ custom_brothers:0 "พี่น้อง"
+ custom_sisters:0 "พี่สาวน้องสาว"
+ custom_outlaws:0 "นอกกฎหมาย"
+ custom_bunch:0 "กลุ่ม"
+ custom_wild_bunch:0 "กลุ่มคนเถื่อน"
+
+ modifier_train_robberies:0 "การปล้นรถไฟบ่อยครั้ง"
+ funding_marshals:0 "การให้ทุนแก่นายอำเภอ"
+
+ crime_events.2.t:0 "องค์กรอาชญากรรม"
+ crime_events.2.d:0 "องค์กรอาชญากรรมได้เริ่มดำเนินการใน [SCOPE.sState('organised_crime_state').GetName]"
+ crime_events.2.f:0 ""มันไม่สำคัญว่าเราจะจับกุมคนคนเดียว หรือไขคดีเดียวได้ มันจะยังคงดำเนินต่อไปเว้นแต่เราจะสาวไปให้ถึงตัวการใหญ่""
+ crime_events.2.a:0 "จัดสรรเงินทุนเพื่อกวาดล้างองค์กรเหล่านี้"
+ crime_events.2.b:0 "ข้าพเจ้าแน่ใจว่าทางการจัดการได้"
+
+ modifier_organised_crime_suppressed:0 "องค์กรอาชญากรรมถูกปราบปราม"
+ modifier_organised_crime:0 "องค์กรอาชญากรรม"
+
+ crime_events.10.t:1 "เดอะริปเปอร์: ฆาตกรรมสยองขวัญ"
+ crime_events.10.d:1 "หนังสือพิมพ์ [SCOPE.GetRootScope.GetCountry.GetCustom('generic_newspaper_type')] รายงานเหตุฆาตกรรมสยองขวัญต่อเนื่องใน [SCOPE.sState('serial_killer_state').GetName] ตามบทความระบุว่า ตำรวจหมดหนทางที่จะหยุดฆาตกรที่พวกเขาขนานนามว่า เดอะริปเปอร์แห่ง [SCOPE.sState('serial_killer_state').GetCityHubName]"
+ crime_events.10.f:1 "ตลาดเก่าโทรม ๆ เต็มไปด้วยแสงไฟตำรวจและนักล้วงกระเป๋า ศพนอนคว่ำหน้าอยู่บนถนน มีคราบสีเข้มยาวเหยียดที่ตามติดมันมาทั้งคืนดั่งนายพรานผู้ใจเย็น สารวัตรขยับเข้าไปใกล้ แห้งกรังมานานแล้ว สีแดงจางลงใกล้กับศีรษะ\n\n"ย้ายศพ" เขาขยับเข้าไปใกล้อีกครั้ง ถูกชำแหละ เหม็นเน่า กลิ่นจะไม่จางหายไปจากถนนเป็นเวลาหลายวัน ตอนนี้มีอะไรให้ดูข้างในตัวผู้หญิงคนนั้นมากกว่าข้างนอกเสียอีก\n\nใกล้เข้าไป ใกล้เข้าไป แห้งกรังมานานแล้ว ถูกชำแหละ เหม็นเน่า น่าขยะแขยง"
+ crime_events.10.a:0 "เราต้องนำฆาตกรมาลงโทษให้ได้"
+
+ crime_events.11.t:1 "เดอะริปเปอร์: ถูกจองจำ"
+ crime_events.11.d:1 "ฆาตกรที่รู้จักกันในนามเดอะริปเปอร์แห่ง [SCOPE.sState('serial_killer_state_scope').GetCityHubName] ซึ่งสร้างความเดือดร้อนให้กับรัฐ [SCOPE.sState('serial_killer_state_scope').GetName] มาเป็นเวลานาน ในที่สุดก็ถูกจับกุมได้แล้ว"
+ crime_events.11.d2:0 "ฆาตกรที่รู้จักกันในนามเดอะริปเปอร์แห่ง [SCOPE.sState('serial_killer_state_scope').GetCityHubName] ซึ่งสร้างความเดือดร้อนให้กับรัฐ [SCOPE.sState('serial_killer_state_scope').GetName] มาเป็นเวลานาน ในที่สุดก็ถูกจับกุมได้แล้ว ที่น่าตกใจคือ อาชญากรรมอันน่าสยดสยองเหล่านี้ไม่ได้ก่อขึ้นโดยใครอื่นนอกจาก [SCOPE.sCharacter('important_killer').GetFullName]!"
+ crime_events.11.f:1 "สารวัตรกำไม้เท้าของเขาอย่างแรง เขายิ้มน้อยมาก ใบหน้าของผู้กระทำผิดถูกส่องสว่างอย่างสลัวด้วยแสงไฟในห้องขัง จากระยะนี้ เขาคล้ายกับเพื่อนวัยเด็กคนหนึ่งของสารวัตร ลูกพี่ลูกน้องของเขา และตำรวจคนอื่น ๆ ทุกคน\n\nเขาไม่แม้แต่จะเงยหน้าขึ้นเมื่อพวกเขาเสิร์ฟโจ๊กจืด ๆ ให้เขา "มันจบแล้วตอนนี้" สารวัตรไม่อาจละสายตาจากชายผู้นั้นได้ แสงไฟกระพริบ มีคนบอกนักข่าวไปแล้ว ที่ทำการเต็มไปด้วยเสียงพูดคุย ฆาตกรพึมพำอะไรบางอย่าง เขายิ้มน้อยมาก"
+ crime_events.11.a:0 "เราจับไอ้สารเลวได้แล้ว"
+ crime_events.11.b:0 "ความลับนี้ต้องตายไปกับเรา"
+
+ crime_events.12.t:1 "เดอะริปเปอร์: จดหมายปริศนา"
+ crime_events.12.d:1 "ตำรวจใน [SCOPE.sState('serial_killer_state_scope').GetName] ได้รับจดหมายที่อ้างว่าเขียนโดยเดอะริปเปอร์แห่ง [SCOPE.sState('serial_killer_state_scope').GetCityHubName] บันทึกลับนี้อาจเป็นกุญแจสำคัญในการเปิดเผยตัวตนของเขา"
+ crime_events.12.f:1 ""มันขับขานยามเที่ยง ในฤดูหนาว @devout! ไม่เคยเลยในฤดูใบไม้ร่วง หากท่านมองมันผ่านกระจก @capitalists! มันจะใกล้เข้ามา หากท่านมองมัน @clergymen! ผ่านหิมะ ท่านจะเห็นมันอยู่เบื้องล่าง\n\nข้าจะอยู่ใน @censored!@censored!@censored!@censored! หลัง @officers! ฟ้ามืด ท่านจะมาหรือไม่ก็ตาม แต่จงจำ @red_cross! ไว้เสมอในใจ ว่าข้าไม่ได้ใจดีเช่นนี้เสมอไป @starving!""
+ crime_events.12.a:1 "บางทีมหาวิทยาลัยอาจช่วยได้"
+ crime_events.12.b:1 "เพิ่มการสืบสวนของตำรวจเป็นสองเท่า"
+ crime_events.12.c:0 "สัญลักษณ์ลึกลับนั้นถอดรหัสไม่ได้"
+
+ crime_events.13.t:1 "เดอะริปเปอร์: เหยื่อรายใหม่"
+ crime_events.13.d:1 "พบศพอีกหลายรายใน [SCOPE.sState('serial_killer_state_scope').GetName] ที่ถูกระบุว่าเป็นเหยื่อของเดอะริปเปอร์แห่ง [SCOPE.sState('serial_killer_state_scope').GetCityHubName] การสืบสวนที่รอบคอบและมุ่งมั่นอาจให้เบาะแสเกี่ยวกับตัวตนของฆาตกรได้"
+ crime_events.13.f:1 "ศพนั้นนอนคว่ำหน้าอีกครั้ง มีรอยคราบสีคล้ำทอดยาวที่แห้งกรังไปเมื่อคืน สารวัตรขยับเข้าไปใกล้ เครื่องในของเหยื่อกระจัดกระจายไปทั่วบริเวณราวกับเศษเนื้อสด\n\n"พวกมันล้วนดูเหมือนกันหมด—[SCOPE.GetRootScope.GetCountry.GetCustom('serial_killer_modus_operandi')]."\n\nช่างเป็นภาพที่น่าขนลุก ดวงตาซีดขาวและเน่าเปื่อยราวกับน้ำนมที่บูดเสีย เด็กชายคนหนึ่งยังคงลอบมองเหตุการณ์จากบนหลังคา สารวัตรโบกมือไล่ให้เขาไป กองศพยังคงเพิ่มพูนขึ้นเรื่อย ๆ ราวกับภาพวาดที่ยังไม่เสร็จสิ้น"
+ crime_events.13.a:1 "ให้ทุนสำหรับการสืบสวนที่ใหญ่ขึ้น"
+ crime_events.13.b:1 "ไม่มีหลักฐานเชื่อมโยงอาชญากรรมเหล่านี้"
+
+ modifier_public_worried:1 "เดอะริปเปอร์: ประชาชนตื่นตระหนก"
+ modifier_killer_caught:1 "จับฆาตกรได้"
+
+ custom_disembowled:0 "ฆาตกรควักไส้พุงของพวกเขาออก นำอวัยวะบางส่วนออกและวางเป็นวงกลมรอบศพ"
+ custom_face_removed:0 "ฆาตกรถลกใบหน้าของพวกเขาออกจนเกลี้ยง เป็นภาพที่ไม่น่าดูเลย"
+ custom_surgical:0 "ฆาตกรกรีดแผลอย่างชัดเจนและแม่นยำ เราแน่ใจว่าพวกเขาต้องเคยฝึกฝนด้านศัลยกรรมมาบ้าง"
+ custom_crocodile:0 "รอยกัดขนาดใหญ่ผิดมนุษย์บนตัวพวกเขา แต่ไม่น่าจะเป็นสัตว์เพราะเราพบรอยเท้า"
+ custom_strangled:0 "ฆาตกรบีบคอแต่ละคนขณะหลับ แล้วถูกพบในเช้าวันรุ่งขึ้น"
+ custom_stabbed:0 "ถูกแทงหลายร้อยครั้ง จนแทบจำไม่ได้"
+
+ ACTIVE_LAWS_DESC:0 "กฎหมายที่บังคับใช้อยู่ในปัจจุบันของประเทศท่าน"
+ decentralized_power:1 "[Concept('concept_decentralized_nation', 'อำนาจแบบกระจายศูนย์')]"
+
+ natural_disaster_events.1.t:0 "แผ่นดินไหวที่ [SCOPE.sState('earthquake_state').GetName]"
+ natural_disaster_events.1.d:0 "เกิดแผ่นดินไหวในรัฐ [SCOPE.sState('earthquake_state').GetName] ทำลายอาคารบ้านเรือน ผู้คนบาดเจ็บ และถึงขั้นมีผู้เสียชีวิต"
+ natural_disaster_events.1.f:0 ""รู้สึกเหมือนโลกทั้งใบกำลังจะแตกสลาย โชคดีที่ไม่มีใครในพวกเราได้รับบาดเจ็บ แต่บ้านของเราพังทลายลง""
+ natural_disaster_events.1.a:0 "รัฐจะต้องจัดการด้วยตัวเอง"
+ natural_disaster_events.1.b:0 "เราควรจัดสรรเงินช่วยเหลือเพิ่มเติม"
+
+ modifier_earthquake_relief:0 "การบรรเทาภัยพิบัติแผ่นดินไหว"
+
+ natural_disaster_events.2.t:0 "อุทกภัยที่ [SCOPE.sState('flood_state').GetName]"
+ natural_disaster_events.2.d:0 "ตลิ่งแม่น้ำในท้องถิ่นได้พังทลายลงใน [SCOPE.sState('flood_state').GetName] ทำลายบ้านเรือนและคร่าชีวิตผู้คน"
+ natural_disaster_events.2.f:0 ""ตลิ่งบวมขึ้นมาหลายวันแล้ว แต่เราไม่คาดคิดว่าจะเกิดน้ำท่วมใหญ่เมื่อคืนนี้ เราไม่ได้เตรียมตัว""
+ natural_disaster_events.2.a:0 "รัฐจะต้องจัดการด้วยตัวเอง"
+ natural_disaster_events.2.b:0 "เราควรจัดสรรเงินช่วยเหลือเพิ่มเติม"
+
+ modifier_flood_relief:0 "การบรรเทาภัยพิบัติน้ำท่วม"
+
+ local_river:0 "แม่น้ำในท้องถิ่น"
+
+ natural_disaster_events.3.t:0 "มหาอุทกภัยที่ [SCOPE.sState('mega_flood_state').GetName]"
+ natural_disaster_events.3.d:0 "ตลิ่งแม่น้ำได้พังทลายลงทั่วทั้งรัฐ [SCOPE.sState('mega_flood_state').GetName] ทำลายบ้านเรือนและคร่าชีวิตผู้คนในระดับที่ไม่เคยมีมาก่อน"
+ natural_disaster_events.3.f:0 ""มันพัดพาทุกสิ่งไป: บ้านเรือน ข้าวของ และแน่นอนว่าชีวิต จะคำนวณผลรวมของโศกนาฏกรรมนี้ได้อย่างไร?""
+ natural_disaster_events.3.a:0 "รัฐจะต้องรับมือด้วยตัวเอง"
+ natural_disaster_events.3.b:0 "เราควรจัดสรรเงินช่วยเหลือเพิ่มเติม"
+
+ natural_disaster_events.4.t:0 "มหาแผ่นดินไหวที่ [SCOPE.sState('mega_earthquake_state').GetName]"
+ natural_disaster_events.4.d:0 "รัฐ [SCOPE.sState('mega_earthquake_state').GetName] กลายเป็นซากปรักหักพังจากแผ่นดินไหวครั้งใหญ่ที่ไม่เคยมีมาก่อน อาคารนับไม่ถ้วนถูกทำลายและจำนวนผู้เสียชีวิตไม่สามารถประเมินได้"
+ natural_disaster_events.4.f:0 ""เราคิดว่าโลกกำลังจะแตกสลายเมื่อมันเกิดขึ้น และเราก็ไม่ได้คิดผิดเสียทีเดียว เมืองทั้งเมืองถูกทำลาย ครอบครัวทั้งครอบครัวสูญหาย ที่นี่จะไม่มีวันเหมือนเดิมอีกต่อไป""
+ natural_disaster_events.4.a:0 "รัฐจะต้องรับมือด้วยตัวเอง"
+ natural_disaster_events.4.b:0 "เราควรจัดสรรเงินช่วยเหลือเพิ่มเติม"
+
+ modifier_mega_earthquake_relief:0 "การบรรเทาภัยพิบัติแผ่นดินไหวครั้งใหญ่"
+
+ natural_disaster_events.5.t:0 "พืชผลเสียหายที่ [SCOPE.sState('crop_fail_state').GetName]"
+ natural_disaster_events.5.d:0 "รัฐ [SCOPE.sState('crop_fail_state').GetName] ประสบกับโรคระบาด พืชผลกำลังล้มตายไปทั่ว และผลผลิตในปีนี้ย่อมต้องน้อยกว่าที่คาดการณ์ไว้"
+ natural_disaster_events.5.f:0 ""เราสังเกตเห็นพืชผลบางส่วนตายเมื่อไม่กี่สัปดาห์ก่อน แต่เราไม่ได้คิดอะไรมาก ปกติเราก็เสียไปบ้าง เราไม่คาดคิดว่าจะเกิดเรื่องแบบนี้""
+ natural_disaster_events.5.a:0 "สิ่งนี้จะส่งผลกระทบต่อการเก็บเกี่ยว"
+ natural_disaster_events.5.b:0 "เราจะช่วยเท่าที่เราทำได้"
+
+ modifier_crop_failure:0 "พืชผลเสียหาย"
+
+ modifier_crop_failure_relief:0 "การบรรเทาภัยพิบัติพืชผลเสียหาย"
+
+ modifier_mega_flood_relief:0 "การบรรเทาภัยพิบัติน้ำท่วมครั้งใหญ่"
+
+ natural_disaster_events.6.t:0 "พายุไซโคลนที่ [SCOPE.sState('cyclone_state').GetName]"
+ natural_disaster_events.6.d:0 "พายุไซโคลนได้พัดถล่มรัฐ [SCOPE.sState('cyclone_state').GetName] จากทะเล ทำลายล้างทั้งบ้านเรือนและผู้คน"
+ natural_disaster_events.6.f:0 ""มันทำลายบ้านของเราและทำให้เรือประมงของข้าพเจ้าพังยับเยิน ครอบครัวของข้าพเจ้าอาจจะปลอดภัย แต่ข้าพเจ้าจะเลี้ยงดูพวกเขาได้อย่างไร?""
+ natural_disaster_events.6.a:0 "เป็นโศกนาฏกรรม แต่จะทำอะไรได้?"
+ natural_disaster_events.6.b:0 "เราควรจัดสรรเงินช่วยเหลือเพิ่มเติม"
+
+ modifier_cyclone_relief:0 "การบรรเทาภัยพิบัติพายุไซโคลน"
+
+ historical_events.1.t:0 "การบินครั้งแรก"
+ historical_events.1.d:0 "การบินครั้งแรกของอากาศยานที่หนักกว่าอากาศสำเร็จแล้ว! เทคโนโลยีนี้จะปูทางไปสู่อนาคตของการบิน"
+ historical_events.1.f:0 ""ไม่เคยมีครั้งใดที่เราจะควบคุมท้องฟ้าได้อย่างเชี่ยวชาญเช่นนี้ ด้วยพัฒนาการใหม่อันกล้าหาญเหล่านี้ ท้องฟ้าคือขีดจำกัด!""
+ historical_events.1.a:0 "ดูสิ ข้าพเจ้าเป็นนก!"
+
+ notification_first_flight_name:0 "การบินครั้งแรก"
+ notification_first_flight_desc:0 "การบินครั้งแรกของอากาศยานที่หนักกว่าอากาศได้เกิดขึ้นแล้ว"
+ notification_first_flight_tooltip:0 "#header $notification_first_flight_name$#!\n$TOOLTIP_DELIMITER$\n$notification_first_flight_desc$"
+
+ warlord_china_events.100.t:0 "จีนแตกสลาย"
+ warlord_china_events.100.d:0 "การล่มสลายของราชวงศ์ชิงได้ยุติยุคการปกครองแบบจักรวรรดิอันยาวนานของจีน และนำไปสู่ยุคขุนศึกใหม่"
+ warlord_china_events.100.f:1 ""จักรวรรดิก็เหมือนความฝัน สร้างขึ้นจากวัสดุที่จับต้องไม่ได้ เปราะบางจนสามารถสิ้นสุดลงได้ทุกเมื่อโดยไม่มีการเตือนล่วงหน้า อย่างไรก็ตาม พวกมันก็มีแรงดึงดูดที่น่าคลั่งไคล้เช่นเดียวกัน แม้ว่าด้ายที่ยึดรอยต่อของมันไว้จะมองไม่เห็น และทุกรอยเย็บซ่อนบาดแผลไว้\n\nการปกครองแบบจักรวรรดิหลายพันปี สิ้นสุดลงในชั่วพริบตา""
+ warlord_china_events.100.a:1 "เราต้องกอบกู้สถานการณ์นี้"
+
+ warlord_china_events.110.t:0 "ทุบแตงโม"
+ warlord_china_events.110.d:0 "มีความเสี่ยงที่สาธารณชนจะล่วงรู้ว่า [SCOPE.sCharacter('prisoner_killing_warlord').GetPrimaryRoleTitle] [SCOPE.sCharacter('prisoner_killing_warlord').GetFullName] สร้างความบันเทิงให้ [SCOPE.sCharacter('prisoner_killing_warlord')GetHerselfHimself] ด้วยการใช้ดาบทุบกะโหลกของนักโทษ"
+ warlord_china_events.110.f:0 ""ท่านรู้ไหมว่าทำไมบางคนถึงเรียกข้าว่าไอ้เฒ่าแปดสิบหก? ก็เพราะขนาดของ..." \n\n คำพูดที่เหลือของ [SCOPE.sCharacter('prisoner_killing_warlord').GetPrimaryRoleTitle] ถูกกลบด้วยเสียงกรีดร้องและเสียงกระดูกแตก ขณะที่ [SCOPE.sCharacter('prisoner_killing_warlord').GetSheHe] ฟาดดาบ [SCOPE.sCharacter('prisoner_killing_warlord').GetHerHis] ลงบนหัวนักโทษ'\n\n "...เท่ากับเหรียญเงินเม็กซิกันแปดสิบหกเหรียญพอดี" "
+ warlord_china_events.110.a:0 "ประชาชนควรรู้"
+ warlord_china_events.110.b:0 "ทางที่ดีควรปกปิดเรื่องนี้ไว้"
+
+ notification_ig_leader_steps_down_name:0 "ผู้นำของ [SCOPE.gsInterestGroup('stepping_down_leader_ig').GetName] ลาออก"
+ notification_ig_leader_steps_down_desc:0 "[SCOPE.sCharacter('stepping_down_leader').GetFullName] ผู้นำของ [SCOPE.gsInterestGroup('stepping_down_leader_ig').GetName] ได้ลาออก [SCOPE.sCharacter('stepping_down_leader').GetCustom('stepping_down_reason')]"
+ notification_ig_leader_steps_down_tooltip:0 "#header $notification_ig_leader_steps_down_name$#!\n$TOOLTIP_DELIMITER$\n$notification_ig_leader_steps_down_desc$"
+
+ custom_loc_personal_reasons:0 "เนื่องจากเหตุผลส่วนตัว"
+ custom_loc_health_reasons:0 "เนื่องจากสุขภาพที่เสื่อมถอย"
+ custom_loc_scandal:0 "เนื่องจากเรื่องอื้อฉาว"
+ custom_loc_incompetence:0 "เนื่องจากความไร้ความสามารถ"
+ custom_loc_family:0 "เพื่อใช้เวลากับครอบครัวมากขึ้น"
+
+ new_ig_leader_custom_tooltip:0 "หาผู้นำคนใหม่"
+
+ assassination_events.5.t:0 "การลอบสังหาร!"
+ assassination_events.5.d:1 "[SCOPE.sCharacter('assassination_ruler_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('assassination_ruler_scope').GetFullName] ถูกลอบสังหารโดยบุคคลที่เกี่ยวข้องกับ [SCOPE.gsInterestGroup('suspicious_ig').GetName] ทางการทราบถึงแผนการนี้แต่ไม่สามารถหยุดยั้งได้"
+ assassination_events.5.f:0 ""[SCOPE.GetRootScope.GetCountry.GetCustom('assassination_type')]""
+ assassination_events.5.a:0 "ช่างเป็นโศกนาฏกรรม!"
+ assassination_success_modifier:0 "ผู้ปกครองถูกลอบสังหาร"
+
+ hightened_security:0 "การรักษาความปลอดภัยที่เข้มงวดขึ้น"
+ assassination_ig_monitored:0 "การเฝ้าระวังกลุ่มผลประโยชน์"
+
+ shooting_assassination:0 "[SCOPE.sCharacter('assassination_target').GetPrimaryRoleTitle] [SCOPE.GetRootScope.GetCountry.GetCustom('travelling_verb')] [SCOPE.GetRootScope.GetCountry.GetCustom('place_event')] ขณะที่ [SCOPE.GetRootScope.GetCountry.GetCustom('assassin_description')] [SCOPE.GetRootScope.GetCountry.GetCustom('assassin_movement')] [SCOPE.GetRootScope.GetCountry.GetCustom('fatal_injury_gunshot')] [SCOPE.GetRootScope.GetCountry.GetCustom('assassination_death')] [SCOPE.GetRootScope.GetCountry.GetCustom('assassination_aftermath')]"
+
+ travelling_verb_arriving:0 "กำลังเดินทางมาถึง"
+ travelling_verb_visiting:0 "กำลังเยี่ยมชม"
+ travelling_verb_driving:0 "กำลังขับรถไปที่"
+ travelling_verb_wrong_turn:0 "เลี้ยวผิดทางระหว่างเดินทางไป"
+ travelling_verb_speech:0 "กำลังกล่าวสุนทรพจน์ที่"
+ travelling_verb_stopped:0 "ถูกหยุดระหว่างทางไป"
+
+ place_event_palace:0 "พระราชวัง"
+ place_event_parade:0 "ขบวนพาเหรด"
+ place_event_parliament:0 "รัฐสภา"
+ place_event_townsquare:0 "จัตุรัสกลางเมือง"
+ place_event_airfield:0 "สนามบินท้องถิ่น"
+ place_event_hospital:0 "โรงพยาบาลท้องถิ่น"
+ place_event_opera:0 "โรงละครโอเปร่า"
+ place_event_destroyer:0 "เรือพิฆาตของกองทัพเรือที่สร้างขึ้นใหม่"
+ place_event_kremlin:0 "เครมลิน"
+ place_event_whitehouse:0 "ทำเนียบขาว"
+ place_event_houses_of_parliament:0 "รัฐสภา"
+ place_event_gustav:0 "จัตุรัสกุสตาฟ อดอล์ฟ"
+ place_event_gamla_stan:0 "เมืองระหว่างสะพาน"
+ place_event_largo:0 "ลาร์โก ดู ปาซู"
+ place_event_binnenhof:0 "บินเนนฮอฟ"
+ place_event_jersey:0 "เกาะเจอร์ซีย์"
+
+ assassin_description_young_man:0 "ชายหนุ่มคนหนึ่ง"
+ assassin_description_young_woman:0 "หญิงสาวคนหนึ่ง"
+ assassin_description_unemployed:0 "คนงานโรงงานที่ว่างงาน"
+ assassin_description_mkc:0 "ชายชาวมิชิแกนผู้มีแววตาป่าเถื่อน"
+ assassin_description_angry_man:0 "พลเมืองที่ไม่พอใจ"
+
+ assassin_movement_leapt:0 "กระโจนออกมาและ"
+ assassin_movement_calmly:0 "ก้าวไปข้างหน้าอย่างใจเย็นและ"
+ assassin_movement_stepped:0 "ก้าวออกมาและ"
+ assassin_movement_shadows:0 "ก้าวออกมาจากเงามืดและ"
+ assassin_movement_crowd:0 "โผล่ออกมาจากฝูงชนและ"
+
+ fatal_injury_gunshot_head:0 "ยิง [SCOPE.sCharacter('assassination_target').GetPrimaryRoleTitle] ที่ศีรษะ"
+ fatal_injury_gunshot_heart:0 "ยิง [SCOPE.sCharacter('assassination_target').GetPrimaryRoleTitle] ทะลุหัวใจ"
+ fatal_injury_gunshot_multiple:0 "ยิง [SCOPE.sCharacter('assassination_target').GetPrimaryRoleTitle] หลายนัด"
+ fatal_injury_gunshot_dead_guard:0 "ยิงหลายนัด สังหารยามและโดน [SCOPE.sCharacter('assassination_target').GetPrimaryRoleTitle]"
+ fatal_injury_bomb_thrown:0 "ขว้างระเบิด ซึ่งระเบิดอยู่ข้าง ๆ [SCOPE.sCharacter('assassination_target').GetPrimaryRoleTitle]"
+
+ assassination_death_fatally:0 "ทำให้พวกเขาบาดเจ็บสาหัส"
+ assassination_death_died_instantly:0 "สังหารพวกเขาทันที"
+
+ assassination_aftermath_caught:0 "โชคดีที่มือสังหารถูกควบคุมตัวอย่างรวดเร็ว"
+ assassination_aftermath_cyanide_fail:0 "มือสังหารพยายามกินยาไซยาไนด์แต่ล้มเหลว"
+ assassination_aftermath_cyanide_success:0 "มือสังหารฆ่าตัวตายด้วยยาไซยาไนด์"
+ assassination_aftermath_escape:0 "มือสังหารหลบหนีไปได้ในความโกลาหล"
+ assassination_aftermath_shout:0 "มีรายงานว่ามือสังหารตะโกนอะไรบางอย่าง แต่ไม่ชัดเจนว่าตะโกนว่าอะไร"
+ assassination_aftermath_film:0 "การลอบสังหารทั้งหมดถูกบันทึกไว้ในฟิล์ม"
+ assassination_aftermath_river:0 "มือสังหารพยายามกระโดดลงแม่น้ำใกล้ ๆ แต่พบว่ามันลึกเพียงไม่กี่ฟุต"
+ assassination_aftermath_shot:0 "มือสังหารถูกยิงเสียชีวิตในเวลาต่อมา"
+ assassination_aftermath_helpers:0 "มีข่าวลือว่ามือสังหารได้รับความช่วยเหลือจากคนใน"
+ assassination_sewer_escape:0 "มือสังหารหลบหนีไปทางท่อระบายน้ำได้"
+
+ first_flight_prestige:0 "บรรลุการบินครั้งแรก"
+
+ central_america.2.t:1 "การล่มสลายของอเมริกากลาง"
+ central_america.2.d:1 "รัฐที่เหลือของสหภาพได้ประกาศอิสรภาพแล้ว เป็นที่แน่ชัดว่าสหภาพของ [ROOT.GetCountry.GetName] ได้สิ้นสุดลง และ [SCOPE.sState('capital_scope').GetName] จะต้องดูแลตัวเอง"
+ central_america.2.f:1 ""มันคือการทวงคืนกรรมสิทธิ์ในประเทศของเรา หรือยอมศิโรราบต่อพวกเขา มันคือการลืมชื่อพ่อแม่ของเรา หรือเรียนรู้บรรพบุรุษของศัตรู มันคือการหว่านเมล็ดบนผืนดินของเรา หรือเห็นพวกมันทำลายล้างมัน มันคืออิสรภาพ หรือมันคือสงคราม!""
+ central_america.2.a:1 "เราต้องยอมรับชะตากรรมของเรา"
+ central_america.2.b:1 "เราจะไม่ละทิ้งสหภาพไปง่าย ๆ"
+
+ dp_annex_war:0 "ผนวกดินแดนประเทศ"
+ dp_annex_war_tooltip:0 "เริ่ม $dp_annex_war$ [concept_diplomatic_play]"
+
+ modifier_destroy_guerillas:0 "ทำลายกองโจร"
+
+ congo_free_state_events.1.t:1 "[SCOPE.sCountry('free_state').GetNameNoFlag]"
+ congo_free_state_events.1.d:0 "[SCOPE.sCharacter('free_state_monarch').GetPrimaryRoleTitle] [SCOPE.sCharacter('free_state_monarch').GetFullName] ได้ประกาศว่าดินแดนนี้จะเป็นรัฐอิสระภายใต้การควบคุมของ [SCOPE.sCharacter('free_state_monarch').GetHerHis] ในฐานะรัฐร่วมประมุขกับประเทศของเรา"
+ congo_free_state_events.1.f:1 "[SCOPE.sCharacter('free_state_monarch').GetPrimaryRoleTitle] มีพระพักตร์[SCOPE.sCharacter('free_state_monarch').GetHerHis]ที่เป็นอัมพาตด้วยรอยยิ้มที่ไม่เปลี่ยนแปลง ราวกับรูปปั้นหินอ่อน [SCOPE.sCharacter('free_state_monarch').GetSheHe|U] พูดด้วยน้ำเสียงนุ่มนวลที่ทำให้ผนังกลายเป็นสีแดงและอบอุ่น: "ข้าไม่อยากเสี่ยงที่จะสูญเสียโอกาสอันดีที่จะได้ครอบครองส่วนหนึ่งของเค้กแอฟริกันอันงดงามนี้"\n\nภาพวาดด้านหลัง [SCOPE.sCharacter('free_state_monarch').GetHerHim] ล้วนเป็นเรื่องราวเดียวกัน ผืนผ้าใบเป็นประกายในส่วนที่มีเลือด"
+ congo_free_state_events.1.a:1 "เราควรจับตาดูเรื่องนี้"
+
+ congo_free_state_events.2.t:1 "ข่าวลือจาก [SCOPE.sCountry('free_state').GetNameNoFlag]"
+ congo_free_state_events.2.d:1 "มีการพูดคุยกันในแวดวงรัฐบาลว่า [SCOPE.sCountry('free_state').GetNameNoFlag] ซึ่งเป็นของ [SCOPE.sCharacter('free_state_monarch').GetPrimaryRoleTitle] [SCOPE.sCharacter('free_state_monarch').GetFullName] ไม่ได้ปฏิบัติต่อประชาชนของตนเป็นอย่างดีนัก"
+ congo_free_state_events.2.f:1 ""เรือที่เข้ามาเทียบท่าแสดงให้เห็นประกายที่น่าสงสัยแต่ทว่าท้าทาย ทับทิมและเพชรที่สว่างไสวดั่งคบเพลิงเข้าสู่ประเทศอย่างมีเลศนัย ส่วนเรือที่กลับไปนั้น อนิจจา นั่นเป็นอีกเรื่องหนึ่ง\n\nปืน ดินปืน และทหาร ข้าพเจ้าอยากจะพูดให้เบากว่านี้ สหายเอ๋ย เชื่อข้าพเจ้าเถิด ข้าพเจ้าอยากทำเช่นนั้น""
+ congo_free_state_events.2.a:0 "ไม่มีอะไรต้องกังวล"
+ congo_free_state_events.2.b:0 "เราจะคุยกับ [SCOPE.sCharacter('free_state_monarch').GetFullName]"
+ 
+ congo_free_state_events.3.t:0 "จำนวนประชากรลดลงอย่างน่าตกใจ"
+ congo_free_state_events.3.d:0 "ทั้งมิชชันนารีและฆราวาสต่างแสดงความกังวลอย่างสุดซึ้งต่อจำนวนผู้เสียชีวิตที่เพิ่มขึ้นใน [SCOPE.sCountry('free_state').GetNameNoFlag]"
+ congo_free_state_events.3.f:0 ""ณ จุดนี้มันคือทุกอย่าง ทั้งโรคภัยไข้เจ็บ ความอดอยาก สงคราม น้ำที่ไม่ดี โอ้ มันเป็นสงครามเสมอเลยใช่ไหม? มันคือพวกนายทหาร สิ่งอื่น ๆ ทั้งหมดก็เป็นฝีมือของนายทหารด้วยไม่ใช่หรือ? และเหนือสิ่งอื่นใด มันคือ [SCOPE.sCharacter('free_state_monarch').GetPrimaryRoleTitle]""
+ congo_free_state_events.3.a:0 "เราไม่สามารถต่อต้านการปกครองของ [SCOPE.sCharacter('free_state_monarch').GetPrimaryRoleTitle] ได้"
+ congo_free_state_events.3.b:0 "นี่คือการสังหารหมู่! โลกต้องรู้!"
+ congo_massacre_mortality_modifier:0 "การสังหารหมู่ในรัฐอิสระ"
+ congo_massacre_modifier:0 "ต้นทุนการยกระดับความขัดแย้งในรัฐอิสระ"
+
+ je_free_state:0 "คำถามเกี่ยวกับรัฐอิสระ"
+ je_free_state_status:0 "[SCOPE.GetRootScope.GetCountry.GetRuler.GetFullName] ได้ประกาศการสร้าง [SCOPE.GetRootScope.GetCountry.GetName] ในฐานะรัฐร่วมประมุขกับประเทศของเรา เราควรจับตาสถานการณ์นี้และดูว่ามันจะพัฒนาไปอย่างไร"
+ je_free_state_goal:0 "ยกระดับความขัดแย้งในรัฐอิสระเพื่อขอความช่วยเหลือจากประชาคมระหว่างประเทศ"
+
+ integrate_free_state:0 "ผนวกรัฐอิสระกลับคืน"
+ integrate_free_state_desc:0 "รัฐอิสระควรถูกผนวกรวมกลับเข้าประเทศ อย่างไรก็ตาม เราต้องการเหตุผลที่ดีในการทำเช่นนั้น"
+
+ integrate_free_state_international_opinion_tt:0 "ความคิดเห็นของนานาชาติต่อรัฐอิสระไม่ดี"
+
+ modifier_denied_monarch_colony_country:0 "ปฏิเสธรัฐอิสระของพระมหากษัตริย์"
+ modifier_denied_monarch_colony_country_desc:0 "พระมหากษัตริย์ถูกปฏิเสธรัฐอิสระที่ทรงอ้างสิทธิ์"
+ modifier_denied_monarch_colony_ig:0 "ปฏิเสธรัฐอิสระของพระมหากษัตริย์"
+ modifier_denied_monarch_colony_ig_desc:0 "พระมหากษัตริย์ถูกปฏิเสธรัฐอิสระที่ทรงอ้างสิทธิ์"
+
+ congo_free_state_events.4.t:0 "บทความประณาม"
+ congo_free_state_events.4.d:2 "บทความประณามได้ถูกเขียนขึ้นใน '[SCOPE.GetRootScope.GetCountry.GetCustom('generic_newspaper_type')]' ของ [SCOPE.sCountry('newspaper_country').GetAdjectiveNoFormatting] เกี่ยวกับความโหดร้ายที่กำลังเกิดขึ้นใน [SCOPE.sCountry('free_state').GetNameNoFlag]"
+ congo_free_state_events.4.f:0 ""หัวหน้าที่ลงนามยกที่ดินให้ ไม่รู้ว่ากำลังลงนามอะไรอยู่ นี่ไม่ใช่สนธิสัญญาที่เท่าเทียมและยุติธรรม แต่มันเป็นเรื่องตลก นับตั้งแต่นั้นมา การปฏิบัติต่อคนท้องถิ่นก็ไม่ต่างอะไรกับการเป็นทาส""
+ congo_free_state_events.4.a:1 "โชคร้าย แต่มันเป็นของ [SCOPE.sCharacter('free_state_monarch').GetPrimaryRoleTitle]"
+ congo_free_state_events.4.b:0 "เราต้องประณาม"
+
+ congo_free_state_events.5.t:0 "คำถามเกี่ยวกับรัฐอิสระ"
+ congo_free_state_events.5.d:2 "หลังจากการหายไปของระบอบกษัตริย์ ก็เป็นที่แน่ชัดแล้วว่า [SCOPE.sCountry('free_state').GetNameNoFlag] เป็นมรดกตกทอดจากอดีต เราสามารถผนวกรัฐกลับคืนได้ในตอนนี้ตามทิศทางใหม่ภายใต้ [SCOPE.sCharacter('free_state_monarch').GetPrimaryRoleTitle]"
+ congo_free_state_events.5.d2:0 "ความคิดเห็นของนานาชาติต่อ [SCOPE.sCountry('free_state').GetNameNoFlag] ได้เปลี่ยนไปในทางลบอย่างมากหลังจากความโหดร้ายของมันถูกเปิดเผย เราสามารถผนวกรัฐกลับคืนได้ในตอนนี้โดยมีการต่อต้านเพียงเล็กน้อยจาก [SCOPE.sCharacter('free_state_monarch').GetPrimaryRoleTitle]"
+ congo_free_state_events.5.f:1 ""มันน่ากลัวแม้กระทั่งจะคิดว่าเรื่องแบบนี้จะเกิดขึ้นได้ การตาย การสังหารหมู่ และความอดอยาก ทั้งหมดในนามของผลกำไร—และความสุข เหล่านายทหารแข่งขันกันว่าใครโหดร้ายที่สุด โดยแสดงรอยแผลบนตัวคนท้องถิ่นเหมือนถ้วยรางวัลสงคราม\n\nพวกเขาได้ล่วงละเมิดกฎของมวลมนุษยชาติทั้งหมด ผู้บุกรุกจากขุมนรกที่ลึกที่สุดซึ่งแม้แต่ความเกี่ยวข้องกับมนุษยชาติก็ถือเป็นการดูหมิ่นพวกเราทุกคน""
+ congo_free_state_events.5.f2:0 "การที่เรื่องทั้งหมดนี้เกิดขึ้นโดยได้รับความเห็นชอบจาก [SCOPE.sCharacter('free_state_monarch').GetPrimaryRoleTitle] เป็นเรื่องที่น่าขันอย่างยิ่ง การคิดว่า [SCOPE.sCharacter('free_state_monarch').GetWomanMan] คนหนึ่งจะสามารถครอบครองทั้งประเทศได้ราวกับว่า [SCOPE.sCharacter('free_state_monarch').GetSheHe] เป็นเจ้าของบ้านในชนบท ถือเป็นความผิดพลาดที่ร้ายแรงและเหลวไหลที่สุดของเรา\n\nความตาย การสังหารหมู่ และทุพภิกขภัย ทั้งหมดนี้เป็นไปเพื่อผลประโยชน์ส่วนตน—และความสำราญอันวิปริต"
+ congo_free_state_events.5.a:0 "เราจะผนวกรัฐ"
+ congo_free_state_events.5.b:0 "บางทีอาจถึงเวลาที่มันจะเป็นรัฐ 'อิสระ' อย่างแท้จริง"
+ free_state_monarch_modifier:0 "พระมหากษัตริย์รัฐอิสระ"
+ free_state_monarchy_modifier:0 "การปกครองโดยพระมหากษัตริย์รัฐอิสระ"
+
+ modifier_condemned_colony:0 "ประณามรัฐอิสระ"
+
+ congo_free_state_events.6.t:0 "รายงาน"
+ congo_free_state_events.6.d:2 "รายงานฉบับหนึ่งได้รับการเผยแพร่โดยรัฐบาล [SCOPE.sCountry('report_country').GetAdjective] เกี่ยวกับ [SCOPE.sCountry('free_state').GetNameNoFlag] ซึ่งเปิดเผยการกระทำอันเลวร้ายที่ดำเนินการโดยฝ่ายบริหารท้องถิ่น"
+ congo_free_state_events.6.f:1 ""เจ้าหน้าที่ท้องถิ่นได้รับการแต่งตั้งเพื่อให้แน่ใจว่ามีการรวบรวมทรัพยากร ความล้มเหลวในการบรรลุโควต้านี้คือโทษประหารชีวิต หลักฐานของเรื่องนี้? มือของเหยื่อ การกระทำที่โหดร้ายและชั่วช้าเหล่านี้ไม่สามารถปล่อยให้ไม่มีการรายงานได้อีกต่อไป""
+ congo_free_state_events.6.a:0 "เราต้องประณาม"
+ congo_free_state_events.6.b:1 "โชคร้าย แต่มันเป็นของ [SCOPE.sCharacter('free_state_monarch').GetPrimaryRoleTitle]"
+
+ free_state_international_opinion_tooltip:0 "ความคิดเห็นของนานาชาติต่อต้านรัฐอิสระ"
+
+ free_state_monarch_dead_tooltip:1 "พระมหากษัตริย์ผู้สร้างรัฐอิสระไม่ได้ครองราชย์อีกต่อไป"
+ 
+ free_state_immediate_tooltip:0 "ทำให้เกิดเหตุการณ์ #bold รัฐอิสระ#!."
+
+ modifier_tangena_ordeal:0 "พิธีทรมานทังเกนา"
+
+ abolish_tangena_ordeal:0 "ยกเลิกพิธีทรมานทังเกนา"
+ abolish_tangena_ordeal_desc:1 "พิธีทรมานทังเกนาประกอบด้วยการบริโภคยาพิษเพื่อพิสูจน์ความบริสุทธิ์ของตนเอง ไม่ว่าการปฏิบัตินี้จะมีความจริงแท้เพียงใด แต่ก็คร่าชีวิตผู้คนไปเป็นจำนวนมากทุกปีและควรถูกยกเลิก"
+ ranavalona_tt:0 "ผู้ปกครองของท่าน #bold ไม่ใช่#! รานาวาโลนา"
+
+ modifier_french_independence_payments:0 "การชำระเงินเพื่ออิสรภาพแก่ฝรั่งเศส"
+ modifier_haitian_independence_payments:0 "การชำระเงินเพื่ออิสรภาพของเฮติ"
+
+ stop_paying_france:1 "หยุดจ่ายเงินให้ฝรั่งเศส"
+ stop_paying_france_desc:1 "หลังจากการเดินทางของกองทัพฝรั่งเศสไปยังเฮติในปี 1825 วุฒิสภาได้ทำข้อตกลงกับฝรั่งเศสเพื่อจ่ายค่าชดเชยเพื่อเป็นการยอมรับเอกราชของเรา อย่างไรก็ตาม หากเราหยุดจ่าย พวกเขาจะทำอะไรได้บ้าง?"
+
+ character_events.2.t:0 "การบริจาคความรู้"
+ character_events.2.d:0 "[SCOPE.sCharacter('university_benefactor').GetFullName] ได้เสนอที่จะใช้ทรัพย์สินส่วนตัวบางส่วนเพื่อเป็นทุนในการสร้างมหาวิทยาลัยใน [SCOPE.sState('university_state').GetName] แม้ว่าสิ่งนี้มีแนวโน้มที่จะทำให้ [SCOPE.sCharacter('university_benefactor').GetInterestGroup.GetName] มีอิทธิพลเพิ่มขึ้นบ้าง"
+ character_events.2.f:0 ""มหาวิทยาลัย [SCOPE.sCharacter('university_benefactor').GetFullNameNoFormatting] จะเป็นป้อมปราการแห่งการเรียนรู้ที่น่าภาคภูมิใจในยุคแห่งความก้าวหน้าอย่างรวดเร็วนี้ ซึ่งความรู้คืออำนาจอย่างแท้จริง""
+ character_events.2.a:0 "เป็นความคิดที่ยอดเยี่ยม"
+ character_events.2.b:0 "ไม่ เราจะให้เวทีแก่พวกเขาไม่ได้"
+
+ modifier_university_built:0 "สร้างมหาวิทยาลัยแล้ว"
+ modifier_blocked_building_university:0 "ถูกขัดขวางไม่ให้สร้างมหาวิทยาลัย"
+
+ character_events.3.t:0 "การประลอง"
+ character_events.3.d:0 "[SCOPE.sCharacter('duel_participant_1').GetFullName] ได้ท้า [SCOPE.sCharacter('duel_participant_2').GetFullName] ประลองกันจนตายไปข้างหนึ่ง"
+ character_events.3.f:1 "รัศมีที่ล้อมรอบร่างทั้งสองของพวกเขาเหมือนกับหลุดออกมาจากนิยายรักโรแมนติก [SCOPE.sCharacter('duel_participant_2').GetFullNameNoFormatting] ยิ้ม [SCOPE.sCharacter('duel_participant_2').GetSheHe|U] ได้ซ้อมช่วงเวลานี้ก่อนที่จะหลับไป\n\n"[SCOPE.sCharacter('duel_participant_1').GetFullNameNoFormatting], [SCOPE.sCharacter('duel_participant_1').GetCustom('custom_insult_loc')]"\n\n"คำสบประมาทของเจ้าจะไม่อาจปล่อยผ่านไปได้ เลือกอาวุธที่เจ้าชอบ แล้วเราจะพบกันพรุ่งนี้""
+ character_events.3.a:0 "ปล่อยให้พวกเขาสู้กัน"
+ character_events.3.b:0 "เราควรหยุดมัน"
+ character_events.3.c:0 "เราควรแบนการประลอง"
+ tarnished_honor_modifier:0 "เกียรติยศที่มัวหมอง"
+
+ basic_insult_custom:0 "เจ้าเป็นลูกไม่มีพ่อที่ไร้เพื่อน"
+ opium_insult_custom:0 "เจ้าเป็นไอ้ขี้ยาที่หมกมุ่นอยู่กับฝิ่น"
+ fool_insult_custom:0 "เจ้าเป็นคนโง่เง่าเต่าตุ่น"
+ syphilis_insult_custom:0 "เจ้าคนเสื่อมทรามที่เป็นซิฟิลิส"
+ alcoholic_insult_custom:0 "เจ้าไอ้ขี้เมาสารเลว"
+ beetle_ear_insult_custom:0 "เจ้าไอ้ลูกไม่มีพ่อที่รักแมลง"
+
+ banned_duels_tt:0 "การประลองจะถูกแบนในประเทศของท่าน"
+
+ character_events.4.t:0 "เรื่องอื้อฉาวของผู้ศรัทธา"
+ character_events.4.d:1 "มีการเปิดเผยว่า [SCOPE.sCharacter('devout_scandal').GetFullName] จาก [SCOPE.sCharacter('devout_scandal').GetInterestGroup.GetName] ได้มีความสัมพันธ์ลับกับสมาชิกของคณะสงฆ์ มีการเรียกร้องให้ [SCOPE.sCharacter('devout_scandal').GetHerHis|U] ลาออก"
+ character_events.4.f:0 ""ความจริงที่ว่าไอ้สารเลวเจ้าเล่ห์คนนี้คิดว่า [SCOPE.sCharacter('devout_scandal').GetSheHe] จะสามารถรอดพ้นจากการใช้อำนาจของ [SCOPE.sCharacter('devout_scandal').GetHerHis] ในทางที่ผิดอย่างร้ายแรงเช่นนี้ แสดงให้เห็นถึงทุกสิ่งที่ผิดพลาดเกี่ยวกับผู้นำของ [SCOPE.sCharacter('devout_scandal').GetInterestGroup.GetNameNoFormatting]""
+ character_events.4.a:0 "บังคับให้ [SCOPE.sCharacter('devout_scandal').GetHerHim] ลาออก"
+ character_events.4.b:0 ""ให้ผู้ที่ไม่มีบาปเป็นคนแรกที่ขว้างก้อนหิน""
+ character_events.4.a.tt:0 "[SCOPE.sCharacter('devout_scandal').GetFullName] ลาออกอย่างน่าอับอาย"
+
+ modifier_devout_in_scandal:0 "ผู้ศรัทธาพัวพันเรื่องอื้อฉาว"
+
+ character_events.5.t:0 "อนุสาวรีย์แด่ [SCOPE.sCharacter('statue_ruler').GetPrimaryRoleTitle]"
+ character_events.5.d:0 "มีการสั่งสร้างรูปปั้นของ [SCOPE.sCharacter('statue_ruler').GetPrimaryRoleTitle] [SCOPE.sCharacter('statue_ruler').GetFullName] และมีข้อเสนอแนะให้จัดแสดงอย่างภาคภูมิใจใน [SCOPE.sState('statue_state').GetName] "
+ character_events.5.f:2 ""[SCOPE.sCharacter('statue_ruler').GetCustom('personality_traits_loc')] คือวิธีที่คุณจะอธิบายลักษณะบนใบหน้าของรูปปั้นเมื่อมันยิ้มลงมาที่คุณ ดวงตาที่สั่นไหวในทิศทางตรงกันข้ามกับดวงอาทิตย์\n\nแต่บางทีคุณอาจจะแค่จินตนาการไปเอง?""
+ character_events.5.a:1 "อนุสาวรีย์ที่คู่ควรกับ [SCOPE.sCharacter('statue_ruler').GetPrimaryRoleTitle]"
+ character_events.5.b:1 "บางทีไม่ใช่ทุกคนที่ต้องการจะระลึกถึง [SCOPE.sCharacter('statue_ruler').GetPrimaryRoleTitle]"
+
+ modifier_statue_of_ruler:0 "รูปปั้นพระมหากษัตริย์"
+ modifier_ig_disapprove_of_statue:1 "ไม่เห็นด้วยกับรูปปั้นพระมหากษัตริย์"
+ modifier_ig_approve_of_statue:2 "เห็นด้วยกับรูปปั้นพระมหากษัตริย์"
+ modifier_ig_disapprove_of_no_statue:2 "ไม่เห็นด้วยกับการไม่สร้างรูปปั้นพระมหากษัตริย์"
+ modifier_ig_approve_of_no_statue:2 "เห็นด้วยกับการไม่สร้างรูปปั้นพระมหากษัตริย์"
+ modifier_ig_approve_statue_removal:2 "เห็นด้วยกับการนำรูปปั้นพระมหากษัตริย์ออก"
+ modifier_ig_approve_no_statue_removal:2 "เห็นด้วยกับการไม่นำรูปปั้นพระมหากษัตริย์ออก"
+
+ character_events.6.t:0 "รูปปั้นแห่งประวัติศาสตร์"
+ character_events.6.d:0 "รูปปั้นของอดีตกษัตริย์ตั้งอยู่ใน [SCOPE.sState('statue_state').GetName] บางคนเสนอว่าควรทุบทิ้ง"
+ character_events.6.f:0 ""มันมองลงมาที่เรา หัวเราะ สะใจ เยาะเย้ย การทุบมันทิ้งเป็นหนทางเดียวที่จะเป็นอิสระจากมัน""
+ character_events.6.a:0 "ทุบสัญลักษณ์ของโลกเก่าทิ้ง"
+ character_events.6.b:0 "เป็นสิ่งสำคัญที่เราต้องไม่ลืมประวัติศาสตร์ของเรา"
+ character_events.6.c:0 "เราจะย้ายมันไปที่ [ROOT.GetCountry.GetCapital.GetCityHubName] เพื่อจับตาดู"
+
+ industrialists_cars_restricted:0 "ไม่เห็นด้วยกับการจำกัดยานยนต์"
+ industrialists_cars_unrestricted:0 "เห็นด้วยกับการไม่จำกัดยานยนต์"
+ automobile_regulations:0 "กฎระเบียบความปลอดภัยยานยนต์"
+
+ MULTIPLAYER_GUI_CLICK_TO_SELECT:0 "คลิกที่ประเทศเพื่อเลือก"
+
+ angry_duels_banned:0 "ไม่เห็นด้วยกับการแบนการประลอง"
+ happy_duels_banned:0 "เห็นด้วยกับการแบนการประลอง"
+
+ diplomatic_friction.1.t:0 "สนับสนุนคนงานชาว [SCOPE.sCountry('rival_scope').GetAdjectiveNoFormatting]"
+ diplomatic_friction.1.d:0 "เราจะสนับสนุนคนงานใน [SCOPE.sCountry('rival_scope').GetName] เพื่อเพิ่มอำนาจของสหภาพแรงงานของพวกเขา"
+ diplomatic_friction.1.f:0 ""บางทีเราอาจเชื่อในอุดมการณ์สากลของชนชั้นแรงงาน บางทีก็ไม่ ในท้ายที่สุดมันไม่สำคัญ สิ่งที่สำคัญคือสหภาพแรงงานของ [SCOPE.sCountry('rival_scope').GetAdjectiveNoFormatting] จะแข็งแกร่งขึ้น""
+ diplomatic_friction.1.a:0 "เป็นความคิดที่ยอดเยี่ยม"
+ diplomatic_friction.1.b:0 "นี่จะไม่ใช่การกระทำที่ฉลาดนัก"
+
+ foreign_trade_union_influence:0 "อิทธิพลของสหภาพแรงงานต่างชาติ"
+ foreign_trade_union_influence_denied:0 "ปฏิเสธอิทธิพลของสหภาพแรงงานต่างชาติ"
+
+ notification_rival_supports_trade_unions_name:0 "คู่แข่งสนับสนุนสหภาพแรงงาน"
+ notification_rival_supports_trade_unions_desc:0 "คู่แข่งสนับสนุนสหภาพแรงงาน"
+ notification_rival_supports_trade_unions_tooltip:1 "#header $notification_rival_supports_trade_unions_name$#!\n$TOOLTIP_DELIMITER$\n$notification_rival_supports_trade_unions_desc$"
+
+ diplomatic_friction.2.t:0 "การข้ามพรมแดน"
+ diplomatic_friction.2.d:0 "ทหารของเราซ้อมรบเป็นประจำใกล้กับชายแดนของ [SCOPE.sCountry('rival_scope').GetName] การให้กองทหารของเราสวนสนามไปทั่วชายแดนราวกับไม่มีอะไรเกิดขึ้นอาจเป็นการแสดงอำนาจที่มีประโยชน์ โดยเฉพาะอย่างยิ่งถ้าเราจัดฉากให้เป็น 'อุบัติเหตุ'"
+ diplomatic_friction.2.f:0 ""พรมแดนเป็นเพียงเส้นที่ขีดบนแผนที่ หากไม่มีการป้องกันหรือปกป้อง เหตุใดชาติที่กล้าได้กล้าเสียจึงไม่เข้ามาปรับเปลี่ยนพรมแดนเหล่านั้นเล่า?""
+ diplomatic_friction.2.a:0 "เป็นความคิดที่ยอดเยี่ยม"
+ diplomatic_friction.2.b:0 "นี่จะไม่ใช่การกระทำที่ฉลาดนัก"
+
+ diplomatic_friction.2.a.tt:0 "หนึ่งในสิ่งต่อไปนี้จะเกิดขึ้น:"
+
+ diplomatic_friction.3.t:1 "การบุกรุก"
+ diplomatic_friction.3.d:0 "ทหารจาก [SCOPE.sCountry('rival_scope').GetName] ได้ข้ามพรมแดนของเรา เมื่อเผชิญหน้าพวกเขาอ้างว่าหลงทาง หากเราไม่ตอบโต้ อาจถูกมองว่าเป็นความอ่อนแอ"
+ diplomatic_friction.3.f:1 ""'ปัญหาการหาทิศทาง' ผู้บังคับหมวดกล่าว แต่ข้าพเจ้าไม่เชื่อเลยสักนิด ทำไมท่านต้องติดอาวุธครบมือถ้าแค่มาลาดตระเวน?""
+ diplomatic_friction.3.a:0 "พวกเขาต้องถูกลงโทษ"
+ diplomatic_friction.3.b:0 "มันเป็นอุบัติเหตุ"
+
+ border_sovereignity_questioned:0 "อธิปไตยชายแดนถูกตั้งคำถาม"
+ dp_assert_sovereignty:0 "ยืนยันอธิปไตย"
+
+ diplomatic_friction.20.t:0 "ประณามการค้าทาส"
+ diplomatic_friction.20.d:0 "[SCOPE.sCountry('rival_scope').GetName] คู่แข่งของเรายังคงมีการค้าทาส เราสามารถประณามพวกเขาบนเวทีโลกได้อย่างง่ายดายสำหรับเรื่องนี้"
+ diplomatic_friction.20.f:0 ""ความจริงที่ว่าการปฏิบัติที่น่ารังเกียจ น่าขยะแขยง และเสื่อมทรามนี้ยังคงได้รับอนุญาตให้ดำเนินต่อไปในที่ใดก็ได้ในโลก ถือเป็นการดูหมิ่นมนุษยชาติ เราต้องประณามการปฏิบัตินี้อย่างรุนแรงและเปิดเผยโดยเร็วที่สุด""
+ diplomatic_friction.20.a:0 "เราต้องประณาม"
+ diplomatic_friction.20.b:0 "เราไม่ต้องการทำให้พวกเขาไม่พอใจ"
+
+ slavery_practice_condemned:0 "ประณามการค้าทาส"
+ condemning_slavery:0 "ประณามการค้าทาสของต่างชาติ"
+
+ notification_rival_comdemns_slavery_name:0 "คู่แข่งประณามการค้าทาส"
+ notification_rival_comdemns_slavery_desc:0 "คู่แข่งประณามการค้าทาส"
+ notification_rival_comdemns_slavery_tooltip:1 "#header $notification_rival_comdemns_slavery_name$#!\n$TOOLTIP_DELIMITER$\n$notification_rival_comdemns_slavery_desc$"
+
+ je_plastics:0 "การผลิตพลาสติก"
+ je_plastics_reason:0 "การประยุกต์ใช้พลาสติกไปไกลกว่าแค่แก้ว ใครจะรู้ว่าการประยุกต์ใช้ต่อไปที่เราจะค้นพบคืออะไร"
+ production_tech_events.200.t:0 "การผลิตพลาสติก"
+ production_tech_events.200.d:0 "การเปลี่ยนไปใช้พลาสติกในโรงงานแก้วของเราพร้อมที่จะปฏิวัติอุตสาหกรรม "
+ production_tech_events.200.f:0 ""สุภาพสตรีและสุภาพบุรุษ ข้าพเจ้าขอเสนอ ครั้งแรกของโลก จงดูหมากรุกงาช้างที่แกะสลักอย่างสมบูรณ์แบบชิ้นนี้สิ? สวยงามใช่ไหม? จะเป็นอย่างไรถ้าข้าพเจ้าบอกท่านว่ามันไม่ใช่งาช้างเลย แต่เป็นวัสดุใหม่ที่เรียกว่าพลาสติก!""
+ production_tech_events.200.a:0 "พลาสติกคืออนาคต!"
+ production_tech_events.200.b:0 "เราควรเผยแพร่ความรู้นี้"
+
+ plastic_production_modifier:0 "เพิ่มการผลิตพลาสติก"
+ production_tech_events.1.c:0 "พวกหนุ่ม ๆ บางคนพบการประยุกต์ใช้ที่ 'แตกต่าง' สำหรับมัน"
+
+ je_radio:0 "การผลิตวิทยุ"
+ je_radio_reason:0 "การให้ประชาชนเข้าถึงวิทยุจำนวนมากช่วยให้ข้อมูลสามารถแพร่กระจายไปได้ในวงกว้างโดยไม่มีความยุ่งยากหรือลักษณะเฉพาะของหนังสือพิมพ์"
+ production_tech_events.210.t:0 "การผลิตวิทยุ"
+ production_tech_events.210.d:0 "การผลิตวิทยุในโรงงานของเราได้นำไปสู่การจ้างงานและผลกำไรที่เฟื่องฟู"
+ production_tech_events.210.f:1 ""โทรศัพท์เหรอ? ไม่ ไม่ ไม่ ใครจะอยากได้โทรศัพท์? คนหนึ่งคุยกับอีกคนหนึ่ง? ไร้ประโยชน์! สิ่งที่คุณต้องการคือวิทยุ! คนหนึ่งพูดกับคนเป็นร้อยเป็นพัน และส่วนที่ดีที่สุดคืออะไร? พวกเขาตอบกลับไม่ได้!""
+ production_tech_events.210.a:0 "วิทยุเพิ่มอีก!"
+ production_tech_events.210.b:0 "เราควรเผยแพร่ความรู้นี้"
+
+ radio_production_modifier:0 "เพิ่มการผลิตวิทยุ"
+
+ ig_suppression_events.1000.t:0 "บทความที่ไม่น่าพิสมัย"
+ ig_suppression_events.1000.d:0 "เราได้ว่าจ้างนักข่าวไร้จรรยาบรรณเพื่อเขียนบทความให้ร้ายกลุ่ม [SCOPE.gsInterestGroup('negative_article_ig').GetName] อันเป็นการทำลายชื่อเสียงของพวกเขา"
+ ig_suppression_events.1000.f:0 "ผู้สื่อข่าวของ [SCOPE.GetRootScope.GetCountry.GetCustom('generic_newspaper_type')] แห่ง [ROOT.GetCountry.GetAdjectiveNoFormatting] หมุนนิ้วหัวแม่มือไปมาด้วยความประหม่า "แค่บทความเดียวแล้วท่านจะใช้หนี้ทั้งหมดให้ข้าพเจ้านั้นหรือ?" \n\n "แค่บทความเดียว แต่ต้องอยู่บนหน้าแรก และต้องสับ [SCOPE.gsInterestGroup('negative_article_ig').GetNameNoFormatting] ให้เละเทะ""
+ ig_suppression_events.1000.a:0 "ปากกา #BOLD นั้น#! ทรงพลังกว่า"
+ ig_suppression_events.1000.a.1:0 "ปากกา #BOLD นั้น#! ทรงพลังกว่าเจ้าขุนมูลนาย"
+ ig_suppression_events.1000.a.2:0 "ปากกา #BOLD นั้น#! ทรงพลังกว่าน้ำเต้า"
+ ig_suppression_events.1000.a.3:0 "ปากกา #BOLD นั้น#! ทรงพลังกว่าดาบ"
+ ig_suppression_events.1000.a.4:0 "ปากกา #BOLD นั้น#! ทรงพลังกว่ากระดาน"
+ ig_suppression_events.1000.b:0 "งานวารสารศาสตร์ไม่ควรมีจริยธรรม #ITALIC บ้าง#! หรือ?"
+ ig_suppression_events.1000.c:0 "จะจ่ายไปทำไมในเมื่อเราเป็นเจ้าของหนังสือพิมพ์?"
+
+ modifier_paying_journalist:0 "การจ่ายเงินให้นักข่าว"
+ modifier_article_damages_ig_reputation:0 "บทความทำลายชื่อเสียง"
+
+ ig_suppression_events.1001.t:0 "การให้กำลังใจอย่างเป็นมิตร"
+ ig_suppression_events.1001.d:2 "ด้วยการข่มขู่สมาชิกของกลุ่ม [SCOPE.gsInterestGroup('suppressed_ig').GetName] เราสามารถทำให้การสนับสนุนพวกเขาอย่างแข็งขันเป็นทางเลือกที่น่าสนใจน้อยลงมาก"
+ ig_suppression_events.1001.f:0 ""แน่นอนว่าเราอาจจะไม่สามารถห้ามปรามพวกผู้นำหรือนักรบแห่งอุดมการณ์ได้ แต่สำหรับสมาชิกระดับล่างล่ะ? พวกเขาสนใจความเป็นอยู่ที่ดีของตัวเองมากกว่าอุดมการณ์ไร้สาระบางอย่าง""
+ ig_suppression_events.1001.a:0 "ถ้าเขาเดินไม่ได้แล้วเขาจะไปที่คูหาเลือกตั้งได้อย่างไร?"
+ ig_suppression_events.1001.b:0 "นี่ดูไม่ค่อยมีศีลธรรมเท่าไหร่นัก"
+ ig_suppression_events.1001.c:0 "เรามีความพร้อมอย่างดีสำหรับเรื่องแบบนี้"
+
+ modifier_intimidating_ig_cost:0 "ค่าใช้จ่ายในการข่มขู่สมาชิกกลุ่มผลประโยชน์"
+ modifier_intimidating_ig:0 "สมาชิกกำลังถูกข่มขู่"
+
+ ig_suppression_events.1003.t:0 "การเปลี่ยนแปลงผู้นำ"
+ ig_suppression_events.1003.d:1 "ด้วยการกำจัด [SCOPE.sCharacter('suppressed_ig_leader').GetFullName] ผู้นำของกลุ่ม [SCOPE.gsInterestGroup('target').GetName] เราจะสามารถหยุดยั้งแรงผลักดันของพวกเขาได้ทันที"
+ ig_suppression_events.1003.f:0 ""ถ้าคุณมีสุนัขบ้าหนึ่งตัว คุณคงไม่ปล่อยให้มันแพร่โรค คุณต้องกำจัดมันเสีย แนวคิดเดียวกันนี้ก็ใช้ได้กับที่นี่""
+ ig_suppression_events.1003.a:0 "เราจะดำเนินการ"
+ ig_suppression_events.1003.b:0 "ฆาตกรรมกลางถนนรึ? เป็นเรื่องที่คิดไม่ถึง"
+
+ notification_ig_leader_assassination_name:1 "ผู้นำกลุ่ม [SCOPE.gsInterestGroup('target').GetName] ถูกลอบสังหาร"
+ notification_ig_leader_assassination_desc:1 "[SCOPE.sCharacter('suppressed_ig_leader').GetFullName] ผู้นำของกลุ่ม [SCOPE.gsInterestGroup('target').GetName] ถูกลอบสังหารสำเร็จ"
+ notification_ig_leader_assassination_tooltip:0 "#header $notification_ig_leader_assassination_name$#!\n$TOOLTIP_DELIMITER$\n$notification_ig_leader_assassination_desc$"
+
+ notification_ig_leader_assassination_failed_name:1 "การลอบสังหารผู้นำกลุ่ม [SCOPE.gsInterestGroup('target').GetName] ล้มเหลว"
+ notification_ig_leader_assassination_failed_desc:1 "ความพยายามลอบสังหารผู้นำของกลุ่ม [SCOPE.gsInterestGroup('target').GetName] ได้ล้มเหลวลง"
+ notification_ig_leader_assassination_failed_tooltip:0 "#header $notification_ig_leader_assassination_failed_name$#!\n$TOOLTIP_DELIMITER$\n$notification_ig_leader_assassination_failed_desc$"
+
+ je_central_archives:0 "หอจดหมายเหตุกลาง"
+ je_central_archives_reason:0 "เพียงแค่ทำการเปลี่ยนแปลงง่ายๆ อย่างวิธีการจัดเก็บเอกสาร ก็สามารถปฏิวัติระบบองค์กรทั้งหมดของเราได้"
+
+ dan_society_tech_events.1.t:1 "ตู้เก็บเอกสาร"
+ dan_society_tech_events.1.d:1 "การใช้ตู้เก็บเอกสารใน [SCOPE.sBuilding('government_building').GetName] ได้เพิ่มประสิทธิภาพของระบบราชการของรัฐอย่างมาก"
+ dan_society_tech_events.1.f:0 ""อนาคตไม่ได้อยู่ที่การโบยบินเหมือนนก หรือการเคลื่อนที่เสียงดังสนั่นไปกับรถไฟ ไม่เลย... อนาคตอยู่ที่การจัดเก็บเอกสารต่างหาก""
+ dan_society_tech_events.1.a:0 "ข้ารักระบบราชการ"
+ dan_society_tech_events.1.b:0 "เก็บข้อมูลเกี่ยวกับพลเมืองของเรา"
+
+ horizontal_filing_cabinets_modifier:0 "โบนัสตู้เก็บเอกสารแนวนอน"
+
+ border_cowardice:0 "ความขี้ขลาดที่ชายแดน"
+
+ refused_condemning_slavery:0 "ปฏิเสธที่จะประณามการค้าทาส"
+
+ je_war_nursing:0 "ผู้บาดเจ็บจากสงคราม"
+ je_war_nursing_reason:0 "โรคภัยกำลังระบาดอย่างหนักในหมู่ผู้บาดเจ็บจากสงคราม [SCOPE.sWar('ongoing_journal_war').GetName] สถานพยาบาลสำหรับผู้บาดเจ็บนั้นมีไม่เพียงพอ เราจำเป็นต้องลดระดับของโรคลงให้ได้ มิฉะนั้นจะมีผู้เสียชีวิตเพิ่มขึ้น"
+
+ nursing_events.1.t:0 "โรคระบาดในหมู่ผู้บาดเจ็บ"
+ nursing_events.1.d:0 "ยอดผู้เสียชีวิตจากโรคภัยในหมู่ทหารที่บาดเจ็บพุ่งสูงขึ้นอย่างรวดเร็ว"
+ nursing_events.1.f:0 ""ลองนึกภาพควอร์ตหนึ่งสิ คุณรู้ใช่ไหมว่าควอร์ตหนึ่งมันมากแค่ไหน? ไม่รู้เหรอ? งั้นนึกภาพชาสองถ้วย ตอนนี้ลองนึกว่าแทนที่จะเป็นชา มันกลับเต็มไปด้วยหนอน นั่นคือจำนวนที่เราดึงออกมาจากชายผู้น่าสงสารคนนี้หลังจากที่เขาถูกทิ้งให้แผลเน่าเปื่อย""
+ nursing_events.1.a:0 "นี่เป็นเรื่องที่น่ากังวล"
+ nursing_events.1.b:0 "แบ่งเบาภาระบางส่วนไปยังภาคการแพทย์พลเรือน"
+ for_duration_of_war_tt: "ตลอดช่วงเวลาของสงคราม..."
+
+ war_wounded_disease:0 "โรคในหมู่ผู้บาดเจ็บ"
+
+ nursing_events.2.t:0 "ความสะอาดทางการแพทย์"
+ nursing_events.2.d:0 "มีข้อเสนอแนะจากพยาบาลบางส่วนที่ทำงานในแนวหน้าของสงคราม [SCOPE.sWar('ongoing_war').GetName] ว่าการใช้ขั้นตอนความสะอาดแบบใหม่จะสามารถลดจำนวนผู้เสียชีวิตได้"
+ nursing_events.2.f:0 ""รักษาความสะอาดของหอผู้ป่วย ล้างมือให้สะอาด และที่สำคัญที่สุดคือรักษาความสะอาดของบาดแผล ทำเพียงอย่างใดอย่างหนึ่งในนี้ ผลลัพธ์ที่ได้ก็น่าทึ่งอย่างยิ่ง""
+ nursing_events.2.a:0 "เป็นความคิดที่ยอดเยี่ยมอะไรเช่นนี้"
+ nursing_events.2.b:0 "ความรู้นี้ต้องถูกเผยแพร่ออกไป"
+
+ medical_hygiene:0 "มาตรฐานสุขอนามัยทางการแพทย์"
+ medical_hygiene_local: "$medical_hygiene$"
+
+ nursing_events.3.t:0 "โรงพยาบาลสำเร็จรูป"
+ nursing_events.3.d:0 "มีข้อเสนอแนะให้สร้างโรงพยาบาลสำเร็จรูปแล้วขนส่งไปยังพื้นที่หลังแนวหน้าของสงคราม [SCOPE.sWar('ongoing_war').GetName] เพื่อช่วยรักษาผู้บาดเจ็บ"
+ nursing_events.3.f:0 ""มันสามารถสร้างขึ้นที่นี่ในประเทศแล้วนำออกไปทีละชิ้นเพื่อประกอบใหม่ได้ มีข้อดีทั้งหมดของโรงพยาบาลที่เหมาะสมแต่ไม่มีระยะเวลาก่อสร้างที่ยาวนาน""
+ nursing_events.3.a:0 "ความคิดที่ดี"
+ nursing_events.3.b:0 "ทรัพยากรเหล่านี้ควรนำไปใช้ในการวิจัยจะดีกว่า"
+
+ prefab_hospital:0 "โรงพยาบาลสำเร็จรูป"
+
+ nursing_events.4.t:0 "การพยาบาลสมัยใหม่"
+ nursing_events.4.d:1 "กลุ่มพยาบาลมากประสบการณ์ได้ปฏิรูปแนวปฏิบัติในแนวหน้าของสงคราม [SCOPE.sWar('complete_nursing_war').GetName] ส่งผลให้มีผู้เสียชีวิตน้อยลงอย่างเห็นได้ชัด"
+ nursing_events.4.f:0 ""สุภาพสตรีพร้อมตะเกียง คือชื่อที่พวกเขาเรียกเธอ เธอไปเยี่ยมทหารที่บาดเจ็บในตอนกลางคืนเพื่อตรวจดูอาการของพวกเขา ช่างเป็นคนที่มีจิตใจงดงามจริงๆ""
+ nursing_events.4.a:0 "ช่างเป็นการปฏิวัติสำหรับวิชาชีพแพทย์เสียจริง"
+
+ war_wounded_civilian_assistance:0 "ความช่วยเหลือจากพลเรือนแก่ผู้บาดเจ็บจากสงคราม"
+
+ free_speech_laws.1.t:0 "ใบปลิวเสรีภาพในการพูด"
+ free_speech_laws.1.d:0 "ใบปลิวที่สนับสนุนกฎหมาย [SCOPE.sLaw('current_law_scope').GetName] ได้ถูกแจกจ่ายอย่างผิดกฎหมายไปทั่วเมืองใหญ่ส่วนใหญ่ของเรา"
+ free_speech_laws.1.f:1 ""พวกเขาพิมพ์มันเร็วกว่าที่เราจะยึดได้ เราแทบจะยอมแพ้ในการควบคุมมันแล้ว ไม่มีประโยชน์แล้วในเมื่อมันแพร่ออกไปแล้ว""
+ free_speech_laws.1.a:0 "นี่จะช่วยในอุดมการณ์ของเรา"
+ free_speech_laws.1.b:0 "เราสามารถใช้สิ่งนี้เพื่อผลักดันข้อความที่แข็งแกร่งขึ้น"
+
+ free_speech_pamphlet_advance:0 "ใบปลิวเสรีภาพในการพูด"
+ free_speech_pamphlet_risk_success:0 "ใบปลิวเสรีภาพในการพูดเพิ่มเติม"
+ free_speech_pamphlet_risk_fail:0 "ใบปลิวเสรีภาพในการพูดเพิ่มเติมล้มเหลว"
+ free_speech_pamphlet_risk_success_movement: "$free_speech_pamphlet_risk_success$"
+
+ free_speech_laws.2.t:0 "การเผาหนังสือ"
+ free_speech_laws.2.d:0 "สมาชิกของกลุ่ม [SCOPE.gsInterestGroup('book_burning_ig').GetName] ได้จัดการเผาหนังสือซึ่งมีเนื้อหาที่ถูกมองว่าต่อต้านความเป็น [ROOT.GetCountry.GetAdjectiveNoFormatting] การกระทำนี้กำลังทำให้การสนับสนุนกฎหมาย [SCOPE.sLaw('current_law_scope').GetName] กลายเป็นเรื่องปกติ"
+ free_speech_laws.2.f:0 ""หนังสือคือเขี้ยวของงูพิษแห่งโฆษณาชวนเชื่อที่แพร่กระจายคำโกหกไปทั่วกระแสเลือดของสังคม การเผาพวกมันเป็นวิธีที่ได้ผลอย่างหนึ่งในการทำให้เขี้ยวเหล่านั้นทื่อลง""
+ free_speech_laws.2.a:0 "ยอดเยี่ยมมาก"
+ free_speech_laws.2.b:0 "จะเป็นอย่างไรถ้าเราจัดการเผาหนังสือโดยรัฐ?"
+
+ free_speech_book_burning_advance:0 "การเผาหนังสือ"
+ free_speech_book_burning_risk_success:0 "การเผาหนังสือโดยรัฐบาลได้รับความนิยม"
+ free_speech_book_burning_risk_fail:0 "การเผาหนังสือโดยรัฐบาลไม่ได้รับความนิยม"
+
+ free_speech_laws.3.t:0 "การเซ็นเซอร์ที่เกินพอดี"
+ free_speech_laws.3.d:0 "กฎหมาย [SCOPE.sLaw('current_law_scope').GetName] กำลังประสบปัญหาในการได้รับการสนับสนุนจากประชาชน เนื่องจากการอ้างอิงถึงกฎหมายนี้ถูกระงับโดยกลไกการเซ็นเซอร์ในปัจจุบัน"
+ free_speech_laws.3.f:0 "“อะไรก็ตามที่เกี่ยวกับการเซ็นเซอร์จะถูกเซ็นเซอร์ในทันที แล้วเราจะเปิดอภิปรายเรื่องนี้กันได้อย่างไร?”\n\n “ครั้งแรกสินะ? พวกนั้นฉลาดได้เท่าที่พวกมันเข้าใจเท่านั้นแหละ ถ้าพวกมันไม่ได้รู้หนังสือมากนัก เจ้าก็สามารถลักลอบใส่คำอุปมาอุปไมยให้ผ่านตาไปได้บ้าง”\n\n“คำอุปมาอุปไมยมันคืออะไรกันแน่? รอยยิ้มเจ้าเล่ห์หรืออย่างไร?”"
+ free_speech_laws.3.a:0 "เราทำอะไรมากไม่ได้"
+ free_speech_laws.3.b:0 "บางทีเราอาจจะเลี่ยงกฎหมายได้บ้าง"
+
+ free_speech_censorship_stall:0 "เสรีภาพในการพูดถูกเซ็นเซอร์"
+ free_speech_censorship_stall_fail:0 "การเลี่ยงการเซ็นเซอร์ล้มเหลว"
+ free_speech_censorship_stall_success:0 "การเลี่ยงการเซ็นเซอร์สำเร็จ"
+ free_speech_censorship_stall_success_ig: "$free_speech_censorship_stall_success$"
+
+ free_speech_laws.4.t:0 "โฆษณาชวนเชื่อที่ท่วมท้น"
+ free_speech_laws.4.d:0 "เรากำลังมีปัญหาในการรวบรวมการสนับสนุนกฎหมาย [SCOPE.sLaw('current_law_scope').GetName] กลุ่ม [SCOPE.gsInterestGroup('free_speech_ig').GetName] กำลังใช้กฎหมายที่หละหลวมในปัจจุบันเพื่อพิมพ์และแจกจ่ายใบปลิวและหนังสือพิมพ์โฆษณาชวนเชื่อหลายพันฉบับ"
+ free_speech_laws.4.f:0 ""พวกเขาพิมพ์ใบปลิวใหม่เกือบทุกวัน เพื่อยกย่องคุณงามความดีที่เรียกกันว่าสื่อเสรี ไม่สำคัญว่าข้อโต้แย้งของเราจะดีแค่ไหน เราไม่สามารถทำให้เสียงของเราดังพอท่ามกลางเสียงรบกวนทั้งหมดนี้ได้""
+ free_speech_laws.4.a:0 "เรื่องนี้เกินกำลังของเราแล้ว"
+ free_speech_laws.4.b:0 "เราสามารถเซ็นเซอร์บางส่วนได้... อย่างผิดกฎหมาย"
+
+ free_speech_no_censorship_stall:0 "เสรีภาพในการพูดท่วมท้น"
+ free_speech_no_censorship_stall_fail:0 "การเซ็นเซอร์ที่ผิดกฎหมายล้มเหลว"
+ free_speech_no_censorship_stall_success:0 "การเซ็นเซอร์ที่ผิดกฎหมายสำเร็จ"
+
+ free_speech_laws.5.t:0 "วรรณกรรมลามก"
+ free_speech_laws.5.d:0 "[SCOPE.sCharacter('ruler_scope').GetPrimaryRoleTitle] ถูกจับได้ว่ากำลังอ่านหนังสือต้องห้ามที่เป็นที่ถกเถียง จุดประกายคำถามเพิ่มเติมเกี่ยวกับการอภิปรายเรื่องกฎหมาย [SCOPE.sLaw('current_law_scope').GetName]"
+ free_speech_laws.5.f:0 ""[SCOPE.sCharacter('ruler_scope').GetPrimaryRoleTitle] ควรจะเป็นแบบอย่างแห่งคุณค่าของเรา และการที่[SCOPE.sCharacter('ruler_scope').GetSheHe]ถูกจับได้ว่ากำลังอ่านอะไรที่หยาบโลนอย่าง 'เรื่องราวของ[SCOPE.GetRootScope.GetCountry.GetCustom('job_title')][SCOPE.sCountry('neighbour_country').GetAdjectiveNoFormatting]ผู้[SCOPE.GetRootScope.GetCountry.GetCustom('horny_adjective')]' นั้นเป็นเรื่องที่ยอมรับไม่ได้อย่างยิ่ง""
+ free_speech_laws.5.a:0 "น่าอับอาย แต่นี่สนับสนุนอุดมการณ์ของเรา!"
+ free_speech_laws.5.b:0 "เราควรทำให้เรื่องนี้หายไปโดยเร็วที่สุด"
+
+ custom_naughty:0 "ซุกซน"
+ custom_filthy:0 "สกปรก"
+ custom_lusty:0 "กำหนัด"
+ custom_cheeky:0 "ทะลึ่ง"
+ custom_promiscuous:0 "สำส่อน"
+ custom_shameless:0 "ไร้ยางอาย"
+
+ custom_maid:0 "สาวใช้"
+ custom_gardener:0 "คนสวน"
+ custom_chimney_sweep:0 "คนกวาดปล่องไฟ"
+ custom_train_conductor:0 "พนักงานควบคุมรถไฟ"
+ custom_coal_miner:0 "คนงานเหมืองถ่านหิน"
+ custom_plumber:0 "ช่างประปา"
+ custom_smelter:0 "ช่างถลุงแร่"
+ custom_bureaucrat:0 "ข้าราชการ"
+ custom_professor:0 "ศาสตราจารย์"
+ custom_nurse:0 "นางพยาบาล"
+
+ free_speech_lewd_book_success:0 "เรื่องอื้อฉาวหนังสือลามกสำเร็จ"
+ free_speech_lewd_book_fail:0 "เรื่องอื้อฉาวหนังสือลามกล้มเหลว"
+
+ free_speech_laws.6.t:0 "ภาพวาดดูหมิ่น"
+ free_speech_laws.6.d:0 "ภาพวาดหยาบคายของ [SCOPE.sCharacter('ig_leader_scope').GetFullName] ผู้นำของกลุ่ม [SCOPE.gsInterestGroup('free_speech_ig').GetName] ได้ถูกเผยแพร่ไปทั่วประเทศ"
+ free_speech_laws.6.f:0 ""อืม มันก็ไม่เชิงเป็นภาพที่ยกยอเท่าไหร่ ใช่ไหมล่ะ?" ผู้ช่วยกล่าว พลางพิจารณาภาพวาด \n\n"ไม่เชิงงั้นรึ- นี่มันภาพวาดที่มีรายละเอียดว่าข้ากำลังร่วมเพศกับลา ให้ตายสิ! ทำไมมันถึงต้องเป็นภาพยกยอด้วย?" [SCOPE.sCharacter('ig_leader_scope').GetFullNameNoFormatting] ตอบกลับ พลางโยนมือขึ้นฟ้า \n\n"ก็จริงของท่าน แต่ท่านก็ปฏิเสธไม่ได้ว่าพวกเขาวาดได้เหมือนท่านมาก""
+ free_speech_laws.6.a:0 "นี่คือประเด็นของเราเลย!"
+ free_speech_laws.6.b:0 "อืม ภาพวาดนี้ *ก็* ตลกดีนะ"
+
+ free_speech_lewd_drawing_condemned:0 "การประณามภาพวาดหยาบคาย"
+ free_speech_lewd_drawing_supported:0 "การสนับสนุนภาพวาดหยาบคาย"
+ free_speech_lewd_drawing_supported_ig:0 "การสนับสนุนภาพวาดหยาบคาย"
+
+ rights_of_women_laws.1.t:0 "คดีครั้งประวัติศาสตร์"
+ rights_of_women_laws.1.d:0 "ในคดีความที่ได้รับความสนใจจากทั้งประเทศ ผู้พิพากษาได้ตัดสินว่าความรุนแรงในครอบครัวเป็นเหตุแห่งการหย่าร้างได้"
+ rights_of_women_laws.1.f:0 ""เขาทำร้ายเธอซ้ำแล้วซ้ำเล่าเพียงเพราะทำจานตก นี่เป็นเพียงครั้งล่าสุดของการทุบตีที่ต่อเนื่องมาตั้งแต่ช่วงดื่มน้ำผึ้งพระจันทร์จนถึงปัจจุบัน เราจะปล่อยให้ผู้หญิงคนใดต้องทนรับการลงโทษที่ไม่สิ้นสุดนี้ได้อย่างไร? การหย่าร้างสำหรับผู้หญิงในสถานการณ์ที่รุนแรงไม่ใช่แค่ความยุติธรรม แต่มันคือศูนย์รวมแห่งความยุติธรรมอย่างแท้จริง""
+ rights_of_women_laws.1.a:0 "สิ่งนี้สนับสนุนคดีของเราอย่างมหาศาล"
+ rights_of_women_laws.1.b:1 "อย่าเพิ่งเฉลิมฉลองเสียงดังเกินไปนัก เผื่อว่าเราจะไปทำให้กลุ่ม [SCOPE.gsInterestGroup('anti_women_ig').GetName] ไม่พอใจ"
+
+ womens_rights_divorce_advance:0 "คดีหย่าร้างครั้งประวัติศาสตร์"
+ womens_rights_divorce_lesser_advance:0 "คดีหย่าร้างครั้งประวัติศาสตร์"
+ womens_rights_divorce_ig_anger:0 "ความโกรธเคืองต่อคดีหย่าร้างครั้งประวัติศาสตร์"
+
+ rights_of_women_laws.2.t:0 "การเดินทางของสตรีชาว[ROOT.GetCountry.GetAdjectiveNoFormatting]"
+ rights_of_women_laws.2.d:0 "บันทึกการเดินทางยอดนิยมโดยนักเขียนหญิงได้ถูกตีพิมพ์ ซึ่งช่วยสนับสนุนกฎหมาย [SCOPE.sLaw('current_law_scope').GetName]"
+ rights_of_women_laws.2.f:0 ""เธอเดินทางไปทั่วทุกที่ด้วยตัวเอง ว่ากันว่าเธอถึงกับขี่ม้าหันหน้าไปข้างหน้าเหมือนผู้ชาย!""
+ rights_of_women_laws.2.a:0 "ช่างเป็นประโยชน์อย่างยิ่งต่ออุดมการณ์ของเรา"
+ rights_of_women_laws.2.b:0 "บางทีเราอาจจะหาสํานักพิมพ์ที่ใหญ่กว่านี้ได้"
+
+ womens_rights_travel_writing_advance:1 "บันทึกการเดินทางกระตุ้นขบวนการเรียกร้องสิทธิเลือกตั้ง"
+ womens_rights_travel_writing_risk_fail:0 "กระแสต่อต้านบันทึกการเดินทาง"
+ womens_rights_travel_writing_risk_success:1 "บันทึกการเดินทางกระตุ้นขบวนการเรียกร้องสิทธิเลือกตั้ง"
+
+ rights_of_women_laws.3.t:0 "ข้อกล่าวหาเรื่องฮิสทีเรีย"
+ rights_of_women_laws.3.d:0 "งานวิจัยที่เพิ่งตีพิมพ์เกี่ยวกับ 'โรคฮิสทีเรียในสตรี' กำลังได้รับความสนใจในวงการแพทย์ งานวิจัยนี้ถูกใช้เป็นโฆษณาชวนเชื่อต่อต้านสิทธิสตรีเพื่อต่อต้านกฎหมาย [SCOPE.sLaw('current_law_scope').GetName]"
+ rights_of_women_laws.3.f:0 ""ไม่มีหลักฐานที่แท้จริงว่า 'ฮิสทีเรีย' พบได้บ่อยในผู้หญิงมากกว่าผู้ชาย แต่ด้วยเหตุผลบางอย่าง เรากลับเป็นฝ่ายที่ถูกวินิจฉัยว่าเป็นโรคนี้อยู่เสมอ""
+ rights_of_women_laws.3.a:0 "นี่เป็นเรื่องที่น่ากังวล"
+ rights_of_women_laws.3.b:0 "บางทีเราอาจจะทำวิจัยของเราเอง?"
+ rights_of_women_laws.3.c:0 "ใช้เวลาในการออกบทโต้แย้งที่ครอบคลุม"
+
+ womens_hysteria_stall_fail:0 "ข้อกล่าวหาเรื่องฮิสทีเรียทำให้การอภิปรายหยุดชะงัก"
+ womens_hysteria_stall_success:0 "การวิจัยเรื่องฮิสทีเรียถูกหักล้าง"
+ womens_hysteria_stall:0 "ข้อกล่าวหาเรื่องฮิสทีเรียทำให้การอภิปรายชะลอตัว"
+
+ rights_of_women_laws.4.t:0 "หนังสือพิมพ์เสนอการสนับสนุน"
+ rights_of_women_laws.4.d:0 "บรรณาธิการของหนังสือพิมพ์ [ROOT.GetCountry.GetAdjectiveNoFormatting] [SCOPE.GetRootScope.GetCountry.GetCustom('generic_newspaper_type')] ได้เสนอตัวที่จะสนับสนุนกฎหมาย [SCOPE.sLaw('current_law_scope').GetName] หากเราช่วยสนับสนุนด้านเงินทุน"
+ rights_of_women_laws.4.f:0 ""การมีบทความที่เขียนสนับสนุนกฎหมายทุกวี่ทุกวันย่อมเป็นประโยชน์อย่างเห็นได้ชัด ทว่าข้อได้เปรียบที่แท้จริงคือการไม่มีบทความที่เขียนต่อต้านมัน""
+ rights_of_women_laws.4.a:1 "แพงเกินไป"
+ rights_of_women_laws.4.b:1 "นี่เยี่ยมมาก"
+
+ womens_rights_newspaper_not_paid:0 "ไม่ได้จ่ายเงินให้หนังสือพิมพ์"
+ womens_rights_newspaper_paid:0 "จ่ายเงินให้หนังสือพิมพ์แล้ว"
+ womens_rights_newspaper_paid_costs:0 "การจ่ายเงินให้หนังสือพิมพ์เพื่อการสนับสนุน"
+
+ rights_of_women_laws.5.t:0 "การชุมนุมเรียกร้องสิทธิเลือกตั้ง"
+ rights_of_women_laws.5.d:0 "การชุมนุมเพื่อสนับสนุนกฎหมาย [SCOPE.sLaw('current_law_scope').GetName] ได้เกิดขึ้นทั่วประเทศ แต่บางส่วนกลับกลายเป็นความรุนแรง"
+ rights_of_women_laws.5.f:0 ""แน่นอนว่า 95% ของผู้ประท้วงเป็นไปอย่างสันติ แต่แค่มีองค์ประกอบหัวรุนแรงเพียงหนึ่งเดียวก็สามารถจุดชนวนเรื่องต่างๆ ขึ้นมาได้ และก่อนที่คุณจะรู้ตัว เราก็จะมีม็อบทั้งกลุ่มที่ถูกปลุกปั่นจนคลุ้มคลั่ง""
+ rights_of_women_laws.5.a:0 "ลดระดับการชุมนุมลง"
+ rights_of_women_laws.5.b:0 "เราจะเสี่ยงกับความรุนแรงเล็กน้อย"
+
+ womens_rights_rally:0 "การชุมนุมเรียกร้องสิทธิเลือกตั้งของสตรี"
+ womens_rights_peaceful_rally:0 "การชุมนุมเรียกร้องสิทธิเลือกตั้งของสตรีเพิ่มเติม"
+ womens_rights_violent_rally:0 "ความรุนแรงในการชุมนุมเรียกร้องสิทธิเลือกตั้งของสตรี"
+
+ violent_womens_rally_backlash:0 "กระแสต่อต้านการชุมนุมเรียกร้องสิทธิเลือกตั้งที่รุนแรง"
+
+ rights_of_women_laws.6.t:0 "ความรุนแรงของกลุ่มชายขอบ"
+ rights_of_women_laws.6.d:0 "ความรุนแรงโดยกลุ่มเล็กๆ ภายในขบวนการเรียกร้องสิทธิเลือกตั้งกำลังคุกคามที่จะทำให้ประชาชนทั่วไปต่อต้านขบวนการนี้"
+ rights_of_women_laws.6.f:0 ""ความรุนแรงและความโกลาหลคืออาชีพของพวกเขา และถ้าเราปล่อยให้พวกเขายังคงทำต่อไป มันจะสร้างความเสียหายต่ออุดมการณ์มากกว่าผลดี เราไม่สามารถยืนดูอยู่เฉยๆ และปล่อยให้เรื่องนี้เกิดขึ้นได้""
+ rights_of_women_laws.6.a:0 "ไม่มีอะไรที่ทำได้"
+ rights_of_women_laws.6.b:0 "เราต้องหยุดเรื่องนี้"
+
+ womens_rights_fringe_group_violence:0 "ความรุนแรงของกลุ่มสิทธิสตรีชายขอบ"
+ womens_rights_fringe_group_violence_stopped:0 "ความรุนแรงของกลุ่มสิทธิสตรีชายขอบถูกหยุดยั้ง"
+
+ rights_of_women_laws.7.t:0 "การขัดขวางรายวัน"
+ rights_of_women_laws.7.d:0 "การประท้วงเรียกร้องสิทธิเลือกตั้งครั้งใหญ่มีกำหนดจะจัดขึ้นที่โรงงานทั่วประเทศ มันจะเพิ่มความนิยมของกฎหมาย [SCOPE.sLaw('current_law_scope').GetName] แต่มีแนวโน้มที่จะทำให้คนงานจำนวนมากไม่พอใจ"
+ rights_of_women_laws.7.f:0 ""มันอาจจะสร้างความรำคาญให้คนงานบางส่วน แต่ความไม่พอใจเล็กน้อยในหมู่ประชาชนก็คุ้มค่าที่จะทำให้ประเด็นสำคัญเหล่านี้อยู่ในใจของทุกคน""
+ rights_of_women_laws.7.a:0 "เพิกเฉยต่อคนงาน"
+ rights_of_women_laws.7.b:0 "เราสามารถย้ายการประท้วงของเราได้"
+
+ womens_rights_disrupt:0 "การประท้วงสิทธิสตรีที่ก่อกวน"
+ womens_rights_disrupt_small:0 "การประท้วงสิทธิสตรีที่ก่อกวนน้อยลง"
+
+ modifier_crop_failure_relief_effect:0 "ผลกระทบการบรรเทาพืชผลเสียหาย"
+
+ opera_modifier_costs:0 "การเตรียมการแสดงโอเปร่า"
+ foreign_concert_modifier_cost:0 "คอนเสิร์ตต่างประเทศ"
+
+ create_peru_bolivia_confederation:0 "รวมชาติโบลิเวียและเปรูอีกครั้ง"
+ create_peru_bolivia_confederation_desc:0 "มีการสนับสนุนเพิ่มขึ้นในโบลิเวียสำหรับการรวมชาติโบลิเวียและเปรูอีกครั้ง เราสามารถติดต่อเปรูเพื่อดูว่าพวกเขาจะสนใจข้อตกลงดังกล่าวหรือไม่"
+
+ south_america.4.t:0 "โบลิเวียและเปรูรวมชาติกันอีกครั้ง"
+ south_america.4.d:0 "ชาวเปรูได้ยอมรับข้อเสนอของเราที่จะรวมชาติของเราเข้าด้วยกัน และตอนนี้เราอยู่ในสมาพันธรัฐกับพวกเขาแล้ว"
+ south_america.4.f:0 ""เป็นวันที่รุ่งโรจน์สำหรับทั้งโบลิเวียและเปรูในขณะที่เรารวมกันเป็นชาติที่แข็งแกร่งขึ้นชาติเดียว หลอมรวมเป็นสิ่งที่ยิ่งใหญ่กว่าผลรวมของส่วนต่างๆ""
+ south_america.4.a:0 "เป็นไปตามที่เราวางแผนไว้"
+ south_america.4.a.tt:0 "โบลิเวียและเปรูเข้าร่วมสมาพันธรัฐด้วยกัน"
+
+ modifier_combined_bolivia_peru:0 "สมาพันธรัฐเปรู-โบลิเวียถูกจัดตั้งขึ้น"
+ central_america_falls_apart:2 "การล่มสลายของอเมริกากลาง"
+ central_america_falls_apart_reason:0 "รัฐต่างๆ ในอเมริกากลางกำลังร้องขอเอกราช เราจะให้พวกเขาหรือไม่? ในไม่ช้า พวกเขาจะยื่นคำขาดแก่เรา"
+
+ ragamuffin_war:0 "สงครามรากามัฟฟิน"
+ ragamuffin_war_reason:0 "กลุ่มกบฏในรัฐรีอูกรันดีดูซูลกำลังเรียกร้องเอกราช และยินดีที่จะแลกมาด้วยเลือดของทหารของพวกเขา"
+
+ south_america.5.t:0 "ชัยชนะของชาวรากามัฟฟิน"
+ south_america.5.d:1 "แม้จะมีโอกาสชนะน้อยมาก แต่ปิราตินีก็สามารถชนะสงครามรากามัฟฟิน และได้รับเอกราชมาครอง"
+ south_america.5.f:1 ""ใบหน้าของพวกเขาแสดงออกถึงชัยชนะและความเหนื่อยล้า ดั่งภาพวาดที่เลือนลางบนผืนผ้าใบ พวกเขาดูเหมือนชายในอดีต ในยุคแห่งความเฉยเมยไร้ความฝันและชาติที่พ่ายแพ้ พวกเขายังคงต่อสู้ และได้รับชัยชนะ""
+ south_america.5.a:0 "เราจะล้างแค้นให้ได้"
+ south_america.5.b:0 "สันติภาพเป็นทางเลือกที่ดีกว่า"
+
+ lost_ragamuffin_war:0 "พ่ายแพ้ในสงครามรากามัฟฟิน"
+
+ won_ragamuffin_war_integrate:0 "ผนวกรวมชาวรากามัฟฟิน"
+ won_ragamuffin_war_ostracize:0 "ขับไล่ชาวรากามัฟฟิน"
+
+ south_america.6.t:0 "ความพ่ายแพ้ของรากามัฟฟิน"
+ south_america.6.d:0 "ตามที่คาดไว้ การกบฏรากามัฟฟินได้ถูกบดขยี้แล้ว เราจะปฏิบัติต่อผู้รอดชีวิตที่เหลืออย่างไร?"
+ south_america.6.f:1 "ไม่ใช่ทุกข้อเสนอแนะที่จะเปี่ยมด้วยความเมตตา สงครามมักจะทำให้มนุษย์เป็นเช่นนั้น ผู้บัญชาการบางคนยิ้มอยู่ข้างเต็นท์ ริมฝีปากของพวกเขาโค้งขึ้นด้วยความยินดีในชัยชนะ ส่วนคนอื่น ๆ โต้แย้งว่าโลหิตได้หลั่งรินมามากพอแล้ว—ซึ่งพวกเขาก็จะถูกเยาะเย้ยในค่ำคืนถัดมา\n\nส่วนที่เหลือเฝ้ามองดูในความเงียบ ซึ่งอาจกล่าวได้ว่า เป็นสิ่งที่เลวร้ายยิ่งกว่า"
+ south_america.6.a:0 "ผนวกรวมพวกเขา"
+ south_america.6.b:0 "ขับไล่พวกเขา"
+
+ won_ragamuffin_war:0 "ชนะสงครามรากามัฟฟิน"
+
+ central_america_collapse_tt:0 "อเมริกากลางล่มสลาย"
+
+ free_state_status_new:0 "เสรีรัฐเพิ่งก่อตั้งขึ้น ไม่นานเกินรอเราจะได้เห็นว่ามันจะพัฒนาไปอย่างไร"
+ free_state_status_suspected:1 "ข่าวลือเรื่องการปฏิบัติที่โหดร้ายลอยอยู่เหนือเสรีรัฐเหมือนกลิ่นเหม็น นักข่าวต่างชาติขู่ว่าจะปล่อยบทความเกี่ยวกับสภาพของมัน"
+ free_state_status_known:1 "ความโหดร้ายที่เกิดขึ้นในเสรีรัฐเป็นที่รู้จักของคนทั้งโลก ไม่ช้าก็เร็วจะต้องมีการออกรายงานระหว่างประเทศ"
+
+ je_free_state_reason:0 "เสรีรัฐเป็นอาณานิคมที่กษัตริย์เป็นเจ้าของส่วนพระองค์"
+
+ free_state_journal_complete_tt:1 "เสรีรัฐไม่มีอยู่จริง หรือไม่ได้เป็นเมืองขึ้นของคุณ"
+
+ council_republic_law_events.1.t:0 "สุนทรพจน์ที่เปี่ยมด้วยบารมี"
+ council_republic_law_events.1.d:0 "ปัญญาชนด้านรัฐศาสตร์ที่มีบารมีเป็นพิเศษได้กล่าวสุนทรพจน์เกี่ยวกับประโยชน์ของกฎหมาย [SCOPE.sLaw('current_law_scope').GetName] ใน [ROOT.GetCountry.GetCapital.GetCityHubName] ซึ่งได้รับการตอบรับอย่างกระตือรือร้น"
+ council_republic_law_events.1.f:1 ""เครื่องจักรของนายทุนทำงานด้วยหยาดเหงื่อและเลือดของเรา แล้วใครกันที่ได้ผลประโยชน์? ไม่ใช่เรา ไม่เลย! ชายสวมหมวกทรงสูง รองเท้าหรู และมีบ้านพักตากอากาศใน [SCOPE.sCountry('holiday_home_country').GetCapital.GetCityHubName] อีกต่างหาก เขากำลังดื่มไวน์ชั้นเลิศในขณะที่เราต้องคลานขอเศษอาหาร""
+ council_republic_law_events.1.a:0 "ยอดเยี่ยม พวกเขาควรทำมากกว่านี้!"
+ council_republic_law_events.1.b:0 "บางทีบารมีโดยธรรมชาติของพวกเขาอาจสร้างแรงบันดาลใจให้เกิดความภักดีได้"
+
+ council_republic_speech_advance:0 "สุนทรพจน์สนับสนุนสาธารณรัฐสภา"
+
+ council_republic_law_events.2.t:0 "การปฏิวัติขนาดจำลอง"
+ council_republic_law_events.2.d:0 "มีรายงานว่าคนงานกลุ่มหนึ่งได้ก่อการปฏิวัติต่อต้านเจ้านายของพวกเขาและเข้าควบคุมโรงงานใน [ROOT.GetCountry.GetCapital.GetCityHubName]"
+ council_republic_law_events.2.f:0 ""พวกเขาเข้ามาในวันหนึ่งและโยนเจ้านายออกไป แล้วก็กลับไปทำงานตามปกติ ตำรวจพยายามเข้าแทรกแซง แต่คุณลองไปบอกคนงานโรงงานที่โกรธเกรี้ยวหลายร้อยคนที่ถือเครื่องมือดูสิว่าจะทำอะไรได้""
+ council_republic_law_events.2.a:0 "มาดูกันว่าเรื่องนี้จะเป็นอย่างไร"
+ council_republic_law_events.2.b:0 "เราต้องหยุดเรื่องนี้"
+ council_republic_law_events.2.c:0 "นี่คือจุดเริ่มต้นของการปฏิวัติที่แท้จริง!"
+
+ council_republic_debate_progress:0 "อนุญาตให้คนงานบริหารโรงงาน"
+ council_republic_factory_debate_fail:0 "คนงานถูกจับกุมจากการลุกฮือในโรงงาน"
+
+ angry_at_factory_revolution:0 "ความโกรธเคืองต่อการลุกฮือในโรงงาน"
+
+ council_republic_law_events.3.t:0 "สำนักงานใหญ่ของพรรคถูกเผา"
+ council_republic_law_events.3.d:0 "สำนักงานใหญ่ของพรรคคอมมิวนิสต์ถูกไฟไหม้ ความสูญเสียด้านองค์กรจากเหตุการณ์นี้ทำให้พวกเขาถอยหลังไปอย่างมาก"
+ council_republic_law_events.3.f:0 ""สหายที่รัก @censored!@censored!@censored!@censored! ข้าพเจ้าเสียใจที่ต้องแจ้งให้ท่านทราบว่าสำนักงานใหญ่ของพรรคเราซึ่งตั้งอยู่บนถนน @censored!@censored!@censored!@censored! ไม่สามารถใช้งานได้อีกต่อไปหลังจากเกิดเหตุเพลิงไหม้ทำลายอาคารส่วนใหญ่ เราสงสัยว่าเป็นการลอบวางเพลิงโดย @censored!@censored!@censored!@censored! แต่ไม่สามารถพิสูจน์ได้ในขณะนี้""
+ council_republic_law_events.3.a:0 "ข่าวร้ายจริงๆ"
+ council_republic_law_events.3.b:0 "ฉันแน่ใจว่าเราสามารถจัดหาที่พักให้พวกเขาได้"
+ council_republic_law_events.3.c:0 "นี่เป็นเหตุแห่งสงครามที่ชอบธรรมต่อพวกปฏิกิริยา"
+
+ council_republic_fire_stall:0 "สำนักงานพรรคคอมมิวนิสต์ถูกเผา"
+ council_republic_fire_stall_big:0 "สำนักงานพรรคคอมมิวนิสต์ถูกเผา"
+
+ communist_party_supported:0 "พรรคคอมมิวนิสต์ได้รับการสนับสนุน"
+
+ custom_vodka:0 "วอดก้า"
+ custom_champagne:0 "แชมเปญ"
+ custom_wine:0 "ไวน์"
+ custom_kumis:0 "คูมิส"
+ custom_sake:0 "สาเก"
+ custom_soju:0 "โซจู"
+ custom_scotch:0 "สกอตช์"
+ custom_pisco:0 "ปิสโก"
+ custom_baijiu:0 "ไป๋จิ่ว"
+
+ disapproves_of_no_weapon_restriction:0 "ไม่เห็นด้วยกับการไม่มีข้อจำกัดด้านอาวุธ"
+ covering_up_weapons:0 "การปกปิดการใช้อาวุธที่เป็นที่ถกเถียง"
+
+ ig_placated_bureaucracy_cost:0 "ค่าใช้จ่ายด้านระบบราชการในการเอาใจกลุ่มผลประโยชน์"
+ ig_demand_not_met:0 "ข้อเรียกร้องของกลุ่มผลประโยชน์ไม่ได้รับการตอบสนอง"
+ ig_placated_completion:0 "กลุ่มผลประโยชน์ได้รับการเอาใจ"
+
+ oscar_wilde_events.1.t:1 "มนุษย์ทุกคนล้วนเข่นฆ่าสิ่งที่ตนรัก"
+ oscar_wilde_events.1.wilde:2 "นักเขียนบทละครผู้รักความสำราญอันอื้อฉาว [SCOPE.sCharacter('oscar_wilde').GetFullName] ถูกตัดสินจำคุกและใช้แรงงานหนักเป็นเวลาสองปีในข้อหารักร่วมเพศ หาก [SCOPE.sCharacter('oscar_wilde').GetSheHe] ไม่ได้รับอภัยโทษ ก็เท่ากับว่าเราได้พิพากษาลงทัณฑ์ศิลปวิทยาการใน [ROOT.GetCountry.GetNameNoFlag] ไปพร้อมกับ [SCOPE.sCharacter('oscar_wilde').GetHerHim] ด้วยเช่นกัน"
+ oscar_wilde_events.1.flavor_wilde:1 "“ผลงานของ [SCOPE.sCharacter('oscar_wilde').GetHerHis] เป็นตัวแทนของสิ่งที่ดีที่สุดในธรรมเนียมการเสียดสีและปฏิภาณไหวพริบอันเฉียบคมของชาติเรา\n\n”"
+ oscar_wilde_events.1.flavor_author:0 "“มันมีความงดงามอันน่าสะพรึงกลัวของโศกนาฏกรรมกรีก โศกนาฏกรรมที่ข้าพเจ้าได้มีส่วนร่วมอย่างยิ่ง\n\n”"
+ oscar_wilde_events.1.flavor_quote:0 "“หนังสือที่โลกตราหน้าว่าไร้ศีลธรรม คือหนังสือที่ตีแผ่ความอัปยศของโลกใบนี้ให้โลกได้เห็นเอง”"
+ oscar_wilde_tt:0 "[SCOPE.sCharacter('oscar_wilde').GetFullName] จะได้รับการปล่อยตัว"
+ oscar_wilde_events.1.a:0 "อัจฉริยบุคคลย่อมสมควรได้รับการยกเว้น"
+ oscar_wilde_events.1.b:0 "We cannot be seen undermining our judges' verdicts."
+ oscar_wilde_events.1.c:0 "มันช่างป่าเถื่อนสิ้นดีที่เรื่องเช่นนี้ถือเป็นความผิดทางอาญา..."
+ happy_arts_protected:0 "เห็นชอบกับการปกป้องศิลปิน"
+ unhappy_defended_homosexuality:0 "ไม่เห็นชอบกับการยอมรับกลุ่มรักร่วมเพศ"
+ imprisoning_gentlemen:0 "สุภาพบุรุษถูกคุมขัง"
+ upheld_ruling:0 "ยืนกรานตามคำตัดสิน"

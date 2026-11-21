@@ -1,0 +1,83 @@
+﻿l_english: 
+
+ ##### PORTUGAL SINGLE FIRE EVENTS 1 #####
+ # Events
+ #1 Construction of Gremio Literario
+ portugal_single_fire_events.1.t: "การก่อตั้งสโมสรวรรณกรรม Grémio Literário"
+ portugal_single_fire_events.1.d: "สมาชิกของ [SCOPE.gsInterestGroup('intelligentsia_scope').GetName] ได้ส่งเสริมแนวคิดในการก่อตั้งสโมสรวรรณกรรมเอกชนชื่อ "Grémio Literário" พวกเขาได้ยื่นฎีกาเพื่อขอรับการสนับสนุนทางการเงินและการเมืองเพื่อให้วิสัยทัศน์นี้เป็นจริง"
+ portugal_single_fire_events.1.f: ""[ROOT.GetCountry.GetRuler.GetFirstNameNoFormatting] ด้วยพระกรุณาธิคุณแห่งพระผู้เป็นเจ้า [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] แห่ง [ROOT.GetCountry.GetNameNoFormatting] และดินแดนในปกครองทั้งปวง\n\nขอประกาศให้พ้นแก่บรรดาผู้ได้รับตราสารของข้าพเจ้า: ว่าด้วยการพิเคราะห์สิ่งที่เป็นตัวแทนทูลเกล้าฯ ถวายต่อข้าพเจ้าโดยสภาแห่งรัฐ ผ่านทางรัฐมนตรีผู้ทรงเกียรติและราชเลขาธิการแห่งรัฐ โรดริโก ดา ฟอนเซกา มากัลเญส ในฐานะประธานคณะกรรมาธิการที่ได้รับมอบหมายให้ร่างกฎบัตรที่ควบคุมสมาคมนามว่า Grémio Literário...""
+ portugal_single_fire_events.1.a: "ท่านได้รับการอนุมัติอันเอื้อเฟื้อจากเรา"
+ portugal_single_fire_events.1.b: "การอ้อนวอนไม่ใช่วิถีทางแสวงหาปัญญา"
+
+ #2 Asylums of [state]
+ portugal_single_fire_events.2.t: "สถานสงเคราะห์แห่ง [SCOPE.sState('azores_state_scope').GetName]"
+ portugal_single_fire_events.2.d: "กลุ่ม [SCOPE.gsInterestGroup('intelligentsia_scope').GetName] สายฆราวาสนิยมรู้สึกไม่สบายใจกับข่าวที่ว่าสถานสงเคราะห์เด็กผู้ยากไร้แห่งฮอร์ตา มีการปลูกฝังเยาวชนด้วยความคลั่งศาสนา พวกเขาเรียกร้องให้มีมาตรการปกป้องเยาวชนจากลัทธิความเชื่อทางศาสนา"
+ portugal_single_fire_events.2.f: ""พวกเราที่เป็นฝ่ายเสรีนิยมถูกบอกให้ปิดปากเงียบ—ว่านี่คือการกุศล ว่ามันช่วยเลี้ยงดูผู้หิวโหย ว่า #italic การปรับปรุงศีลธรรม#! นั้นแยกไม่ออกจากพระวรสารตามนักบุญแอนโทนี เราขอตอบว่า: มีการกุศลที่ปลดปล่อย และมีการกุศลที่ผูกมัด และนี่คือสิ่งหลัง""
+ portugal_single_fire_events.2.a: "[SCOPE.gsInterestGroup('devout_scope').GetName] มีสิทธิ์ทุกประการในการหล่อหลอมคนรุ่นต่อไปของรักชาติชาว [SCOPE.GetRootScope.GetCountry.GetAdjective]"
+ portugal_single_fire_events.2.b: "จริงแท้ เรื่องนี้ช่างเลยเถิดไปกันใหญ่แล้ว"
+ portugal_single_fire_events.2.c: "จงไปจัดการปัญหานี้กันเองเถิด"
+
+ #3 The Aqueduct Murderer
+ portugal_single_fire_events.3.t: "ฆาตกรแห่งสะพานส่งน้ำ"
+ portugal_single_fire_events.3.d: "มีการรายงานหลายครั้งเกี่ยวกับฆาตกรต่อเนื่องที่รู้จักกันในนาม "ฆาตกรแห่งสะพานส่งน้ำ" ตามข้อกล่าวหา เขาได้สังหารเหยื่อไปหลายสิบราย โดยโยนร่างพวกเขาลงมาจากสะพานส่งน้ำลีวรีส (Águas Livres Aqueduct) สาธารณชนเรียกร้องให้มีมาตรการขั้นเด็ดขาดทันที"
+ portugal_single_fire_events.3.f: "แสงตะเกียงวูบวาบในความชื้นแฉะยามรุ่งสาง สะท้อนกับผิวหินที่ลื่น เสียงรองเท้าบูทสะท้อนก้องอย่างวังเวงกับส่วนโค้งของสะพานส่งน้ำ ขณะที่ลมแม่น้ำพัดผ่านความเงียบสงบเบื้องล่าง จากนั้น ร่างซีดขาวร่างหนึ่งที่ไร้ความเคลื่อนไหว ก็ปรากฏขึ้นตรงจุดที่ขอบของความมืดบรรจบกับเหวลึก"
+ portugal_single_fire_events.3.a: "ส่งเจ้าหน้าที่กฎหมายที่มีประสบการณ์ไปปฏิบัติการทันที"
+ portugal_single_fire_events.3.b: "เรามีผู้เชี่ยวชาญที่ผ่านการฝึกฝนมาเพื่อคดีประเภทนี้โดยเฉพาะ"
+ portugal_single_fire_events.3.c: "จัดฉากแสดงต่อสาธารณะเพื่อบูชายัญจิตวิญญาณอันกล้าหาญ"
+ portugal_single_fire_events.3.e: "ฆาตกรรมรึ?! ใคร ๆ ก็รู้ว่าสะพานส่งน้ำเป็นสถานที่ที่ผู้คนใช้ดิ่งลงสู่ความว่างเปล่าตามเสียงเรียกของจิตใจ"
+
+ #4 The Wine Blight
+ portugal_single_fire_events.4.t: "โรคระบาดในไร่องุ่น"
+ portugal_single_fire_events.4.d: "โรคราน้ำค้างระบาดได้เข้าโจมตีไร่องุ่นใน [SCOPE.sState('madeira_state_scope').GetName] ส่งผลให้การผลิตไวน์มาเดราที่มีชื่อเสียงต้องเป็นอัมพาต พ่อค้าชาวต่างชาติต่างเริ่มอพยพออกจากเกาะด้วยความตื่นตระหนก"
+ portugal_single_fire_events.4.f: ""บรรดาไวน์ทั้งหมดที่ผลิตขึ้นในรอบห้าร้อยปีที่ผ่านมา ไวน์มาเดราโดดเด่นในฐานะสิ่งที่เป็นเอกลักษณ์ที่สุดของยุคสมัยและสถานที่ของมัน โดยเป็นเครื่องดื่มพิเศษที่รังสรรค์ขึ้นผ่านเปลวไฟและความร้อน เถาองุ่นของมันที่หล่อเลี้ยงด้วยเถ้าถ่านของป่าโบราณที่ถูกเผาทำลายเมื่อห้าศตวรรษก่อน ได้หยั่งรากลึกลงในดินหินที่ก่อตัวขึ้นจากการระเบิดของภูเขาไฟเมื่อประมาณ 14 ล้านปีที่แล้ว""
+ portugal_single_fire_events.4.a: "ส่งนักวิทยาศาสตร์ไปวิจัยเพื่อหาทางแก้ไขอย่างเร่งด่วน"
+ portugal_single_fire_events.4.b: "จ่ายเงินชดเชยให้แก่บรรดาพ่อค้าก่อนที่พวกเขาจะละทิ้งไป"
+ portugal_single_fire_events.4.c: "ให้เรายกมือขึ้นและเพ่งมองไปยังฟากฟ้า"
+
+ #5 Zoological Garden
+ portugal_single_fire_events.5.t: "สวนสัตวศาสตร์"
+ portugal_single_fire_events.5.d: "กลุ่มแพทย์ผู้กระตือรือร้นได้จัดเตรียมแผนการโดยละเอียดสำหรับสวนสัตว์แห่งแรกของ [SCOPE.sState('capital_scope').GetName] พวกเขาต้องการการอนุมัติและการสนับสนุนจากรัฐบาลเพื่อให้โครงการนี้เป็นจริง"
+ portugal_single_fire_events.5.f: "เด็กชายจับมือที่สวมถุงมือของมารดาไว้แน่น สายตาเหลือบมองจากงวงช้างที่แกว่งไปมา ไปยังขนสีเขียวสลับทองที่ส่องประกายระยิบระยับเบื้องบน กรงแต่ละกรงดูเหมือนประตูสู่โลกใบอื่น ลิงพากันกระโดดโลดเต้นราวกับดอกไม้ไฟที่มีชีวิต เสียงหาวของสิงโตดังก้องสะท้อนในอกของเขา\n\nในชั่วขณะนั้น [SCOPE.sState('capital_scope').GetNameNoFormatting] รู้สึกกว้างใหญ่ราวกับแผนที่ในหนังสือเรียนของเขา"
+ portugal_single_fire_events.5.a: "องค์ประมุข [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ทรงเห็นชอบ"
+ portugal_single_fire_events.5.b: "ต่อไปจะสร้างอะไรอีก รัฐสภาสำหรับนกแก้วรึ?"
+
+ #6 Women of the Worms
+ portugal_single_fire_events.6.t: "สตรีแห่งหนอนแก้ว"
+ portugal_single_fire_events.6.d: "หมอพื้นบ้านสองคนจาก [SCOPE.sState('shanghai_state_scope').GetName] ได้เข้ามาทำงานในโรงแรมแห่งหนึ่งใน [SCOPE.sState('capital_scope').GetName] โดยอ้างว่าสามารถรักษาโรคสายตาได้ด้วยวิธีทางเลือก ผู้ว่าการรัฐซึ่งเป็นนายแพทย์ด้วยตนเองพยายามจะระงับพวกเขา ทว่าการคัดค้านของชาวบ้านท้องถิ่นได้กลายเป็นปัญหาต่อความสงบเรียบร้อยของสาธารณะ"
+ portugal_single_fire_events.6.f: ""พวกเขากล่าวว่ามันคือหนึ่งในคาถาอาคมตะวันออกที่ขอความช่วยเหลือจากภูตผีปีศาจ มนต์ดำ และสิ่งทำนองนั้น ข้ายอมตาบอดเสียยังดีกว่าต้องเห็นปิศาจทุกวันหลังจากนั้น ใช่... ไม่ล่ะ ขอบคุณ"\n\nกลอเรียตอกกลับทันควัน "แล้วเจ้าไม่ได้เห็นปิศาจอยู่ข้างกายเจ้าทุกเช้าหรอกรึ มารา? มันจะต่างกันตรงไหน เพื่อพระผู้เป็นเจ้า!""
+ portugal_single_fire_events.6.a: "ตราหน้าพวกเขาว่าเป็นแม่มดหมอผี และจัดการด้วยวิธีใดก็ตามที่จำเป็นสำหรับบุคคลเช่นนี้"
+ portugal_single_fire_events.6.b: "บังคับให้ผู้ว่าการรัฐปล่อยตัวสตรีเหล่านั้นไปเพื่อลดความตึงเครียด"
+ portugal_single_fire_events.6.c: "ปล่อยให้ [SCOPE.sCountry('shanghai_owner_scope').GetName] เป็นผู้จัดการกับพวกเขา และให้เนรเทศคนทั้งคู่ไปเสีย"
+
+ # Modifiers
+ # portugal_single_fire_events.1
+ portugal_single_fire_events_gremio_expense_mod: "การสนับสนุนเงินทุนสโมสรวรรณกรรม Grémio Literário"
+ portugal_single_fire_events_gremio_ig_approval_mod: "การอนุมัติสโมสรวรรณกรรม Grémio Literário"
+ portugal_single_fire_events_gremio_state_mod: "สโมสรวรรณกรรมเอกชน"
+ portugal_single_fire_events_gremio_ig_disapproval_mod: "การปฏิเสธเงินทุนสำหรับ Grémio Literário"
+ # portugal_single_fire_events.2
+ portugal_single_fire_events_azores_support_mod: "อนุญาตการปลูกฝังลัทธิทางศาสนา"
+ portugal_single_fire_events_azores_not_support_mod: "ไม่อนุญาตการปลูกฝังลัทธิทางศาสนา"
+ portugal_single_fire_events_azores_ignore_mod: "เด็ก ๆ ที่ถูกปลูกฝังลัทธิลัทธิศาสนา"
+ portugal_single_fire_events_azores_state_devout_mod: "สนับสนุนการปลูกฝังลัทธิทางศาสนา"
+ portugal_single_fire_events_azores_state_intelligentsia_mod: "ยับยั้งการปลูกฝังลัทธิทางศาสนา"
+ # portugal_single_fire_events.3
+ portugal_single_fire_events_law_officers_authority_mod: "เจ้าหน้าที่กฎหมายฝ่ายสืบสวน"
+ portugal_single_fire_events_secret_police_expense_mod: "ทุนสนับสนุนตำรวจลับ"
+ portugal_single_fire_events_ignored_mod: "เพิกเฉยต่อคดีฆาตกรรมต่อเนื่อง"
+ portugal_single_fire_events_dishonorable_stunt_mod: "การแสดงฉากอันไร้เกียรติ"
+ # portugal_single_fire_events.4
+ portugal_single_fire_events_mildew_epidemic_mod: "โรคราน้ำค้างระบาดในพืช"
+ portugal_single_fire_events_sent_physicians_mod: "แพทย์ฝ่ายวิจัย"
+ portugal_single_fire_events_sent_physicians_expense_mod: "ทุนวิจัยโรคระบาดในพืชผล"
+ portugal_single_fire_events_merchants_compensated_mod: "ชดเชยพ่อค้าผู้ประสบภัยเดือดร้อน"
+ portugal_single_fire_events_praying_mod: "การบรรเทาโรคระบาดโดยคณะสงฆ์"
+ # portugal_single_fire_events.5
+ portugal_single_fire_events_zoo_supported_mod: "การก่อตั้งสวนสัตว์"
+ portugal_single_fire_events_zoo_supported_expense_mod: "ทุนสนับสนุนการก่อตั้งสวนสัตว์"
+ portugal_single_fire_events_zoo_rejected_mod: "ปฏิเสธการก่อตั้งสวนสัตว์"
+ portugal_single_fire_events_zoo_sol_mod: "สวนสัตว์ในเมือง"
+ # portugal_single_fire_events.6
+ portugal_single_fire_events_worm_women_witches_mod: "การแสดงฉากล่าแม่มดต่อสาธารณะ"
+ portugal_single_fire_events_zoo_worm_women_free_mod: "แทรกแซงการทำงานของทางการ"
+ portugal_single_fire_events_zoo_worm_women_free_state_mod: "การรักษาที่ไม่ถูกสุขลักษณะ"

@@ -1,0 +1,115 @@
+﻿l_english: 
+
+ ##### Spanish Africa Content #####
+
+ # Journal Entries
+ je_conquest_of_tetouan: "ตาต่อตา ฟันต่อฟัน"
+ je_conquest_of_tetouan_reason: "ฟางเส้นสุดท้ายที่ทำให้ความอดทนสิ้นสุดลงถูกดึงโดยชาวเผ่าอันเจอรานพื้นเมืองในภูมิภาค [SelectLocalization(SCOPE.sState('al_rif').IsValid, SCOPE.sState('al_rif').GetName, 'STATE_AL_RIF')] เมื่อไม่นานมานี้พวกเขาได้ทำการจู่โจมอย่างนองเลือดต่อหนึ่งในกองทหารรักษาการณ์ชายแดนของเรา\n\n[SCOPE.gsInterestGroup('armed_forces_scope').GetName] และประชาราษฎร์ในปกครองท้องถิ่นของภูมิภาคต่างเรียกร้องการล้างแค้นต่อกลุ่มโจรผู้รุกรานเหล่านี้ข้ามชายแดนไปยัง [SelectLocalization(SCOPE.sCountry('morocco_scope').IsValid, SCOPE.sCountry('morocco_scope').GetName, 'MOR')]\n\nสถานะเกียรติภูมิแห่งชาติของเราจะเสื่อมถอยลงอย่างมีนัยสำคัญหากไม่มีการดำเนินมาตรการทางทหารอย่างเร่งด่วน"
+ je_western_saharan_conquest: "สนธยาแห่งสะฮารา"
+ je_western_saharan_conquest_reason: "หลังจากชัยชนะใน [SCOPE.sStateRegion('al_rif_scope').GetName] นายพลผู้มีประสบการณ์ของ [SCOPE.gsInterestGroup('armed_forces_scope').GetName] ได้ระบุตำแหน่งทางยุทธศาสตร์ที่อยู่เหนือขอบฟ้า นอกเหนือจากทรัพยากรธรรมชาติแล้ว พื้นที่ส่วนนี้ของแอฟริกาจะช่วยเราในภารกิจทวงคืนเกียรติภูมิที่เราเคยครอบครองในอดีตอย่างแน่นอน"
+ je_guinean_conquest: "ที่มั่นแถบศูนย์สูตร"
+ je_guinean_conquest_reason: "การเสริมสร้างความมั่นคงชายฝั่งของแอฟริกาตะวันตกและพื้นที่ห่างไกลได้จุดประกายความทะเยอทะยานของเราอีกครั้งในการทวงคืนสถานะจักรวรรดิในฐานะมหาอำนาจสำคัญในทวีป\n\nเราจำเป็นต้องผลักดันไปข้างหน้าและขยายอิทธิพลของเราไปตามชายฝั่งของ [GetGeographicRegion('geographic_region_subsaharan_africa').GetName] เนื่องจากคู่แข่งในจักรวรรดินิยมของเราก็กระตือรือร้นที่จะทำกำไรจากความมั่งคั่งของภูมิภาคนี้เช่นกัน"
+ je_moroccan_conquest: "สวนสวรรค์แห่งมักริบ"
+ je_moroccan_conquest_reason: "จากความสำเร็จของโครงการริเริ่มล่าสุดของเราในแอฟริกา เจ้าหน้าที่ต่างเห็นพ้องกันว่าความพยายามของเราจะบรรลุผลอย่างแท้จริงโดยการเข้ายึดครองดินแดนที่อยู่เหนือ [SCOPE.sStateRegion('gibraltar_scope').GetName]\n\nพวกเขายังเตือนเราด้วยว่ามันจะนำมาซึ่งความท้าทายใหม่ในการปราบปรามผู้อยู่อาศัยให้อยู่ภายใต้การปกครองของเรา แม้กระทั่งหลังจากพิชิตดินแดนอย่างเป็นทางการแล้ว โดยพิจารณาจากชุมชนเผ่าชนจำนวนมากที่แยกตัวออกจากการเมืองส่วนกลาง อย่างไรก็ดี เราจะเปลี่ยนส่วนนี้ของมักริบให้กลายเป็นสวนหลังบ้านของเราที่อยู่เหนืออันดาลูเซียด้วยการทำภารกิจนี้ให้สำเร็จ"
+
+ je_guinean_conquest_complete_tt: "มีอย่างน้อย #v 3#! [Concept('concept_state', '$concept_states$')] ใน [GetGeographicRegion('geographic_region_subsaharan_africa').GetName] ที่เป็นกรรมสิทธิ์ของ [ROOT.GetCountry.GetName] หรือประเทศในปกครองประเภท #v $colonial$#! [Concept('concept_subject', '$concept_subjects$')] ใด ๆ ของตน"
+
+ # Decisions
+ revoke_fernando_po: "เพิกถอนสัญญาเช่าเกาะเฟอร์นันโดโป"
+ revoke_fernando_po_desc:1 "เมื่อได้อ้างสิทธิ์เหนือเกาะอย่างเป็นทางการในปี 1778 เราจึงมีสิทธิ์ที่จะเรียกร้องให้บริเตนใหญ่ละทิ้งการยึดครองเหนือเกาะนี้ เราจะส่งทูตไป และรับฟังคำตอบของพวกเขา"
+ revoke_fernando_po_tt: "ส่งข้อเรียกร้องอย่างเป็นทางการเพื่อให้ #v $GBR$#! เพิกถอนสัญญาเช่าบนเกาะ #b Fernando Po#! หากพวกเขาตอบรับ เราจะเข้าควบคุมเกาะในทันที หากพวกเขาปฏิเสธ [concept_relations] ของเรากับพวกเขาจะเสื่อมถอยลงอย่างหนัก และพวกเขาจะได้รับผลกระทบทางการทูตในระดับสากล"
+
+ # Modifiers
+ failed_retaliation_modifier: "การโต้กลับที่ล้มเหลว"
+ successful_retaliation_modifier: "การโต้กลับที่ประสบความสำเร็จ"
+ stalled_african_ambitions_modifier: "ความทะเยอทะยานในแอฟริกาที่หยุดชะงัก"
+ successful_saharan_ambitions_modifier: "ความทะเยอทะยานในสะฮาราที่ประสบความสำเร็จ"
+ abandoned_equatorial_campaign_modifier: "การละทิ้งการทัพแถบศูนย์สูตร"
+ successful_equatorial_campaign_modifier: "การทัพแถบศูนย์สูตรที่ประสบความสำเร็จ"
+ rejected_lease_revocation_of_fernando_po_modifier: "การปฏิเสธการเพิกถอนสิทธิ์การเช่าที่ชอบธรรม"
+ conquest_of_gibraltar_modifier: "การพิชิตยิบรอลตาร์"
+ rejected_conquest_demand_modifier: "คำร้องขอการพิชิตถูกปฏิเสธ"
+ successful_spanish_african_campaign_modifier: "การทัพแอฟริกาที่ประสบความสำเร็จ"
+ successful_spanish_african_campaign_only_prestige_modifier: "ส่งเสริมการทัพแอฟริกา"
+ successful_spanish_african_campaign_ig_approval_modifier: "ได้รับชัยชนะเหนือความสำเร็จของอาณานิคม"
+ failed_african_campaign: "การทัพแอฟริกาที่ล้มเหลว"
+ compromised_failed_african_campaign: "การประนีประนอมการทัพแอฟริกาที่ล้มเหลว"
+ spanish_morocco_modifier: "สแปนิชโมร็อกโก"
+ modifier_african_adventure: "การผจญภัยในแอฟริกา"
+
+ # Events
+ #1 Initiation for Al Rif
+ spanish_africa.1.t: "การก่อความไม่สงบตามแนวชายแดน"
+ spanish_africa.1.d: "ชนเผ่าแห่ง [SCOPE.sState('al_rif_state_scope').GetName] ได้โจมตีฝั่งชายแดนของเราอย่างไม่ลดละ ปล้นสะดมผู้เดินทางและขบวนคาราวาน การโจมตีค่ายทหารรักษาการณ์ถือเป็นฟางเส้นสุดท้าย [SCOPE.gsInterestGroup('armed_forces_scope').GetName] ยืนกรานว่านี่คือช่วงเวลาที่สมบูรณ์แบบในการดำเนินมาตรการที่รอคอยมานานต่อ [SCOPE.sCountry('rif_enemy_scope').GetName]"
+ spanish_africa.1.f: "เมื่อมองลงมาจากอานม้าไปยังค่ายพัก หัวหน้าเผ่าราชันประเมินว่าโอกาสริบหรี่เต็มทีในขณะที่ความมืดเกือบจะปกคลุมร่องรอยของพวกเขาในฝั่งนี้ของเนินเขา\n\n"ข่าวลือเป็นจริงขอรับหัวหน้าเผ่า อุคบันได้พลีชีพแล้ว อาจรวมถึงม้าของเขาด้วย วันพรุ่งนี้เราจะลองอีกครั้งไหม?"\n\n"ขอให้เขาได้พักผ่อนอย่างสงบในอัลบัรซัค (al-Barzakh) เถิด" เขาหยุดชั่วครู่ก่อนจะหันม้าไปเผชิญหน้ากับสายลับ "เราจะกลับมาในตอนรุ่งสาง หลังจากการละหมาดศุบฮ์ คืนนี้ยังไม่ใช่ทีของเรา""
+ spanish_africa.1.a: "จงแสดงให้พวกเขาเห็นว่าเราคือใคร"
+ spanish_africa.1.a_tt: "[SCOPE.gsInterestGroup('armed_forces_scope').GetName] และผู้สนับสนุนของพวกเขาจะคาดหวังให้เราหรือประเทศในปกครองของเราได้ครอบครอง [SCOPE.sStateRegion('al_rif_scope').GetName] ภายใน 10 ปี การไม่สามารถบรรลุเป้าหมายนี้จะลด [concept_legitimacy] ของเราและ [concept_approval] ของพวกเขา รวมถึงเพาะสร้าง [Concept('concept_radical','$concept_radicals$')] ภายในแถวตอนของพวกเขา ในทางกลับกัน การทำสำเร็จจะทำให้เรามีความสัมพันธ์ที่ดีขึ้นกับพวกเขาและเพิ่มพูน [concept_prestige] ของเรา"
+ spanish_africa.1.b: "เราต้องไม่โหมกระพือไฟสงคราม"
+
+ #2 Al Rif conquered, now Western Sahara
+ spanish_africa.2.t: "การล้างแค้น"
+ spanish_africa.2.d: "การปราบปราม [SCOPE.sStateRegion('al_rif_scope').GetName] และการรับประกันการครอบงำของเราเหนือชายฝั่งตอนเหนือได้สร้างความมั่นใจให้กับประชาชนของเรา ทว่า [SCOPE.gsInterestGroup('armed_forces_scope').GetName] ยังคงแสวงหาเกียรติยศเพิ่มเติม พวกเขาเร่งเร้าให้เราเปลี่ยนความสนใจไปทางทิศใต้ สู่อาณาอันกว้างใหญ่และป่าเถื่อนของ [SCOPE.sState('west_sahara_state_scope').GetName]"
+ spanish_africa.2.f: "พ่อค้าและโรงงานในเตตวนที่ดำเนินกิจการโดยตระกูลท้องถิ่นมาหลายชั่วอายุคน ต่างรู้สึกไม่สบายใจร่วมกันเกี่ยวกับอนาคตของธุรกิจของตน แม้กระทั่งก่อนการมาถึงอย่างเป็นทางการของชาวสเปน ตลาดบาซาร์ก็ได้รับผลกระทบจากแนวคิดเรื่องยักษ์ใหญ่ผู้ขยันขันแข็งที่มาจากประเทศทางเหนือพร้อมกับสินค้าที่ผลิตเป็นจำนวนมาก\n\nพวกเขารู้ตัวอย่างรวดเร็วว่าภาษีที่เพิ่มขึ้นอย่างไม่มีที่สิ้นสุดซึ่งออกโดยมัคเซน หรือการพองตัวของเศรษฐกิจท้องถิ่นควรเป็นความกังวลที่น้อยที่สุดของพวกเขา เมื่อเทียบกับสิ่งเร้นลับที่อาจรอพวกเขาอยู่ภายใต้ 'การคุ้มครอง' ของชาวอันดาลูเซีย"
+ spanish_africa.2.a: "ไม่มีประโยชน์ที่จะหยุดในตอนนี้ ให้เรารักษาแรงขับเคลื่อนต่อไปเถิด"
+ spanish_africa.2.a_tt: "[SCOPE.gsInterestGroup('armed_forces_scope').GetName] และผู้สนับสนุนของพวกเขาจะคาดหวังให้เราหรือประเทศในปกครองของเราได้ครอบครอง [SCOPE.sStateRegion('west_sahara_scope').GetName] ภายใน 10 ปี การไม่สามารถบรรลุเป้าหมายนี้จะลด [concept_legitimacy] ของเราและ [concept_approval] ของพวกเขา รวมถึงเพาะสร้าง [Concept('concept_radical','$concept_radicals$')] ภายในแถวตอนของพวกเขา ในทางกลับกัน การทำสำเร็จจะทำให้เรามีความสัมพันธ์ที่ดีขึ้นกับพวกเขาและเพิ่มพูน [concept_prestige] ของเรา"
+ spanish_africa.2.b: "เราควรจะตั้งหลักและมุ่งเน้นไปที่ความขัดแย้งภายในของเราจะดีกว่า"
+
+ #3 Western Sahara conquered, now Guinea
+ spanish_africa.3.t: "สู่ใจกลางแอฟริกา"
+ spanish_africa.3.d: "เมื่อ [SCOPE.sState('west_sahara_scope').GetName] ถูกนำมาอยู่ภายใต้การปกครองของเรา เราก็ได้ที่มั่นแห่งใหม่ที่สามารถใช้เชื่อมต่อแผ่นดินใหญ่เข้ากับใจกลางแอฟริกา [SCOPE.gsInterestGroup('armed_forces_scope').GetName] เร่งเร้าให้เรารักษาแรงขับเคลื่อนในปัจจุบันไว้โดยการขยายขอบเขตอำนาจไปทางใต้ของสะฮารา"
+ spanish_africa.3.f: "ด้วยความคุ้นเคยกับประเพณีเร่ร่อน ชนเผ่าบางกลุ่มไม่สามารถจินตนาการถึงการใช้ชีวิตภายใต้การปกครองของผู้ต่างศาสนา และได้เริ่มทำการอพยพ (ฮิจเราะห์) มุ่งหน้าสู่มหาสมุทรอันกว้างใหญ่ซึ่งก็คือสะฮารา\n\nในหมู่พวกเขามี บานู เคซซาน กลุ่มครอบครัวเล็ก ๆ ที่มีฝูงสัตว์ต้องปกป้อง ด้วยความไม่รับรู้ถึงความซับซ้อนทางการเมืองของเหตุการณ์ล่าสุด ซาลีห์ สมาชิกหนุ่มของเผ่า รู้สึกถึงบางสิ่งที่ยากจะอธิบายในจิตใจอันซื่อบริสุทธิ์ของเขา\n\nบางสิ่งที่อบอวลไปด้วยความแค้นและความโกรธแค้นต่อผู้ที่บังคับให้เขาต้องย้ายถิ่นฐานอีกครา"
+ spanish_africa.3.a: "เริ่มการเตรียมการ ณ บัดนี้!"
+ spanish_africa.3.a_tt: "[SCOPE.gsInterestGroup('armed_forces_scope').GetName] และผู้สนับสนุนของพวกเขาจะคาดหวังให้เรามีอย่างน้อย 3 [Concept('concept_colony','$concept_colonies$')] ใน [GetGeographicRegion('geographic_region_subsaharan_africa').GetName] ภายใน 10 ปี การไม่สามารถบรรลุเป้าหมายนี้จะลด [concept_legitimacy] ของเราและ [concept_approval] ของพวกเขา รวมถึงเพาะสร้าง [Concept('concept_radical','$concept_radicals$')] ภายในแถวตอนของพวกเขา ในทางกลับกัน การทำสำเร็จจะทำให้เรามีความสัมพันธ์ที่ดีขึ้นกับพวกเขาและเพิ่มพูน [concept_prestige] ของเรา"
+ spanish_africa.3.b: "เราต้องไม่ก้าวพ้นไปไกลจากมาตุภูมิของเรามากเกินไป"
+
+ #4 Guinea conquered, now Morocco
+ spanish_africa.4.t: "การเก็บตกส่วนที่เหลือ"
+ spanish_africa.4.d: "ด้วยความฮึกเหิมจากความสำเร็จในการรุกคืบเข้าสู่แอฟริกาเมื่อเร็ว ๆ นี้ [SCOPE.gsInterestGroup('armed_forces_scope').GetName] เสนอให้เคลื่อนกำลังพลทหารที่มีประสบการณ์ของเราเพื่อเข้าควบคุมสิ่งที่เป็นช่องว่างระหว่างแผ่นดินใหญ่และ [SCOPE.sState('west_sahara_scope').GetName]"
+ spanish_africa.4.f: ""แล้วเรื่องโบสถ์ล่ะ?" ผู้ว่าการถาม พลางชี้ไปที่ใจกลางของแผนบนโต๊ะภายใต้กระโจมชั่วคราว\n\n"แล้วมันทำไมรึ โกเบร์นาดอร์?" สถาปนิกผู้สับสนตอบกลับ พลางนึกถึงตอนที่เขาอธิบายเรื่องการหล่อระฆังของมันเสียด้วยซ้ำ\n\n"เราจะใช้หินหรือไม้?"—กลิ่นเหล้าเหล้าองุ่นโชยมาขนาดนี้น่าจะบอกได้ชัดเจนว่าเขายังคงเมาอยู่ \n\n"หินขอรับใต้เท้า? หิน จากมาตุภูมิเองเลยขอรับ""
+ spanish_africa.4.a: "มันสมเหตุสมผลอย่างยิ่ง"
+ spanish_africa.4.a_tt: "[SCOPE.gsInterestGroup('armed_forces_scope').GetName] และผู้สนับสนุนของพวกเขาจะคาดหวังให้เราทำให้ [SCOPE.sCountry('morocco_scope').GetName] เป็น [concept_subject] ของเรา หรือครอบครอง [Concept('concept_state_region','$concept_state_regions$')] ต่อไปนี้ภายใน 10 ปี:\n• [SCOPE.sStateRegion('al_rif_scope').GetName]\n• [SCOPE.sStateRegion('fez_scope').GetName]\n• [SCOPE.sStateRegion('inner_morocco_scope').GetName]\n• [SCOPE.sStateRegion('marrakech_scope').GetName]\nการไม่สามารถบรรลุเป้าหมายนี้จะลด [concept_legitimacy] ของเราและ [concept_approval] ของพวกเขา รวมถึงเพาะสร้าง [Concept('concept_radical','$concept_radicals$')] ภายในแถวตอนของพวกเขา ในทางกลับกัน การทำสำเร็จจะทำให้เรามีความสัมพันธ์ที่ดีขึ้นกับพวกเขาและเพิ่มพูน [concept_prestige] ของเรา"
+ spanish_africa.4.b: "เราไม่ควรปฏิบัติตามอำเภอใจของทหาร"
+
+ #5 Gibraltar owned completely, "The Pillars of Hercules"
+ spanish_africa.5.t: "เสาหลักแห่งเฮอร์คิวลิส"
+ spanish_africa.5.d:1 "ในที่สุด เราก็ได้ยึดโขดหินยิบรอลตาร์คืนมาจากพวก $GBR_ADJ$ ฟื้นฟูให้ [SCOPE.sStateRegion('gibraltar_scope').GetName] กลับมาเป็นส่วนหนึ่งอันแยกขาดไม่ได้ของอาณาจักรของเรา องค์ประมุข [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ได้ประกาศวันหยุดประจำชาติวันใหม่เพื่อเฉลิมฉลองการพิชิตคืนครั้งนี้"
+ spanish_africa.5.f: "#italic Plus Ultra#!—ด้วยคำขวัญนี้ จักรวรรดิสเปนมักจะปรารถนาการเดินทางอันเกินจะจินตนาการข้ามชายฝั่งทั้งปวงที่อยู่นอกเหนือคาบสมุทรมาตุภูมิของตน\n\n#italic ก้าวไกลยิ่งกว่า#!—ในภาษาละตินอันทรงเกียรติ ความหมายของมันแสดงถึงหน้าที่ของเราในฐานะชาติในการรักษาประตูแห่งความมหัศจรรย์และความกล้าหาญสำหรับผู้ที่ปรารถนาจะเสี่ยงภัยและมุ่งมั่นสู่ความเป็นเลิศเหนือทะเลเมดิเตอร์เรเนียน\n\nอีกคราหนึ่งที่เราคือผู้พิทักษ์ที่ชอบธรรมแห่งตะวันออกและตะวันตก"
+ spanish_africa.5.a: "เฮอร์คิวลิสคงจะภาคภูมิใจ"
+
+ #6 revoke_fernando_po decision: Revoke request for the lease of Fernando Po
+ spanish_africa.6.t: "สัญญาเช่าแห่ง [SCOPE.sState('fernando_po_scope').GetName]"
+ spanish_africa.6.d: "คณะทูตจาก [SCOPE.sCountry('spain_scope').GetName] กำลังรอคอยการตอบสนองทางการทูตของเราเกี่ยวกับคำร้องขอให้ส่งคืน [SCOPE.sState('fernando_po_scope').GetName] โดยยืนยันการอ้างสิทธิ์ของพวกเขาในฐานะเจ้าของเกาะที่ชอบธรรม"
+ spanish_africa.6.f: "แม้จะเป็นผู้มีประสบการณ์ ทว่าการมาถึงของนักการทูตจาก [SCOPE.sCountry('spain_scope').GetNameNoFormatting] ใน [SCOPE.sState('gbr_capital_scope').GetNameNoFormatting] เป็นครั้งแรกนั้นถือเป็นความทรงจำที่ลืมเลิกยาก นับตั้งแต่ถนนหนทางที่พลุกพล่านไปจนถึงสวนสาธารณะที่มีกำแพงล้อมรอบอย่างเป็นระเบียบ และสะพานที่สร้างขึ้นอย่างประณีต มีบางสิ่งที่น่าเกรงขามเกี่ยวกับสถานที่แห่งนี้ ซึ่งไม่เหมือนที่อื่นใด เขานึกคิด\n\nน่าเสียดายที่ไม่มีเวลาให้รีรอ เนื่องจากนัดหมายถูกกำหนดไว้ในวันเดียวกัน\n\nข้อความนั้นชัดเจนยิ่ง และองค์ประมุข [SCOPE.sCountry('spain_scope').GetRuler.GetPrimaryRoleTitle] ของเขาแทบจะไม่ยอมรับคำปฏิเสธเป็นคำตอบ"
+ spanish_africa.6.a: "พวกเขามีสิทธิ์อันชอบธรรม จงอพยพออกจากเกาะเสีย"
+ spanish_africa.6.a_tt: "เราจะแจ้งให้ [SCOPE.sCountry('spain_scope').GetName] ทราบว่าสัญญาเช่าถูกเพิกถอนแล้ว"
+ spanish_africa.6.b: "ไม่มีวัน!"
+ spanish_africa.6.b_tt: "[SCOPE.sCountry('spain_scope').GetName] จะได้รับทราบข่าวการปฏิเสธของเราในไม่ช้า"
+
+ #7 revoke_fernando_po decision: Britain accepts
+ spanish_africa.7.t: "[SCOPE.sCountry('gbr_scope').GetName] ส่งคืน [SCOPE.sState('fernando_po_scope').GetName]"
+ spanish_africa.7.d: "[SCOPE.sCountry('gbr_scope').GetName] ได้ยอมรับคำร้องขอของเราในการเพิกถอนสัญญาเช่าของ [SCOPE.sState('fernando_po_scope').GetName] กองกำลัง [SCOPE.sCountry('gbr_scope').GetAdjectiveNoFormatting] จะถอนตัวออกจากเกาะในไม่ช้า"
+ spanish_africa.7.f: ""เรากำลังจะไปไหนกันคะแม่?"\n\n"ไปเกาะเฟอร์นันโดโปจ้ะ ลูกรัก (cielo)""\n\n"เราจะมีความสุขที่นั่นไหมคะ?"\n\n"แน่นอนจ้ะ พวกเขากล่าวกันว่ามันเป็นเกาะที่สวยงามมาก"\n\n"แต่ตอนนี้เราก็มีความสุขดีที่นี่แล้วนี่คะ? แล้วทำไมคุณพ่อถึงไม่ได้ไปกับเราล่ะ?"\n\n"เราทำตามที่องค์ประมุข [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ของเราตรัสสั่งจ้ะ ลูกรัก (cariño) ทุกอย่างจะเรียบร้อยดี ลูกไม่ต้องกังวลหรอก""
+ spanish_africa.7.a: "ยอดเยี่ยมยิ่ง"
+
+ #8 revoke_fernando_po decision: Britain rejects
+ spanish_africa.8.t: "[SCOPE.sCountry('gbr_scope').GetName] ยึดครอง [SCOPE.sState('fernando_po_scope').GetName]"
+ spanish_africa.8.d: "[SCOPE.sCountry('gbr_scope').GetName] ได้ปฏิเสธคำร้องขอของเราในการเพิกถอนสัญญาเช่าของ [SCOPE.sState('fernando_po_scope').GetName]"
+ spanish_africa.8.f: "#bold อักนิกญ์ (Agnign)#!—สำนวนที่ชนพื้นเมืองใน [SCOPE.sState('fernando_po_scope').GetNameNoFormatting] ใช้ แปลความหมายคร่าว ๆ เป็นภาษาตะวันตกได้ว่า "การมีชีวิตอยู่" หรือ "การประสบพบเจอ"\n\nครั้งหนึ่งพวกเคย #italic มีชีวิตอยู่#! โดยไม่รับรู้ถึงเจตนาของกลุ่มอารยชนต่อผืนดินอันศักดิ์สิทธิ์ของตน\n\nและพวกได้ #italic ประสบพบเจอ#! อย่างเสรี ชื่นชมทุกชั่วขณะที่ปราศจากพันธนาการจากสิ่งรบกวนภายนอก"
+ spanish_africa.8.a: "พวกเขากล้าดีอย่างไรกัน?"
+
+ #9 Final Event
+ spanish_africa.9.t: "หวนคืนสู่ความรุ่งโรจน์"
+ spanish_africa.9.d: "ชาติอันยิ่งใหญ่ของเราได้บรรลุเป้าหมายทั้งหมดที่กำหนดไว้เกี่ยวกับแอฟริกาสำเร็จแล้ว ใครจะรู้ว่ามีสิ่งใดรออยู่เหนือขอบฟ้าต่อจากนี้กันเล่า?"
+ spanish_africa.9.f: "วันนี้เป็นวันพิเศษสำหรับผู้บัญชาการภาคสนาม—วันที่จะเติมเต็มปีที่เหลืออยู่ของเขาด้วยความภาคภูมิใจและเกียรติยศสำหรับประเทศของเขา\n\nไม่มีสิ่งใดเทียบได้กับการยอมรับที่มาพร้อมกับการรับใช้ชาติอย่างประสบความสำเร็จ และเกียรติยศในการได้รับเหรียญตราหลังจากการทัพที่ท้าทาย โดยเฉพาะในโพ้นทะเล"
+ spanish_africa.9.a: "ทรงพระเจริญ [SCOPE.sCountry('spain_scope').GetName] Plus Ultra!"
+ spanish_africa.9.b: "เรามีสิ่งที่เป็นรูปธรรมให้ส่งเสริมเผยแพร่ที่นี่"
+ spanish_africa.9.c: "ขอให้เราอุทิศชัยชนะครั้งนี้แก่ประชาราษฎร์ของเรา"
+
+ #10 Timeout (fail) Event: Outraged Soldiers
+ spanish_africa.10.t: "ความผิดพลาดในแอฟริกา"
+ spanish_africa.10.d: "การล้มเหลวในการบรรลุเป้าหมายการขยายอำนาจในแอฟริกาทำให้ [SCOPE.gsInterestGroup('armed_forces_scope').GetName] และผู้สนับสนุนเกิดความปั่นป่วนและตึงเครียดอย่างรุนแรง"
+ spanish_africa.10.f: ""สุภาพบุรุษทั้งหลาย ชาติที่ไม่ขยายอำนาจย่อมต้องตายอย่างช้า ๆ และทรมาน ข้าแน่ใจว่าพวกท่านทุกคนเห็นพ้องกับข้าในเรื่องนี้ เราต้องรักษาโชคชะตาของเราไว้ด้วยกำลังหากจำเป็น สิ่งที่พวกเขาเรียกว่าความทะเยอทะยานของเราว่าเป็น "ความประมาทเลินเล่อ" แต่เราเรียกว่ามันคือวิสัยทัศน์และความกระหายเกียรติยศอันชอบธรรมที่ [ROOT.GetCountry.GetNameNoFormatting] สมควรได้รับมาเป็นเวลานาน วันนี้อาจยังไม่ใช่วันนั้น ทว่าข้าขอบอกพวกท่านเลยว่า มันใกล้เข้ามาแล้ว"\n\nนายทหารผู้ช่ำชองต่างพยักหน้าให้กันและกัน พลางย่อยซับถ้อยคำเหล่านั้น เกือบจะเชื่อได้เลยว่าพวกเขาจะไม่ลอบยิงข้างหลังกันเองเพื่อแย่งชิงการเลื่อนตำแหน่ง"
+ spanish_africa.10.a: "พวกเขาควรจะรู้จักฐานะของตนเอง"
+ spanish_africa.10.b: "บางทีอาจมีทางออกที่ประนีประนอมกันได้?"
+
+ further_events_upon_researching_civilising_mission_tt: "โอกาสเพิ่มเติมจะปรากฏขึ้นเมื่อมีการพัฒนา [concept_institution] ประเภท [GetInstitutionType('institution_colonial_affairs').GetName] และวิจัยเทคโนโลยี #v $civilizing_mission$#!"

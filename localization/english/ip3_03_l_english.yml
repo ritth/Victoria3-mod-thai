@@ -1,0 +1,326 @@
+﻿l_english: 
+ # The Megali Idea content, je_greek_nationalism
+ je_greek_nationalism:1 "แนวคิดเมกาลี"
+ je_greek_nationalism_reason:1 "#italic "ชาวกรีกมิใช่เพียงผู้ที่อาศัยอยู่ในราชอาณาจักรเท่านั้น แต่ยังรวมถึงผู้ที่อาศัยอยู่ในยานินา, เทสซาโลนิกิ, เซร์เรส, อาเดรียโนเปิล, คอนสแตนตินโนเปิล, ทราบิซอนด์, ครีต, ซามอส หรือแว่นแคว้นอื่นใดในประวัติศาสตร์หรือสายเลือดของชาวกรีก..."\n—อิโอนิส โคเล็ตติส#!\n\nแม้ว่าจะมีการสถาปนารัฐกรีกที่เป็นเอกราชขึ้นแล้ว ทว่าชาวกรีกส่วนใหญ่ยังคงอาศัยอยู่ภายใต้การปกครองของต่างชาติ จำต้องมีความพยายามร่วมกันทั้งในทางทูตและทางทหารเพื่อรวมเอาดินแดนทั้งหมดของ [GetGeographicRegion('geographic_region_megali_greece').GetName] เข้ามาอยู่ภายใต้รัฐบาลของเรา[SCOPE.GetRootScope.GetCountry.GetCustom('byzantium_reason_text')]"
+ greek_state_possible_tt:2 "ครอบครอง [Concept('concept_state','$concept_states$')] อย่างน้อย #v [GetPlayer.MakeScope.ScriptValue('greek_homeland_states_owned_to_activate_min')]#! แห่งใน [GetGeographicRegion('geographic_region_megali_greece').GetName] (ปัจจุบันมี #v [ROOT.GetCountry.MakeScope.Var('greek_homeland_states_owned_var').GetValue|V0]#! แห่งที่ตรงตามข้อกำหนดนี้)"
+ greek_state_complete_tt:2 "ครอบครอง [Concept('concept_state','$concept_states$')] อย่างน้อย #v [GetPlayer.MakeScope.ScriptValue('greek_homeland_states_owned_to_complete_min')]#! แห่งใน [GetGeographicRegion('geographic_region_megali_greece').GetName] (ปัจจุบันมี #v [ROOT.GetCountry.MakeScope.Var('greek_homeland_states_owned_var').GetValue|V0]#! แห่งที่ตรงตามข้อกำหนดนี้)"
+ greek_state_complete_tt_2:1 "ครอบครอง [Concept('concept_state','$concept_states$')] อย่างน้อย #v [GetPlayer.MakeScope.ScriptValue('greek_homeland_states_owned_to_complete_max')]#! แห่งใน [GetGeographicRegion('geographic_region_megali_greece').GetName] (ปัจจุบันมี #v [ROOT.GetCountry.MakeScope.Var('greek_homeland_states_owned_var').GetValue|V0]#! แห่งที่ตรงตามข้อกำหนดนี้)"
+ greek_state_complete_tt_3:1 "ครอบครอง [Concept('concept_state','$concept_states$')] อย่างน้อย #v [GetPlayer.MakeScope.ScriptValue('byzantium_state_region_owned_to_complete')]#! แห่งใน [GetGeographicRegion('geographic_region_historic_byzantium').GetName] (ปัจจุบันมี #v [ROOT.GetCountry.MakeScope.Var('byzantium_states_owned_var').GetValue|V0]#! แห่งที่ตรงตามข้อกำหนดนี้)"
+ byz_is_this_tt: "ได้ก่อตั้งประเทศ #bold $BYZ$#! ใน [concept_nation_formation]"
+ greek_homeland_states_tt: "#title [Concept('concept_state_region','$concept_state_regions$')] ต่อไปนี้คือ [Concept('concept_homeland','$concept_homelands$')] ของ [GetCulture('greek').GetName]:#! #indent_newline:3 \n• $STATE_EASTERN_THRACE$\n• $STATE_IONIAN_ISLANDS$\n• $STATE_PELOPONNESE$\n• $STATE_ATTICA$\n• $STATE_SKOPIA$\n• $STATE_MACEDONIA$\n• $STATE_THESSALIA$\n• $STATE_WESTERN_THRACE$\n• $STATE_HUDAVENDIGAR$\n• $STATE_AYDIN$\n• $STATE_CYPRUS$\n• $STATE_TRABZON$\n• $STATE_CRETE$\n• $STATE_WEST_AEGEAN_ISLANDS$\n• $STATE_EAST_AEGEAN_ISLANDS$"
+ byzantium_state_regions_tt: "#title [Concept('concept_state_region','$concept_state_regions$')] ของ $BYZ$ มีดังต่อไปนี้:#! #indent_newline:3 \n• $STATE_EASTERN_THRACE$\n• $STATE_ATTICA$\n• $STATE_THESSALIA$\n• $STATE_MACEDONIA$\n• $STATE_SKOPIA$\n• $STATE_WESTERN_THRACE$\n• $STATE_NORTHERN_THRACE$\n• $STATE_HUDAVENDIGAR$\n• $STATE_AYDIN$\n• $STATE_WEST_AEGEAN_ISLANDS$\n• $STATE_EAST_AEGEAN_ISLANDS$\n• $STATE_ALBANIA$"
+
+ byzantium_snippet_text: "\n\n#b ความทะเยอทะยานแห่งไบแซนไทน์:#!\nหากเราสามารถบรรลุ [concept_legitimacy] ระดับสูง และควบคุมดูแลดินแดน [GetStateRegion('STATE_IONIAN_ISLANDS').GetName] ได้สำเร็จ เราจะได้รับตัวเลือกในการทวงคืนฐานันดรแห่ง #b โรมตะวันออก#!."
+
+ # triggered status desc for je_greek_nationalism
+ greek_nationalism_status_loc: "อยู่ระหว่างการขยายรัฐกรีก"
+ megali_idea_status_loc: "อยู่ระหว่างการดำเนินการตามแนวคิดเมกาลี"
+ byzantium_status_loc: "อยู่ระหว่างการแสวงหาตำแหน่งแห่งโรมตะวันออก"
+
+ # tooltip for c:BYZ in formable_countries
+ byzantium_button_check_tt: "ยอมรับข้อเสนอที่จะแสวงหาตำแหน่งแห่งโรมตะวันออก"
+
+ # Greece events
+ greece.1.t:1 "รัฐกรีก"
+ greece.1.d:0 "การผงาดขึ้นของลัทธิชาตินิยมได้ก่อให้เกิดความปรารถนาในการทวงคืนดินแดนในหมู่พลเมืองของเรา เพื่อผนวกรวมดินแดนทั้งหมดของชาว [SCOPE.sCulture('greek_culture_scope').GetName] ให้อยู่ภายใต้รัฐกรีกหนึ่งเดียว"
+ greece.1.f:1 ""เราได้สลัดทิ้งการปกครองของออตโตมันที่ยาวนานหลายศตวรรษเพื่อก่อตั้งรัฐกรีกขึ้นมา แต่ถึงกระนั้น มันก็ยังไม่เพียงพอ เพื่อนร่วมชาติของเราจำนวนมากยังคงอยู่ภายใต้แอกการปกครองอันกดขี่ของต่างชาติ เฝ้าปรารถนาถึงประเทศที่พวกเขาสามารถเรียกได้ว่าเป็นของตนเอง ความฝันนี้จะกลายเป็นจริงได้ก็ต่อเมื่อมีการผนวกรวมดินแดนกรีกทั้งหมด ซึ่งเราจะบรรลุให้ได้ ไม่ว่าผู้ยึดครองจะยินยอมหรือไม่ก็ตาม""
+ greece.1.a:0 "การอ้างสิทธิ์ของเราเหนือดินแดนนี้มิอาจโต้แย้งได้"
+ greece.1.b:0 "การขยายดินแดนยังไม่ใช่ภารกิจเร่งด่วนในตอนนี้"
+
+ embrace_megali_idea_tt: "#r #b การเลือกตัวเลือกนี้จะเปลี่ยนเงื่อนไขการสำเร็จของ [concept_journal_entry] $je_greek_nationalism$ เป็นดังต่อไปนี้:#!#! #indent_newline:3 \n• [ROOT.GetCountry.GetName] จะต้องครอบครอง [Concept('concept_state','$concept_states$')] #b ทั้งหมด#! ใน [GetGeographicRegion('geographic_region_megali_greece').GetName] (ปัจจุบันมี #v [ROOT.GetCountry.MakeScope.Var('greek_homeland_states_owned_var').GetValue|V0]#! แห่งที่ตรงตามข้อกำหนดนี้)\n• [ROOT.GetCountry.GetNameNoFlag] อยู่ในภาวะสันติ\n• [ROOT.GetCountry.GetNameNoFlag] #b ไม่ได้#! เป็น [concept_subject] ของชาติอื่น\n• [concept_rank] ของ [ROOT.GetCountry.GetNameNoFlag] มากกว่าหรือเท่ากับ [concept_minor_power]\n• [concept_gold_reserves] ของ [ROOT.GetCountry.GetAdjectiveNoFlag] มากกว่า #v @money![GetPlayer.MakeScope.ScriptValue('greek_nationalism_gold_min')|2]#!\n• [concept_legitimacy] ต้องอยู่ที่ #v [GetPlayer.MakeScope.ScriptValue('greek_nationalism_legitimacy_min')]#! หรือมากกว่า"
+
+ not_embrace_megali_idea_tt: "#r #b เงื่อนไขการสำเร็จของ [concept_journal_entry] $je_greek_nationalism$ จะยังคงเดิม:#!#! #indent_newline:3 \n• [ROOT.GetCountry.GetName] จะต้องครอบครอง [Concept('concept_state','$concept_states$')] อย่างน้อย #b #v [GetPlayer.MakeScope.ScriptValue('greek_homeland_states_owned_to_complete_min')]#!#! แห่งใน [GetGeographicRegion('geographic_region_megali_greece').GetName] (ปัจจุบันมี #v [ROOT.GetCountry.MakeScope.Var('greek_homeland_states_owned_var').GetValue|V0]#! แห่งที่ตรงตามข้อกำหนดนี้)\n• [ROOT.GetCountry.GetNameNoFlag] อยู่ในภาวะสันติ\n• [ROOT.GetCountry.GetNameNoFlag] #b ไม่ได้#! เป็น [concept_subject] ของชาติอื่น\n• [concept_rank] ของ [ROOT.GetCountry.GetNameNoFlag] มากกว่าหรือเท่ากับ [concept_minor_power]\n• [concept_gold_reserves] ของ [ROOT.GetCountry.GetAdjectiveNoFlag] มากกว่า #v @money![GetPlayer.MakeScope.ScriptValue('greek_nationalism_gold_min')|2]#!\n• [ROOT.GetCountry.GetNameNoFlag] ต้อง #b ไม่มี#! [Concept('concept_insurrection', '$concept_insurrectionary$')] [Concept('concept_political_movement', '$concept_political_movements$')]"
+
+ greece.2.t:1 "แสวงหาตำแหน่งแห่งโรมตะวันออก"
+ greece.2.d:0 "การขยายตัวของรัฐกรีกได้นำพานักชาตินิยมที่กระตือรือร้นที่สุดบางส่วนไปสู่การเสนอโครงการที่ทะเยอทะยานยิ่งกว่าเดิม: นั่นคือการฟื้นฟูจักรวรรดิไบแซนไทน์ผ่านการพิชิต [SCOPE.sState('thrace_scope').GetStateRegion.GetName] และ [SCOPE.sState('aydin_scope').GetStateRegion.GetName]"
+ greece.2.f:0 ""สิ่งที่เมื่อวานนี้อาจดูเหมือนเป็นแค่ความฝันลม ๆ แล้ง ๆ ที่ไร้สาระ บัดนี้กลับอยู่ในกำมือของเราแล้ว ฟีนิกซ์สีม่วงจะผงาดขึ้นอีกครั้ง!""
+ greece.2.a:0 "ไบแซนทิอุมจะได้รับการฟื้นฟู"
+ greece.2.b:1 "เราไม่ควรเดินหน้าต่อด้วยวาระที่ทะเยอทะยานนี้"
+ embrace_ambitious_agenda_tt: "#r #b การเลือกตัวเลือกนี้จะเปลี่ยนเงื่อนไขการสำเร็จของ [concept_journal_entry] $je_greek_nationalism$ เป็นดังต่อไปนี้:#!#!\n• [ROOT.GetCountry.GetName] จะต้องก่อตั้ง $BYZ$ ใน [concept_nation_formation]\n• [ROOT.GetCountry.GetName] จะต้องมี [GetLawType('law_monarchy').GetName] บังคับใช้อยู่\n• [ROOT.GetCountry.GetName] จะต้องครอบครอง #v ทั้งหมด#! #tooltippable #tooltip:[GetPlayer.GetTooltipTag],byzantium_state_regions_tt ภูมิภาครัฐ $BYZ$#!#! (ปัจจุบัน, #v [ROOT.GetCountry.MakeScope.Var('byzantium_states_owned_var').GetValue|V0]#! ปฏิบัติตามข้อกำหนดนี้)\n• [concept_legitimacy] ต้องเป็น #v [GetPlayer.MakeScope.ScriptValue('greek_nationalism_legitimacy_min')]#! หรือมากกว่า\n• [ROOT.GetCountry.GetNameNoFlag] อยู่ในภาวะสันติ\n• [ROOT.GetCountry.GetNameNoFlag] #b ไม่#! ได้เป็น [concept_subject] ของชาติอื่น\n• [concept_rank] ของ [ROOT.GetCountry.GetNameNoFlag] ต้องมากกว่าหรือเท่ากับ [concept_minor_power]\n• [concept_gold_reserves] ของ [ROOT.GetCountry.GetAdjectiveNoFlag] ต้องมากกว่า #v @money![GetPlayer.MakeScope.ScriptValue('greek_nationalism_gold_min')|2]#!"
+ not_embrace_ambitious_agenda_tt: "#r #b เงื่อนไขการสำเร็จของ [concept_journal_entry] $je_greek_nationalism$ จะยังคงเหมือนเดิม#!#!"
+
+ greece.3.t:0 "สนธิสัญญาลอนดอน"
+ greece.3.d:1 "ด้วยการเจรจาอย่างระมัดระวัง [SCOPE.sCountry('ionian_overlord').GetName] ได้สละ [SCOPE.sCountry('ionian_country').GetName] ให้แก่ [ROOT.GetCountry.GetName]"
+ greece.3.f:1 ""เพื่อส่งเสริมเจตจำนงอันดีระหว่างชาติของเรา และเพื่อสนับสนุนขวัญกำลังใจของชาว [ROOT.GetCountry.GetAdjectiveNoFormatting] [SCOPE.sCountry('ionian_overlord').GetRuler.GetPrimaryRoleTitle] จึงได้สละหมู่เกาะไอโอเนียนให้ด้วยความเมตตา รัฐในอารักขาฉันมิตรของเรา ซึ่งหมู่เกาะได้รับประโยชน์จากความช่วยเหลือที่แท้จริงและยุติธรรมของเรา ถือเป็นอันสิ้นสุดลง และเราเชื่อมั่นว่าผู้คนบนเกาะเหล่านี้จะเจริญรุ่งเรืองภายใต้การดูแลอันเปี่ยมเมตตาของมิตรสหายที่เราไว้วางใจ""
+ greece.3.a:0 "เป็นทางออกที่น่าพึงพอใจอย่างยิ่ง"
+
+ greece.4.t: "[ROOT.GetCountry.GetNameNoFormatting] ผงาดขึ้นอีกครั้ง"
+ greece.4.d1: "วาระการทวงคืนดินแดนอันทะเยอทะยานของเราประสบความสำเร็จอย่างกึกก้อง นี่คือรุ่งอรุณแห่งยุคใหม่ใน [ROOT.GetCountry.GetNameNoFormatting]"
+ greece.4.d2: "วาระการทวงคืนดินแดนของเราประสบความสำเร็จแล้ว ผู้คนใน [ROOT.GetCountry.GetNameNoFormatting] ต่างเฉลิมฉลอง"
+ greece.4.f: "[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] แห่ง [ROOT.GetCountry.GetNameNoFormatting] ได้กล่าวสุนทรพจน์ที่จะดังก้องอยู่ในหัวใจของชาว [ROOT.GetCountry.GetAdjectiveNoFormatting] ทุกคนไปอีกหลายชั่วอายุคน:\n\n"ชาติที่การล่มสลายของตนได้มอบแสงสว่างแก่ชาติอื่น ๆ อีกมากมาย วันนี้ได้ลุกขึ้นยืนอีกครั้ง และไม่ใช่ดังเช่นกาลก่อน ที่เคยแตกแยกออกเป็นรัฐเล็ก ๆ จำนวนมาก แต่ในฐานะรัฐที่เป็นปึกแผ่น มีรัฐบาล ศาสนา และการดำรงอยู่ทางการเมืองของตนเอง ซึ่งได้รับการรับรองโดยรัฐธรรมนูญตลอดไป""
+ greece.4.a: "[ROOT.GetCountry.GetNameNoFormatting] จะยังคงเจริญรุ่งเรืองต่อไป"
+ greece.4.b: "[ROOT.GetCountry.GetNameNoFormatting] ได้รับความเคารพอย่างที่สมควรจะได้รับ"
+ greece.4.c: "ส่งผู้คนของเรากลับสู่มาตุภูมิ [ROOT.GetCountry.GetNameNoFormatting]"
+ move_greeks_tt:0 "กลุ่มประชากรกรีกทั้งหมดจะย้ายไปยังรัฐเมืองหลวงของเรา"
+ greek_nationalism_1: "ชาตินิยมกรีก"
+ greek_nationalism_clout_add_1: "ความชอบธรรมอันรุ่งเรือง"
+ greek_nationalism_success_1: "ความแข็งแกร่งของชาติ"
+ greek_nationalism_2: "ชาตินิยมกรีก"
+ greek_nationalism_clout_add_2: "ความชอบธรรมอันรุ่งเรือง"
+ greek_nationalism_success_2: "ความแข็งแกร่งของชาติ"
+ greek_nationalism_3: "ชาตินิยมกรีก"
+ greek_nationalism_clout_add_3: "ความชอบธรรมอันรุ่งเรือง"
+ greek_nationalism_success_3: "ความแข็งแกร่งของชาติ"
+
+ greece.5.t: "โครงการที่ไม่อาจดำเนินต่อไปได้"
+ greece.5.d: "การเดินหน้าโครงการทวงคืนดินแดนของ [ROOT.GetCountry.GetNameNoFormatting] อย่างก้าวร้าว ไม่อาจดำเนินต่อไปได้อีกแล้ว"
+ greece.5.f: "ความตึงเครียดในห้องนั้นสัมผัสได้อย่างชัดเจน นักการเมืองและที่ปรึกษาต่างโต้เถียงกันถึงความยั่งยืนในการดำเนินวาระอันทะเยอทะยานของ [ROOT.GetCountry.GetNameNoFormatting] ต่อไป แต่ละฝ่ายต่างเรียกร้องให้มีผู้รับผิดชอบต่อการบริหารจัดการทรัพยากรของ [ROOT.GetCountry.GetAdjectiveNoFormatting] ที่ผิดพลาด ซึ่งใช้ไปในความพยายามทวงคืนดินแดนครั้งนี้ แต่กลับล้มเหลวไม่เป็นท่า"
+ greece.5.a: "ความล้มเหลวของเราช่างน่าละอาย"
+ greece.5.b: "[ROOT.GetCountry.GetRuler.GetFullName] จะต้องรับผิดชอบ"
+ greek_ruler_negative_popularity_1: "ภาวะผู้นำที่ไม่เป็นที่นิยม"
+ failed_je_greek_nationalism_1: "วาระที่ล้มเหลว"
+ greek_nationalism_failure_1: "ระบบราชการต้องรับผิดชอบ"
+ greek_ruler_negative_popularity_2: "ภาวะผู้นำที่ไม่เป็นที่นิยม"
+ failed_je_greek_nationalism_2: "วาระที่ล้มเหลว"
+ greek_nationalism_failure_2: "ระบบราชการต้องรับผิดชอบ"
+ greek_ruler_negative_popularity_3: "ภาวะผู้นำที่ไม่เป็นที่นิยม"
+ failed_je_greek_nationalism_3: "วาระที่ล้มเหลว"
+ greek_nationalism_failure_3: "ระบบราชการต้องรับผิดชอบ"
+ failed_greek_je_ig_attraction: "แรงดึงดูดที่หยุดนิ่ง"
+ failed_greek_je_opposition_ig_pol_str: "แรงขับเคลื่อนใหม่ที่ค้นพบ"
+
+ greece.6.t: "สนธิสัญญาลอนดอน"
+ greece.6.d: "ตัวแทนชาว [SCOPE.sCountry('greek_country').GetAdjectiveNoFormatting] ได้เดินทางมาเพื่อเจรจาเงื่อนไขในการสละ [SCOPE.sCountry('ionian_country').GetName] ให้แก่ [SCOPE.sCountry('greek_country').GetName]"
+ greece.6.f: "ตัวแทนชาว [SCOPE.sCountry('greek_country').GetAdjectiveNoFormatting] นำเสนอข้อเสนอของพวกเขาต่อหน้าคณะรัฐมนตรีของ [ROOT.GetCountry.GetAdjectiveNoFormatting]:\n\n"เพื่อส่งเสริมเจตจำนงอันดีระหว่างชาติของเรา และเพื่อสนับสนุนขวัญกำลังใจของชาว [SCOPE.sCountry('greek_country').GetAdjectiveNoFormatting] [SCOPE.sCountry('greek_country').GetRuler.GetPrimaryRoleTitle] ของเราจึงขอให้ [SCOPE.sCountry('ionian_country').GetNameNoFormatting] ได้รับการปลดปล่อยจากรัฐในอารักขาฉันมิตร ซึ่งหมู่เกาะได้รับประโยชน์จากความช่วยเหลือที่แท้จริงและยุติธรรมของท่าน""
+ greece.6.a: "เป็นทางออกที่น่าพึงพอใจอย่างยิ่ง"
+ greece.6.b: "การแทรกแซงอย่างต่อเนื่องของเรายังคงเป็นสิ่งจำเป็น"
+ ion_will_be_annexed: "เราสละ [SCOPE.sCountry('ionian_country').GetNameNoFormatting] ให้แก่ [SCOPE.sCountry('greek_country').GetName]"
+
+  # ION overlord rejects transfer of power notification
+ notification_ion_proposal_rejected_message_name: "ข้อเสนอ $ION$ ถูกปฏิเสธ"
+ notification_ion_proposal_rejected_message_desc: "[SCOPE.sCountry('ionian_overlord').GetNameNoFlag] ได้ปฏิเสธข้อเสนอที่นำเสนอโดยตัวแทนชาว [SCOPE.sCountry('greek_country').GetAdjective] เพื่อปลดปล่อย $ION$ ในการเปลี่ยนผ่านอำนาจอย่างสันติ"
+ notification_ion_proposal_rejected_message_tooltip: "#header $notification_ion_proposal_rejected_message_name$#!\n$TOOLTIP_DELIMITER$\n$notification_ion_proposal_rejected_message_desc$"
+
+ notification_trs_unification_rejected_message_name: "$TRS$ ปฏิเสธข้อเสนอสหภาพของ $HUN_ADJ$"
+ notification_trs_unification_rejected_message_desc: "สภาไดเอตของ [SCOPE.sCountry('transylvania_country_scope').GetAdjective] ได้ปฏิเสธข้อเสนอของ [SCOPE.sCountry('hungary_country_scope').GetAdjective] ในการรวม [SCOPE.sCountry('transylvania_country_scope').GetNameNoFlag] เข้ากับ [SCOPE.sCountry('hungary_country_scope').GetNameNoFlag] อีกครั้ง"
+ notification_trs_unification_rejected_message_tooltip: "#header $notification_trs_unification_rejected_message_name$#!\n$TOOLTIP_DELIMITER$\n$notification_trs_unification_rejected_message_desc$"
+
+ notification_trs_unification_accepted_message_name: "$AUS$ ยอมรับสหภาพของ $HUN_ADJ$ กับ $TRS$"
+ notification_trs_unification_accepted_message_desc: "รัฐบาล [SCOPE.sCountry('austria_country_scope').GetAdjective] ได้ยอมรับการรวม $TRS$ เข้ากับ [SCOPE.sCountry('hungary_country_scope').GetName] อีกครั้งอย่างไม่เต็มใจ"
+ notification_trs_unification_accepted_message_tooltip: "#header $notification_trs_unification_accepted_message_name$#!\n$TOOLTIP_DELIMITER$\n$notification_trs_unification_accepted_message_desc$"
+
+
+ # Yugoslavia / Illyrian content, je_yugoslavia
+ je_yugoslavia: "การสถาปนา $YUG$"
+ je_yugoslavia_reason: "โอกาสที่ [ROOT.GetCountry.GetNameNoFormatting] จะสถาปนารัฐยูโกสลาเวียที่เป็นปึกแผ่นนั้นมีแนวโน้มที่ดี ทั้งชาว [SCOPE.sCulture('croatian_scope').GetName], [SCOPE.sCulture('serbian_scope').GetName], [SCOPE.sCulture('slovene_scope').GetName] และ [SCOPE.sCulture('bosniak_scope').GetName] ต่างก็เปล่งเสียงสนับสนุนเป้าหมาย [Concept('concept_unification', '$concept_major_unification$')] ใหม่นี้\n\nความสำเร็จใน [concept_nation_formation] $YUG$ จะก่อให้เกิดประโยชน์มหาศาล ทำให้ชาติของเราอยู่ในจุดที่ได้เปรียบในเวทีระหว่างประเทศ และทำให้ชาติของเราเป็นดั่งประภาคารสำหรับชาวสลาฟใต้ทุกคนที่อยู่ภายใต้การปกครองของต่างชาติ"
+ is_yugoslavia_tt: "ได้ก่อตั้งชาติ #bold $YUG$#! ใน [concept_nation_formation]"
+ no_insurrectionary_movement_tt: "[ROOT.GetCountry.GetNameNoFlag] ต้อง #b ไม่มี#! [Concept('concept_insurrection', '$concept_insurrectionary$')] [Concept('concept_political_movement', '$concept_political_movements$')]"
+
+ # je_yugoslavia fail notification
+ notification_yugoslavia_failed_message_name: "อุปสรรคสำคัญต่อวาระของ $YUG_ADJ$"
+ notification_yugoslavia_failed_message_desc: "[SCOPE.sCountry('root_country_scope').GetName] ได้ประสบกับอุปสรรคสำคัญในโครงการสถาปนา $YUG$ บางทีในอนาคต ความฝันนี้อาจกลายเป็นความจริงได้"
+ notification_yugoslavia_failed_message_tooltip: "#header $notification_yugoslavia_failed_message_name$#!\n$TOOLTIP_DELIMITER$\n$notification_yugoslavia_failed_message_desc$"
+
+ yugoslavia.1.t: "เหตุผลสนับสนุน $YUG$"
+ yugoslavia.1.d: "ด้วยพัฒนาการล่าสุด รัฐบาลของ [SCOPE.sCharacter('ruler_scope').GetFullName] ได้ให้ความสนใจในการดำเนินภารกิจรวบรวมชาวสลาฟใต้ให้เป็นหนึ่งเดียว"
+ yugoslavia.1.f: "[SCOPE.sCharacter('ruler_scope').GetPrimaryRoleTitle] ยืนอยู่ต่อหน้าประชาชนชาว [SCOPE.sCountry('yugoslavia_seeker_scope').GetNameNoFormatting] เพื่อกล่าวสุนทรพจน์อันปลุกเร้าใจ\n\n"เป็นสิ่งที่มิอาจหลีกเลี่ยงได้ที่เราจะต้องดำเนินการก่อตั้งและพัฒนา $YUG$ ที่รวบรวมชาวสลาฟใต้ทั้งหมดให้เป็นหนึ่งเดียว [SCOPE.sCountry('yugoslavia_seeker_scope').GetNameNoFormatting] สามารถเป็นผู้นำความพยายามนี้ได้อย่างแน่นอน""
+ yugoslavia.1.a: "[SCOPE.sCharacter('ruler_scope').GetPrimaryRoleTitle] ของเราจะเป็นผู้นำความพยายามนี้"
+ yugoslavia.1.b: "มีความแตกแยกมากเกินไปที่จะดำเนินแผนการนี้"
+ je_yug_gain_claim_tt: "#g #b ได้รับ#!#! การอ้างสิทธิ์เหนือ [concept_state_region] ที่เป็น [concept_homeland] ของชาว [GetCulture('croat').GetName], [GetCulture('serb').GetName], [GetCulture('slovene').GetName] และ [GetCulture('bosniak').GetName] #b ทุกแห่ง#! ที่ [ROOT.GetCountry.GetNameNoFlag] ไม่ได้ครอบครอง"
+ seeking_yugoslavia: "การรวบรวมชาวสลาฟใต้"
+
+ notification_yugoslavia_seeking_warning_name: "[SCOPE.sCountry('yugoslavia_seeker_scope').GetName] แสวงหาการก่อตั้ง $YUG$"
+ notification_yugoslavia_seeking_warning_desc: "[SCOPE.sCountry('yugoslavia_seeker_scope').GetName] ได้ประกาศเจตจำนงที่จะก่อตั้งและพัฒนาชาติ $YUG$ ที่รวบรวมชาวสลาฟใต้ให้เป็นหนึ่งเดียว"
+ notification_yugoslavia_seeking_warning_tooltip: "#header $notification_yugoslavia_seeking_warning_name$#!\n$TOOLTIP_DELIMITER$\n$notification_yugoslavia_seeking_warning_desc$"
+
+ yugoslavia.2.t: "ผู้รวบรวมชาวสลาฟใต้"
+ yugoslavia.2.d: "ด้วยความพยายามอันยิ่งใหญ่ของ [SCOPE.sCharacter('ruler_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('ruler_scope').GetFullName] [SCOPE.sCountry('yug_scope').GetName] จึงได้เป็นชาติที่สถาปนาขึ้นเพื่อรวบรวมชาว [SCOPE.sCulture('primary_culture_scope').GetName] และชาวสลาฟใต้อื่น ๆ ให้เป็นหนึ่งเดียว"
+ yugoslavia.2.f: "เมื่อความฝันของ [SCOPE.sCountry('yug_scope').GetNameNoFormatting] กลายเป็นจริง [SCOPE.sCharacter('ruler_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('ruler_scope').GetFullNameNoFormatting] ก็พร้อมที่จะนำพาชาติไปสู่ยุคใหม่แห่งความเจริญรุ่งเรืองและเกียรติภูมิ"
+ yugoslavia.2.a: "อนาคตของ [SCOPE.sCountry('yug_scope').GetNameNoFormatting] ช่างสดใส"
+ unified_yugoslavia: "ประภาคารแห่งคาบสมุทรบอลข่าน"
+ the_unifier_yug: "ผู้นำผู้มีความสามารถ"
+
+ notification_yug_unification_name: "การก่อตั้ง [SCOPE.sCountry('yug_scope').GetName]"
+ notification_yug_unification_desc: "รัฐบาลของ [SCOPE.sCharacter('ruler_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('ruler_scope').GetFullName] ได้สถาปนา [SCOPE.sCountry('yug_scope').GetName] ซึ่งเป็นอภิมหารัฐอันกว้างใหญ่ที่รวบรวมชาวสลาฟใต้ในคาบสมุทรบอลข่านให้เป็นหนึ่งเดียว"
+ notification_yug_unification_tooltip: "#header $notification_yug_unification_name$#!\n$TOOLTIP_DELIMITER$\n$notification_yug_unification_desc$"
+
+ # Austrian Monarchs
+ austria_events.30.t: "[SCOPE.sCharacter('relevant_ruler').GetPrimaryRoleTitle] [SCOPE.sCharacter('relevant_ruler').GetFullNameNoFormatting] สละราชสมบัติ"
+ austria_events.30.d: "เนื่องจากพระพลานามัยของ [SCOPE.sCharacter('relevant_ruler').GetPrimaryRoleTitle] [SCOPE.sCharacter('relevant_ruler').GetFullName] เสื่อมโทรมลง [SCOPE.sCharacter('ig_leader_scope').GetFullName] จึงได้ทูลโน้มน้าวให้ [SCOPE.sCharacter('relevant_ruler').GetHerHim] สละราชสมบัติแก่ [SCOPE.sCharacter('relevant_ruler').GetHerHis] รัชทายาท [SCOPE.sCharacter('relevant_heir').GetFullName]"
+ austria_events.30.f: "[SCOPE.sCharacter('relevant_heir').GetFullNameNoFormatting] คุกเข่าลงเบื้องหน้า [SCOPE.sCharacter('relevant_ruler').GetPrimaryRoleTitle] และทูลขอพร ก่อนที่ [SCOPE.sCharacter('relevant_heir').GetSheHe] จะเสด็จขึ้นครองบัลลังก์ [ROOT.GetCountry.GetAdjectiveNoFormatting] [SCOPE.sCharacter('relevant_ruler').GetFullNameNoFormatting] ทอดพระเนตรผู้สืบทอดของ [SCOPE.sCharacter('relevant_ruler').GetHerHis] และวางพระหัตถ์ทั้งสองลงบนศีรษะของ [SCOPE.sCharacter('relevant_heir').GetHerHis] ด้วยเครื่องหมายแห่งกางเขนศักดิ์สิทธิ์ [SCOPE.sCharacter('relevant_heir').GetFirstNameNoFormatting] จึงลุกขึ้นยืน บทใหม่สำหรับ [ROOT.GetCountry.GetNameNoFormatting] ได้เริ่มขึ้นแล้วในวันนี้"
+ austria_events.30.a: "ขอให้การครองราชย์ของสมเด็จพระจักรพรรดิและสมเด็จพระราชาอัครสาวก [SCOPE.sCharacter('relevant_heir').GetHerHis|U] ประสบความสำเร็จด้วยเทอญ"
+ ferdinand_I_abdicates_tt: "[SCOPE.sCharacter('relevant_ruler').GetFullName] สละราชสมบัติ"
+ metternich_agenda_value_improves_tt: "ผลกระทบจากการสำเร็จ [concept_journal_entry] $je_metternich$ จะ #g ดีขึ้น#!"
+
+ austria_events.31.t: "การประสูติของรัชทายาท"
+ austria_events.31.d: "พระชายาของ [SCOPE.sCharacter('relevant_ruler').GetPrimaryRoleTitle] [SCOPE.sCharacter('relevant_ruler').GetFullName] ได้ให้กำเนิด [concept_heir] แห่งบัลลังก์ [ROOT.GetCountry.GetAdjectiveNoFormatting]"
+ austria_events.31.f: "การประสูติของรัชทายาทผู้เป็นที่รอคอยมานานเป็นเหตุให้มีการเฉลิมฉลองทั่วทั้ง [ROOT.GetCountry.GetNameNoFormatting] [SCOPE.sCharacter('new_heir').GetFullNameNoFormatting] จะได้รับการเลี้ยงดูในฐานะ [SCOPE.sCharacter('relevant_ruler').GetPrimaryRoleTitle] ในอนาคตของ [ROOT.GetCountry.GetNameNoFormatting] เด็กคนนี้จะสืบสานตำนานของราชสกุล [SCOPE.sCharacter('relevant_ruler').GetLastNameNoFormatting] ต่อไป"
+ austria_events.31.a: "อนาคตของ [ROOT.GetCountry.GetNameNoFormatting] ช่างสดใส"
+ rudolf_habsburg_becomes_heir_tt: "[SCOPE.sCharacter('new_heir').GetFullName] กลายเป็น [concept_heir] แห่งบัลลังก์ [ROOT.GetCountry.GetAdjectiveNoFormatting]"
+
+ austria_events.32.t: "โศกนาฏกรรมในพงไพร"
+ austria_events.32.d: "[SCOPE.sCharacter('relevant_heir').GetFullName] ถูกพบว่าสิ้นพระชนม์พร้อมกับชู้รักของ [SCOPE.sCharacter('relevant_heir').GetHerHis] ที่กระท่อมล่าสัตว์ของ [SCOPE.sCharacter('relevant_heir').GetHerHis]"
+ austria_events.32.f: "ด้วยความรีบเร่งและจริงจัง ตำรวจได้ปิดกั้นที่เกิดเหตุอันน่าสยดสยองที่กระท่อมล่าสัตว์ และเริ่มการสืบสวนพฤติการณ์การสิ้นพระชนม์ของ [SCOPE.sCharacter('relevant_heir').GetFullNameNoFormatting] หลักฐานและสำนวนการสืบสวนทั้งหมดจะต้องถูกส่งตรงไปยังรัฐมนตรีว่าการกระทรวงตำรวจก่อนที่จะนำไปเก็บไว้ในหอจดหมายเหตุของรัฐ"
+ austria_events.32.a: "ปกปิดพฤติการณ์การสิ้นพระชนม์ของ [SCOPE.sCharacter('relevant_heir').GetHerHis] ไม่ว่าจะต้องแลกด้วยอะไรก็ตาม"
+ austria_events.32.b: "ป้ายความผิดให้ชู้รักของ [SCOPE.sCharacter('relevant_heir').GetFullNameNoFormatting]"
+ rudolf_habsburg_death_tt: "[SCOPE.sCharacter('relevant_heir').GetFullName] สิ้นพระชนม์"
+ cover_up_death: "การปกปิดของราชสำนัก"
+ royal_family_scandal: "เรื่องอื้อฉาวของราชวงศ์"
+
+ austria_events.33.t: "นิทรรศการครั้งใหญ่ ณ [SCOPE.sState('relevant_state_scope').GetCityHubName]"
+ austria_events.33.d: "[SCOPE.sCountry('austria_scope').GetName] จะเป็นเจ้าภาพจัดนิทรรศการครั้งใหญ่ใน [SCOPE.sState('relevant_state_scope').GetCityHubName] เหล่าที่ปรึกษาได้สนับสนุนให้ [SCOPE.sCountry('japan_scope').GetName] เข้าร่วมในการแลกเปลี่ยนทางวัฒนธรรมและเศรษฐกิจอันยิ่งใหญ่นี้ เพื่อสถาปนาความสัมพันธ์ทางการทูตระหว่างประเทศของเรา"
+ austria_events.33.f: "โฆษกผู้นำคณะกรรมการฝ่ายกิจการวัฒนธรรมกล่าวด้วยความกระตือรือร้นอย่างยิ่งเกี่ยวกับประโยชน์ที่ [SCOPE.sCountry('japan_scope').GetNameNoFormatting] จะได้รับจากการเข้าร่วมนิทรรศการของ [SCOPE.sCountry('austria_scope').GetAdjectiveNoFormatting]\n\n"นิทรรศการครั้งใหญ่เหล่านี้ล้วนเป็นประโยชน์ต่อเกียรติภูมิและการเติบโตของชาติอื่น ๆ นี่อาจเป็นนิทรรศการแรกในอีกหลาย ๆ ครั้งที่รัฐบาลของเราเข้าร่วมอย่างเป็นทางการ แน่นอนว่า [SCOPE.sCountry('japan_scope').GetNameNoFormatting] ทั้งปวงจะได้รับประโยชน์ ลองนึกถึงความก้าวหน้าของประเทศเราสิ""
+ austria_events.33.a: "ส่งตัวแทนไปยัง [SCOPE.sState('relevant_state_scope').GetCityHubName]"
+ austria_events.33.b: "เราไม่มีเวลาสำหรับเรื่องไร้สาระเช่นนี้"
+ did_attend_worlds_fair_tt: "ตัวแทนชาว [SCOPE.sCountry('japan_scope').GetAdjective] #bold #g จะถูก#!#! ส่งไปยัง [SCOPE.sState('relevant_state_scope').GetCityHubName]"
+ did_not_attend_worlds_fair_tt: "ตัวแทนชาว [SCOPE.sCountry('japan_scope').GetAdjective] #bold #r จะไม่ถูก#!#! ส่งไปยัง [SCOPE.sState('relevant_state_scope').GetCityHubName]"
+ grand_exhibition_paticipation_cost: "เข้าร่วมนิทรรศการครั้งใหญ่"
+ grand_exhibition_participation_prestige: "ศิลปะทรงอิทธิพล"
+
+ notification_japan_austria_message_name: "[SCOPE.sCountry('japan_scope').GetName] เข้าร่วมนิทรรศการครั้งใหญ่"
+ notification_japan_austria_message_desc: "[SCOPE.sCountry('japan_scope').GetName] ประสงค์ที่จะเข้าร่วมในการแลกเปลี่ยนทางวัฒนธรรมและเศรษฐกิจอันยิ่งใหญ่ของเรา เพื่อสถาปนาความสัมพันธ์ทางการทูตระหว่าง [SCOPE.sCountry('austria_scope').GetName] และ [SCOPE.sCountry('japan_scope').GetName] พวกเขาจะส่งตัวแทนไปยังนิทรรศการครั้งใหญ่ ณ [SCOPE.sState('relevant_state_scope').GetCityHubName]"
+ notification_japan_austria_message_tooltip: "#header $notification_japan_austria_message_name$#!\n$TOOLTIP_DELIMITER$\n$notification_japan_austria_message_desc$"
+
+ austria_events.34.t: "ศาลา [SCOPE.sCountry('japan_scope').GetAdjective]"
+ austria_events.34.t2: "ศาลาญี่ปุ่น"
+ austria_events.34.d: "การเข้าร่วมของ [SCOPE.sCountry('japan_scope').GetName] ในนิทรรศการครั้งใหญ่ของเราจะช่วยให้กิจการของเราประสบความสำเร็จอย่างแน่นอน การก่อสร้างศาลา [SCOPE.sCountry('japan_scope').GetAdjective] กำลังดำเนินไปได้ด้วยดี"
+ austria_events.34.f: "หลังคาทรงโดมของอาคารหลักในงานนิทรรศการครั้งยิ่งใหญ่ ส่องประกายด้วยการตกแต่งอันประณีตที่ทำขึ้นด้วยมือ ศาลเจ้าและสวนแบบ [SCOPE.sCountry('japan_scope').GetAdjectiveNoFormatting] กำลังถูกสร้างขึ้นในพื้นที่ ซุ้มประตูโทริอิไม้ ศาลเจ้า และสะพานโค้งได้รับการจัดวางไว้ในศาลาเช่นกัน\n\nตัวอย่างของสิ่งที่เรียกว่า #italic ซอสถั่วเหลือง#! กำลังถูกแจกจ่ายไปพร้อมกับงานศิลปะแบบ [SCOPE.sCountry('japan_scope').GetAdjectiveNoFormatting] ที่สะดุดตา และผลิตภัณฑ์คุณภาพสูงที่ตัวแทนของ [SCOPE.sCountry('japan_scope').GetNameNoFormatting] นำมาร่วมแสดงในนิทรรศการ"
+ austria_events.34.a: "ยอดเยี่ยม"
+ austria_events.34.b: "ศิลปินและผู้ประกอบการชาว [SCOPE.sCountry('austria_scope').GetAdjectiveNoFormatting] จะได้รับประโยชน์อย่างมากจากสิ่งนี้"
+ cultural_exchange_prestige: "ศิลปะแห่งการทูต"
+ cultural_exchange_art: "ศิลปะแห่งการแลกเปลี่ยนทางวัฒนธรรม"
+ cultural_exchange_research_speed: "การแลกเปลี่ยนทางวัฒนธรรมโดยผู้เชี่ยวชาญ"
+
+ notification_austria_japan_message_name: "การจัดแสดงที่ประสบความสำเร็จใน [SCOPE.sCountry('austria_scope').GetName]"
+ notification_austria_japan_message_desc: "การเข้าร่วมของ [SCOPE.sCountry('japan_scope').GetName] ในนิทรรศการครั้งใหญ่ของ [SCOPE.sCountry('austria_scope').GetName] ส่งผลให้เกิดการแลกเปลี่ยนทางวัฒนธรรมที่ประสบความสำเร็จ"
+ notification_austria_japan_message_tooltip: "#header $notification_austria_japan_message_name$#!\n$TOOLTIP_DELIMITER$\n$notification_austria_japan_message_desc$"
+
+ # Great Eastern Crisis content
+ je_great_eastern_crisis: "วิกฤตการณ์ตะวันออกครั้งใหญ่"
+ je_great_eastern_crisis_reason: "วิกฤตการณ์กำลังก่อตัวขึ้นใน [GetStrategicRegion('region_balkans').GetName] โดยมี [Concept('concept_secession','$concept_secessionists$')] ที่กำลังสั่นคลอนอำนาจการปกครองเหนือภูมิภาคของ [SCOPE.sCountry('ottoman_scope').GetName] เมื่อสถานการณ์เลวร้ายลง ชาว [SCOPE.sCountry('ottoman_scope').GetAdjectiveNoFormatting] พยายามสร้างเสถียรภาพเพื่อระงับความไม่สงบก่อนที่มันจะแผ่ขยายไปทั่วทั้งภูมิภาค ในขณะเดียวกัน บรรดาประเทศราชที่ฉวยโอกาสและมหาอำนาจต่างชาติก็กำลังจับจ้องดินแดนบอลข่านที่กำลังอ่อนแอในขณะนี้\n\n#b ระลอกคลื่นแห่งความบาดหมาง:#!\nในระหว่างที่ $je_great_eastern_crisis$ ดำเนินอยู่ [Concept('concept_political_movement','$concept_political_movements$')] ทางวัฒนธรรมและศาสนาทั้งหมดใน [SCOPE.sCountry('ottoman_scope').GetNameNoFormatting] จะดึงดูด #tooltippable #tooltip:[GetPlayer.GetTooltipTag],eastern_crisis_movement_attraction_tt การสนับสนุน#!#! มากยิ่งขึ้น"
+ failed_sick_man_main_tt: "ล้มเหลวใน [Concept('concept_journal_entry','$concept_journal_entries$')] #v $je_sick_man_main$#! หรือ #v $je_sick_man_separatism$#!"
+
+ eastern_crisis_complete_tt: "[concept_ottoman_integrity] ถึง #v 100%#!"
+
+ eastern_crisis_movement_attraction: "คลื่นแห่งความแตกแยก"
+ crisis_modifier_if_activated_tt: "[Concept('concept_political_movement','$concept_political_movements$')] ทางวัฒนธรรมและศาสนาจะได้รับ #tooltippable #tooltip:[GetPlayer.GetTooltipTag],eastern_crisis_movement_attraction_tt [GetStaticModifier('eastern_crisis_movement_attraction').GetName|v]#!#! ในขณะที่ [concept_journal_entry] $je_great_eastern_crisis$ ทำงานอยู่"
+ crisis_modifier_when_done_tt: "[Concept('concept_political_movement','$concept_political_movements$')] ทางวัฒนธรรมและศาสนาจะสูญเสีย #tooltippable #tooltip:[GetPlayer.GetTooltipTag],eastern_crisis_movement_attraction_tt [GetStaticModifier('eastern_crisis_movement_attraction').GetName|v]#!#!"
+
+ eastern_crisis_movement_attraction_tt: "[GetStaticModifier('eastern_crisis_movement_attraction').GetName|v]\n[GetStaticModifier('eastern_crisis_movement_attraction').GetDesc]"
+
+ eastern_crisis_consequence_tt: "หาก [concept_journal_entry] $je_great_eastern_crisis$ เริ่มทำงาน [Concept('concept_political_movement','$concept_political_movements$')] ทางวัฒนธรรมและศาสนาจะดึงดูดการสนับสนุนมากยิ่งขึ้น"
+
+ control_eastern_crisis_bar: "บูรณภาพแห่งรูเมเลีย"
+ control_eastern_crisis_bar_desc: "[concept_ottoman_integrity]: #v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%]#! ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|1]/[GetPlayer.MakeScope.ScriptValue('control_eastern_crisis_upper_bound')])"
+
+ progress_from_ottoman_legitimacy_tt: "[concept_legitimacy] ของ $dyn_c_ottoman_empire$ เท่ากับหรือสูงกว่า #v [GetPlayer.MakeScope.ScriptValue('control_eastern_crisis_legitimacy_min')]#!"
+ progress_from_being_at_peace_tt: "$dyn_c_ottoman_empire$ #r #b ไม่ได้#!#! อยู่ใน [concept_war]"
+ progress_from_being_at_war_tt: "$dyn_c_ottoman_empire$ อยู่ใน [concept_war]"
+ progress_from_no_secessionists_growing: "$dyn_c_ottoman_empire$ #r #bold ไม่มี#!#! [Concept('concept_political_movement','$concept_political_movements$')] [Concept('concept_secession','$concept_secessionist$')] ใด ๆ ที่กำลังเติบโต"
+ progress_from_crushed_secession: "$dyn_c_ottoman_empire$ เพิ่งบดขยี้ [concept_secession]"
+
+ je_eastern_crisis_tracker: "วิกฤตการณ์ตะวันออกครั้งใหญ่"
+ je_eastern_crisis_tracker_reason: "วิกฤตการณ์กำลังก่อตัวขึ้นใน [GetStrategicRegion('region_balkans').GetName] และ [SCOPE.sCountry('ottoman_scope').GetNameNoFormatting] กำลังดิ้นรนเพื่อรักษาการควบคุมเหนือดินแดนของตน ในขณะที่ [Concept('concept_secession','$concept_secessionists$')] กำลังคุกคามการปกครองของพวกเขา ในขณะที่สถานการณ์กำลังเลวร้ายลง พวกเขากำลังพยายามทำให้ความไม่สงบที่เพิ่มขึ้นในปัจจุบันมีเสถียรภาพ ก่อนที่มันจะแพร่กระจายไปทั่วภูมิภาค ในขณะที่ $je_great_eastern_crisis$ กำลังดำเนินอยู่ [Concept('concept_political_movement','$concept_political_movements$')] ทางวัฒนธรรมและศาสนาทั้งหมดใน [SCOPE.sCountry('ottoman_scope').GetNameNoFormatting] จะดึงดูด #tooltippable #tooltip:[GetPlayer.GetTooltipTag],eastern_crisis_movement_attraction_tt การสนับสนุน#!#! มากยิ่งขึ้น"
+ eastern_crisis_balkan_nations: "โอกาสในการก่อกบฏ"
+
+ eastern_crisis.1.t: "วิกฤตการณ์ที่กำลังคืบคลาน"
+ eastern_crisis.1.d: "อนาคตของ [SCOPE.sCountry('ottoman_scope').GetName] กำลังอยู่บนทางแยก [Concept('concept_political_movement','$concept_political_movements$')] [Concept('concept_secession','$concept_secessionist$')] ที่เพิ่มจำนวนขึ้นกำลังคุกคามเสถียรภาพของชาติเรา"
+ eastern_crisis.1.d2: "อนาคตของ [SCOPE.sCountry('ottoman_scope').GetName] กำลังอยู่บนทางแยก [Concept('concept_political_movement','$concept_political_movements$')] [Concept('concept_secession','$concept_secessionist$')] ที่เพิ่มจำนวนขึ้นกำลังคุกคามเสถียรภาพของชาติพวกเขา"
+ eastern_crisis.1.f: "มหาเสนาบดี (vizier) ผู้อายุน้อยที่สุด อิสมาอิล ตัวสั่นขณะที่เขากล่าว ศีรษะก้มต่ำ: "ไม่อาจปฏิเสธได้อีกต่อไปว่าความไม่สงบกำลังก่อตัวขึ้นในจักรวรรดิที่เคยยิ่งใหญ่ของเรา ว่ากันว่าสามารถพบผู้สนับสนุน $concept_secessionist$ ได้ในร้านกาแฟทุกแห่งใน [SCOPE.sState('relevant_state_scope').GetCityHubName]"\n\nเหล่ามหาเสนาบดีคนอื่น ๆ พยักหน้าอย่างไม่สะทกสะท้าน ผู้ที่อาวุโสที่สุดกล่าวขึ้น "เราต้องผลักดันวาระของเราต่อไป แม้ว่า [SCOPE.sCharacter('ruler_scope').GetPrimaryRoleTitle] จะไม่ทรงเห็นด้วยกับเราก็ตาม ชีวิตครอบครัวของเราตกอยู่ในความเสี่ยง""
+ eastern_crisis.1.a: "จับตาสถานการณ์ที่กำลังคืบคลานนี้อย่างระมัดระวัง"
+ negative_crisis_influence: "วิกฤตการณ์ทางการทูต"
+ positive_crisis_influence: "โอกาสทางการทูต"
+ eastern_crisis_subjects_modifier_tt: "[concept_subject] ทุกรายของ [SCOPE.sCountry('ottoman_scope').GetName] จะได้รับ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],eastern_crisis_balkan_nations_tt $eastern_crisis_balkan_nations$#! \n[GetStaticModifier('eastern_crisis_balkan_nations').GetDesc]"
+ eastern_crisis_balkan_nations_tt: "[GetStaticModifier('eastern_crisis_balkan_nations').GetName|v]\n[GetStaticModifier('eastern_crisis_balkan_nations').GetDesc]"
+ eastern_crisis_subjects_modifier__ten_years_tt: "[concept_subject] ทุกรายของ [SCOPE.sCountry('ottoman_scope').GetName] จะได้รับ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],eastern_crisis_balkan_nations_tt $eastern_crisis_balkan_nations$#! ([Concept('concept_decay','$concept_decaying$')]) เป็นเวลา #v 10 ปี#! \n[GetStaticModifier('eastern_crisis_balkan_nations').GetDesc]"
+
+ eastern_crisis.2.t: "วิกฤตการณ์ที่ถูกควบคุมไว้"
+ eastern_crisis.2.d: "ด้วย [concept_ottoman_integrity] ที่แข็งแกร่ง [SCOPE.sCountry('ottoman_scope').GetName] ได้ควบคุมวิกฤตการณ์ที่กำลังขยายตัวใน [GetStrategicRegion('region_balkans').GetName] ไว้ได้"
+ eastern_crisis.2.f: "เหล่ามหาเสนาบดีมารวมตัวกันในร้านกาแฟ ผู้อายุน้อยที่สุดตั้งข้อสังเกตว่า "นี่คือสถานที่ประเภทที่เราน่าจะพบพวกแบ่งแยกดินแดนเลย มันฉลาดแล้วหรือที่จะมาฉลองในถ้ำสิงโต?" \n\n"อิสมาอิล เจ้ากังวลมากเกินไป" ผู้อาวุโสที่สุดกล่าว "แน่นอนว่ายังมีสิงโตอยู่ข้างนอกนั่น แต่วิกฤตการณ์ได้ผ่านพ้นไปแล้ว ตอนนี้ เจ้าก็เห็นแล้วว่า เรารู้ว่าจะวางกับดักไว้ที่ไหน"\n\n "ถึงกระนั้นก็ตาม" อิสมาอิลพึมพำ "บางที มันก็อาจมีพฤติการณ์ที่การก่อกบฏถือเป็นความภักดี...""
+ eastern_crisis.2.a: "อย่าได้ล้อเล่นกับการปกครองของ [SCOPE.sCountry('ottoman_scope').GetAdjectiveNoFormatting]"
+ eastern_crisis_controlled: "วิกฤตการณ์ตะวันออกที่ควบคุมได้"
+
+ eastern_crisis.3.t: "วิกฤตการณ์ที่มิอาจยับยั้ง"
+ eastern_crisis.3.d: "[SCOPE.sCountry('ottoman_scope').GetName] ที่เคยยิ่งใหญ่ไม่สามารถควบคุมความไม่สงบที่กำลังขยายตัวใน [GetStrategicRegion('region_balkans').GetName] ได้ ความไม่สงบอาจยังคงเติบโตต่อไป"
+ eastern_crisis.3.f: "อิสมาอิลยังคงตัวสั่นขณะที่เขานำเหล่ามหาเสนาบดีคนอื่น ๆ ฝ่าควันบารากู่เข้าไปในห้องด้านหลังของร้านกาแฟ \n\n"อะไรทำให้เจ้ากลัวขนาดนั้น เจ้าลูกหมาน้อย?" ผู้อาวุโสที่สุดหัวเราะ "ข้ารู้ว่าจักรวรรดิของเราดูเหมือนจะตกอยู่ในช่วงเวลาที่ยากลำบาก แต่มันก็คงอยู่มานานหลายศตวรรษ และจะคงอยู่ต่อไปอีก..." มหาเสนาบดีชะงักคำพูดเมื่อร่างกำยำหลายร่างก้าวออกมาจากมุมที่เต็มไปด้วยควัน \n\nอิสมาอิลลงกลอนประตู "มีคนที่ไม่เห็นด้วยขอรับ ท่านปาชา และพวกเขายืนกรานที่จะพบท่าน""
+ eastern_crisis.3.a: "ความล้มเหลวนี้คุกคามอนาคตการปกครองของ [SCOPE.sCountry('ottoman_scope').GetAdjectiveNoFormatting]"
+ eastern_crisis_not_controlled: "วิกฤตการณ์ตะวันออกที่มิอาจยับยั้ง"
+ eastern_crisis_movement_radicalism: "การเคลื่อนไหวที่แตกแยก"
+ eastern_crisis_liberty_desire_increase: "รัฐบริวารที่คิดกบฏ"
+
+ # Ionian Islands Decision
+ ionian_island_overlord_not_at_war_with_root_tt: "[concept_overlord] ของ $ION$ ไม่ได้อยู่ในภาวะสงครามกับ [ROOT.GetCountry.GetName]"
+ we_annex_ionian_islands_tt: "ข้อเสนอของเราที่จะเจรจาการเปลี่ยนผ่านอำนาจจะถูกส่งไปยัง [concept_overlord] ของ $ION$"
+ transfer_ionian_islands_decision: "ผนวกหมู่เกาะไอโอเนียน"
+ transfer_ionian_islands_decision_desc: "หมู่เกาะไอโอเนียนได้เปลี่ยนมือผู้ปกครองหลายครั้งตลอดยุคสงครามนโปเลียน และไม่ได้ถูกรวมเข้ากับรัฐกรีกเมื่อครั้งได้รับเอกราช หากเราได้รับความยินยอมจากทั้งชาวไอโอเนียนและรัฐบาลของผู้คุ้มครองพวกเขา เราอาจเจรจาเพื่อเปลี่ยนผ่านอำนาจอย่างสันติได้"
+
+ # IP3 Monuments
+
+ # Kaiserforum
+ je_kaiserforum: "อินเนอเรอ ชตัดท์"
+ je_kaiserforum_reason: "ใจกลางของ [SCOPE.sState('relevant_state').GetCityHubName] คือริงชตราสเซอ (Ringstrasse)—ถนนสายหลักอันยิ่งใหญ่ที่โอบล้อมศูนย์กลางเมือง คณะลูกขุนชาว [ROOT.GetCountry.GetAdjectiveNoFormatting] ได้ทบทวนข้อเสนอจำนวนนับไม่ถ้วนที่จะพลิกโฉมพื้นที่ส่วนนี้ของ [SCOPE.sState('relevant_state').GetCityHubName] ด้วยศูนย์กลางจักรวรรดิ ที่ทำการรัฐบาลแห่งใหม่ และสถาบันทางวัฒนธรรมที่เป็นแบบอย่าง บัดนี้เมื่อกำแพงเมืองเก่าถูกทุบทำลายลงแล้ว โครงการริเริ่มนี้จะนำพา [ROOT.GetCountry.GetNameNoFormatting] ก้าวเข้าสู่ยุคใหม่แห่งความเป็นเมือง\n\n$building_kaiserforum_3$ จำเป็นต้องสร้างขึ้นในหลายขั้นตอน และสามารถดำเนินการก่อสร้างได้ในหน้าต่างควบคุมรัฐสำหรับ [SCOPE.sState('relevant_state').GetName]"
+
+ no_kaiserforum_status_loc: ""
+ kaiserforum_0_built_kaiserforum_1_ready_status_loc: "เฟสแรกของ [GetBuildingType('building_kaiserforum_1').GetName] พร้อมสำหรับการก่อสร้าง"
+ kaiserforum_1_built_kaiserforum_2_ready_status_loc: "เฟสที่สองของ [GetBuildingType('building_kaiserforum_2').GetName] พร้อมสำหรับการก่อสร้าง"
+ kaiserforum_2_built_kaiserforum_3_or_4_ready_status_loc: "ตรวจสอบปุ่ม #b $je_kaiserforum_kaisergelb_button$#! สำหรับการก่อสร้างในเฟสถัดไป"
+ kaiserforum_3_ready_status_loc: "เฟสที่สามของ [GetBuildingType('building_kaiserforum_3').GetName] พร้อมสำหรับการก่อสร้าง"
+ kaiserforum_4_ready_status_loc: "เฟสที่สามของ [GetBuildingType('building_kaiserforum_4').GetName] พร้อมสำหรับการก่อสร้าง"
+ kaiserforum_3_built_complete_status_loc: "เฟสสุดท้ายของการก่อสร้าง $building_kaiserforum_3$ เสร็จสมบูรณ์"
+ kaiserforum_4_built_complete_status_loc: "เฟสสุดท้ายของการก่อสร้าง $building_kaiserforum_4$ เสร็จสมบูรณ์"
+
+ kaiserforum_complete_tt: "[ROOT.GetCountry.GetName] ดำเนินการก่อสร้าง $building_kaiserforum_3$ ใน [Concept('concept_state_region','$concept_state_region$')] แห่ง $STATE_AUSTRIA$ เสร็จสมบูรณ์"
+ kaiserforum_populated_tt: "[concept_occupancy] ของแรงงานใน $building_kaiserforum_3$ มากกว่าหรือเท่ากับ #variable 50%#!"
+ kaisergelb_kaiserforum_complete_tt: "[ROOT.GetCountry.GetName] ดำเนินการก่อสร้าง $building_kaiserforum_4$ ใน [Concept('concept_state_region','$concept_state_region$')] แห่ง $STATE_AUSTRIA$ เสร็จสมบูรณ์"
+ kaisergelb_kaiserforum_populated_tt: "[concept_occupancy] ของแรงงานใน $building_kaiserforum_4$ มากกว่าหรือเท่ากับ #variable 50%#!"
+ rejected_kaiserforum_project_tt: "[ROOT.GetCountry.GetName] ปฏิเสธข้อเสนอในการสร้าง $building_kaiserforum_3$"
+ does_not_have_state_austria_tt: "[ROOT.GetCountry.GetName] ไม่ครอบครอง $STATE_AUSTRIA$"
+ kaiserforum_available_tt: "[GetBuildingType('building_kaiserforum_3').GetName] จะเปิดให้สามารถก่อสร้างได้"
+ accepted_kaiserforum_tt: "ยอมรับข้อเสนอในการสร้าง [GetBuildingType('building_kaiserforum_3').GetName] ใน [concept_journal_entry] #b $je_kaiserforum$#!"
+ kaisergelb_kaiserforum_available_tt: "[GetBuildingType('building_kaiserforum_4').GetName] จะเปิดให้สามารถก่อสร้างได้"
+ accepted_kaisergelb_kaiserforum_tt: "ยอมรับข้อเสนอในการสร้าง [GetBuildingType('building_kaiserforum_4').GetName] ใน [concept_journal_entry] #b $je_kaiserforum$#!"
+
+ je_kaiserforum_kaisergelb_button: "การตกแต่งขั้นสุดท้าย"
+ je_kaiserforum_kaisergelb_button_desc:1 "เมื่อสิ่งปลูกสร้างเสร็จสมบูรณ์แล้ว เราสามารถทบทวนแผนการขั้นสุดท้ายสำหรับศูนย์กลางเมือง และทาสีเหลืองเชินบรุนน์ (Schönbrunner yellow) อันงดงามให้กับบรรดาอาคารราชการ"
+
+ kaiserforum.1.t: "การขยายศูนย์กลางเมือง"
+ kaiserforum.1.d: "มีการยื่นข้อเสนอเพื่อขยายศูนย์กลางเมือง ความพยายามนี้ต้องใช้การก่อสร้างหลายเฟส แต่จะช่วยพลิกโฉม [SCOPE.sState('relevant_state').GetCityHubName] ให้ต่างไปจากที่เรารู้จักโดยสิ้นเชิง"
+ kaiserforum.1.f: ""มันเป็นเจตจำนงของเราที่จะให้ดำเนินการขยายพื้นที่เมืองชั้นในของเวียนนาโดยเร็วที่สุด โดยคำนึงถึงการเชื่อมต่อที่เหมาะสมกับพื้นที่ชานเมือง ทั้งนี้ ควรคำนึงถึงการจัดระเบียบและการปรับปรุงภูมิทัศน์ของที่พำนักของเราและเมืองหลวงแห่งจักรวรรดิด้วย ด้วยเหตุนี้ เราจึงอนุมัติให้มีการรื้อถอนกำแพงที่โอบล้อมเมืองชั้นในรวมถึงคูเมืองแห้งโดยรอบ"\n\n— ฟรันทซ์ โยเซ็ฟ ที่ 1"
+ kaiserforum.1.a: "เริ่มงานทันที!"
+ kaiserforum.1.b: "การดำเนินโครงการเช่นนี้ไม่สมเหตุสมผล"
+
+ kaiserforum_1_construct_tt: "สามารถก่อสร้าง $building_kaiserforum_1$ ได้ในหน้าต่างควบคุมรัฐสำหรับ [SCOPE.sState('relevant_state').GetName]"
+ kaiserforum_2_construct_tt: "สามารถดำเนินการก่อสร้าง $building_kaiserforum_2$ ต่อได้ในหน้าต่างควบคุมรัฐสำหรับ [SCOPE.sState('relevant_state').GetName]"
+ kaiserforum_3_construct_tt: "สามารถดำเนินการก่อสร้าง $building_kaiserforum_3$ ต่อได้ในหน้าต่างควบคุมรัฐสำหรับ [SCOPE.sState('relevant_state').GetName]"
+ kaiserforum_4_construct_tt: "สามารถดำเนินการก่อสร้าง $building_kaiserforum_4$ ต่อได้ในหน้าต่างควบคุมรัฐสำหรับ [SCOPE.sState('relevant_state').GetName]"
+ dismissed_kaiserforum_je_tt: "#r [concept_journal_entry] #bold $je_kaiserforum$#! จะถูกยกเลิก#!"
+
+ kaiserforum_accepted: "ยอมรับการสร้างฟอรัม"
+ kaiserforum_rejected: "ปฏิเสธการสร้างฟอรัม"
+
+ # For building_kaiserforum_1
+ kaiserforum.2.t: "อิทธิพลทางวัฒนธรรม"
+ kaiserforum.2.d: "การก่อสร้างเฟสแรกเสร็จสิ้นลงแล้ว โดยมีพิพิธภัณฑ์ศิลปะและประวัติศาสตร์ธรรมชาติมาตั้งอยู่ริมถนนริงชตราสเซอ ความก้าวหน้าทางวัฒนธรรมและการเรียนรู้ใน [SCOPE.sState('relevant_state').GetName] จะกลายเป็นสิ่งที่ไม่อาจปฏิเสธได้"
+ kaiserforum.2.f: ""ในส่วนของเมืองเวียนนานั้น ในปัจจุบันอาจเรียกได้ว่าอยู่ในสภาวะเปลี่ยนผ่าน เนื่องจากการทำลายและรื้อถอนป้อมปราการต่างๆ และมีการสร้างถนนบูลวาร์ดขึ้นมาทดแทน ซึ่งไม่ได้ด้อยไปกว่าถนนที่บารอน โฮสมานน์ สร้างขึ้นในปารีสในช่วงยุคราชวงศ์นโปเลียนเลย แท้จริงแล้ว เวียนนาอาจเปรียบได้กับปารีสแห่งที่สองในรูปแบบย่อส่วน โดยมีแม่น้ำดานูบมาแทนที่แม่น้ำแซน และหากจักรวรรดิออสเตรียยังคงอยู่รอดปลอดภัย ซึ่งมีความเป็นไปได้สูงมาก เมืองนี้ก็อาจภาคภูมิใจได้ว่าภายในยี่สิบปี จะมีหนึ่งในเมืองที่มีการวางผังและก่อสร้างที่ดีที่สุดในยุโรป"—โดย อาณานิคมชาวออสเตรเลีย"
+ kaiserforum.2.a: "นี่จะเป็นส่วนหนึ่งของมรดกตกทอดของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]"
+
+ modifier_kunsthistorisches: "Kunsthistorisches Museum Wien"
+ modifier_naturhistorisches: "Naturhistorisches Museum Wien"
+
+ # For building_kaiserforum_2
+ kaiserforum.3.t: "ทัศนียภาพที่เปลี่ยนไป"
+ kaiserforum.3.d: "การก่อสร้างตามแนวถนนริงชตราสเซอช่วยปรับปรุงการขนส่งสินค้าและผู้คนใน [SCOPE.sState('relevant_state').GetCityHubName] เป็นอย่างมาก ความสำคัญของโครงการนี้ไม่ได้น้อยนิดเลย หลายคนต่างกระตือรือร้นที่จะให้การพัฒนาเฟสต่อไปเริ่มต้นขึ้นทันที"
+ kaiserforum.3.f: "บัดนี้เมื่อศูนย์กลางเมืองเชื่อมต่อกับย่านชานเมืองทางทิศตะวันตกแล้ว การจราจรก็ลื่นไหลอย่างสม่ำเสมอผ่านใจกลางของ [SCOPE.sState('relevant_state').GetCityHubName] พื้นผิวถนนแบบใหม่ช่วยลดเสียงอึกทึกครึกโครมของยวดยานที่สัญจรผ่านไปมาได้บ้าง\n\nภายใต้กำแพงที่ได้รับการบูรณะใหม่ของอาคารคอมเพล็กซ์ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] แสดงความพึงพอใจของ[ROOT.GetCountry.GetRuler.GetHerHis]ต่อสถาปนิก "การพัฒนา $building_kaiserforum_2$ กำลังดำเนินไปได้ด้วยดีทีเดียว ตอนนี้บอกข้าสิ ว่ายังเหลืออะไรที่ต้องติดตั้งอีกบ้าง?""
+ kaiserforum.3.a: "ความคืบหน้าของ $building_kaiserforum_2$ ถือเป็นผลงานจากความอุตสาหะของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] และ [SCOPE.gsInterestGroup('relevant_ig').GetName]"
+ je_kaiserforum_kaisergelb_button_tt: "ทบทวนข้อเสนอ #b $je_kaiserforum_kaisergelb_button$#! สำหรับขั้นตอนการพัฒนาต่อไปใน [concept_journal_entry] #b $je_kaiserforum$#!"
+ modifier_neue_burg: "Neue Burg"
+ modifier_influential_improvements: "การปรับปรุงที่มีอิทธิพล"
+
+ # For deciding between building_kaiserforum_3 and building_kaiserforum_4
+ kaiserforum.4.t: "สีเหลืองเชินบรุนน์"
+ kaiserforum.4.d: "ในเฟสสุดท้ายของการพัฒนานี้ คำถามสุดท้ายยังคงอยู่: จะมีการใช้สีเหลืองประจำราชวงศ์อันเป็นเอกลักษณ์ของ [ROOT.GetCountry.GetNameNoFormatting] ในการขยายมหานคร [SCOPE.sState('relevant_state').GetCityHubName] แห่งนี้หรือไม่?"
+ kaiserforum.4.f: "สีเหลืองดินเทศประกายทองอันอ่อนละมุนของสีเหลืองเชินบรุนน์แต่งแต้มภาพทัศน์อันสง่างาม\n\n"เครื่องหมายการค้าที่ยืนยงนี้สร้างความประทับใจไม่รู้ลืมอย่างแน่นอน" ช่างทาสีคนหนึ่งอุทานขณะประเมินสีสัน\n\nศิลปินอีกคนมองด้วยความคลางแคลงใจและโต้แย้ง: "แต่เราต้องการที่จะยึดติดกับเสียงสะท้อนจากอดีตเช่นนั้นจริงหรือ?""
+ kaiserforum.4.a: "สิ่งนี้สามารถทิ้งไว้เบื้องหลังในอดีตของเมืองได้"
+ kaiserforum.4.b: "เราต้องทาสีฟอรัมด้วยสีเหลืองดินเทศประกายทอง!"
+
+ kaiserforum_second_stage_tt: "ได้ก่อสร้าง #b ขั้นที่สอง#! ของ $building_kaiserforum_2$ แล้ว"
+
+ # For je_kaiserforum complete
+ kaiserforum.5.t: "สถาปัตยกรรมอันรุ่งโรจน์"
+ kaiserforum.5.d: "หลังจากผ่านการพัฒนามาหลายปี ภาพทัศน์ของฟอรัมก็ได้รับการเติมเต็มอย่างสมบูรณ์ ความรุ่งโรจน์ของการออกแบบที่พลิกโฉมนี้ช่างน่าทึ่ง การก่อสร้างในศูนย์กลางเมืองของ [SCOPE.sState('relevant_state').GetCityHubName] บัดนี้เสร็จสมบูรณ์แล้ว"
+ kaiserforum.5.f: ""ศิลปะไม่อาจทันสมัยได้ ศิลปะคือความคงอยู่ชั่วนิรันดร์มาแต่ดั้งเดิม"\n\n—เอก็อน ชีเลอ"
+ kaiserforum.5.a: "ผลประโยชน์จากความพยายามของเราจะคงอยู่ยาวนาน"
+ kaiserforum.5.b: "ความสำเร็จทางสถาปัตยกรรมของเราจะได้รับการยกย่องเป็นอย่างดี"
+
+ kaiserforum_loc_efforts: "พลิกโฉมริงชตราสเซอ"
+ kaiserforum_int_acclaim: "ความสำเร็จทางสถาปัตยกรรม"

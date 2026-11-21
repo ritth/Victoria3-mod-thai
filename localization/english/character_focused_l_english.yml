@@ -1,0 +1,7 @@
+﻿l_english: 
+  acceptance_events.1.t: "รักต้องห้าม"
+  acceptance_events.1.d: "ทายาทของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] คือ [SCOPE.sCharacter('romeo').GetFullName] ได้ก่อเรื่องอื้อฉาวขึ้น ด้วยการประกาศความรักของ [SCOPE.sCharacter('romeo').GetHerHis] ต่อ [SCOPE.sCharacter('romeo').GetCustom('getLover')] ชาว [SCOPE.sCulture('juliet').GetName] ผู้เยาว์"
+  acceptance_events.1.f: " #italic ในความเห็นของนักเขียนผู้นี้ [SCOPE.sCharacter('romeo').GetPrimaryRoleTitle] อันเปี่ยมด้วยชีวิตชีวาของเราอาจจะกำลังตกอยู่ในห้วงความรักอย่างแท้จริง เกินกว่าจะเป็นไปได้ และชวนให้อึดอัดใจ ข่าวนี้สร้างความทุกข์ใจให้แก่เหล่าผู้ปรารถนาจะเป็น [SCOPE.sCharacter('romeo').GetCustom('getLovers')] ของสังคมชั้นสูงอย่างไม่ต้องสงสัย ทว่าข้าพเจ้าจินตนาการว่ามันคงจะนำประกายแห่งความหวังใหม่มาสู่สายตาของประชาชนชาว [SCOPE.sCulture('juliet').GetNameNoFormatting] ทั่วทุกสารทิศ#! \n\n "ท่านหญิงฮิลล์ ท่านจะเชื่อหรือไม่? และ [SCOPE.sCharacter('romeo').GetSheHe] แทบไม่มีความเกรงใจที่จะปิดบังเรื่องนี้เลยด้วยซ้ำ!"\n"แล้วเรื่องสายเลือดล่ะ ท่านลอร์ดดอว์สัน?"\n"ใช่! แล้วเรื่องเด็ก ๆ ล่ะ ท่านลอร์ดดอว์สัน? จะไม่มีใครนึกถึงเด็ก ๆ เลยหรือ?"\n"อย่าได้กังวลไปเลย ท่านหญิงแอนเนสลีย์ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] จะทรงเข้ามาแทรกแซงอย่างแน่นอน""
+  acceptance_events.1.a: "[SCOPE.sCharacter('romeo').GetPrimaryRoleTitle] จะปฏิบัติตนตามฐานันดรศักดิ์ของ [SCOPE.sCharacter('romeo').GetHerHis]"
+  acceptance_events.1.b: "โชคร้ายที่ [SCOPE.sCharacter('romeo').GetCustom('getLover')] หนุ่มสาวผู้นั้นได้หายตัวไป"
+  acceptance_events.1.c: "เราต้องปล่อยให้ความรักเป็นไปตามครรลองของมัน"

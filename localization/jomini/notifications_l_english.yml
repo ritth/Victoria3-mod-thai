@@ -1,0 +1,8 @@
+﻿l_english: 
+ JOMINI_NOTIFICATION_TIMESTAMP_NOW: "เมื่อสักครู่"
+ JOMINI_NOTIFICATION_TIMESTAMP_MINUTES: "$MINUTES$ นาทีที่แล้ว"
+ JOMINI_NOTIFICATION_TIMESTAMP: "$DATE$"
+ JOMINI_DLC_MANAGER_DISABLED_MODS_CRASH_TITLE: "ม็อดถูกปิดใช้งาน"
+ JOMINI_DLC_MANAGER_DISABLED_MODS_CRASH_DESC: "เกมประสบปัญหาระหว่างการเปิดเกมครั้งล่าสุด ซึ่งอาจเกิดจากม็อดที่ไม่เข้ากัน\nเพื่อความเสถียร ม็อดทั้งหมดจึงถูกปิดใช้งานชั่วคราว\nหากต้องการเปิดใช้งานม็อดของคุณอีกครั้ง ให้ไปที่เพลย์เซ็ต \"$MESSAGE$\" ลบม็อดที่อาจก่อปัญหาออก และบันทึกการเปลี่ยนแปลง"
+ JOMINI_DLC_MANAGER_OUTDATED_MODS_ALERT_TITLE: "ตรวจพบม็อดที่ไม่รองรับ"
+ JOMINI_DLC_MANAGER_OUTDATED_MODS_ALERT_DESC: "ม็อดบางส่วนของคุณเป็นม็อดสำหรับเกม $GAME$ เวอร์ชันอื่น ซึ่งอาจทำงานได้ไม่ถูกต้องและอาจก่อให้เกิดปัญหากับเกมของคุณ เพื่อความเสถียร เราขอแนะนำให้ปิดการใช้งานม็อดเหล่านี้จนกว่าจะมีการอัปเดต\n\nม็อดต่อไปนี้ล้าสมัย:\n$MODS_OUTDATED_LIST$"

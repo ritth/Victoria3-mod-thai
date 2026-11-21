@@ -1,0 +1,137 @@
+﻿l_english: 
+ DATA_STRAIT_NAME_FORMAT: "#tooltippable_name #tooltip:$TAG$,EMPTY_STRING,StraitTooltip $NAME$#!#!"
+ strait_gibraltar: "ช่องแคบยิบรอลตาร์"
+ strait_bosporus: "บอสฟอรัส"
+ strait_oresund: "เออเรซุนด์"
+ strait_malacca: "ช่องแคบมะละกา"
+ strait_hormuz: "ช่องแคบฮอร์มุซ"
+ strait_bab_el_mandeb: "บัลเอลมันเดบ"
+ strait_tsugaru: "ช่องแคบสึงารุ"
+ strait_sunda: "ช่องแคบซุนดา"
+ strait_lombok: "ช่องแคบลอมบอก"
+ strait_ombai: "ช่องแคบออมไบ"
+
+ TOOLTIP_TYPE_STRAIT: "[concept_strait]"
+ ALLOWED_COUNTRIES_SHORT_CONCEPT: "[Concept('concept_strait_allowed_countries','$concept_strait_allowed_countries_short$')]"
+
+ building_fortification: "ป้อมปราการทางเรือ"
+ pmg_base_building_fortification: "การฝึกซ้อมกำลังพลประจำเรือ"
+ pm_fortification: "การฝึกซ้อมกำลังพลประจำเรือเป็นประจำ"
+
+ TAX_INCOME_TOLLS: "$TAB$#tooltippable #tooltip:[GetPlayer.GetTooltipTag],TOLLS_BREAKDOWN,TariffsTooltip @money![GetPlayer.PredictTolls|D+=]#!#! [concept_tolls]"
+ TOLLS_BREAKDOWN: "#tooltip_header [concept_tolls]#!\nรวมทั้งหมด: #v @money![GetPlayer.PredictTolls|K+=]#!\n$TOOLTIP_DELIMITER$\n[GetPlayer.PredictTollsDesc]"
+
+ ## Country Budget Tolls
+ # Top level entry for toll income breakdown on country budget. Breakdown leads to STRAIT_TOLL_VALUE_HEADER + STRAIT_TOLL_INCOME_COUNTRY_DESC
+ STRAIT_TOLL_INCOME_ENTRY: "@money!#tooltippable #tooltip:$BREAKDOWN$ #variable $VALUE|D+$#!#!#! จาก [STRAIT.GetName] #b $TOLL_RATE_ICON$[Nbsp]$TOLL_RATE_DESC$#! [concept_tolls]"
+
+ # Breakdown leads to STRAIT_COUNTRY_TOLL_INCOME_HEADER + TOLL_BUDGET_ENTRY
+ STRAIT_TOLL_VALUE_HEADER: "#header [concept_tolls] ของ [STRAIT.GetName]#!\nรวมทั้งหมด: @money!#v $VALUE|D$#!\n$TOOLTIP_DELIMITER$\n"
+ STRAIT_TOLL_INCOME_COUNTRY_DESC: "@money!#tooltippable #tooltip:$BREAKDOWN$ #v $VALUE|D+$#!#!#! จาก [COUNTRY.GetName]"
+
+ # Breakdown leads to STRAIT_TOLL_VALUE_GOODS_ENTRY_BREAKDOWN
+ STRAIT_COUNTRY_TOLL_INCOME_HEADER: "#header [concept_tolls] ของ [STRAIT.GetName] จาก [COUNTRY.GetName]#!\nรวมทั้งหมด: @money!#v $VALUE|D+$#!\n$TOOLTIP_DELIMITER$\n"
+ TOLL_BUDGET_ENTRY: "@money!#tooltippable #tooltip:$BREAKDOWN$ #variable $VALUE|D+$#!#!#! จาก [GOODS.GetTextIcon][Nbsp]#v $QTY|D$#! [GOODS.GetNameNoIcon] ไปยัง [STATE.GetName]"
+
+ ## Building Expense Tolls
+ # Top header for toll breakdown on a building. Gets a list of STRAIT_TOLL_EXPENSE_ENTRY_ONE_CONTROLLER or STRAIT_TOLL_EXPENSE_ENTRY_TWO_CONTROLLERS added to it at the end
+ STRAIT_TOLL_BUILDING_EXPENSE_HEADER: "#header [BUILDING.GetState.GetCountry.GetFlagTextIcon][Nbsp][concept_tolls] [BUILDING.GetName] ของ [BUILDING.GetState.GetName]#!\nรวมทั้งหมด: @money!#v $VALUE|D-$#!\n$TOOLTIP_DELIMITER$\n"
+
+ # Breakdowns lead to STRAIT_TOLL_VALUE_HEADER + STRAIT_TOLL_EXPENSE_GOODS_ENTRY
+ STRAIT_TOLL_EXPENSE_ENTRY_ONE_CONTROLLER: "@money!#tooltippable #tooltip:$BREAKDOWN$ #variable $VALUE|D-$#!#!#! ที่ [STRAIT.GetName] เนื่องจาก #b $TOLL_RATE_ICON$[Nbsp]$TOLL_RATE_DESC$#! [concept_tolls] ของ [COUNTRY.GetAdjective]"
+ STRAIT_TOLL_EXPENSE_ENTRY_TWO_CONTROLLERS: "@money!#tooltippable #tooltip:$BREAKDOWN$ #variable $VALUE|D-$#!#!#! ที่ [STRAIT.GetName] เนื่องจาก #b $FIRST_TOLL_RATE_ICON$[Nbsp]$FIRST_TOLL_RATE_DESC$ #! ของ [FIRST_COUNTRY.GetAdjective] และ #b $SECOND_TOLL_RATE_ICON$[Nbsp]$SECOND_TOLL_RATE_DESC$#! [concept_tolls] ของ [SECOND_COUNTRY.GetAdjective]"
+
+ # Breakdown leads to STRAIT_TOLL_VALUE_GOODS_ENTRY_BREAKDOWN
+ STRAIT_TOLL_EXPENSE_GOODS_ENTRY: "@money!#tooltippable #tooltip:$BREAKDOWN$ #variable $TOTAL_EXPENSE|D-$#!#!#! จาก [GOODS.GetTextIcon][Nbsp]$AMOUNT|vD$ [GOODS.GetName]"
+
+ # Breaks down the toll calculation. STRAIT_TOLL_RATE_DESC is added at the end for each country with a toll on the strait
+ STRAIT_TOLL_VALUE_GOODS_ENTRY_HEADER: "[TARGET_COUNTRY.GetFlagTextIcon][Nbsp][concept_tolls] ของ [TARGET_STATE.GetName] สำหรับ [GOODS.GetName] ผ่านทาง [STRAIT.GetName]"
+ STRAIT_TOLL_VALUE_GOODS_ENTRY_BREAKDOWN: "#header $STRAIT_TOLL_VALUE_GOODS_ENTRY_HEADER$#!\n$concept_tolls$: @money!#variable $TOLL_VALUE|D$#!\n$TOOLTIP_DELIMITER$\n[TARGET_COUNTRY.GetFlagTextIcon][Nbsp][TARGET_STATE.GetName] กำลัง [Concept('concept_trade','$concept_importing$')] [GOODS.GetTextIcon][Nbsp]$AMOUNT|vD$ [GOODS.GetNameNoIcon] ผ่านทาง [STRAIT.GetName] ราคา [concept_world_market] @money!#v $PRICE|D$#! หมายถึงมูลค่าการ $concept_import$ ทั้งหมดคือ @money!#v $VALUE|D$#! เมื่อนำ $concept_toll_rate$ จำนวน #v $TOTAL_TOLL_RATE|%0$#! มาใช้กับมูลค่านี้ ค่าใช้จ่ายสุดท้ายคือ @money!#variable $TOLL_VALUE|D$#!\n\n$concept_toll_rate$ จำนวน #v $TOTAL_TOLL_RATE|%0$#! มีสาเหตุมาจาก:"
+ STRAIT_TOLL_RATE_DESC: "#v $TOLL_RATE|%0$#! [COUNTRY.GetAdjective] #b $TOLL_RATE_ICON$[Nbsp]$TOLL_RATE_DESC$ $concept_tolls$#!"
+
+ STRAIT_ACCESS_PLAYER: "[concept_strait_access] ระดับ #b [Strait.GetAccessStatusFor(GetPlayer.Self)]#! สำหรับ [GetPlayer.GetName] $YOU$"
+ STRAIT_TOLLS_PLAYER: "รายได้ [concept_tolls] @money!#v [Strait.GetTollsFor(GetPlayer.Self)|D+]#! ต่อสัปดาห์"
+
+ #Tolls
+ TOLL_RATE_REDUNDANT: "อัตราค่าผ่านทางปัจจุบัน"
+
+ TOLL_RATE_HEADER_no_tolls: "ไม่มี"
+ TOLL_RATE_HEADER_low_tolls: "ต่ำ"
+ TOLL_RATE_HEADER_medium_tolls: "ปานกลาง"
+ TOLL_RATE_HEADER_high_tolls: "สูง"
+
+ STRAIT_NO_TOLLS_TOOLTIP: "#header ไม่มี [concept_tolls]#![ConcatIfNeitherEmpty(' ', AddLocalizationIf(Strait.StateHasNoTolls(State.Self), 'TAX_OR_EXPENSE_LEVEL_CURRENT'))][ConcatIfNeitherEmpty('\n', GetDesc( Strait.SetControllerTollRateNoTolls( Country.Self )))]\n[SelectLocalization(Strait.StateHasNoTolls(State.Self), 'STRAIT_CURRENT_REVENUE', 'STRAIT_PREDICTED_REVENUE_NO_TOLLS')]"
+ STRAIT_LOW_TOLLS_TOOLTIP: "#header [concept_tolls] ต่ำ#![ConcatIfNeitherEmpty(' ', AddLocalizationIf(Strait.StateHasLowTolls(State.Self), 'TAX_OR_EXPENSE_LEVEL_CURRENT'))][ConcatIfNeitherEmpty('\n', GetDesc( Strait.SetControllerTollRateLowTolls( Country.Self )))]\n[SelectLocalization(Strait.StateHasLowTolls(State.Self), 'STRAIT_CURRENT_REVENUE', 'STRAIT_PREDICTED_REVENUE_LOW')]"
+ STRAIT_MEDIUM_TOLLS_TOOLTIP: "#header [concept_tolls] ปานกลาง#![ConcatIfNeitherEmpty(' ', AddLocalizationIf(Strait.StateHasMediumTolls(State.Self), 'TAX_OR_EXPENSE_LEVEL_CURRENT'))][ConcatIfNeitherEmpty('\n', GetDesc( Strait.SetControllerTollRateMediumTolls( Country.Self )))]\n[SelectLocalization(Strait.StateHasMediumTolls(State.Self), 'STRAIT_CURRENT_REVENUE', 'STRAIT_PREDICTED_REVENUE_MEDIUM')]"
+ STRAIT_HIGH_TOLLS_TOOLTIP: "#header [concept_tolls] สูง#![ConcatIfNeitherEmpty(' ', AddLocalizationIf(Strait.StateHasHighTolls(State.Self), 'TAX_OR_EXPENSE_LEVEL_CURRENT'))][ConcatIfNeitherEmpty('\n', GetDesc( Strait.SetControllerTollRateHighTolls( Country.Self )))]\n[SelectLocalization(Strait.StateHasHighTolls(State.Self), 'STRAIT_CURRENT_REVENUE', 'STRAIT_PREDICTED_REVENUE_HIGH')]"
+
+ STRAIT_PREDICTED_REVENUE_NO_TOLLS: "การเปลี่ยนแปลงรายได้ @money!#v [Strait.GetStateTollProfitChangeNoTolls(State.Self)|D+]#! จาก $concept_tolls$ ปัจจุบัน"
+ STRAIT_PREDICTED_REVENUE_LOW: "รายได้ประเมิน @money!#v [Strait.GetStatePredictedTollProfitLow(State.Self)|D+]#! จาก [Concept('concept_ship', '$concept_ships$')] ที่แล่นผ่าน [Strait.GetName]\nการเปลี่ยนแปลงรายได้ @money!#v [Strait.GetStateTollProfitChangeLow(State.Self)|D+]#! จาก $concept_tolls$ ปัจจุบัน"
+ STRAIT_PREDICTED_REVENUE_MEDIUM: "รายได้ประเมิน @money!#v [Strait.GetStatePredictedTollProfitMedium(State.Self)|D+]#! จาก [Concept('concept_ship', '$concept_ships$')] ที่แล่นผ่าน [Strait.GetName]\nการเปลี่ยนแปลงรายได้ @money!#v [Strait.GetStateTollProfitChangeMedium(State.Self)|D+]#! จาก $concept_tolls$ ปัจจุบัน"
+ STRAIT_PREDICTED_REVENUE_HIGH: "รายได้ประเมิน @money!#v [Strait.GetStatePredictedTollProfitHigh(State.Self)|D+]#! จาก [Concept('concept_ship', '$concept_ships$')] ที่แล่นผ่าน [Strait.GetName]\nการเปลี่ยนแปลงรายได้ @money!#v [Strait.GetStateTollProfitChangeHigh(State.Self)|D+]#! จาก $concept_tolls$ ปัจจุบัน"
+
+ STRAIT_CURRENT_REVENUE: "รายได้ปัจจุบัน @money!#v [Strait.GetStateTollRevenue(State.Self)|D+]#!"
+
+ STRAIT_TOLL_TOOLTIP: "#header [concept_tolls] ของ [Strait.GetName]#!\n[SelectLocalization(And( State.GetBuilding('building_naval_fortification').IsValid, Country.IsValid ), 'STRAIT_TOLL_TOOLTIP_ACTIVE', 'STRAIT_TOLL_TOOLTIP_INACTIVE')]"
+ STRAIT_TOLL_TOOLTIP_ACTIVE: "[Strait.GetStateTollTextIcon(State.Self)] จัดเก็บ $concept_tolls$ ระดับ #b [Strait.GetStateTollStatus(State.Self)]#! ([SelectLocalization(Country.IsLocalPlayer, 'POSITIVE_TOLL', 'NEGATIVE_TOLL')]) โดย [Country.GetName]"
+ STRAIT_TOLL_TOOLTIP_INACTIVE: "ไม่มีการจัดเก็บ $concept_tolls$ โดย [Country.GetName] เนื่องจาก#b ไม่มี#! [GetBuildingType('building_naval_fortification').GetName]"
+ POSITIVE_TOLL: "@money!#v [Strait.GetStateTollProfit(State.Self)|D=+]#!"
+ NEGATIVE_TOLL: "@money!#v [Strait.GetStateTollProfit(State.Self)|D=-]#!"
+
+ #Strait Access
+ STRAIT_ACCESS_STATUS_open: "เปิด"
+ STRAIT_ACCESS_STATUS_no_military: "ห้ามกองทัพ"
+ STRAIT_ACCESS_STATUS_closed: "ปิด"
+
+ STRAIT_ALLOWED_COUNTRIES_STATUS_all: "ทุกคน"
+ STRAIT_ALLOWED_COUNTRIES_STATUS_no_enemies: "ห้ามศัตรู"
+ STRAIT_ALLOWED_COUNTRIES_STATUS_only_allies: "เฉพาะพันธมิตร"
+ STRAIT_ALLOWED_COUNTRIES_STATUS_only_controller: "เฉพาะผู้ควบคุม"
+
+ STRAIT_ACCESS_TOOLTIP: "#header [concept_strait_access] ของ [Strait.GetName]#!\n[SelectLocalization( And( State.GetBuilding('building_naval_fortification').IsValid, Country.IsValid ), 'STRAIT_ACCESS_TOOLTIP_ACTIVE', 'STRAIT_ACCESS_TOOLTIP_INACTIVE')]"
+ STRAIT_ACCESS_TOOLTIP_ACTIVE: "[Strait.GetStateStraitAccessTextIcon(State.Self)] ตั้งค่า $concept_strait_access$ เป็น #b [Strait.GetStateStraitAccessStatus(State.Self)]#! โดย [Country.GetName]\n$TOOLTIP_DELIMITER$\n#title ผลกระทบ:#! #indent_newline:3 \n[Strait.GetStateStraitAccessStatusDesc(State.Self)]#![ConcatIfNeitherEmpty('\n\n', AddLocalizationIf(Strait.StateStraitAccessIsOverruled(State.Self), 'STRAIT_ACCESS_OVERRIDDEN'))]"
+ STRAIT_ACCESS_OVERRIDDEN: "@warning! $concept_strait_access$ นี้ถูกลบล้างโดยสถานะ #b [Strait.GetActiveStraitAccessStatus]#! ที่ตั้งค่าโดย [Strait.GetOtherController(State.Self).GetName]"
+ STRAIT_ACCESS_TOOLTIP_INACTIVE: "ไม่มีการบังคับใช้ข้อจำกัด $concept_strait_access$ โดย [Country.GetName] เนื่องจาก#b ไม่มี#! [GetBuildingType('building_naval_fortification').GetName]"
+ STRAIT_ACCESS_OPEN_TOOLTIP: "#header เปิด#![ConcatIfNeitherEmpty(' ', AddLocalizationIf(Strait.StateHasAccessOpen(State.Self), 'CURRENT_ACCESS'))][ConcatIfNeitherEmpty('\n', GetDesc( Strait.SetStateAccessOpen( State.Self )))]\n[Concept('concept_ship', '$concept_ships$')] ทั้งหมดสามารถแล่นผ่าน [Strait.GetName] ได้"
+ STRAIT_ACCESS_NO_MILITARY_TOOLTIP: "#header ห้ามกองทัพ#![ConcatIfNeitherEmpty(' ', AddLocalizationIf(Strait.StateHasAccessNoMilitary(State.Self), 'CURRENT_ACCESS'))][ConcatIfNeitherEmpty('\n', GetDesc( Strait.SetStateAccessNoMilitary( State.Self )))]\nห้าม [Concept('concept_ship', '$concept_ships$')] ทางทหารแล่นผ่าน [Strait.GetName] เว้นแต่ $concept_ships$ จาก [concept_strait_allowed_countries]"
+ STRAIT_ACCESS_CLOSED_TOOLTIP: "#header ปิด#![ConcatIfNeitherEmpty(' ', AddLocalizationIf(Strait.StateHasAccessClosed(State.Self), 'CURRENT_ACCESS'))][ConcatIfNeitherEmpty('\n', GetDesc( Strait.SetStateAccessClosed( State.Self )))]\nห้าม [Concept('concept_ship', '$concept_ships$')] ใดๆ แล่นผ่าน [Strait.GetName] เว้นแต่จาก [concept_strait_allowed_countries]"
+ CURRENT_ACCESS: "#i #b ($concept_strait_access_short$ ปัจจุบัน)#!#!"
+
+ #Strait Allowed Countries
+ STRAIT_ALLOWED_COUNTRIES_TOOLTIP: "#header [concept_strait_allowed_countries] ของ [Strait.GetName]#!\n[SelectLocalization( And( State.GetBuilding('building_naval_fortification').IsValid, Country.IsValid ), 'STRAIT_ALLOWED_COUNTRIES_ACTIVE', 'STRAIT_ALLOWED_COUNTRIES_INACTIVE')]"
+ STRAIT_ALLOWED_COUNTRIES_ACTIVE: "[Strait.GetStateAllowedCountriesTextIcon(State.Self)] อนุญาตระดับ #b [Strait.GetStateAllowedCountriesStatus(State.Self)]#! โดย [Country.GetName]\n$TOOLTIP_DELIMITER$\n#title ผลกระทบ:#! #indent_newline:3 \n[Strait.GetStateAllowedCountriesStatusDesc(State.Self)]#!"
+ STRAIT_ALLOWED_COUNTRIES_INACTIVE: "ไม่มีการบังคับใช้ข้อจำกัดโดย [Country.GetName] เนื่องจาก#b ไม่มี#! [GetBuildingType('building_naval_fortification').GetName]"
+ STRAIT_NO_ENEMIES_TOOLTIP: "#header ห้ามศัตรู#![ConcatIfNeitherEmpty(' ', AddLocalizationIf(Strait.StateHasAllowedCountriesNoEnemies(State.Self), 'TAX_OR_EXPENSE_LEVEL_CURRENT'))][ConcatIfNeitherEmpty('\n', GetDesc( Strait.SetStateAllowedCountriesNoEnemies( State.Self )))]\n[concept_strait_access] ปัจจุบัน (#b [Strait.GetStateStraitAccessStatus(State.Self)]#!) จะบังคับใช้กับ [Concept('concept_ship', '$concept_ships$')] จากศัตรูของ [Country.GetName] เท่านั้น"
+ STRAIT_ONLY_ALLIES_TOOLTIP: "#header เฉพาะพันธมิตร#![ConcatIfNeitherEmpty(' ', AddLocalizationIf(Strait.StateHasAllowedCountriesOnlyAllies(State.Self), 'TAX_OR_EXPENSE_LEVEL_CURRENT'))][ConcatIfNeitherEmpty('\n', GetDesc( Strait.SetStateAllowedCountriesOnlyAllies( State.Self )))]\nเฉพาะพันธมิตรของ [Country.GetName] เท่านั้นที่จะได้รับยกเว้นจากข้อจำกัด [concept_strait_access] ปัจจุบัน (#b [Strait.GetStateStraitAccessStatus(State.Self)]#!), หากมี"
+ STRAIT_ONLY_CONTROLLER_TOOLTIP: "#header เฉพาะ [Concept('concept_strait_control', '$concept_strait_controller$')]#![ConcatIfNeitherEmpty(' ', AddLocalizationIf(Strait.StateHasAllowedCountriesOnlyController(State.Self), 'TAX_OR_EXPENSE_LEVEL_CURRENT'))][ConcatIfNeitherEmpty('\n', GetDesc( Strait.SetStateAllowedCountriesOnlyController( State.Self )))]\nเฉพาะ [Country.GetName] และ [Concept('concept_subject', '$concept_subjects$')] เท่านั้นที่จะได้รับยกเว้นจากข้อจำกัด [concept_strait_access] ปัจจุบัน (#b [Strait.GetStateStraitAccessStatus(State.Self)]#!), หากมี"
+
+ STRAIT_NO_CONTROL: "มี [GetBuildingType('building_naval_fortification').GetName] อย่างน้อย #v 1#! [Concept('concept_building_level', '$concept_building_level_short$')]"
+ STRAIT_TOTAL_BLOCK_REQUIRES_FULL_CONTROL: "ต้องการ [Concept('concept_strait_control', '$concept_strait_control$')] ทั้งสองฝั่งของ [concept_strait]"
+ STRAIT_MILITARY_BLOCK_REQUIRES_FULL_CONTROL: "$STRAIT_TOTAL_BLOCK_REQUIRES_FULL_CONTROL$"
+ STRAIT_ACCESS_SETTING_REDUNDANT: "การตั้งค่า [concept_strait_access] ปัจจุบัน"
+ STRAIT_ACCESS_SETTING_NOT_ALLOWED: "ไม่อนุญาตให้ตั้งค่า [concept_strait_access]"
+ TOLL_RATE_NOT_ALLOWED: "ไม่อนุญาตให้อัตราค่าผ่านทางนี้"
+ STRAIT_TOLL_RATE_ON_COOLDOWN: "ไม่สามารถเปลี่ยน [concept_tolls] ได้อีกจนกว่าจะถึงวันที่ $DATE|v$"
+ STRAIT_TOLL_RATE_GRACE_PERIOD: "สามารถย้อนกลับ [concept_tolls] เป็นอัตราก่อนหน้าได้จนถึงวันที่ $DATE|v$ เท่านั้น"
+ STRAIT_ACCESS_SETTING_ON_COOLDOWN: "ไม่สามารถเปลี่ยน [concept_strait_access] ได้อีกจนกว่าจะถึงวันที่ $DATE|v$"
+ STRAIT_ACCESS_SETTING_GRACE_PERIOD: "สามารถย้อนกลับ [concept_strait_access] เป็นการตั้งค่าก่อนหน้าได้จนถึงวันที่ $DATE|v$ เท่านั้น"
+
+ STRAIT_STATES_HEADER: "$concept_states$ ที่เชื่อมต่อด้วย $concept_strait$ นี้"
+ NO_NAVAL_FORTIFICATION_TOOLTIP: "[Country.GetName] ยังไม่ได้สร้าง [GetBuildingType('building_naval_fortification').GetName] ใน [State.GetName] และไม่มีอำนาจควบคุมเหนือ [Strait.GetName]"
+
+ #Effects
+ STRAIT_ACCESS_OPEN: "[Concept('concept_ship', '$concept_ships$')] ทั้งหมดสามารถแล่นผ่าน [Strait.GetName] ได้"
+ STRAIT_ACCESS_NO_MILITARY_NO_ENEMIES: "ห้าม [Concept('concept_ship', '$concept_ships$')] ทางทหารจาก #r ศัตรู#! ของ [Country.GetName] แล่นผ่าน [Strait.GetName]"
+ STRAIT_ACCESS_NO_MILITARY_ALLIES: "อนุญาตเฉพาะ [Concept('concept_ship', '$concept_ships$')] ทางทหารจาก #g พันธมิตร#! ของ [Country.GetName] แล่นผ่าน [Strait.GetName]"
+ STRAIT_ACCESS_NO_MILITARY_ONLY_CONTROLLER: "อนุญาตเฉพาะ [Concept('concept_ship', '$concept_ships$')] ทางทหารจาก [Country.GetName] และ [Concept('concept_subject', '$concept_subjects$')] ของตนแล่นผ่าน [Strait.GetName]"
+ STRAIT_ACCESS_CLOSED_NO_ENEMIES: "ห้าม [Concept('concept_ship', '$concept_ships$')] จาก #r ศัตรู#! ของ [Country.GetName] แล่นผ่าน [Strait.GetName]"
+ STRAIT_ACCESS_CLOSED_ALLIES: "อนุญาตเฉพาะ [Concept('concept_ship', '$concept_ships$')] จาก #g พันธมิตร#! ของ [Country.GetName] แล่นผ่าน [Strait.GetName]"
+ STRAIT_ACCESS_CLOSED_ONLY_CONTROLLER: "อนุญาตเฉพาะ [Concept('concept_ship', '$concept_ships$')] จาก [Country.GetName] และ [Concept('concept_subject', '$concept_subjects$')] ของตนแล่นผ่าน [Strait.GetName]"
+
+ #Trade
+ STRAIT_TRADE_HEADER: "[concept_trade] ผ่านทาง [concept_strait] นี้"
+ STRAIT_NO_TRADE: "ไม่มี [concept_trade]"
+ STRAIT_TRADE_TOOLTIP: "[StraitPanel.GetTradeBreakdown(Goods.Self)]"
+ STRAIT_TRADE_BREAKDOWN: "#header [concept_trade] [GOODS.GetName] ผ่านทาง $STRAIT_NAME$#!\nการค้าทั้งหมด: $TOTAL|v0D$\n$DETAILS$"
+ STRAIT_TRADE_BREAKDOWN_ENTRY: "$AMOUNT|v0D$ ทำการค้ากับ [STATE.GetOwner.GetFlagTextIcon] [STATE.GetName]"
+

@@ -1,0 +1,1201 @@
+﻿l_english: 
+
+je_ip4_coup: "รัฐประหาร!"
+je_ip4_coup_reason: "[ROOT.GetCountry.GetCustom('get_coup_je_text')] โดย [SCOPE.sCharacter('golpista_general').GetRankName] [SCOPE.sCharacter('golpista_general').GetFullName] ผู้มีอุปนิสัย [SCOPE.sCharacter('golpista_general').GetCustom('ordered_personality_traits_loc')|l] และพันธมิตรของ [SCOPE.sCharacter('golpista_general').GetHerHis] ในกลุ่ม [SCOPE.gsInterestGroup('golpista_ig').GetName] ได้เริ่มดำเนินอุบายเพื่อเข้ายึดอำนาจรัฐด้วยกำลังอาวุธ\n\nในขณะที่ [concept_journal_entry] นี้ดำเนินอยู่ อัตราที่การทำ $concept_coup$ จะ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],coup_progress_factors_tt advance#! หรือ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],coup_regress_factors_tt deplete#! จะถูกกำหนดโดย [concept_coup_strength] ของ [SCOPE.sCharacter('golpista_general').GetPrimaryRoleTitle] [SCOPE.sCharacter('golpista_general').GetLastName] ([SCOPE.sCharacter('golpista_general').MakeScope.Var('monthly_cached_commander_coup_strength').GetValue|v2]) หักลบด้วย [concept_coup_resistance] ของ [ROOT.GetCountry.GetName] ([SCOPE.ScriptValue('country_coup_resistance')|v2]) หาก #b Progress#! บรรลุถึง #v 100%#! และ [SCOPE.sCharacter('golpista_general').GetLastNameNoFormatting] สามารถเปิดฉากทำ [concept_coup] ของ [SCOPE.sCharacter('golpista_general').GetHerHis] ได้ จะเกิดความเสี่ยงที่รัฐบาลของเราจะถูกล้มล้างลง"
+
+coup_je_reason_text_1: "พยายามยับยั้งการประกาศใช้กฎหมาย [ROOT.Var('coup_loc_law_var').GetLaw.GetName]"
+coup_je_reason_text_2: "โกรธแค้นที่รัฐบาลปัจจุบันล้มเหลวในการผลักดันวาระทางกฎหมายของตน"
+coup_je_reason_text_3: "เพื่อเป็นการตอบโต้ที่รัฐบาลปัจจุบันทรยศต่อข้อผูกมัดที่มีให้"
+coup_je_reason_text_4: "เพื่อแสวงหาความทะเยอทะยานส่วนตัวของ [ROOT.Var('coup_loc_char_var').GetCharacter.GetHerHis]"
+coup_je_reason_text_5: "ในนามของการโค่นล้มและเข้าแทนที่ราชวงศ์ [ROOT.GetCountry.GetRuler.GetLastName] ที่กำลังครองราชย์"
+coup_je_reason_text_6: "พยายามจัดตั้งระบอบการปกครองที่เป็นมิตรต่อ [ROOT.Var('coup_loc_lobby_country_var').GetCountry.GetName] มากยิ่งขึ้น"
+coup_je_reason_text_7: "ในการแสวงหาสาธารณรัฐแห่งแรงงานอย่างไม่ลดละของ [ROOT.Var('coup_loc_char_var').GetCharacter.GetHerHis]"
+coup_je_reason_text_0: "ในการแสดงความทะเยอทะยานอย่างไม่มียางอาย"
+
+coup_progress_factors_tt: "ปัจจัยที่จะทำให้กระบวนการ [concept_coup] #b คืบหน้า#! ได้แก่:\n• [concept_legitimacy] ของ [concept_government] ต่ำ\n• [concept_popularity] ของ [concept_commander] ฝ่ายรัฐประหารสูง\n• สัดส่วนของ [Concept('concept_unit','$concept_units$')] ทั้งหมดที่อยู่ใต้บังคับบัญชาของ [concept_commander] ฝ่ายรัฐประหาร\n• [concept_clout] ของ [Concept('concept_interest_group','$concept_interest_groups$')] ที่มีสถานะ $ig_approval_unhappy$ ซึ่งสนับสนุน $concept_coup$\n• ความใกล้ชิดของ [concept_military_formation] ของ [concept_commander] ฝ่ายรัฐประหารกับ [concept_capital_state]"
+coup_regress_factors_tt: "ปัจจัยที่จะทำให้กระบวนการ [concept_coup] #b ลดลง#! ได้แก่:\n• [concept_legitimacy] ของ [concept_government] สูง\n• [concept_popularity] ของ [concept_commander] ฝ่ายรัฐประหารต่ำ\n• ระดับการลงทุนใน [GetInstitutionType('institution_home_affairs').GetName] ภายใต้ [Concept('concept_law', '$concept_laws$')] อย่าง [GetLawType('law_secret_police').GetName] หรือ [GetLawType('law_national_guard').GetName]\n• การเพิ่ม [concept_approval] ของ [Concept('concept_interest_group','$concept_interest_groups$')] ที่สนับสนุน $concept_coup$\n• ระยะห่างของ [concept_military_formation] ของ [concept_commander] ฝ่ายรัฐประหารจาก [concept_capital_state]"
+
+ip4_coup.1.t: "ความพยายามของ [SCOPE.sCharacter('golpista_general').GetPrimaryRoleTitle] [SCOPE.sCharacter('golpista_general').GetLastName]"
+ip4_coup.1.d_1: "[SCOPE.sCharacter('golpista_general').GetPrimaryRoleTitle] [SCOPE.sCharacter('golpista_general').GetFullName] ซึ่งเป็นผู้คัดค้านคนสำคัญของกฎหมาย [SCOPE.sLaw('current_law_scope').GetName] ได้เริ่มเคลื่อนไหวเพื่อยับยั้งการประกาศใช้กฎหมายดังกล่าวด้วยกำลังอาวุธ ความพยายามช่วงชิงอำนาจของ[SCOPE.sCharacter('golpista_general').GetHerHis|U] ได้รับการสนับสนุนจากกลุ่มย่อยใน [SCOPE.gsInterestGroup('golpista_ig').GetName]"
+ip4_coup.1.d_2: "กลุ่มย่อยใน [SCOPE.gsInterestGroup('golpista_ig').GetName] ซึ่งโกรธแค้นที่รัฐบาลปัจจุบันล้มเหลวในการทำตามวาระทางกฎหมายของตน ได้เริ่มสมคบคิดกับ [SCOPE.sCharacter('golpista_general').GetPrimaryRoleTitle] [SCOPE.sCharacter('golpista_general').GetFullName] เพื่อเข้ายึดอำนาจเหนือ [ROOT.GetCountry.GetName]"
+ip4_coup.1.d_3: "กลุ่มย่อยใน [SCOPE.gsInterestGroup('golpista_ig').GetName] ซึ่งโกรธแค้นที่รัฐบาลปัจจุบันทรยศต่อข้อผูกมัดที่มีให้แก่พวกตน ได้สูญเสียความเชื่อมั่นในกระบวนการทางการเมือง พวกเขาได้เข้าหา [SCOPE.sCharacter('golpista_general').GetPrimaryRoleTitle] [SCOPE.sCharacter('golpista_general').GetFullName] พร้อมกับแผนการยึดอำนาจเหนือ [ROOT.GetCountry.GetName]"
+ip4_coup.1.d_4: "เมื่อตระหนักถึงโอกาสในการบรรลุความทะเยอทะยานส่วนตัวของ[SCOPE.sCharacter('golpista_general').GetHerHis] ทาง [SCOPE.sCharacter('golpista_general').GetPrimaryRoleTitle] [SCOPE.sCharacter('golpista_general').GetFullName] ผู้มีนิสัย [SCOPE.sCharacter('golpista_general').GetCustom('personality_traits_loc')|l] ได้รวบรวมกลุ่มผู้สนับสนุนของตนในกลุ่ม [SCOPE.gsInterestGroup('golpista_ig').GetName] เพื่อเข้ายึดอำนาจเหนือ [ROOT.GetCountry.GetName]"
+ip4_coup.1.d_7: "เมื่อเล็งเห็นโอกาสในการปลดแอกชนชั้นกรรมาชีพ [SCOPE.sCharacter('golpista_general').GetFullName] ผู้มีอุปนิสัย [SCOPE.sCharacter('golpista_general').GetCustom('personality_traits_loc')|l] จึงได้รวบรวมกลุ่มผู้ฝักใฝ่ของ [SCOPE.sCharacter('golpista_general').GetHerHis] ภายในกลุ่ม [SCOPE.gsInterestGroup('golpista_ig').GetName] เพื่อพยายามเข้ายึดอำนาจเหนือ [ROOT.GetCountry.GetName]"
+ip4_coup.1.d: "[SCOPE.sCharacter('golpista_general').GetPrimaryRoleTitle] [SCOPE.sCharacter('golpista_general').GetFullName] ผู้มีนิสัย [SCOPE.sCharacter('golpista_general').GetCustom('personality_traits_loc')|l] ได้เริ่มเคลื่อนไหวในเชิงคุกคามเพื่อยึดอำนาจเหนือ [ROOT.GetCountry.GetName] โดย[SCOPE.sCharacter('golpista_general').GetSheHe|U]ได้รับการสนับสนุนจากกลุ่มย่อยใน [SCOPE.gsInterestGroup('golpista_ig').GetName]"
+ip4_coup.1.f: "พันเอก [SCOPE.sCharacter('name_a_scope').GetLastNameNoFormatting] เปิดเต็นท์แล้วก้าวเข้ามาข้างใน บรรยากาศภายในอบอวนไปด้วยควันหนาทึบ และเก้าอี้ตัวอื่นๆ ถูกจับจองจนเต็ม แผนที่ถูกกางออกทั่วโต๊ะ ทั้งแผนที่ภูมิประเทศ สถานที่ราชการ และโครงสร้างพื้นฐานที่สำคัญ เขาทำความเคารพ [SCOPE.sCharacter('golpista_general').GetPrimaryRoleTitle] ที่นั่งอยู่ตรงหัวโต๊ะแล้วนั่งลง\n\nเขาไม่ได้อยู่เพียงลำพัง พันเอก [SCOPE.sCharacter('name_b_scope').GetLastNameNoFormatting] นั่งอยู่ทางซ้ายของเขา กล้องยาสูบของเขาพ่นควันจางๆ สมทบเข้ากับหมอกควันอันชวนอึดอัดนี้อย่างรื่นเริง\n\n"กระผมต้องขออภัยที่มาล่าช้า" [SCOPE.sCharacter('name_a_scope').GetLastNameNoFormatting] เริ่มต้นขึ้น "มีทหารยามเฝ้าประตูคนใหม่"\n\nทาง [SCOPE.sCharacter('golpista_general').GetPrimaryRoleTitle] พยักหน้า "ไม่เป็นไร ขอรายงานของเธอหน่อย สถานการณ์ของกองพันที่ยี่สิบสี่เป็นอย่างไรบ้าง?""
+ip4_coup.1.a: "ขอให้โชคดี [SCOPE.sCharacter('golpista_general').GetPrimaryRoleTitle] [SCOPE.sCharacter('golpista_general').GetLastName]!"
+ip4_coup.1.b: "ระบอบการปกครองปัจจุบันจะต้องอยู่รอด"
+
+ip4_coup.11.t: "แผนการของ [SCOPE.sCountry('coupist_lobby_country').GetAdjective]"
+ip4_coup.11.d: "ภายใต้การนำของ [SCOPE.sCharacter('golpista_general').GetPrimaryRoleTitle] [SCOPE.sCharacter('golpista_general').GetFullName] ทางกลุ่ม [SCOPE.sPoliticalLobby('relevant_lobby').GetName] ได้เริ่มเคลื่อนไหวเพื่อจัดตั้งรัฐบาลที่ฝักใฝ่ [SCOPE.sCountry('coupist_lobby_country').GetAdjective] ใน [ROOT.GetCountry.GetName] ด้วยกำลังอาวุธ แผนการนี้ได้รับการสนับสนุนทางการเงินจำนวนมหาศาลจากต่างประเทศ"
+ip4_coup.11.f: "พันเอก [SCOPE.sCharacter('name_a_scope').GetLastNameNoFormatting] เปิดเต็นท์แล้วก้าวเข้ามาข้างใน บรรยากาศภายในอบอวนไปด้วยควันหนาทึบ และเก้าอี้ตัวอื่นๆ ถูกจับจองจนเต็ม แผนที่ถูกกางออกทั่วโต๊ะ ทั้งแผนที่ภูมิประเทศ สถานที่ราชการ และโครงสร้างพื้นฐานที่สำคัญ เขาทำความเคารพ [SCOPE.sCharacter('golpista_general').GetPrimaryRoleTitle] ที่นั่งอยู่ตรงหัวโต๊ะแล้วนั่งลง\n\nเขาไม่ได้อยู่เพียงลำพัง พันเอก [SCOPE.sCharacter('name_b_scope').GetLastNameNoFormatting] นั่งอยู่ทางซ้ายของเขา กล้องยาสูบของเขาพ่นควันจางๆ สมทบเข้ากับหมอกควันอันชวนอึดอัดนี้อย่างรื่นเริง\n\n"กระผมต้องขออภัยที่มาล่าช้า" [SCOPE.sCharacter('name_a_scope').GetLastNameNoFormatting] เริ่มต้นขึ้น "มีทหารยามเฝ้าประตูคนใหม่"\n\nทาง [SCOPE.sCharacter('golpista_general').GetPrimaryRoleTitle] พยักหน้า "ไม่เป็นไร ขอรายงานของเธอหน่อย สถานการณ์ของกองพันที่ยี่สิบสี่เป็นอย่างไรบ้าง?""
+ip4_coup.11.a: "การฝักใฝ่ฝ่าย [SCOPE.sCountry('coupist_lobby_country').GetAdjectiveNoFormatting] อาจส่งผลดีแก่เรา"
+ip4_coup.11.b: "ระบอบการปกครองปัจจุบันจะต้องอยู่รอด"
+
+ip4_coup.2.t: "คำประกาศรัฐประหาร!"
+ip4_coup.2.d: "[SCOPE.sCharacter('golpista_general').GetRankName] [SCOPE.sCharacter('golpista_general').GetFullName] ได้ออกคำประกาศรัฐประหารจากกองบัญชาการของ[SCOPE.sCharacter('golpista_general').GetHerHis] ใน [SCOPE.sState('pronunciamento_state').GetName] ทาง [SCOPE.sCharacter('golpista_general').GetCustom('getGeneralAdmiral')] and พันธมิตรของ[SCOPE.sCharacter('golpista_general').GetHerHis] ในกลุ่ม [SCOPE.gsInterestGroup('golpista_ig').GetName] ได้ประกาศตัวเป็นปฏิปักษ์ต่อรัฐบาลของเราอย่างเปิดเผย"
+ip4_coup.2.d_1: "[SCOPE.sCharacter('golpista_general').GetRankName] [SCOPE.sCharacter('golpista_general').GetFullName] ได้ออกคำประกาศรัฐประหารจากกองบัญชาการของ[SCOPE.sCharacter('golpista_general').GetHerHis] ใน [SCOPE.sState('pronunciamento_state').GetName] ทาง [SCOPE.sCharacter('golpista_general').GetCustom('getGeneralAdmiral')] and พันธมิตรของ[SCOPE.sCharacter('golpista_general').GetHerHis] ในกลุ่ม [SCOPE.sPoliticalLobby('relevant_lobby').GetName] ได้ประกาศตัวเป็นปฏิปักษ์ต่อรัฐบาลของเราอย่างเปิดเผย"
+ip4_coup.2.f: "เพื่อนร่วมชาติทั้งหลาย,\n\nระบอบการปกครองใน [ROOT.GetCountry.GetCapital.GetCityHubName] ได้ประกาศคำสั่งประหารชีวิตต่อ [ROOT.GetCountry.GetNameNoFormatting] และได้ลิดรอนความหวังใดๆ ของเราในการยุติความขัดแย้งในหมู่พลเรือน บัดนี้ไม่มีสิ่งใดเหลืออยู่นอกจากการร้องเรียนต่อประชาชน\n\nพี่น้องร่วมชาติของข้าพเจ้า! จงฟังเสียงเพรียกจากมาตุภูมิ! จงปิดหูปิดตาต่อคำแนะนำของระบอบการปกครองที่เต็มไปด้วยความพยาบาทและไร้ความสามารถ ซึ่งฝากความหวังทั้งหมดไว้บนความแตกแยกของประชาชนและกองทัพ\n\nกองบัญชาการประจำ [SCOPE.sState('pronunciamento_state').GetNameNoFormatting], [TimeKeeper.GetCurrentDate.GetString]\n[SCOPE.sCharacter('golpista_general').GetFullNameNoFormatting]"
+ip4_coup.2.f_7: "พลเมืองทั้งหลาย,\n\nหลายปีแห่งการถูกปิดปาก! หลายปีแห่งการเหยียดหยามศักดิ์ศรี! ชาติของเราถูกเยาะเย้ย ถูกปล้นสะดม และถูกเหยียบย่ำ! นั่นยังไม่พออีกหรือ? ไม่เลย! บัดนี้ความอดอยากกำลังกัดกินลำไส้ของประชาชน! โรงงานไม่มีอีกแล้ว! การแต่งงานไม่มีอีกแล้ว! ทั้งหมดนั่นคือสิ่งก่อการปฏิวัติ ไม่มีสิ่งใดเหลือนอกจากพระราชวังและเรือนจำ สำนักสงฆ์และซ่องโสเภณี!\n\nจับอาวุธขึ้นมา ประชาชนแห่ง [SCOPE.sState('pronunciamento_state').GetCityHubName]! พอได้แล้ว! พวกท่านได้รับอิสรภาพมาจากบรรพบุรุษ พวกท่านจะต้องไม่ทิ้งความทาสไว้ให้แก่บุตรหลานของตน\n\nเหล่าผู้กดขี่ได้เติมเต็มถ้วยรางวัลจนล้นปรี่แล้ว จับอาวุธขึ้นมา! ขอการลงทัณฑ์จงฟาดฟันลงมาราวกับสายฟ้าต่อการเหยียดหยามของพวกมัน ชั่วโมงแห่งการปฏิวัติอันยิ่งใหญ่ของประชาชนได้ก้องกังวานขึ้นแล้ว! ให้พวกเราก้าวเดินไป!"
+ip4_coup.2.a: "กองทัพได้พูดแล้ว อาณัติของเราสิ้นสุดลงแล้ว"
+ip4_coup.2.b: "พวกเราจะไม่ยอมจำนน!"
+
+ip4_coup.3.t: "เนื่องด้วยขาดความสนใจ"
+ip4_coup.3.d: "แผนสมคบคิดเพื่อโค่นล้มรัฐบาล [ROOT.GetCountry.GetAdjective] ปัจจุบันได้สูญเสียแรงขับเคลื่อนทั้งหมดในกลุ่ม [SCOPE.gsInterestGroup('golpista_ig').GetName] แผนการของ [SCOPE.sCharacter('golpista_general').GetPrimaryRoleTitle] [SCOPE.sCharacter('golpista_general').GetFullName] จึงถูกล้มเลิกไป"
+ip4_coup.3.f: ""ปัญหาของเธอคือ [SCOPE.sCharacter('golpista_general').GetLastNameNoFormatting] เพียงเพราะเธอประสบความสำเร็จในการชักจูงคนโง่เง่ากลุ่มหนึ่งให้มาทำลายทัศนียภาพของ [SCOPE.sState('capital_scope').GetCityHubName] ด้วยการเดินไปไหนมาไหนในกางเกงขาสั้นสีดำ เธอจึงคิดว่าตนเองเป็นคนสำคัญ เธอได้ยินพวกเขากู่ร้องว่า "ทรงพระเจริญ [SCOPE.sCharacter('golpista_general').GetLastNameNoFormatting]!" และเธอก็จินตนาการไปว่านั่นคือเสียงของประชาชน นั่นแหละคือจุดที่เธอทำเรื่องผิดพลาด สิ่งที่เสียงของประชาชนกำลังพูดจริงๆ ก็คือ: "ดูไอ้ลาโง่ที่น่ากลัวตัวนั้นสิ [SCOPE.sCharacter('golpista_general').GetLastNameNoFormatting] กำลังเดินกร่างในกางเกงฟุตบอล! เธอเคยเห็นคนงี่เง่าที่สมบูรณ์แบบขนาดนี้มาก่อนไหม?"""
+ip4_coup.3.a: "ขอภาวนาอย่าให้ใครล่วงรู้ถึงสิ่งที่เกือบจะเกิดขึ้นเลย"
+ip4_coup.3.b: "พวกเรารู้ว่า[SCOPE.sCharacter('golpista_general').GetSheHe] มีแผนการอะไรเตรียมไว้ ความยุติธรรมจะต้องเกิดขึ้น"
+
+ip4_coup.4.t: "รุกคืบเข้ามาใกล้"
+ip4_coup.4.d: "[SCOPE.sCharacter('golpista_general').GetPrimaryRoleTitle] [SCOPE.sCharacter('golpista_general').GetFullName] ได้รับทราบถึงความพยายามของรัฐที่จะลดกำลังทหารที่อยู่ภายใต้การบังคับบัญชาของ [SCOPE.sCharacter('golpista_general').GetHerHim] ทาง [SCOPE.sCharacter('golpista_general').GetSheHe|U] จึงได้กล่าวหารัฐบาลว่าแทรกแซงกิจการทหารอย่างขาดความยั้งคิด"
+ip4_coup.4.f: "[SCOPE.sCharacter('golpista_general').GetPrimaryRoleTitle] [SCOPE.sCharacter('golpista_general').GetLastNameNoFormatting] เดินกลับไปกลับมาบนพื้นเต็นท์ของ[SCOPE.sCharacter('golpista_general').GetHerHis] เหล่าผู้ใต้บังคับบัญชาที่ภักดีซึ่งมาชุมนุมกันต่อหน้า[SCOPE.sCharacter('golpista_general').GetHerHim]—คือกลุ่มคนที่ยังไม่ถูกบังคับให้ย้ายที่ตั้ง เขาไม่สามารถปฏิเสธคำสั่งที่จู่ๆ ก็ส่งมาจาก [ROOT.GetCountry.GetCapital.GetCityHubName] ได้โดยตรง ซึ่งคำสั่งนั้นทำให้เขาเหลือเพียงเจ้าหน้าที่กองบัญชาการที่สำคัญเพียงไม่กี่คนเท่านั้น\n\nรัฐบาลกำลังจับตาดูเขาอยู่ ไม่มีคำอธิบายอื่นใดอีก ไม่มีกองบัญชาการอื่นใดถูกตกเป็นเป้าหมายอย่างหนักหน่วงเช่นนี้ หากเขาต้องการทวงคืนตำแหน่งกลับมา เขาจำเป็นต้องตอบโต้ เขาพยักหน้าให้ชายสองคนที่อยู่แถวหน้า\n\n"พันเอก [SCOPE.sCharacter('name_a_scope').GetLastNameNoFormatting] พันตรี [SCOPE.sCharacter('name_b_scope').GetLastNameNoFormatting]...""
+ip4_coup.4.a: ""...จงแจ้งให้คนของพวกเธอเข้าประจำตำแหน่ง""
+ip4_coup.4.b: ""...จงส่งข่าวนี้ไปยังเพื่อนร่วมงานของเราที่อยู่ห่างไกล""
+
+pronunciamento_immediately_tt: "การใช้ปฏิสัมพันธ์นี้กับ [concept_character] ที่กำลังเข้าร่วมใน [concept_coup] จะทำให้เกิดการเผชิญหน้ากันทันที ซึ่งจะทำให้ฝ่ายรัฐประหารเสียเปรียบ"
+pronunciamento_immediately_var_tt: "รัฐบาลได้บีบบังคับให้เกิดการเผชิญหน้ากันในทันที"
+
+coup_progress_reached_100_tt: "#b ความคืบหน้า#! ของ [concept_coup] บรรลุถึง #v 100%#! แล้ว"
+coup_progress_reached_0_tt: "#b ความคืบหน้า#! ของ [concept_coup] ลดลงเหลือ #v 0%#! แล้ว"
+coup_clout_of_golpista_ig_tt: "[concept_clout] ของ [Concept('concept_interest_group','$concept_interest_groups$')] ที่ให้การสนับสนุน"
+coup_commander_num_army_units_tt: "สัดส่วนของ [Concept('concept_unit','$concept_units$')] กองทัพบกทั้งหมดที่อยู่ใต้บังคับบัญชาของ [concept_commander] ฝ่ายรัฐประหาร"
+coup_commander_num_navy_units_tt: "สัดส่วนของ [Concept('concept_unit','$concept_units$')] กองทัพเรือทั้งหมดที่อยู่ใต้บังคับบัญชา of [concept_commander] ฝ่ายรัฐประหาร"
+coup_popularity_vs_legitimacy_tt: "[concept_popularity] ของ [concept_commander] ฝ่ายรัฐประหาร"
+coup_commander_rank_progress_tt: "[Concept('concept_commander_rank', '$concept_commander_rank_short$')] ของ [concept_commander] ฝ่ายรัฐประหาร"
+coup_commander_core_location_progress_tt: "[concept_commander] ฝ่ายรัฐประหารตั้งอยู่ใน [concept_strategic_region] ของ [concept_capital_state]"
+coup_commander_periphery_location_progress_tt: "[concept_commander] ฝ่ายรัฐประหารตั้งอยู่ใน [concept_strategic_region] ที่มี [Concept('concept_incorporated_state', '$concept_incorporated_states$')] ในครอบครอง"
+coup_commander_colony_location_progress_tt: "[concept_commander] ฝ่ายรัฐประหารตั้งอยู่ใน [concept_strategic_region] ที่ไม่มี [Concept('concept_incorporated_state', '$concept_incorporated_states$')] ในครอบครอง"
+coup_commander_no_location_progress_tt: "[concept_commander] ฝ่ายรัฐประหารอยู่ในระหว่างการเคลื่อนกำลังพลหรืออยู่บน [concept_front]"
+coup_commander_unassigned_location_progress_tt: "[concept_commander] ฝ่ายรัฐประหารยังไม่ได้รับมอบหมายจาก [Concept('concept_military_formation', 'Field Command')]"
+appeased_golpista_igs_tt: "[concept_commander] ฝ่ายรัฐประหารยอมสงบลง"
+secret_police_coup_effect_tt: "ระดับการลงทุนใน [GetInstitutionType('institution_home_affairs').GetName] ภายใต้ [concept_law] [GetLawType('law_secret_police').GetName]"
+national_guard_coup_effect_tt: "ระดับการลงทุนใน [GetInstitutionType('institution_home_affairs').GetName] ภายใต้ [concept_law] [GetLawType('law_national_guard').GetName]"
+if_coup_is_successful_tt: "หาก [concept_coup] ประสบความสำเร็จ: #indent_newline:3 "
+
+pronunciamento_victory_tt: "[SCOPE.sCharacter('golpista_general').GetPrimaryRoleTitle] [SCOPE.sCharacter('golpista_general').GetLastName] ประสบความสำเร็จในการโค่นล้มรัฐบาลปัจจุบัน"
+pronunciamento_crushed_tt: "ความพยายามก่อ [concept_coup] ถูกปราบปรามลงได้อย่างสำเร็จ"
+
+je_ip4_coup_progress_bar_add_50_tt: "#b แถบความคืบหน้า#! ของ #v $je_ip4_coup$#! จะคืบหน้าไปอีก #v 50#!"
+
+modifier_super_failed_coup: "รัฐประหารที่ล้มเหลว"
+modifier_sabotaged_military_forces: "กองกำลังทหารที่ถูกวินาศกรรม"
+
+je_ip4_coup_progress_bar: "รัฐประหาร"
+je_ip4_coup_progress_bar_desc: "ความคืบหน้า: #v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%]#! ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|1]/120)"
+
+notification_successful_coup_in_country_name: "[concept_coup] ใน [SCOPE.sCountry('coup_country').GetName]"
+notification_successful_coup_in_country_desc: "[SCOPE.sCharacter('golpista_general').GetPrimaryRoleTitle] [SCOPE.sCharacter('golpista_general').GetFullName] ประสบความสำเร็จในการก่อแผนการ $concept_coup$ ต่อรัฐบาลปัจจุบันของ [SCOPE.sCountry('coup_country').GetName] และผลักดันให้กลุ่ม [SCOPE.gsInterestGroup('golpista_ig').GetName] ขึ้นสู่อำนาจ"
+notification_successful_coup_in_country_tooltip: "#header $notification_successful_coup_in_country_name$#!\n$TOOLTIP_DELIMITER$\n$notification_successful_coup_in_country_desc$"
+
+notification_failed_coup_in_country_name: "[concept_coup] ที่ล้มเหลวใน [SCOPE.sCountry('coup_country').GetName]"
+notification_failed_coup_in_country_desc: "ความพยายามก่อ $concept_coup$ โดย [SCOPE.sCharacter('golpista_general').GetPrimaryRoleTitle] [SCOPE.sCharacter('golpista_general').GetFullName] ลงเอยด้วยความหายนะ โดยฝ่ายผู้ก่อการรัฐประหารถูกบดขยี้โดยกองกำลังที่จงรักภักดีต่อรัฐบาลปัจจุบัน"
+notification_failed_coup_in_country_tooltip: "#header $notification_failed_coup_in_country_name$#!\n$TOOLTIP_DELIMITER$\n$notification_failed_coup_in_country_desc$"
+
+notification_successful_orchestrated_coup_in_country_name: "[concept_coup] ที่ประสบความสำเร็จใน [SCOPE.sCountry('coup_country').GetName]"
+notification_successful_orchestrated_coup_in_country_desc: "[SCOPE.sCharacter('golpista_general').GetPrimaryRoleTitle] [SCOPE.sCharacter('golpista_general').GetFullName] ประสบความสำเร็จในการบงการแผน $concept_coup$ ต่อรัฐบาลปัจจุบันของ [SCOPE.sCountry('coup_country').GetName] และสถาปนารัฐบาลที่ฝักใฝ่ฝ่าย [SCOPE.sCountry('coup_country').MakeScope.Var('coup_sponsor').GetCountry.GetAdjective]-aligned Government ขึ้นสู่อำนาจ"
+notification_successful_orchestrated_coup_in_country_tooltip: "#header $notification_successful_orchestrated_coup_in_country_name$#!\n$TOOLTIP_DELIMITER$\n$notification_successful_orchestrated_coup_in_country_desc$"
+
+notification_failed_orchestrated_coup_in_country_name: "[concept_coup] ที่ล้มเหลวใน [SCOPE.sCountry('coup_country').GetName]"
+notification_failed_orchestrated_coup_in_country_desc: "ความพยายามก่อ $concept_coup$ ใน [SCOPE.sCountry('coup_country').GetName] โดย [SCOPE.sCharacter('golpista_general').GetPrimaryRoleTitle] [SCOPE.sCharacter('golpista_general').GetFullName] ผู้ฝักใฝ่ฝ่าย [SCOPE.sCountry('coup_country').MakeScope.Var('coup_sponsor').GetCountry.GetAdjective] ลงเอยด้วยความหายนะ โดยฝ่ายผู้ก่อการรัฐประหารถูกบดขยี้โดยกองกำลังที่จงรักภักดีต่อรัฐบาลปัจจุบัน"
+notification_failed_orchestrated_coup_in_country_tooltip: "#header $notification_failed_orchestrated_coup_in_country_name$#!\n$TOOLTIP_DELIMITER$\n$notification_failed_orchestrated_coup_in_country_desc$"
+
+notification_fizzled_orchestrated_coup_in_country_name: "[concept_coup] ที่ล้มเหลวใน [SCOPE.sCountry('coup_country').GetName]"
+notification_fizzled_orchestrated_coup_in_country_desc: "ความพยายามก่อ $concept_coup$ ใน [SCOPE.sCountry('coup_country').GetName] โดย [SCOPE.sCharacter('golpista_general').GetPrimaryRoleTitle] [SCOPE.sCharacter('golpista_general').GetFullName] ผู้ฝักใฝ่ฝ่าย [SCOPE.sCountry('coup_country').MakeScope.Var('coup_sponsor').GetCountry.GetAdjective] ลงเอยด้วยความล้มเหลว โดยฝ่ายผู้ก่อการรัฐประหารถูกบังคับให้ละทิ้งแผนการของตน"
+notification_fizzled_orchestrated_coup_in_country_tooltip: "#header $notification_fizzled_orchestrated_coup_in_country_name$#!\n$TOOLTIP_DELIMITER$\n$notification_fizzled_orchestrated_coup_in_country_desc$"
+
+modifier_regency: "ช่วงเวลาผู้สำเร็จราชการแผ่นดิน"
+modifier_regency_landowners: "$modifier_regency$"
+modifier_regency_devout: "$modifier_regency$"
+modifier_regency_petty_bourgeoisie: "$modifier_regency$"
+modifier_regency_industrialists: "$modifier_regency$"
+modifier_regency_trade_unions: "$modifier_regency$"
+modifier_regency_intelligentsia: "$modifier_regency$"
+modifier_regency_armed_forces: "$modifier_regency$"
+modifier_regency_rural_folk: "$modifier_regency$"
+
+regency.1.t: "การสำเร็จราชการแทนพระองค์"
+regency.1.d: "ตำแหน่ง [SCOPE.sCharacter('monarch_scope').GetPrimaryRoleTitle] ได้สืบทอดต่อไปยัง [SCOPE.sCharacter('monarch_scope').GetFullName] ผู้ซึ่งยังไม่บรรลุนิติภาวะ หน้าที่ในการจัดตั้งคณะผู้สำเร็จราชการแทนพระองค์จึงตกเป็นของรัฐบาลชุดปัจจุบัน"
+regency.1.f: ""หน้าที่ของท่าน ประการแรกและสำคัญที่สุด คือการรักษาเสถียรภาพของ [ROOT.GetCountry.GetNameNoFormatting] ตลอดช่วงเวลาที่ [SCOPE.sCharacter('monarch_scope').GetPrimaryRoleTitle] ยังไม่บรรลุนิติภาวะ ราชวงศ์พร้อมที่จะรับผิดชอบในการเลี้ยงดูพระเยาว์ ท่านวางใจได้เลยว่าท่านไม่ได้ถูกเกณฑ์มาเพื่อเป็นบิดามารดาบุญธรรม"\n\nผู้แทนเว้นจังหวะ รอคอยคำตอบจากรัฐมนตรี\n\n"ข้าพเจ้าเข้าใจดี" คำตอบย้อนกลับมา "ในเรื่องของการศึกษา [SCOPE.GetRootScope.GetCountry.GetCustom('country_legislature_name')] พร้อมที่จะอนุมัติงบประมาณที่จำเป็น ท่านยังต้องการสิ่งใดอีกเล่า?""
+regency.1.a: "[SCOPE.gsInterestGroup('ig_candidate_1').GetLeader.GetFullName] คือตัวเลือกที่ชัดเจนที่สุด"
+regency.1.b: "สามารถไว้วางใจให้ [SCOPE.gsInterestGroup('ig_candidate_2').GetLeader.GetFullName] พิทักษ์สถาบันกษัตริย์ได้"
+regency.1.c: "เราอาจประนีประนอมกับ [SCOPE.gsInterestGroup('ig_candidate_3').GetLeader.GetFullName]"
+regency.1.e: "การแต่งตั้ง [SCOPE.gsInterestGroup('ig_candidate_4').GetLeader.GetFullName] จะเป็นตัวเลือกที่มหาชนนิยม"
+
+regency.2.t: "ไม่อาจปฏิบัติหน้าที่"
+regency.2.d: "เนื่องจากปัญหาทางสุขภาพ [SCOPE.sCharacter('regent_scope').GetFullName] จึงได้ประกาศว่า [SCOPE.sCharacter('regent_scope').GetHerselfHimself] ตนมิอาจปฏิบัติหน้าที่ในฐานะ [SCOPE.sCharacter('regent_scope').GetPrimaryRoleTitle] ของ [SCOPE.sCharacter('regent_scope').GetHerHis] ได้ รัฐบาลจึงต้องพิจารณาผู้ที่จะมาปฏิบัติหน้าที่แทน [SCOPE.sCharacter('regent_scope').GetHerHim]"
+regency.2.f: ""ด้วยความเสียใจอย่างสุดซึ้งที่ข้าพเจ้า..."\n\n[SCOPE.sCharacter('regent_scope').GetLastNameNoFormatting] มองไปยังข้อความที่ยังไม่จบประโยคนั้นอีกครั้ง พับกระดาษอย่างเรียบร้อย แล้วหย่อนมันลงในเตาผิง ไม่... ไม่เปิดรับได้ มันอาจถูกตีความผิดๆ และถูกนำไปใช้ใส่ร้ายว่าเขาเป็นคนกระหายอำนาจ มันต้องมีความเป็นกลางมากกว่านี้ สิ่งที่แม้แต่ศัตรูที่ร้ายกาจที่สุดของเขา ก็ไม่สามารถนำไปบิดเบือนได้ เขาหยิบกระดาษอีกแผ่นขึ้นมา\n\n"ข้าพเจ้ารู้สึกว่าเป็นหน้าที่ของข้าพเจ้าที่จะต้องเข้าเฝ้าองค์อธิปัตย์...""
+regency.2.a: "แต่งตั้งผู้สมัครคนใหม่จากกลุ่ม [SCOPE.gsInterestGroup('ig_candidate_1').GetName]"
+regency.2.b: "[SCOPE.gsInterestGroup('ig_candidate_2').GetLeader.GetFullName] สะท้อนถึงรัฐบาลชุดปัจจุบันได้ดีที่สุด"
+regency.2.c: "[SCOPE.gsInterestGroup('ig_candidate_3').GetLeader.GetFullName] มีความจงรักภักดีต่อราชบัลลังก์เป็นที่ประจักษ์"
+regency.2.e: "เลือกผู้สมัครที่มหาชนนิยม - [SCOPE.gsInterestGroup('ig_candidate_4').GetLeader.GetFullName]"
+
+regency.3.t: "วันบรมราชาภิเษก"
+regency.3.d: "[SCOPE.sCharacter('monarch_scope').GetFullName] บรรลุนิติภาวะแล้ว และบัดนี้สามารถขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective] ได้ การสำเร็จราชการแทนพระองค์ของ [SCOPE.sCharacter('regent_scope').GetFullName] ได้สิ้นสุดลงแล้ว"
+regency.3.f: "[SCOPE.sCharacter('regent_scope').GetFullNameNoFormatting] เฝ้ามองขณะที่บาทหลวงประกอบพิธีเจิมน้ำมันศักดิ์สิทธิ์ครั้งสุดท้าย ความแตกต่างระหว่าง [SCOPE.sCharacter('monarch_scope').GetPrimaryRoleTitle] ในวันนี้กับเมื่อวานนี้เด่นชัดเกินกว่าที่ [SCOPE.sCharacter('regent_scope').GetSheHe] จะจินตนาการได้ [SCOPE.sCharacter('monarch_scope').GetSheHe|U] ยืนหยัดอย่างผ่าเผยกว่าแต่ก่อน ด้วยสีหน้าท่าทางที่เปี่ยมไปด้วยความมุ่งมั่น มงกุฎดูราวกับไร้น้ำหนักเมื่อถูกสวมลงบนพระเศียรของ [SCOPE.sCharacter('monarch_scope').GetHerHis]\n\nบาทหลวงก้าวถอยออกไป และเสียงแตรเดี่ยวก็ดังขึ้น พร้อมกับเสียงปืนใหญ่ที่ดังกึกก้องจากภายนอกกำแพงพระราชวัง\n\n"สิ่งทั้งหลายที่ข้าพเจ้าได้ให้สัญญาวาจาไว้ ณ ที่นี้ ข้าพเจ้าจะปฏิบัติและรักษาไว้" [SCOPE.sCharacter('monarch_scope').GetPrimaryRoleTitle] ทรงมีพระราชดำรัส "ขอ [SCOPE.GetRootScope.GetCountry.GetCustom('GetDivinity')] ทรงเป็นพยานและประทานพรแก่ข้าพเจ้า""
+regency.3.a: "ขอ [SCOPE.sCharacter('monarch_scope').GetPrimaryRoleTitle] ทรงพระเจริญ!"
+
+proclaim_regent_monarch: "สถาปนาผู้สำเร็จราชการแทนพระองค์ขึ้นเป็นกษัตริย์"
+proclaim_regent_monarch_desc: "เมื่อไม่มีผู้มีสิทธิเรียกร้องราชบัลลังก์ที่ชอบด้วยกฎหมาย เราจึงต้องเผชิญกับภารกิจอันยากลำบากในการเลือกองค์อธิปัตย์พระองค์ใหม่เพื่อปกครอง [Character.GetCountry.GetName] ซึ่ง [Character.GetPrimaryRoleTitle] คนปัจจุบันถือเป็นผู้ท้าชิงที่แข็งแกร่งสำหรับตำแหน่งนี้"
+no_heir_tt: "ไม่มี [Concept('concept_heir','ผู้มีสิทธิเรียกร้อง')] ราชบัลลังก์ที่ชอบด้วยกฎหมาย"
+eterna_regency_tt: "[Concept('concept_ruler','$RULER_TITLE_REGENT$')] คนปัจจุบันอยู่ในอำนาจมานานกว่า #v 10 ปี#! (ปัจจุบันคือ [Character.MakeScope.Var('regency_years').GetValue|v0])"
+modifier_new_royal_dynasty: "ราชวงศ์ใหม่"
+effects_depend_on_popularity_tt: "ผลลัพธ์ของการปฏิสัมพันธ์นี้จะแตกต่างกันไปตาม [concept_popularity] ของ [Character.GetFullName]"
+espartero_becomes_monarch_tt: "[SCOPE.sCharacter('espartero_scope').GetFullName] จะได้รับการสวมมงกุฎเป็น [SCOPE.sCharacter('espartero_scope').GetCountry.GetCustom('country_male_royal_title')] แห่ง [ROOT.GetCountry.GetName]"
+male_regent_becomes_monarch_tt: "[Character.GetFullName] จะได้รับการสวมมงกุฎเป็น [Character.GetCountry.GetCustom('country_male_royal_title')] แห่ง [Character.GetCountry.GetName]"
+female_regent_becomes_monarch_tt: "[Character.GetFullName] จะได้รับการสวมมงกุฎเป็น [Character.GetCountry.GetCustom('country_female_royal_title')] แห่ง [Character.GetCountry.GetName]"
+summoned_character_becomes_monarch_tt: "[SCOPE.sCharacter('summoned_character_scope').GetFullName] จะได้รับการสวมมงกุฎเป็น [SCOPE.sCharacter('summoned_character_scope').GetCountry.GetCustom('country_male_royal_title')] แห่ง [ROOT.GetCountry.GetName]"
+
+# Spanish politics
+spain_politics.1.t: "เจ้าสาวของพระคริสต์"
+spain_politics.1.d: "[SCOPE.sCharacter('pedro_inguanzo_scope').GetFullName] อัครมุขนายกแห่งโตเลโดผู้มีความอนุรักษนิยมอย่างเหนียวแน่นได้มรณภาพลงแล้ว บัดนี้ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] มีโอกาสที่จะแต่งตั้งผู้สืบทอดตำแหน่งที่ยอมรับในอุดมการณ์ของฝ่ายอิซาเบลลาได้มากกว่า"
+spain_politics.1.f: ""ข้าพเจ้าอยากจะพูดว่า "ไปพ้นๆ ได้ก็ดี"" [SCOPE.sCharacter('name_a_scope').GetFirstNameNoFormatting] กล่าว "ข้าพเจ้าปรารถนาอย่างยิ่งที่จะเชื่อว่าสิ่งนี้จะเป็นประโยชน์ต่อพระราชินี แต่น่าเสียดายที่ยังมีคำถามค้างคาอยู่มากเกินไป"\n\n"อย่างนั้นหรือ?" [SCOPE.sCharacter('name_b_scope').GetFirstNameNoFormatting] เลิกคิ้วขึ้น รอบๆ เรือของพวกเขา แม่น้ำมันซานาเรสยังคงไหลเอื่อยอย่างสงบ [SCOPE.sCharacter('name_a_scope').GetFirstNameNoFormatting] เหวี่ยงเบ็ดตกปลาออกไป ตัวเบ็ดลอยเป็นเส้นโค้งใหญ่ก่อนจะดิ่งลงสู่ผืนน้ำ\n\n"ประการแรก พระสันตะปาปาคงไม่ยอมแน่ โรมนั้นเป็นมิตรกับพวกผู้อ้างสิทธิ์ ประการที่สอง... การขาดดุลของศาสนจักรไม่อาจโทษคนเพียงคนเดียวได้ การส่งคนที่มีความจงรักภักดีมาแทนที่อาจกระตุ้นให้เกิดการก่อจลาจลขึ้นอีก ขอพระผู้เป็นเจ้าทรงคุ้มครองเราด้วยเถิด""
+spain_politics.1.a: "อัครมุขนายกฝ่ายรัฐธรรมนูญนิยมจะสร้างประโยชน์ให้เราได้เป็นอย่างดี"
+spain_politics.1.b: "แต่งตั้งผู้สมัครที่มีท่าทีประนีประนอมมากกว่า"
+
+spain_politics.101.t: "ความเป็นใหญ่ของฝ่ายเสรีนิยม"
+spain_politics.101.d_1: "หลังจากการมรณภาพของอัครมุขนายกแห่งโตเลโดคนก่อน รัฐบาลของ [SCOPE.sCountry('spain_scope').GetName] ได้แต่งตั้งประธานวุฒิสภาผู้เป็นฝ่ายเสรีนิยมอย่างเหนียวแน่นอย่าง [SCOPE.sCharacter('spanish_archbishop_scope').GetFullName] ขึ้นดำรงตำแหน่งแทน การอนุมัติการแต่งตั้ง [SCOPE.sCharacter('spanish_archbishop_scope').GetHerHis] จะเป็นการยอมรับความชอบธรรมของ [SCOPE.sCharacter('spanish_queen_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('spanish_queen_scope').GetFirstName] ไปโดยปริยาย"
+spain_politics.101.d_2: "หลังจากการมรณภาพของอัครมุขนายกแห่งโตเลโดคนก่อน รัฐบาลของ [SCOPE.sCountry('spain_scope').GetName] ได้แต่งตั้งมุขนายกแห่งหมู่เกาะคะเนรีผู้เป็นฝ่ายเสรีนิยมสายกลางอย่าง [SCOPE.sCharacter('spanish_archbishop_scope').GetFullName] ขึ้นดำรงตำแหน่งแทน การอนุมัติการแต่งตั้ง [SCOPE.sCharacter('spanish_archbishop_scope').GetHerHis] จะเป็นการยอมรับความชอบธรรมของ [SCOPE.sCharacter('spanish_queen_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('spanish_queen_scope').GetFirstName] ไปโดยปริยาย"
+spain_politics.101.f: "ข้อพิพาทเรื่องการสืบราชบัลลังก์ [SCOPE.sCountry('spain_scope').GetAdjectiveNoFormatting] ได้สร้างความปวดเศียรเวียนเกล้าให้กับสันตะสำนักไม่น้อย พระเจ้าเฟอร์ดินานด์ที่ 7 ผู้ซึ่งตามคำเล่าลือทรงเป็นชาวคาทอลิกที่ดี ได้ทรงลงพระปรมาภิไธยในพระราชกฤษฎีกาที่อนุญาตให้เจ้าหญิงอิซาเบลลา พระราชธิดา ขึ้นครองราชย์ได้ เมื่อต้องเผชิญกับการก่อกบฏโดยพระปิตุลาของพระนาง ผู้สำเร็จราชการแทนพระองค์ของอิซาเบลลาจึงตัดสินใจเข้าร่วมกับฝ่ายเสรีนิยม ซึ่งเป็นกลุ่มที่มีท่าทีเย็นชาต่อศาสนจักรเป็นอย่างยิ่ง และด้วยเหตุนี้ ศาสนจักรจึงถูกบีบให้ต้องเลือก ระหว่างกบฏผู้เลื่อมใสในศรัทธา หรือพระราชินีผู้เป็นปฏิปักษ์?"
+spain_politics.101.a: "[SCOPE.sCountry('spain_scope').GetAdjective] [SCOPE.sCharacter('spanish_queen_scope').GetPrimaryRoleTitle] พระองค์นี้คือผู้อ้างสิทธิ์โดยมิชอบ [SCOPE.sCharacter('spanish_queen_scope').GetSheHe|U] ไม่มีสิทธิ์ในการแต่งตั้งอัครมุขนายก"
+spain_politics.101.b: "รัฐบาลของ [SCOPE.sCountry('spain_scope').GetNameNoFormatting] ได้พิสูจน์แล้วว่าไม่ได้เป็นปฏิปักษ์ จงรับรองการแต่งตั้งนี้"
+spain_politics.101.c: "ปฏิเสธการแต่งตั้ง และเรียกร้องให้มุขนายกประกาศประณามการแต่งตั้งดังกล่าว"
+
+spain_politics.2.t: "ธงทิวแห่งสาธารณรัฐ"
+spain_politics.2.d: "การล่มสลายของสถาบันกษัตริย์และการประกาศตั้ง [ROOT.GetCountry.GetName] ได้นำมาซึ่งคำถามที่ว่าสาธารณรัฐควรจะใช้ธงแบบใด ฝ่ายซ้ายประชาธิปไตยได้รวมตัวกันเพื่อสนับสนุนการเพิ่มแถบสีม่วง ซึ่งเป็นสัญลักษณ์ของกาสตีลและเลออนในประวัติศาสตร์"
+spain_politics.2.f: ""สาธารณรัฐให้ที่พักพิงแก่ทุกคน ธงนี้ก็เช่นกัน ซึ่งแสดงถึงสันติภาพและความร่วมมือของพลเมืองภายใต้การปกครองของกฎหมายที่ยุติธรรม มันยังมีความหมายยิ่งกว่านั้น: ความจริงประการใหม่ในประวัติศาสตร์ของสเปนที่ว่า การดำเนินการของรัฐไม่มีสิ่งจูงใจอื่นใดนอกจากผลประโยชน์ของประเทศชาติ และไม่มีกฎเกณฑ์อื่นใดนอกจากการเคารพต่อมโนธรรม เสรีภาพ และหยาดเหงื่อแรงงาน"\n\n— คณะประธานรัฐบาลเฉพาะกาลแห่งสาธารณรัฐ, 1931"
+spain_politics.2.a: "ธงของสาธารณรัฐจะเป็นธงสามสี @spa_republic_2_flag_small! #tooltippable;tooltip:[GetPlayer.GetTooltipTag],spa_republic_2_tt แดง เหลือง และม่วง#!"
+spain_politics.2.b: "ธงสามสี @spa_republic_3_flag_small! #tooltippable;tooltip:[GetPlayer.GetTooltipTag],spa_republic_3_tt แดง ขาว และม่วง#! จะเป็นการประกาศจุดยืนอันอาจหาญ"
+spain_politics.2.c: "ธงสองสี @spa_republic_1_flag_small! #tooltippable;tooltip:[GetPlayer.GetTooltipTag],spa_republic_1_tt เฉพาะกาล#! ควรจะถูกเปลี่ยนให้เป็นธงถาวร"
+
+spa_republic_1_tt: "$flag_texticon_blanks$\n\n@spa_republic_1_flag!"
+spa_republic_2_tt: "$flag_texticon_blanks$\n\n@spa_republic_2_flag!"
+spa_republic_3_tt: "$flag_texticon_blanks$\n\n@spa_republic_3_flag!"
+
+spain_provisional_flag_tt: "[ROOT.GetCountry.GetNameNoFlag] จะโบกสะบัดธงสองสี @spa_republic_1_flag_small! #tooltippable;tooltip:[GetPlayer.GetTooltipTag],spa_republic_1_ttเฉพาะกาล#!"
+spain_red_yellow_purple_tt: "[ROOT.GetCountry.GetNameNoFlag] จะโบกสะบัดธงสามสี @spa_republic_2_flag_small! #tooltippable;tooltip:[GetPlayer.GetTooltipTag],spa_republic_2_tt แดง เหลือง และม่วง#!"
+spain_red_white_purple_tt: "[ROOT.GetCountry.GetNameNoFlag] จะโบกสะบัดธงสามสี @spa_republic_3_flag_small! #tooltippable;tooltip:[GetPlayer.GetTooltipTag],spa_republic_3_tt แดง ขาว และม่วง#!"
+
+vallejo_devout_leader_tt: "[SCOPE.sCharacter('vallejo_scope').GetFullName] ประธานวุฒิสภาฝ่ายอุดมการณ์ [SCOPE.sCharacter('vallejo_scope').GetIdeology.GetName] จะได้รับการเลื่อนตำแหน่งเป็น [concept_leader] ของ [SCOPE.sCharacter('vallejo_scope').GetInterestGroup.GetName]"
+gamboa_devout_leader_tt: "[SCOPE.sCharacter('gamboa_scope').GetFullName] มุขนายกแห่งหมู่เกาะคะเนรีฝ่ายอุดมการณ์ [SCOPE.sCharacter('gamboa_scope').GetIdeology.GetName] จะได้รับการเลื่อนตำแหน่งเป็น [concept_leader] ของ [SCOPE.sCharacter('gamboa_scope').GetInterestGroup.GetName]"
+
+archbishop_resign_post_tt: "[SCOPE.sCharacter('spanish_archbishop_scope').GetFullName] จะถูกบีบให้วางมือจากการเมือง"
+
+appoint_cardinal: "แต่งตั้งพระคาร์ดินัล"
+appoint_cardinal_desc: "พระสันตะปาปาแห่งคริสตจักรโรมันคาทอลิกทรงมีสิทธิ์ในการแต่งตั้งมุขนายกให้เป็นพระคาร์ดินัล เพื่อทำหน้าที่เป็นที่ปรึกษาของพระสันตะปาปานอกเหนือจากบทบาทเดิมภายในศาสนจักร"
+
+modifier_pretender_archbishop: "อัครมุขนายกผู้อ้างสิทธิ์โดยมิชอบ"
+
+notification_pope_confirms_archbishop_of_toledo_name: "[SCOPE.sCountry('papacy_scope').GetRuler.GetPrimaryRoleTitle] รับรองอัครมุขนายกแห่งโตเลโด"
+notification_pope_confirms_archbishop_of_toledo_desc: "[SCOPE.sCountry('papacy_scope').GetRuler.GetPrimaryRoleTitle] ได้รับรองการแต่งตั้ง [SCOPE.sCharacter('spanish_archbishop_scope').GetFullName] เป็นอัครมุขนายกแห่งโตเลโดโดย [SCOPE.sCountry('spain_scope').GetRuler.GetFullName] ซึ่งเป็นการยอมรับความชอบธรรมของรัฐบาลของ [SCOPE.sCountry('spain_scope').GetHeir.GetPrimaryRoleTitle] [SCOPE.sCountry('spain_scope').GetHeir.GetFirstName] ไปโดยปริยาย"
+notification_pope_confirms_archbishop_of_toledo_effects_desc: "[concept_relations] ระหว่าง [SCOPE.sCountry('spain_scope').GetName] กับ [SCOPE.sCountry('papacy_scope').GetName] ได้พัฒนาดีขึ้น และ $concept_relations$ ระหว่าง [SCOPE.sCountry('carlist_spain_scope').GetName] กับ [SCOPE.sCountry('papacy_scope').GetNameNoFormatting] ตกต่ำลง"
+notification_pope_confirms_archbishop_of_toledo_tooltip: "#header $notification_pope_confirms_archbishop_of_toledo_name$#!\n$TOOLTIP_DELIMITER$\n$notification_pope_confirms_archbishop_of_toledo_desc$\n$notification_pope_confirms_archbishop_of_toledo_effects_desc$"
+
+notification_pope_rejects_archbishop_of_toledo_name: "[SCOPE.sCountry('papacy_scope').GetRuler.GetPrimaryRoleTitle] ปฏิเสธที่จะรับรองอัครมุขนายกแห่งโตเลโด"
+notification_pope_rejects_archbishop_of_toledo_desc: "[SCOPE.sCountry('papacy_scope').GetRuler.GetPrimaryRoleTitle] ได้ปฏิเสธที่จะรับรองการแต่งตั้ง [SCOPE.sCharacter('spanish_archbishop_scope').GetFullName] เป็นอัครมุขนายกแห่งโตเลโดโดย [SCOPE.sCountry('spain_scope').GetRuler.GetFullName] เพื่อให้สอดคล้องกับนโยบายของศาสนจักรโรมันคาทอลิกที่ไม่ยอมรับความชอบธรรมของ [SCOPE.sCountry('spain_scope').GetHeir.GetFullName] ในฐานะ [SCOPE.sCountry('spain_scope').GetHeir.GetPrimaryRoleTitle] แห่ง [SCOPE.sCountry('spain_scope').GetName]"
+notification_pope_rejects_archbishop_of_toledo_effects_desc: "[concept_relations] ระหว่าง [SCOPE.sCountry('spain_scope').GetName] กับ [SCOPE.sCountry('papacy_scope').GetName] แย่ลง และ $concept_relations$ ระหว่าง [SCOPE.sCountry('carlist_spain_scope').GetName] กับ [SCOPE.sCountry('papacy_scope').GetNameNoFormatting] ได้พัฒนาดีขึ้น"
+notification_pope_rejects_archbishop_of_toledo_tooltip: "#header $notification_pope_rejects_archbishop_of_toledo_name$#!\n$TOOLTIP_DELIMITER$\n$notification_pope_rejects_archbishop_of_toledo_desc$\n$notification_pope_rejects_archbishop_of_toledo_effects_desc$"
+
+notification_pope_super_rejects_archbishop_of_toledo_name: "[SCOPE.sCountry('papacy_scope').GetRuler.GetPrimaryRoleTitle] ปฏิเสธที่จะรับรองอัครมุขนายกแห่งโตเลโด"
+notification_pope_super_rejects_archbishop_of_toledo_desc: "[SCOPE.sCountry('papacy_scope').GetRuler.GetPrimaryRoleTitle] เพื่อให้สอดคล้องกับนโยบายของศาสนจักรโรมันคาทอลิกที่ไม่ยอมรับความชอบธรรมของ [SCOPE.sCountry('spain_scope').GetHeir.GetFullName] ในฐานะ [SCOPE.sCountry('spain_scope').GetHeir.GetPrimaryRoleTitle] แห่ง [SCOPE.sCountry('spain_scope').GetName] ได้เรียกร้องให้ [SCOPE.sCharacter('spanish_archbishop_scope').GetFullName] ประกาศปฏิเสธการแต่งตั้ง [SCOPE.sCharacter('spanish_archbishop_scope').GetHerHim] เป็นอัครมุขนายกแห่งโตเลโดโดย [SCOPE.sCountry('spain_scope').GetRuler.GetFullName] ส่งผลให้ [SCOPE.sCharacter('spanish_archbishop_scope').GetFullName] ต้องวางมือจากการเมือง"
+notification_pope_super_rejects_archbishop_of_toledo_effects_desc: "[concept_relations] ระหว่าง [SCOPE.sCountry('spain_scope').GetName] กับ [SCOPE.sCountry('papacy_scope').GetName] ย่ำแย่ลงอย่างมาก และ $concept_relations$ ระหว่าง [SCOPE.sCountry('carlist_spain_scope').GetName] กับ [SCOPE.sCountry('papacy_scope').GetNameNoFormatting] ได้พัฒนาดีขึ้น"
+notification_pope_super_rejects_archbishop_of_toledo_tooltip: "#header $notification_pope_super_rejects_archbishop_of_toledo_name$#!\n$TOOLTIP_DELIMITER$\n$notification_pope_super_rejects_archbishop_of_toledo_desc$\n$notification_pope_super_rejects_archbishop_of_toledo_effects_desc$"
+
+je_the_two_spains: "สเปนทั้งสองฝ่าย"
+je_the_two_spains_reason:1 "เมื่อเวลาผ่านไป #b แถบความคืบหน้า#! จะเอนเอียงไปทาง #tooltippable;tooltip:[GetPlayer.GetTooltipTag],two_spains_liberal_pivot_factors_tt [SCOPE.ScriptValue('two_spains_liberal_display')|%0o]#!/#tooltippable;tooltip:[GetPlayer.GetTooltipTag],two_spains_conservative_pivot_factors_tt [SCOPE.ScriptValue('two_spains_conservative_display')|%0u]#!\nเมื่อเวลาผ่านไป #b แถบความตึงเครียด#! จะเอนเอียงไปทาง #tooltippable;tooltip:[GetPlayer.GetTooltipTag],two_spains_tension_pivot_factors_tt [SCOPE.ScriptValue('two_spains_tension_pivot')|%0v]#!\nการมี #b ความตึงเครียด#! ในระดับสูงจะทำให้ [concept_activism] เพิ่มขึ้น และเพิ่มโอกาสในการเกิด [concept_coup]\n\n#italic "ณ ที่นี้คือครึ่งหนึ่งของสเปน มันตายด้วยน้ำมือของอีกครึ่งหนึ่ง"#!\n— มาเรียโน โฮเซ เด ลาร์รา\n\nนับตั้งแต่สงครามประกาศอิสรภาพ [ROOT.GetCountry.GetCustom('getNameIBEorSPA')] ต้องตกอยู่ท่ามกลางวงล้อแห่งการต่อสู้อันรุนแรงอยู่บ่อยครั้งระหว่าง "สเปนทั้งสองฝ่าย" ฝ่ายแรกจงรักภักดีต่อศาสนจักรและราชบัลลังก์ ส่วนฝ่ายที่สองเลื่อมใสในยุคภูมิปัญญาและรัฐธรรมนูญ ความเป็นปฏิปักษ์ที่ไม่อาจประนีประนอมได้ของทั้งสองฝ่าย ซึ่งเกิดจากโครงการเสรีนิยมที่ยังไม่พัฒนาเต็มที่ ได้ทำให้ระเบียบทางการเมืองต้องพึ่งพากองทัพมากกว่าหีบบัตรเลือกตั้ง หาก [ROOT.GetCountry.GetCustom('getNameIBEorSPANoFormatting')] ปรารถนาจะพบกับสันติภาพ เธอจักต้องเลือกวิสัยทัศน์ที่จะมากำหนดอนาคตของตนเอง"
+two_spains_liberal_pivot_factors_tt: "ค่านิยมฝ่ายเสรีนิยมรวม: [GetPlayer.MakeScope.ScriptValue('two_spains_liberal_pivot')|2v]  #indent_newline:3 \n[GetPlayer.MakeScope.GetScriptValueDesc('two_spains_liberal_pivot')]#!"
+two_spains_conservative_pivot_factors_tt: "ค่านิยมฝ่ายอนุรักษนิยมรวม: [GetPlayer.MakeScope.ScriptValue('two_spains_conservative_pivot')|2v]  #indent_newline:3 \n[GetPlayer.MakeScope.GetScriptValueDesc('two_spains_conservative_pivot')]#!"
+two_spains_tension_pivot_factors_tt: "ความตึงเครียดรวม: [GetPlayer.MakeScope.ScriptValue('two_spains_tension_pivot')|2v]  #indent_newline:3 \n[GetPlayer.MakeScope.GetScriptValueDesc('two_spains_tension_pivot')]#!"
+je_two_spains_progress_bar: "สเปนทั้งสองฝ่าย"
+je_two_spains_progress_bar_left_desc: "#v [GetPlayer.MakeScope.ScriptValue('two_spains_liberal_progress')|%]#!"
+je_two_spains_progress_bar_right_desc: "#v [GetPlayer.MakeScope.ScriptValue('two_spains_conservative_progress')|%]#!"
+je_two_spains_tension_bar: "สเปนทั้งสองฝ่าย - ความตึงเครียด"
+je_two_spains_tension_bar_desc: "ความตึงเครียด: #v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%]#! ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|1]/100)"
+two_spains_tension_over_50_tt: "#b ความตึงเครียด#! ระหว่าง #b $je_the_two_spains$#! มากกว่าหรือเท่ากับ #v 50#! (ปัจจุบันคือ [ROOT.GetCountry.MakeScope.Var('two_spains_tension_current_var').GetValue|v0])"
+has_had_successful_coup_whilst_conditions_are_fulfilled_tt: "มีการเกิด [concept_coup] ที่สำเร็จในขณะที่เงื่อนไขต่อไปนี้ครบถ้วน: #indent_newline:3 "
+
+rootgetname: "[ROOT.GetCountry.GetName]"
+rootgetname_noformatting: "[ROOT.GetCountry.GetNameNoFormatting]"
+
+not_has_carlist_war_tt: "เสร็จสิ้น #b $je_the_first_carlist_war$#!"
+
+je_the_two_spains_liberal_header: "#title จะสิ้นสุดลงด้วยชัยชนะของฝ่าย #b เสรีนิยม#! หาก:#!\n"
+je_the_two_spains_conservative_header: "#title จะสิ้นสุดลงด้วยชัยชนะของฝ่าย #b อนุรักษนิยม#! หาก:#!\n"
+je_the_two_spains_on_liberal_victory_header: "#title หากสิ้นสุดลงด้วยชัยชนะของฝ่าย #b เสรีนิยม#!:\n$EFFECT$"
+je_the_two_spains_on_conservative_victory_header: "#title หากสิ้นสุดลงด้วยชัยชนะ of ฝ่าย #b อนุรักษนิยม#!:\n$EFFECT$"
+spain_liberal_victory_values_tt: "ความคืบหน้าของฝ่าย #b เสรีนิยม#! ถึง #v 80%#! แล้ว"
+spain_conservative_victory_values_tt: "ความคืบหน้าของฝ่าย #b อนุรักษนิยม#! ถึง #v 80%#! แล้ว"
+
+modifier_spain_political_tensions: "ความตึงเครียดทางการเมือง"
+
+two_spains_progress_bar_moderating_factor_tt: "แนวโน้มพื้นฐานเอนเอียงไปทาง #tooltippable;tooltip:[GetPlayer.GetTooltipTag],two_spains_liberal_pivot_factors_tt [SCOPE.ScriptValue('two_spains_liberal_display')|%0o]#!/#tooltippable;tooltip:[GetPlayer.GetTooltipTag],two_spains_conservative_pivot_factors_tt [SCOPE.ScriptValue('two_spains_conservative_display')|%0u]#!"
+two_spains_tension_bar_moderating_factor_tt: "แนวโน้มพื้นฐานเอนเอียงไปทาง [SCOPE.ScriptValue('two_spains_tension_pivot')|%0v]"
+
+# Liberal drift factors
+TWO_SPAINS_INTELLIGENTSIA_CLOUT_TT: "[concept_clout] ของ [GetInterestGroupVariant('ig_intelligentsia',GetPlayer).GetName]"
+TWO_SPAINS_CONSERVATIVE_INTELLIGENTSIA_TT: "[concept_leader] ของ [GetInterestGroupVariant('ig_intelligentsia',GetPlayer).GetName] ที่มี [concept_ideology] แบบ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],conservative_ideologies_list_tt อนุรักษนิยม#! หรือ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],reactionary_ideologies_list_tt ปฏิกิริยา#!"
+TWO_SPAINS_TRADE_UNIONS_CLOUT_TT: "[concept_clout] ของ [GetInterestGroupVariant('ig_trade_unions',GetPlayer).GetName]"
+TWO_SPAINS_CONSERVATIVE_TRADE_UNIONS_TT: "[concept_leader] ของ [GetInterestGroupVariant('ig_trade_unions',GetPlayer).GetName] ที่มี [concept_ideology] แบบ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],conservative_ideologies_list_tt อนุรักษนิยม#! หรือ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],reactionary_ideologies_list_tt ปฏิกิริยา#!"
+TWO_SPAINS_LIBERAL_IGS_CLOUT_TT: "[concept_clout] ของ [Concept('concept_interest_group','$concept_interest_groups$')] อื่นๆ ที่มี [Concept('concept_leader', '$concept_leaders$')] แบบ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],liberal_ideologies_list_tt เสรีนิยม#! หรือ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],progressive_ideologies_list_tt ก้าวหน้า#!"
+TWO_SPAINS_ARMY_UNITS_LIBERAL_COMMANDERS_TT: "สัดส่วนของ [Concept('concept_unit','$concept_units$')] กองทัพบกทั้งหมดที่บัญชาการโดย [Concept('concept_commander','$concept_commanders$')] แบบ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],liberal_ideologies_list_tt เสรีนิยม#! หรือ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],progressive_ideologies_list_tt ก้าวหน้า#!"
+TWO_SPAINS_NAVY_UNITS_LIBERAL_COMMANDERS_TT: "สัดส่วนของ [Concept('concept_unit','$concept_units$')] กองทัพเรือทั้งหมดที่บัญชาการโดย [Concept('concept_commander','$concept_commanders$')] แบบ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],liberal_ideologies_list_tt เสรีนิยม#! หรือ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],progressive_ideologies_list_tt ก้าวหน้า#!"
+TWO_SPAINS_LIBERAL_MOVEMENTS_TT: "[Concept('concept_political_movement_support', '$concept_political_movement_support_short$')] ของ [Concept('concept_political_movement','$concept_political_movements$')] ฝ่าย #tooltippable;tooltip:[GetPlayer.GetTooltipTag],liberal_movements_list_tt เสรีนิยม#!"
+
+# Conservative drift factors
+TWO_SPAINS_LANDOWNERS_CLOUT_TT: "[concept_clout] ของ [GetInterestGroupVariant('ig_landowners',GetPlayer).GetName]"
+TWO_SPAINS_LIBERAL_LANDOWNERS_TT: "[concept_leader] ของ [GetInterestGroupVariant('ig_landowners',GetPlayer).GetName] ที่มี [concept_ideology] แบบ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],liberal_ideologies_list_tt เสรีนิยม#! หรือ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],progressive_ideologies_list_tt ก้าวหน้า#!"
+TWO_SPAINS_DEVOUT_CLOUT_TT: "[concept_clout] ของ [GetInterestGroupVariant('ig_devout',GetPlayer).GetName]"
+TWO_SPAINS_LIBERAL_DEVOUT_TT: "[concept_leader] ของ [GetInterestGroupVariant('ig_devout',GetPlayer).GetName] ที่มี [concept_ideology] แบบ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],liberal_ideologies_list_tt เสรีนิยม#! หรือ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],progressive_ideologies_list_tt ก้าวหน้า#!"
+TWO_SPAINS_CONSERVATIVE_IGS_CLOUT_TT: "[concept_clout] ของ [Concept('concept_interest_group','$concept_interest_groups$')] อื่นๆ ที่มี [Concept('concept_leader', '$concept_leaders$')] แบบ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],conservative_ideologies_list_tt อนุรักษนิยม#! หรือ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],reactionary_ideologies_list_tt ปฏิกิริยา#!"
+TWO_SPAINS_ARMY_UNITS_CONSERVATIVE_COMMANDERS_TT: "สัดส่วนของ [Concept('concept_unit','$concept_units$')] กองทัพบกทั้งหมดที่บัญชาการโดย [Concept('concept_commander','$concept_commanders$')] แบบ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],conservative_ideologies_list_tt อนุรักษนิยม#! หรือ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],reactionary_ideologies_list_tt ปฏิกิริยา#!"
+TWO_SPAINS_NAVY_UNITS_CONSERVATIVE_COMMANDERS_TT: "สัดส่วนของ [Concept('concept_unit','$concept_units$')] กองทัพเรือทั้งหมดที่บัญชาการโดย [Concept('concept_commander','$concept_commanders$')] แบบ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],conservative_ideologies_list_tt อนุรักษนิยม#! หรือ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],reactionary_ideologies_list_tt ปฏิกิริยา#!"
+TWO_SPAINS_CONSERVATIVE_MOVEMENTS_TT: "[Concept('concept_political_movement_support', '$concept_political_movement_support_short$')] ของ [Concept('concept_political_movement','$concept_political_movements$')] ฝ่าย #tooltippable;tooltip:[GetPlayer.GetTooltipTag],conservative_movements_list_tt อนุรักษนิยม#!"
+
+# Tension drift factors
+TWO_SPAINS_LEGITIMACY_TT: "[concept_legitimacy] ของ [concept_government]"
+TWO_SPAINS_RADICAL_FRACTION_TT: "[concept_turmoil] รวม"
+TWO_SPAINS_LOYALIST_FRACTION_TT: "[Concept('concept_loyalist', '$concept_loyalism$')] รวม"
+TWO_SPAINS_LIBERAL_MOVEMENTS_ACTIVISM_TT: "[Concept('concept_activism', '$concept_activism_short$')] ของ [Concept('concept_political_movement','$concept_political_movements$')] ฝ่าย #tooltippable;tooltip:[GetPlayer.GetTooltipTag],liberal_movements_list_tt เสรีนิยม#!"
+TWO_SPAINS_CONSERVATIVE_MOVEMENTS_ACTIVISM_TT: "[Concept('concept_activism', '$concept_activism_short$')] ของ [Concept('concept_political_movement','$concept_political_movements$')] ฝ่าย #tooltippable;tooltip:[GetPlayer.GetTooltipTag],conservative_movements_list_tt อนุรักษนิยม#!"
+TWO_SPAINS_CONSERVATIVE_IG_APPROVAL_TT: "[concept_approval] สุทธิของ [Concept('concept_interest_group','$concept_interest_groups$')] ฝ่าย #tooltippable;tooltip:[GetPlayer.GetTooltipTag],conservative_ideologies_list_tt อนุรักษนิยม#! หรือ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],reactionary_ideologies_list_tt ปฏิกิริยา#!"
+TWO_SPAINS_LIBERAL_IG_APPROVAL_TT: "[concept_approval] สุทธิของ [Concept('concept_interest_group','$concept_interest_groups$')] ฝ่าย #tooltippable;tooltip:[GetPlayer.GetTooltipTag],liberal_ideologies_list_tt เสรีนิยม#! หรือ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],progressive_ideologies_list_tt ก้าวหน้า#!"
+TWO_SPAINS_BASE_VALUE_TT: "ความตึงเครียดพื้นฐาน"
+
+leader_has_liberal_or_progressive_ideology_tt: "[concept_leader] มี [concept_ideology] แบบ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],liberal_ideologies_list_tt เสรีนิยม#! หรือ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],progressive_ideologies_list_tt ก้าวหน้า#! อย่างใดอย่างหนึ่ง"
+leader_has_conservative_or_reactionary_ideology_tt: "[concept_leader] มี [concept_ideology] แบบ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],conservative_ideologies_list_tt อนุรักษนิยม#! หรือ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],reactionary_ideologies_list_tt ปฏิกิริยา#! อย่างใดอย่างหนึ่ง"
+
+IBE_var: "#v $IBE$#!"
+SPA_var: "#v $SPA$#!"
+
+two_spains.1.t: "สเปนทั้งสองฝ่าย"
+two_spains.1.d_1: "นับตั้งแต่สงครามประกาศอิสรภาพ [ROOT.GetCountry.GetCustom('getNameIBEorSPA')] ต้องเผชิญกับการพลิกผันอย่างรุนแรงระหว่างการปฏิรูปและการต่อต้าน เมื่อ [ROOT.GetCountry.GetCustom('getNameIBEorSPANoFormatting')] ฝ่ายเสรีนิยมขึ้นครองบัลลังก์ [ROOT.GetCountry.GetCustom('getNameIBEorSPANoFormatting')] ฝ่ายอนุรักษนิยมจึงรวมกำลังเพื่อทำลายล้างมันอีกครา"
+two_spains.1.d_2: "นับตั้งแต่สงครามประกาศอิสรภาพ [ROOT.GetCountry.GetName] ต้องเผชิญกับการพลิกผันอย่างรุนแรงระหว่างการปฏิรูปและการต่อต้าน เมื่อ [ROOT.GetCountry.GetCustom('getNameIBEorSPANoFormatting')] ฝ่ายอนุรักษนิยมขึ้นครองบัลลังก์ [ROOT.GetCountry.GetCustom('getNameIBEorSPANoFormatting')] ฝ่ายเสรีนิยมจึงรวมกำลังเพื่อทำลายล้างมันอีกครา"
+two_spains.1.f: "Inกกระท่อมชายขอบเมืองบาร์เซโลนา หญิงสาวผู้มีมืออันพุพองกำลังพันด้ายขนสัตว์รอบแกนของเครื่องทอผ้า โรงงานต้องการผ้าห้าเมตรภายในสิ้นสัปดาห์นี้ และเมื่อโรงงานเรียกร้อง มันย่อมต้องได้ตามนั้น\n\nในอันดาลูซิอา ชายคนหนึ่งเหวี่ยงจอบลงบนผืนดินอันแห้งแล้ง แถวของคนนับร้อยยืนขนาบข้างเขาทั้งสองด้าน ไม่มีใครในหมู่พวกเขาที่จะได้รับรู้สิ่งใดมากไปกว่านี้อีกแล้ว\n\nภายนอกเต็นท์ทหารในโตเลโด นายทหารคนหนึ่งเดินตรวจแถวทหารเกณฑ์ ในหัวของเขาเต็มไปด้วยควันปืน ส่วนในหัวของพวกทหารเกณฑ์นั้นไม่มีสิ่งใดอยู่เลย เขารู้ดีว่าพวกเขาจำเป็นต้องเรียนรู้ วิธีการหาเสบียง วิธีการใช้กระสุนเพียงนัดเดียวให้คุ้มค่าเท่าสิบนัด หากจิตวิญญาณมีค่าเหนือกว่าวัตถุสิ่งของอย่างแท้จริง มันจักต้องได้รับการพิสูจน์ ณ ที่แห่งนี้"
+two_spains.1.a: "ราชบัลลังก์หรือรัฐสภา — อนาคตแบบใดจักมาถึง?"
+
+two_spains.2.t: "ผู้เปี่ยมด้วยอุดมการณ์อันแรงกล้า"
+two_spains.2.d: "จิตวิญญาณแห่งความเป็นเมืองและยุคภูมิปัญญาของ [ROOT.GetCountry.GetCustom('getSpainName')] ได้รับชัยชนะเหนือ [ROOT.GetCountry.GetCustom('getSpainNameNoFormatting')] แห่งราชบัลลังก์และศาสนจักร ไม่ว่าอนาคตจะนำพาเราไปแห่งหนใด เราจักก้าวไปโดยไร้ซึ่งพันธนาการแห่งธรรมเนียมประเพณี"
+two_spains.2.f: ""โลกไม่เคยพานพบความอาจหาญอันสูงส่งปานนี้\nหรือเคยเห็นวันใดที่มีความกล้าหาญยิ่งกว่า\nเท่ากับวันที่เราสัมผัสได้ถึงเปลวเพลิงอันลุกโชน\nที่จุดชนวนความรักมาตุภูมิในใจของริเอโก\n\nเหล่าทหารกล้า มาตุภูมิเรียกหาเราสู่การรบพุ่ง\nขอให้เราสาบานเพื่อบ้านเมืองว่าจะพิชิตชัยหรือยอมตัวตาย"\n\n— เอวาริสโต เฟอร์นันเดซ เด ซาน มิเกล, #italic อิมโน เด ริเอโก#!"
+two_spains.2.a: "เสรีภาพ!"
+two_spains.2.b: "จิตวิญญาณของพันเอกริเอโกยังคงยืนหยัดอย่างทระนง"
+
+modifier_god_fatherland_fuero_king: "พระผู้เป็นเจ้า, มาตุภูมิ, ฟูเอโร, กษัตริย์"
+two_spains.3.t: "จิตวิญญาณแห่งดอน การ์โลส"
+two_spains.3.d: "จิตวิญญาณแห่งชนบทและขนบธรรมเนียมนิยมของ [ROOT.GetCountry.GetCustom('getSpainName')] ได้รับชัยชนะเหนือ [ROOT.GetCountry.GetCustom('getSpainNameNoFormatting')] แห่งยุคภูมิปัญญาและรัฐธรรมนูญ อนาคตอันไร้พระเจ้าที่เคยคิดว่าไม่อาจหลีกเลี่ยงได้ บัดนี้ถูกขับไล่ไปจากชายฝั่งของเราแล้ว"
+two_spains.3.f: ""มนุษย์รับรู้กฎแห่งระเบียบผ่านทางศาสนาคาทอลิก และระเบียบนี้ได้เข้าสู่สังคมผ่านทางมนุษย์ การไถ่บาปช่วยกู้คืนกฎเกณฑ์ที่เคยสูญเสียไปเพราะการบิดเบือนและความผิดบาปให้กลับคืนสู่โลกแห่งศีลธรรม หลักธรรมของคาทอลิกได้กลายเป็นเกณฑ์สำหรับวิทยาการ จริยศาสตร์ของคาทอลิกกลายเป็นแนวทางสำหรับการกระทำของมนุษย์ และการกุศลของคาทอลิกกลายเป็นมาตรฐานสำหรับความเมตตากรุณา มโนธรรมของมนุษย์ที่หลุดพ้นจากการกัดกร่อนของความหลงผิดและความบาป จึงได้รับความสว่างไสวภายใน เช่นเดียวกับความมืดมิดภายนอก และเมื่อได้รับการนำทางด้วยแสงสว่างจากเกณฑ์ทั้งสามประการนี้ มนุษย์จึงได้รับการฟื้นฟูกลับคืนสู่ความบรมสุขแห่งความไร้เดียงสาที่เคยสูญเสียไป"\n\n— ฮวน โดโนโซ กอร์เตส, #italic บทความว่าด้วยศาสนาคาทอลิก เสรีนิยม และสังคมนิยม#!"
+two_spains.3.a: "เพื่อพระผู้เป็นเจ้า, มาตุภูมิ, และกษัตริย์ เรายืนหยัดอย่างผู้พิชิต"
+two_spains.3.b: "วิวรณ์จักทำให้โลกกลับคืนสู่ความถูกต้องอีกครั้ง"
+modifier_the_world_made_right_again: "โลกที่กลับคืนสู่ความถูกต้อง"
+modifier_shepherds_of_revelation: "ผู้เลี้ยงแกะแห่งวิวรณ์"
+modifier_libertad_igualdad_fraternidad: "เสรีภาพ, เสมอภาค, ภราดรภาพ"
+modifier_libertad_igualdad_fraternidad_no_voting: "$modifier_libertad_igualdad_fraternidad$"
+modifier_republican_spirit: "จิตวิญญาณแห่งสาธารณรัฐ"
+
+two_spains_military_liberal_ideologies_tt: "[Concept('concept_commander','$concept_commanders$')] จะมีโอกาสมากขึ้นที่จะมี [Concept('concept_ideology','$concept_ideologies$')] แบบเสรีนิยมและหัวรุนแรง"
+
+TWO_SPAINS_TENSION: "ความตึงเครียดระหว่าง #v $je_the_two_spains$#!"
+
+two_spains_liberal_ideologies_tt: "[Concept('concept_interest_group', '$concept_interest_groups$')] ทั้งหมดจะมีโอกาสสูงขึ้นในการเลือก [Concept('concept_leader', '$concept_leaders$')] แบบเสรีนิยมและหัวรุนแรง"
+two_spains_conservative_ideologies_tt: "[Concept('concept_interest_group', '$concept_interest_groups$')] ทั้งหมดจะมีโอกาสสูงขึ้นในการเลือก [Concept('concept_leader', '$concept_leaders$')] แบบอนุรักษนิยมและปฏิกิริยา"
+
+spain_current_ruler_abdicates_tt: "[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetFirstName] จะถูกบีบให้สละราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+spain_current_ruler_abdicates_owner_scope_tt: "[Character.GetCountry.GetRuler.GetPrimaryRoleTitle] [Character.GetCountry.GetRuler.GetFirstName] จะถูกบีบให้สละราชบัลลังก์ [Character.GetCountry.GetAdjective]"
+
+two_spains.4.t_1: "การปฏิวัติอันรุ่งโรจน์"
+two_spains.4.t_2: "การคืนสู่เหย้าของราชบัลลังก์"
+two_spains.4.d_1: "ความพยายามของ [SCOPE.sCharacter('golpista_general').GetPrimaryRoleTitle] [SCOPE.sCharacter('golpista_general').GetFullName] ส่งผลให้ราชวงศ์ [SCOPE.sCharacter('deposed_spanish_monarch').GetLastName] ที่ไม่เป็นที่นิยมถูกกวาดล้างพ้นจากอำนาจ เมื่อราชบัลลังก์ [ROOT.GetCountry.GetAdjective] ว่างลง คณะผู้สำเร็จราชการแทนพระองค์จึงได้รับการจัดตั้งขึ้นภายใต้ [ROOT.GetCountry.GetRuler.GetFullName] เพื่อกำหนดอนาคตของราชบัลลังก์"
+two_spains.4.d_2: "ความพยายามของ [SCOPE.sCharacter('golpista_general').GetCustom('getGeneralAdmiral')] [SCOPE.sCharacter('golpista_general').GetFullName] ส่งผลให้ราชวงศ์ [SCOPE.sCharacter('deposed_spanish_monarch').GetLastName] ที่ไม่เป็นที่นิยมถูกกวาดล้างพ้นจากอำนาจ เมื่อราชบัลลังก์ [ROOT.GetCountry.GetAdjective] ว่างลง คณะผู้สำเร็จราชการแทนพระองค์จึงได้รับการจัดตั้งขึ้นเพื่อกำหนดอนาคตของราชบัลลังก์"
+two_spains.4.f: ""นี่คือสิ่งที่เกิดขึ้นรึ? เราได้สาธารณรัฐมาแล้วใช่ไหม?"\n\nฟรานซิสโกมองขึ้นไปยังหน้าต่างที่เปิดอยู่ เฝ้ามองอาลักษณ์ผู้มีใบหน้าซีดเซียวที่ยื่นหน้าออกมา กลิ่นของน้ำหมึกและขี้ผึ้งเทียนลอยตามหลังเขาออกมา\n\n"ยังไม่ใช่ตอนนี้ แต่ในไม่ช้าแน่" เขาตอบ "เรายังมีหวัง! ซึ่งนั่นเป็นสิ่งที่เราไม่กล้าแม้แต่จะพูดถึงเมื่อสัปดาห์ก่อน!""
+two_spains.4.a: "และตอนนี้ ถึงเวลาปกครองบ้านเมือง"
+
+guillermo_von_hohenzollern_tt: "เจ้าชายแห่งโฮเอ็นท์ซ็อลเลิร์นฝ่ายอุดมการณ์ [GetIdeology('ideology_moderate').GetName] สมาชิกกลุ่ม [GetInterestGroupVariant('ig_armed_forces',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective] ภายใต้พระนาม $Guillermo$ $von_Hohenzollern$"
+leopold_von_hohenzollern_tt: "เจ้าชายแห่งโฮเอ็นท์ซ็อลเลิร์นฝ่ายอุดมการณ์ [GetIdeology('ideology_moderate').GetName] สมาชิกกลุ่ม [GetInterestGroupVariant('ig_armed_forces',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective] ภายใต้พระนาม $Leopold$ $von_Hohenzollern$"
+victor_de_savoy_tt: "เจ้าชายแห่งซาวอยฝ่ายอุดมการณ์ [GetIdeology('ideology_reformer').GetName] สมาชิกกลุ่ม [GetInterestGroupVariant('ig_intelligentsia',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective] ภายใต้พระนาม $VI_ctor$ $Savoy$"
+amadeo_de_savoy_tt: "$Amadeo$ $Savoy$ ผู้เป็นสมาชิกฝ่ายอุดมการณ์ [GetIdeology('ideology_reformer').GetName] ของกลุ่ม [GetInterestGroupVariant('ig_intelligentsia',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+maria_luisa_i_tt: "$Maria_Luisa$ $de_Borbon$ ผู้เป็นสมาชิกฝ่ายอุดมการณ์ [GetIdeology('ideology_moderate').GetName] ของกลุ่ม [GetInterestGroupVariant('ig_intelligentsia',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+isabel_iii_tt: "$Isabel$ $de_Borbon$ ผู้เป็นสมาชิกฝ่ายอุดมการณ์ [GetIdeology('ideology_moderate').GetName] ของกลุ่ม [GetInterestGroupVariant('ig_petty_bourgeoisie',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+alfonso_xii_tt: "$Alfonso$ $de_Borbon$ ผู้เป็นสมาชิกฝ่ายอุดมการณ์ [GetIdeology('ideology_moderate').GetName] ของกลุ่ม [GetInterestGroupVariant('ig_landowners',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+alfonso_xiii_tt: "$Alfonso$ $de_Borbon$ ผู้เป็นสมาชิกฝ่ายอุดมการณ์ [GetIdeology('ideology_royalist').GetName] ของกลุ่ม [GetInterestGroupVariant('ig_armed_forces',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+juan_de_borbon_tt: "$Juan$ $de_Borbon$ ผู้เป็นสมาชิกฝ่ายอุดมการณ์ [GetIdeology('ideology_moderate').GetName] ของกลุ่ม [GetInterestGroupVariant('ig_armed_forces',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+napoleon_bonaparte_tt: "เจ้าชายฝ่ายอุดมการณ์ [GetIdeology('ideology_bonapartist').GetName] สมาชิกกลุ่ม [GetInterestGroupVariant('ig_petty_bourgeoisie',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective] ภายใต้พระนาม $NapoleO_n$ $Bonaparte$"
+carlos_vi_tt: "$Carlos$ $de_BorbO_n_Anjou$ ผู้เป็นสมาชิกฝ่ายอุดมการณ์ [GetIdeology('ideology_carlist').GetName] ของกลุ่ม [GetInterestGroupVariant('ig_armed_forces',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+juan_iii_tt: "$Juan$ $de_Borbon$ ผู้เป็นสมาชิกฝ่ายอุดมการณ์ [GetIdeology('ideology_carlist').GetName] ของกลุ่ม [GetInterestGroupVariant('ig_devout',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+carlos_vii_tt: "$Carlos$ $de_BorbO_n_Anjou$ ผู้เป็นสมาชิกฝ่ายอุดมการณ์ [GetIdeology('ideology_carlist').GetName] ของกลุ่ม [GetInterestGroupVariant('ig_armed_forces',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+jaime_iii_tt: "$Jaime$ $de_Borbon$ ผู้เป็นสมาชิกฝ่ายอุดมการณ์ [GetIdeology('ideology_carlist').GetName] ของกลุ่ม [GetInterestGroupVariant('ig_devout',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+alfonso_i_tt: "$Alfonso$ $de_Borbon$ ผู้เป็นสมาชิกฝ่ายอุดมการณ์ [GetIdeology('ideology_carlist').GetName] ของกลุ่ม [GetInterestGroupVariant('ig_devout',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+
+je_devorismo: "ยุคแห่งการกลืนกิน"
+je_devorismo_reason: "ชัยชนะอย่างเบ็ดเสร็จของฝ่ายเสรีนิยมในสงครามกลางเมืองโปรตุเกสได้ขับไล่พระเจ้ามิเกลผู้อ้างสิทธิ์ไปยังกรุงโรม และทำให้กลุ่มผู้สนับสนุนของพระองค์หมดสิ้นอิทธิพลในการเมืองภายในประเทศ ในเวลาต่อมา ฝ่าย [GetIdeology('ideology_cartist').GetName] ซึ่งเป็นกลุ่มหลักของฝ่ายเสรีนิยม ได้เริ่มสร้างความมั่นคงให้กับการผูกขาดอำนาจของตน รวมถึงการเข้าถึงคลังหลวงของ [ROOT.GetCountry.GetAdjective] ได้อย่างไม่มีสิ่งใดขัดขวาง\n\nในช่วงปีที่ผ่านมา รัฐบาล $ideology_cartist$ ได้เริ่มโครงการขนาดใหญ่ในการขายทรัพย์สินของชาติให้แก่บรรดานักลงทุนเอกชน ซึ่งเป็นนโยบายที่กลุ่มผู้จงเกลียดจงชังขนานนามว่า "เดโวริสโม" (Devorismo) หรือ "ลัทธิกลืนกิน" การแปรรูปเป็นเอกชนเหล่านี้ นอกเหนือจากจะไม่ได้ช่วยบรรเทาหนี้สินจำนวนมหาศาลของ [ROOT.GetCountry.GetNameNoFormatting] ได้อย่างมีนัยสำคัญแล้ว ยังส่งผลให้ทรัพย์สินไปกระจุกตัวอยู่ในมือของกลุ่มผู้สนับสนุนฝ่ายเสรีนิยมที่ร่ำรวย และส่งผลให้เกิดการแบ่งแยกในหมู่ฝ่ายเสรีนิยม [ROOT.GetCountry.GetAdjectiveNoFormatting] ที่ทวีความรุนแรงและกว้างขวางขึ้นเรื่อยๆ ในแต่ละวัน"
+
+je_devorismo_cartist_header: "#title จะสิ้นสุดลงด้วยชัยชนะของฝ่าย #b คาร์ทิสต์#! หาก:#!\n"
+je_devorismo_constitutionalist_header: "#title จะสิ้นสุดลงด้วยชัยชนะของฝ่าย #b รัฐธรรมนูญนิยม#! หาก:#!\n"
+je_devorismo_on_cartist_victory_header: "#title หากสิ้นสุดลงด้วยชัยชนะของฝ่าย #b คาร์ทิสต์#!:\n$EFFECT$"
+je_devorismo_on_constitutionalist_victory_header: "#title หากสิ้นสุดลงด้วยชัยชนะของฝ่าย #b รัฐธรรมนูญนิยม#!:\n$EFFECT$"
+
+all_privatisable_buildings_have_been_privatised_tt: "มากกว่า [GetPlayer.MakeScope.ScriptValue('je_devorismo_privatisation_target')|v0%] ของ [Concept('concept_building_level','$concept_building_levels_short$')] ของ [Concept('concept_building', '$concept_buildings$')] ที่มีสิทธิ์ได้รับการ [Concept('concept_privatize', '$concept_privatization$')] ถูก $concept_privatized$ แล้ว"
+
+modifier_devorismo: "เดโวริสโม (Devorismo)"
+
+devorismo.1.t: "คำมั่นสัญญาที่สัมฤทธิ์ผล"
+devorismo.1.d: "แม้จะมีถ้อยคำเคลือบแคลงจากฝ่ายค้านหัวรุนแรง แต่รัฐบาลของ [SCOPE.sCharacter('pm_scope').GetLastName] ก็สามารถบรรลุผลงานอันยิ่งใหญ่ในการชำระหนี้สินของ [ROOT.GetCountry.GetName] ได้สำเร็จ ชัยชนะของ "เดโวริสโม" อาจบดบังการทุจริตอันน่ารังเกียจของมันได้ในสักวันหนึ่ง"
+devorismo.1.f: "รัฐมนตรีว่าการกระทรวงการคลังก้าวขึ้นสู่โพเดียมและกวาดสายตาไปทั่วห้องประชุม เขาบอกได้ในพริบตาว่าใครจะเป็นมิตร และใครที่จะไม่เป็นเช่นนั้น มีผู้แทนกี่คนที่มาจากภูมิภาคที่ที่ดินสาธารณะถูกขายให้แก่บรรดานักลงทุนที่เป็นพันธมิตรของเขา? มีกี่คนที่ต้องเผชิญกับฎีกาจากชายหญิงผู้สิ้นหวังที่บัดนี้ต้องจ่ายเงินซื้อฟืน? ไม่ใช่ส่วนใหญ่ และนั่นคือสิ่งเดียวที่สำคัญ\n\n"หน้าที่ประการแรกของรัฐบาล" เขากล่าว "คือการก้าวเดินบนเส้นทางแห่งการบริหารจัดการเศรษฐกิจ และเราได้เดินบนเส้นทางนี้อย่างตรงไปตรงมาตามที่คาดการณ์ไว้...""
+devorismo.1.a: "ผลลัพธ์ย่อมสร้างความชอบธรรมให้แก่หนทางที่เลือก"
+devorismo.1.b: "อุดมการณ์ของฝ่าย [GetIdeology('ideology_cartist').GetName] ได้รับชัยชนะอีกครา"
+
+devorismo.2.t_dummy: "การปฏิวัติเดือน[SCOPE.GetRootScope.GetCountry.GetCustom('getCurrentMonthName')]"
+devorismo.2.t: "การปฏิวัติเดือน[SCOPE.GetRootScope.GetCountry.GetCustom('getPortugalRevolutionMonthName')]"
+devorismo.2.d: "การใช้อำนาจในทางมิชอบของรัฐบาล "กลุ่มกลืนกิน" กลายเป็นสิ่งที่ไม่สามารถเพิกเฉยได้อีกต่อไป มวลชนแห่ง [ROOT.GetCountry.GetCapital.GetCityHubName] และกองกำลังพิทักษ์ชาติได้หลั่งไหลไปยังรัฐสภา (Cortes Geraes) เพื่อเรียกร้องให้ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetFullName] ส่งมอบอำนาจให้แก่ฝ่ายค้าน"
+devorismo.2.f: ""เรากำลังอยู่บนรุ่งอรุณแห่งสงครามกลางเมือง ในวันพรุ่งนี้ ท่านใต้เท้าจักบัญชาการกองทัพของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ส่วนข้าพเจ้าจักบัญชาการกองทัพของสาธารณรัฐ หากดาบแห่งโบซัสต้องเข้าห้ำหั่นกับดาบแห่งอัสเซเซรา มิตรภาพและความเคารพของข้าพเจ้าที่มีต่อท่านใต้เท้าจะไม่สั่นคลอนเลยแม้แต่น้อย"\n\n— มานูเอล ดา ซิลวา ปาสโซส, ถึง มาร์ควิสแห่งซา ดา บันเดรา"
+devorismo.2.a: "กฎบัตรได้หมดวาระของมันแล้ว — ขอรัฐธรรมนูญทรงเจริญ!"
+devorismo.2.b: "พวกเขาจะไม่มีวันพาเรากลับไปสู่ความอนาธิปไตย!"
+
+modifier_september_revolution_radicalism: "กลุ่มก้าวหน้าหัวรุนแรง"
+
+devorismo.3.t: "กามิโลสคลับ (The Camilos Club)"
+devorismo.3.d: "[SCOPE.sCharacter('intelligentsia_ig_char').GetFullName], [SCOPE.sCharacter('trade_unions_ig_char').GetFullName] และกลุ่มนักการเมืองฝ่ายซ้ายคนอื่นๆ ได้จัดตั้งสมาคมเพื่อหารือเกี่ยวกับแนวทางการปฏิรูปขั้นรุนแรงใน [ROOT.GetCountry.GetName] สมาชิกของรัฐบาลชุดปัจจุบันได้ประณามว่าสมาคมนี้เป็นกบฏสมคบคิด และเรียกร้องให้มีการบังคับปิดตัวลง"
+devorismo.3.f: ""เป็นไปได้อย่างไรที่คนคนหนึ่งจะเป็นทั้งผู้รักชาติและผู้ทรยศได้พร้อมกัน?"\n\nอันโตนิโอเอื้อมมือไปดึงมู่ลี่ปิดลง เขาหันกลับมามองชายที่นั่งตรงข้ามโต๊ะแล้วลดเสียงต่ำลง\n\n"ตราบใดที่ดอม มิเกล ยังคงอยู่บนราชบัลลังก์" เขาเริ่มกล่าว "ผู้ที่ต่อสู้กับพระองค์ย่อมเป็นผู้รักชาติ เขาจะทำลายสิ่งใดก็ได้เพราะนั่นเป็นเพียงหนทางสู่จุดหมาย แต่หากพระองค์ทรงแต่งตั้งฝ่ายเสรีนิยมเข้าร่วมคณะรัฐมนตรีเล่า? อา... บัดนี้ราชอาณาจักรก็กลายเป็นสิ่งที่มีค่าควรแก่การปกป้อง และทุกคนที่ยังคงต่อสู้ต่อไปก็จะกลายเป็นผู้ทรยศ การครองราชบัลลังก์ทำให้พวกเราทุกคนกลายเป็นพวกปฏิกิริยา""
+devorismo.3.a: "สั่งให้ปิดองค์กรนี้ในทันที"
+devorismo.3.b: "ครั้งหนึ่ง... พวกเราทุกคนต่างก็เคยเป็นนักปฏิวัติ"
+
+if_revolution_ongoing_tt: "หากมี [concept_revolution] กำลังดำเนินอยู่: #indent_newline:3 \n• จะเปิดใช้งานเหตุการณ์ #v $devorismo.2.t_dummy$#!"
+if_loans_paid_off_tt: "หาก [ROOT.GetCountry.GetName] มี [concept_gold_reserves] มากกว่า @money!#v 0.00#!: #indent_newline:3 \n• จะเปิดใช้งานเหตุการณ์ #v $devorismo.1.t$#!"
+if_nothing_left_to_privatise_tt: "หากมากกว่า [GetPlayer.MakeScope.ScriptValue('je_devorismo_privatisation_target')|v0%] ของ [Concept('concept_building', '$concept_buildings$')] ที่มีสิทธิ์ได้รับการแปรรูปถูก $concept_privatized$: #indent_newline:3 \n• จะเปิดใช้งานเหตุการณ์ #v $devorismo.5.t$#!"
+if_removed_cartists_tt: "หาก [ROOT.GetCountry.GetName] มี [Concept('concept_election', '$concept_election_voting_franchise$')] และไม่มี [Concept('concept_interest_group','$concept_interest_groups$')] ฝ่าย [GetIdeology('ideology_cartist').GetName] [concept_in_government]: #indent_newline:3 \n• จะเปิดใช้งานเหตุการณ์ #v $devorismo.6.t$#!"
+no_cartist_in_government_tt: "[SCOPE.gsInterestGroup('cartist_ig').GetName] ฝ่าย [GetIdeology('ideology_cartist').GetName] ต้อง #b ไม่#! [concept_in_government]"
+
+devorismo.4.t: "ข้ออ้างอันน่าเคลือบแคลง"
+devorismo.4.d: "เหตุเพลิงไหม้ที่อาคารคลังหลวงได้ทำลายเอกสารจำนวนมากที่เกี่ยวข้องกับรายจ่ายของรัฐบาล [SCOPE.sCharacter('prime_minister_scope').GetLastName] แม้จะไม่ทราบตัวผู้บงการที่แท้จริง แต่กลุ่มบุคคลฝ่ายค้านได้กล่าวหาว่ารัฐบาลเป็นผู้จัดฉากเหตุเพลิงไหม้ครั้งนี้เพื่อปกปิดการทุจริตของตน"
+devorismo.4.f: ""มันเป็นเพียงเรื่องบังเอิญอย่างแท้จริง—"\n"โศกนาฏกรรมสำหรับ #italic ทั้ง#! ประเทศชาติ—"\n"ขณะนี้กำลังอยู่ระหว่างการสืบสวน—"\n\nท่านรัฐมนตรีเงยหน้าขึ้นจากโลกแห่งการเขียนจดหมายอันพร่ามัวของเขา โดยถูกขัดจังหวะด้วยแสงไฟที่กะพริบขึ้นมาทันที เทียนไขเริ่มริบหรี่อีกครั้ง และแสงแดดยามเย็นก็ลับหายไปโดยสิ้นเชิง เขาหันไปหาคนรับใช้ที่อยู่ใกล้ที่สุดแล้วผายมือไปทางนั้น\n\n"พวกเขาต้องการให้ข้าพเจ้าอธิบายว่าเปลวเพลิงปะทุขึ้นที่นี่ได้อย่างไร จากสถานที่ทั้งหมดที่มีอยู่" เขาบ่นอุบ "พวกเขาต้องเข้าใจสิว่าไม่มีระบบกันไฟใดที่สมบูรณ์แบบ...""
+devorismo.4.a: "ทฤษฎีสมคบคิดอันไร้สาระ!"
+devorismo.4.b: "โยนความผิดให้รัฐมนตรีว่าการกระทรวงการคลัง"
+
+devorismo.5.t: "ถูกกัดกินจนหมดสิ้น"
+devorismo.5.d: "นโยบายของ "เดโวริสโม" ได้กลืนกินทรัพย์สินของชาติส่วนใหญ่ในอดีตของ [ROOT.GetCountry.GetName] ไปจนสิ้น ในขณะที่กระเป๋าเงินของบรรดานักการเมืองฝ่าย [GetIdeology('ideology_cartist').GetName] เต็มไปด้วยลาภยศเงินทอง แต่คลังหลวงของรัฐยังคงขัดสนเช่นเดิม"
+devorismo.5.f: ""ประเทศชาติและศาลสถิตยุติธรรมย่อมมีสิทธิ์ที่จะได้รับรู้ความจริงทั้งหมด และเนื่องจากความทุกข์ยากของเรานั้นหยั่งรากลึก จึงจำเป็นต้องเผยมันออกมาเพื่อให้ได้รับการแก้ไข ประเทศชาติต่างเหนื่อยหน่ายกับสงครามกลางเมืองและการต่อสู้อันนองเลือด ทรัพย์สินของเราถูกล้างผลาญโดยพวกแย่งชิงอำนาจ และหน้าที่ประการแรกของรัฐบาลคือการก้าวเดินบนเส้นทางแห่งการบริหารจัดการเศรษฐกิจ น่าเสียดายที่เส้นทางนี้ไม่ได้ถูกยึดมั่น: ความง่ายดายในการหาเงินผ่านการกู้ยืมได้สร้างความลุ่มหลงในระบบสินเชื่อ และความมหัศจรรย์ของมันก็ถูกกล่าวเกินจริงไปหลายคราในสภาแห่งนี้"\n\n— ฟรานซิสโก อันโตนิโอ เด กัมโปส"
+devorismo.5.a: "เราได้เดินบนเส้นทางนี้มาจนถึงจุดจบอันขมขื่นแล้ว"
+devorismo.5.b: "กรรมสิทธิ์ในทรัพย์สินส่วนบุคคลคือเป้าหมายในตัวเอง"
+
+devorismo.6.t: "พอทีกับการทำทาน"
+devorismo.6.d: "การจัดให้มีการเลือกตั้งโดยตรงและการปลดรัฐบาลฝ่าย [GetIdeology('ideology_cartist').GetName] ได้สร้างโอกาสในการเปลี่ยนกฎบัตรรัฐธรรมนูญ (Constitutional Charter) ปี 1826 ที่ไม่เป็นที่นิยม กลุ่ม [SCOPE.gsInterestGroup('septemberist_ig').GetName] ได้เรียกร้องให้มีรัฐธรรมนูญฉบับใหม่ที่ตราขึ้นด้วยวิถีทางประชาธิปไตย แทนที่จะเป็นพระบรมราชโองการ"
+devorismo.6.f: ""อะไรคือความแตกต่างระหว่างรัฐธรรมนูญที่ประทานลงมากับรัฐธรรมนูญที่ประชาชนตราขึ้นเอง? มันคือความแตกต่างระหว่างการทำทานกับการทำงานอย่างสุจริต ระหว่างวัยเยาว์กับวัยผู้ใหญ่ รัฐธรรมนูญแบบแรกแสดงให้เห็นว่าประเทศชาติเป็นเพียงข้าแผ่นดินขององค์อธิปัตย์ คอยอ้อนวอนขอเศษเสี้ยวแห่งความเมตตาอย่างนอบน้อม ส่วนแบบหลังหล่อหลอมให้ประเทศชาติสามารถกำหนดชะตาชีวิตของตนเอง เป็นสรีระที่องค์อธิปัตย์ทรงดำรงฐานะเป็นผู้แทน"\n\nเมื่อสิ้นสุดการปราศรัย ก็ตามมาด้วยเสียงขีดเขียนอย่างเร่งรีบจากปากกาของเลขานุการ เสียง "ควิก" อันน่าพึงพอใจเป็นสัญญาณว่ามันเสร็จสมบูรณ์\n\n"ดีมาก" ผู้พูดกล่าว "บัดนี้ เหลืออีกหกประเด็น...""
+devorismo.6.a: "ประชาชน [ROOT.GetCountry.GetAdjective] จักต้องได้รัฐธรรมนูญของพวกเขา!"
+devorismo.6.b: "ปัญหาของเราไม่ได้อยู่ที่ตัวระบบ แต่อยู่ที่กลุ่มผู้นำของมัน"
+
+sack_finance_minister_tt: "[SCOPE.sCharacter('finance_minister_scope').GetLastName] จะถูกบีบให้ลาออกจากรัฐบาล"
+
+no_coups_for_ten_years_smart_tt: "ต้อง #b ไม่#! มีการเกิด [concept_revolution] หรือ [concept_coup] ที่สำเร็จในช่วง #v 10 ปี#! ที่ผ่านมา (ปัจจุบันคือ [ROOT.GetCountry.MakeScope.Var('recent_coup_or_revolution_var').GetValue|v0])"
+no_coups_for_ten_years_tt: "ต้อง #b ไม่#! มีการเกิด [concept_revolution] หรือ [concept_coup] ที่สำเร็จในช่วง #v 10 ปี#! ที่ผ่านมา"
+no_coups_tt: "มีการเกิด [concept_revolution] หรือ [concept_coup] ที่สำเร็จ"
+
+modifier_untouched_camilos_club_ig: "กิจกรรมบ่อนทำลายที่ได้รับอนุญาต"
+modifier_untouched_camilos_club: "สมาคมรักชาติที่ได้รับการผ่อนปรน"
+modifier_shuttered_camilos_club: "สมาคมรักชาติที่ถูกปิดตัวลง"
+modifier_sacrificed_finance_minister: "รัฐมนตรีว่าการกระทรวงการคลังที่ถูกเซ่นสังเวย"
+modifier_burning_of_the_treasury: "เหตุวางเพลิงอันน่าสงสัย"
+modifier_legacy_of_the_liberal_wars: "ข้อตกลงยอมจำนนแห่งเอโวรา มอนเต (Concession of Évora Monte)"
+modifier_replaced_charter_of_1826: "ฝ่ายรัฐธรรมนูญนิยมผู้มีชัย"
+modifier_amended_charter_of_1826: "กฎบัตรรัฐธรรมนูญที่ได้รับการแก้ไข"
+modifier_portugal_great_retreat: "การปฏิภูมิที่สูญเปล่า"
+modifier_portugal_great_retreat_positive: "กฎบัตรที่ได้รับการพิทักษ์"
+modifier_wreckage_of_devorismo: "ซากปรักหักพังของเดโวริสโม"
+modifier_restorers_of_morality: "ผู้ฟื้นฟูศีลธรรม"
+modifier_financial_prudence: "ความรอบคอบทางการคลัง"
+modifier_wreckage_of_devorismo_half_dummy: "$modifier_wreckage_of_devorismo$"
+modifier_banishment_law_repealed: "ยกเลิกกฎหมายเนรเทศ"
+modifier_wreckage_of_devorismo_country: "ซากปรักหักพังของเดโวริสโม"
+
+JANUARY: "มกราคม"
+FEBRUARY: "กุมภาพันธ์"
+MARCH: "มีนาคม"
+APRIL: "เมษายน"
+JUNE: "มิถุนายน"
+JULY: "กรกฎาคม"
+AUGUST: "สิงหาคม"
+SEPTEMBER: "กันยายน"
+OCTOBER: "ตุลาคม"
+NOVEMBER: "พฤศจิกายน"
+DECEMBER: "ธันวาคม"
+
+januarist_party: "พรรคมกราคม (Januarist)"
+februarist_party: "พรรคกุมภาพันธ์ (Februarist)"
+marchist_party: "พรรคมีนาคม (Marchist)"
+aprilist_party: "พรรคเมษายน (Aprilist)"
+mayist_party: "พรรคพฤษภาคม (Maian)"
+junist_party: "พรรคมิถุนายน (Junist)"
+julian_party: "พรรคกรกฎาคม (Julian)"
+augustine_party: "พรรคสิงหาคม (Augustine)"
+septemberist_party: "พรรคกันยายน (Septemberist)"
+octoberist_party: "พรรคตุลาคม (Octoberist)"
+novemberist_party: "พรรคพฤศจิกายน (Novemberist)"
+decemberist_party: "พรรคธันวาคม (Decemberist)"
+
+decision_revoke_banishment_law: "ยกเลิกกฎหมายเนรเทศ"
+decision_revoke_banishment_law_desc: "ในปี 1834 เพื่อตอบโต้การที่พระเจ้ามิเกลผู้ถูกถอดถอนทรงประกาศยกเลิกการยอมจำนนในสงครามเสรีนิยม สมเด็จพระราชินีนาถมารีอาที่ 2 จึงทรงตราพระราชบัญญัติเนรเทศพระองค์และผู้สืบเชื้อสายออกจากโปรตุเกสตลอดกาล เมื่อมีรัฐบาลที่มีใจฝักใฝ่ในอุดมการณ์ของพระเจ้ามิเกลผู้ถูกถอดถอน เราอาจยกเลิกพระราชบัญญัติตัวนี้และยินดีต้อนรับพระองค์กลับคืนสู่ชายฝั่งของเราได้"
+miguel_invited_back_tt: "#b $Miguel$ $de_Braganca$#! จะปรากฏตัวใน [ROOT.GetCountry.GetName] ในฐานะ [concept_agitator] ฝ่ายอุดมการณ์ [GetIdeology('ideology_miguelist').GetName]"
+
+je_second_liberalism: "เสรีนิยมยุคที่สอง"
+je_second_liberalism_reason: "การปฏิวัติเสรีนิยมปี 1820 ได้นำพาเข้าสู่ยุคแห่งการปกครองภายใต้รัฐธรรมนูญใน [ROOT.GetCountry.GetName] ซึ่งเริ่มต้นสิ่งที่เรียกกันว่า "เสรีนิยมยุคแรก" แม้พระเจ้ามิเกลที่ 1 จะทรงสามารถฟื้นฟูระบอบสมบูรณาญาสิทธิราชย์ได้เป็นระยะเวลาสั้นๆ ทว่าการปราชัยของพระองค์ในสงครามเสรีนิยมและการเนรเทศในเวลาต่อมา ได้ทำให้การปกครองภายใต้รัฐธรรมนูญกลายเป็นความจริงที่ไม่อาจปฏิเสธได้\n\nแม้ในปัจจุบัน ทุกระดับของรัฐบาล [ROOT.GetCountry.GetAdjectiveNoFormatting] จะเต็มไปด้วยอดีตนักปฏิวัติ ตั้งแต่ฝ่ายสายกลางแนวคิด [GetIdeology('ideology_cartist').GetName] ไปจนถึงกลุ่มก้าวหน้าหัวรุนแรง แต่อัตลักษณ์ที่แน่ชัดของ "เสรีนิยมยุคที่สอง" นี้ยังคงไม่ชัดเจน ข้อตกลงประนีประนอมเพื่อสร้างเสถียรภาพของฝ่ายสายกลางจะได้รับชัยชนะ หรือจิตวิญญาณแห่งปี 1820 จะฟื้นคืนชีพกลับมาคำรามอีกครั้ง?"
+
+if_republic_instated_tt: "หาก [ROOT.GetCountry.GetNameNoFlag] ไม่มี [GetLawType('law_monarchy').GetName]: #indent_newline:3 \n• จะเปิดใช้งานเหตุการณ์ #v $second_liberalism.2.t$#!"
+if_miguelist_king_tt: "หากผู้อ้างสิทธิ์ฝ่ายอุดมการณ์ [GetIdeology('ideology_miguelist').GetName] ดำรงตำแหน่งเป็น [concept_ruler] ของ [ROOT.GetCountry.GetNameNoFlag]: #indent_newline:3 \n• จะเปิดใช้งานเหตุการณ์ #v $second_liberalism.3.t$#!"
+is_great_power_tt: "[ROOT.GetCountry.GetName] ได้กลายเป็น [concept_great_power]"
+
+miguelist_monarch_tt: "ผู้อ้างสิทธิ์ฝ่ายอุดมการณ์ [GetIdeology('ideology_miguelist').GetName] ดำรงตำแหน่งเป็น [concept_ruler] ของ [ROOT.GetCountry.GetName]"
+
+second_liberalism.1.t: "หลุดพ้นจากความมืดมิด"
+second_liberalism.1.d: "ความพยายามอันอาจหาญของราชบัลลังก์และรัฐสภา (Cortes) ได้สถาปนาให้ [ROOT.GetCountry.GetName] กลายเป็นประเทศที่ทันสมัยและเป็นเสรีนิยมอย่างสมบูรณ์ ระเบียบแห่งรัฐธรรมนูญได้รับชัยชนะเหนือทุกคนที่คิดจะท้าทายมัน"
+second_liberalism.1.f: "ควันหนาทึบลอยไปสะสมอยู่รอบเพดานของสโมสรนายทหาร เปลี่ยนแสงไฟจากตะเกียงให้กลายเป็นโทนสีแดงเรื่อ มันเป็นเวลาเกือบตีสองแล้ว และผู้ร่วมงานเลี้ยงทุกคนยกเว้นพวกที่เดนตายที่สุดต่างก็กลับไปยังห้องพักของตน ชายคนหนึ่งในเครื่องแบบนายพลนั่งอยู่ที่มุมห้อง รายล้อมไปด้วยคณะเสนาธิการของเขา และกำลังพูดคุยกับสาวรับใช้อย่างออกรสออกชาติ\n\n"มีคนโง่คนหนึ่งส่งจดหมายมาหาข้าพเจ้า" เขากล่าว "และมันแย่มาก เป็นการลบหลู่พระผู้เป็นเจ้า แต่ก็น่าขำอยู่ดี สุภาพบุรุษคนนั้นใช้ชื่อแฝง และดูเหมือนจะตั้งใจมั่นที่จะดึงข้าพเจ้าเข้าร่วมแผนการอันโง่เขลา ราวกับว่าข้าพเจ้าจะจับอาวุธขึ้นต่อต้านประเทศของตัวเองอย่างนั้นแหละ! เขาควรจะตามโลกให้ทันได้แล้ว""
+second_liberalism.1.a: "ขอรัฐธรรมนูญทรงเจริญ!"
+second_liberalism.1.b: "จิตวิญญาณแห่งวินติสโม (Vintismo) จะไม่มีวันตาย"
+
+second_liberalism.2.t: "เสียงเรียกอันสูงสุด"
+second_liberalism.2.d_1: "ด้วยการโค่นล้มสถาบันกษัตริย์ เราได้ทำให้ข้อตกลงประนีประนอมและการยอมจำนนของพวกกลุ่มรัฐธรรมนูญนิยมรุ่นเก่ากลายเป็นสิ่งล้าสมัย บัดนี้ [ROOT.GetCountry.GetName] จักมีรัฐบาลของประชาชน โดยประชาชน และเพื่อประชาชน"
+second_liberalism.2.d_2: "ชัยชนะของชนชั้นกรรมาชีพได้นำพายุคสมัยแห่งเสรีนิยมใน [ROOT.GetCountry.GetName] มาสู่จุดสิ้นสุด เราจะไม่ยอมจำนนให้กับรูปแบบการปกครองของชนชั้นนายทุนที่พยายามทำให้ดูสมบูรณ์แบบอีกต่อไป"
+second_liberalism.2.d_3: "การปกครองของศาสนจักรได้ยุติการทดลองระบอบรัฐธรรมนูญนิยมลงแล้ว [ROOT.GetCountry.GetName] จะไม่ถูกจำกัดความด้วยความขัดแย้งระหว่างเทวสิทธิ์กับกฎหมายของมนุษย์อีกต่อไป"
+second_liberalism.2.f: ""เมื่อใดที่การดำรงอยู่ของราชบัลลังก์กลายเป็นหัวข้อถกเถียงในที่สาธารณะ" ผู้ถูกเนรเทศกล่าว "มันก็ไม่อาจทำหน้าที่เป็นศูนย์รวมจิตใจได้อีกต่อไป แล้วมันจะมีเหตุผลอื่นใดให้ดำรงอยู่อีกเล่า?"\n\nท่านทูตพยักหน้าตามขณะที่เขาพูด "และตามคำพูดของท่าน นั่นคือสาเหตุที่มันล่มสลายลงใช่หรือไม่?"\n\n"มันเป็นเพียงอาการ ไม่ใช่เหตุผล ราชบัลลังก์ยอมจำนนซ้ำแล้วซ้ำเล่า การประนีประนอมกับฝ่ายเสรีนิยมคือความพยายามที่จมดิ่งสู่ความล้มเหลว รัฐธรรมนูญของพวกเขาริบเทวสิทธิ์ไปจากกษัตริย์ และทำให้กษัตริย์กลายเป็นเพียงเสมียนที่ได้รับเกียรติเท่านั้น" แต่ละคำที่หลุดออกมาจากปากของเขาเปี่ยมไปด้วยความขมขื่น "หากเพียงข้าพเจ้าได้เห็นมันเร็วกว่านี้""
+second_liberalism.2.a: "บทใหม่แห่งประวัติศาสตร์ได้เริ่มต้นขึ้นแล้ว"
+second_liberalism.2.b: "เสรีนิยมยุคที่สามกำลังรอคอยอยู่ตรงขอบฟ้า"
+
+second_liberalism.3.t: "ทวยราษฎร์และองค์ราชัน"
+second_liberalism.3.d: "การฟื้นฟูตำแหน่งของ [SCOPE.sCharacter('miguelist_claimant_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('miguelist_claimant_scope').GetFullName] กลับคืนสู่ราชบัลลังก์ [ROOT.GetCountry.GetAdjective] ถือเป็นความพ่ายแพ้อย่างสิ้นเชิงของโครงการรัฐธรรมนูญนิยม ราชบัลลังก์จะไม่จำเป็นต้องลดทอนอำนาจที่พระผู้เป็นเจ้าประทานมาอีกต่อไป"
+second_liberalism.3.f: ""ภายในเวลาไม่กี่เดือน จากมุมหนึ่งของราชอาณาจักรไปยังอีกมุมหนึ่ง จิตวิญญาณแห่งชาติได้ตื่นขึ้น ความเกลียดชังต่อหลักการปฏิวัติที่เด่นชัดที่สุดปรากฏขึ้นอย่างรุนแรง จนมีเพียงความเคารพต่อพระมหากรุณาธิคุณของพระราชบิดาผู้ทรงเกียรติของข้าพเจ้า ซึ่งชาติโปรตุเกสผู้ภักดีได้ถวายแด่พระองค์เท่านั้น ที่สามารถขัดขวางไม่ให้ประชาชนหลั่งเลือดสังเวยกลุ่มผู้สนับสนุนและค้ำจุนการปฏิวัติครั้งนั้นได้"\n\n— #italic แถลงการณ์ของพระบาทสมเด็จพระเจ้าอยู่หัวผู้ภักดีที่สุด พระเจ้ามิเกลของเรา#!"
+second_liberalism.3.a: "ความวิปริตของฝ่ายเสรีนิยมได้มาถึงจุดจบแล้ว"
+second_liberalism.3.b: "คนเราไม่อาจเพิกเฉยต่อปัจจุบันได้ง่ายๆ"
+
+je_portugal_regeneration: "การฟื้นฟูอันโชคดีของเรา"
+je_portugal_regeneration_reason: "#italic "เหนือรถม้าคือรถราง เหนือสิ่งนั้นคือรถจักร และเหนือสิ่งอื่นใดคือความก้าวหน้า"#!\n— ฟอนเตส เปเรย์รา เด เมโล\n\nมีผู้คนจำนวนมากที่มองว่า [ROOT.GetCountry.GetName] เป็นประเทศที่พ้นยุคสมัยอันรุ่งเรืองไปแล้ว และจะไม่มีวันเข้าใกล้ความรุ่งโรจน์ในยุคทองของตนได้อีก ความรู้สึกเสื่อมถอยนี้ทำให้นักการเมืองฝ่ายเสรีนิยม [ROOT.GetCountry.GetAdjectiveNoFormatting] ใฝ่ฝันถึง "การฟื้นฟู" (Regeneration) ซึ่งเป็นยุคสมัยแห่งการเปลี่ยนแปลงอย่างรวดเร็วที่จะฉุดดึงประเทศชาติให้หลุดพ้นจากความหยุดนิ่งและกู้คืนเกียรติยศในอดีตกลับมา\n\nการจัดตั้งระบอบการปกครองที่เป็นปึกแผ่นได้เปลี่ยนการฟื้นฟูที่ปรารถนามานานนี้จากอุดมคติให้กลายเป็นความจริง รัฐบาลได้นำเสนอแผนการปฏิรูปเชิงสถาบันอันทะเยอทะยาน หากเสร็จสิ้น แผนการเหล่านี้สัญญาว่าจะพลิกฟื้นความตกต่ำอันยาวนานของ [ROOT.GetCountry.GetNameNoFormatting] และสร้างรากฐานสำหรับระเบียบเสรีนิยมที่ไม่มีวันทำลายลงได้"
+je_portugal_regeneration_agriculture_complete_tt: "เสร็จสิ้น #v $je_portugal_regeneration_agriculture$#!"
+je_portugal_regeneration_public_works_tt: "เสร็จสิ้น #v $je_portugal_regeneration_public_works$#!"
+je_portugal_regeneration_institutions_tt: "เสร็จสิ้น #v $je_portugal_regeneration_institutions$#!"
+
+je_portugal_regeneration_agriculture: "การฟื้นฟู: ชนบท"
+je_portugal_regeneration_agriculture_reason: "$regeneration_shared_loc$\n\nลักษณะการเกษตรกรรมที่ไร้ประสิทธิภาพและล้าสมัยของ [ROOT.GetCountry.GetAdjectiveNoFormatting] เป็นอุปสรรคต่อการพัฒนามาอย่างยาวนาน ชนบทคือดินแดนแห่งนิคมขนาดใหญ่ของขุนนางและที่ดินของศาสนจักรที่ไร้ประสิทธิภาพ ซึ่งใช้เทคนิคที่ไม่มีการเปลี่ยนแปลงมานานหลายศตวรรษ หากต้องการให้การฟื้นฟูมาถึงชนบท มันจะต้องเกิดขึ้นควบคู่ไปกับการใช้เทคโนโลยีใหม่ๆ และรูปแบบการเป็นเจ้าของที่ดินที่มีความเป็นผู้ประกอบการมากขึ้น"
+
+je_portugal_regeneration_public_works: "การฟื้นฟู: สาธารณูปโภค"
+je_portugal_regeneration_public_works_reason: "$regeneration_shared_loc$\n\nแผ่นดินใหญ่ของ [ROOT.GetCountry.GetNameNoFormatting] เป็นดินแดนที่ทุรกันดารและมีประชากรเบาบาง โดยมีภูมิภาคที่โดดเดี่ยวและเส้นทางคมนาคมที่ยังไม่พัฒนาอยู่มากมาย เมื่อคำนึงถึงจักรวรรดิโพ้นทะเลของตน ปัญหาเรื่องการขนส่งจึงทวีความเร่งด่วนในระดับใหม่ โทรเลขและทางรถไฟถูกมองโดยบรรดานักการเมืองในยุคการฟื้นฟูว่าเป็นตัวแทนแห่งความก้าวหน้า เทคโนโลยีเหล่านี้จะผูกมัดประเทศชาติและจักรวรรดิเข้าด้วยกันอย่างแน่นแฟ้นยิ่งกว่าที่เคยเป็นมา"
+
+je_portugal_regeneration_institutions: "การฟื้นฟู: สถาบันระดับชาติ"
+je_portugal_regeneration_institutions_reason: "$regeneration_shared_loc$\n\nตัวรัฐเอง — ซึ่งเป็นกรอบการทำงานที่คอยบังคับใช้สัญญา จัดสรรงบประมาณ และรับประกันสภาพแวดล้อมที่มั่นคง — คือหัวใจสำคัญของโครงการฟื้นฟู การจะสร้างรัฐที่ทันสมัย จำเป็นต้องมีประชากรที่ทันสมัยเช่นกัน คือกลุ่มประชากรที่ได้รับการศึกษา มีความสามารถ และรักชาติ นักกฎหมาย เสมียน และนายทหารรุ่นใหม่จะก้าวเข้ามาเติมเต็มในระบบราชการ และสร้างสถาบันที่จำเป็นสำหรับการพัฒนาต่อไป"
+
+regeneration_shared_loc: "เป็นเวลาหลายปีที่นักการเมืองฝ่ายเสรีนิยม [ROOT.GetCountry.GetAdjective] ใฝ่ฝันถึง "การฟื้นฟู" (Regeneration) — โครงการอันทะเยอทะยานเพื่อสร้างโครงสร้างพื้นฐานทางกายภาพและกฎหมายที่จะทำหน้าที่เป็นรากฐานสำหรับการพัฒนาประเทศ เสถียรภาพทางการเมืองที่ค่อนข้างมั่นคงซึ่ง [ROOT.GetCountry.GetNameNoFormatting] บรรลุถึง ได้สร้างโอกาสในการทำให้การปฏิรูปมากมายเหล่านี้กลายเป็นความจริง"
+
+surplus_50_percent_of_the_time_tt: "[ROOT.GetCountry.GetNameNoFlag] มีดุลการคลังเป็นบวกมากกว่าครึ่งหนึ่งของเวลาที่ [concept_journal_entry] นี้เปิดใช้งาน (ปัจจุบันคือ [ROOT.GetCountry.MakeScope.Var('surplus_time_var').GetValue|v0]/[ROOT.GetCountry.MakeScope.Var('je_age_in_months_var').GetValue|v0] #v เดือน#!)"
+no_notable_miguelists_tt: "#b ไม่มี#! [concept_interest_group] ที่ไม่ใช่ [concept_marginalized] ใดที่มี [concept_leader] ซึ่งมี [concept_ideology] [GetIdeology('ideology_miguelist').GetName]"
+
+je_portugal_regeneration_tt: "เสร็จสิ้น #v $je_portugal_regeneration$#!"
+
+modifier_second_liberalism_over: "การล่มสลายของสถาบันกษัตริย์"
+modifier_traditionalism_over_conservatism: "ขนบธรรมเนียมนิยมเหนืออนุรักษนิยม"
+modifier_unabashed_reaction: "แนวคิดปฏิกิริยาอย่างเปิดเผย"
+
+portugal_regeneration.1.t: "จิตวิญญาณแห่งการฟื้นฟูประเทศ"
+portugal_regeneration.1.d: "อุดมคติของการ "ฟื้นฟูประเทศ" ครั้งใหญ่ซึ่งจะช่วยพลิกฟื้นความเสื่อมถอยอันยาวนานของ [ROOT.GetCountry.GetName] นั้น ได้ครอบงำแนวคิดเสรีนิยมของ [ROOT.GetCountry.GetAdjectiveNoFormatting] มาเป็นเวลานาน รัฐบาลของ [SCOPE.sCharacter('pm_scope').GetLastName] ได้อาศัยความนิยมที่มีอยู่ค่อนข้างมากนี้ ประกาศตนเป็นรัฐบาลแห่งการฟื้นฟูประเทศชุดแรก"
+portugal_regeneration.1.f: "“เกียรติยศและรางวัลจะมอบให้ตามผลงานความดีความชอบที่แท้จริง การประชาศึกษาจะทำให้เยาวชนมีคุณธรรมและระเบียบวินัย กองทัพจะเป็นเสาหลักอันมั่นคงของสันติภาพทั้งภายในและภายนอกประเทศ โดยอำนาจของกองทัพจะถูกถ่วงดุลด้วยการจัดตั้งกองกำลังทหารแห่งชาติที่อยู่ภายใต้การควบคุมของฝ่ายพลเรือน จำนวนเจ้าของที่ดินจะเพิ่มพูนขึ้น ชาวนาจะได้ชื่นชมดอกผลแห่งแรงกายของตน โรงงานต่างๆ จะจัดหาสินค้าที่จำเป็นต่อการอุปโภคบริโภคให้แก่สาธารณชน และจะช่วยสร้างงานให้แก่แรงงานจำนวนมากที่บัดนี้ต้องเหี่ยวเฉาไปด้วยความเกียจคร้านและความยากจน”\n\n—มานูเอล บอร์เกส การ์เนยโร, #italic โปรตุเกสที่ได้รับการฟื้นฟู#!"
+portugal_regeneration.1.a: "เพื่อประโยชน์สุขของประเทศชาติ"
+
+portugal_regeneration.2.t: "ในท้ายที่สุด"
+portugal_regeneration.2.d: "การฟื้นฟูประเทศได้นำพาความทันสมัยมาสู่ทุกแง่มุมของสังคม [ROOT.GetCountry.GetAdjective] หากในอดีตประเทศของเราเคยเสื่อมถอยลงจริง ความสำเร็จของเราในครานี้ก็ได้พิสูจน์แล้วว่าความเสื่อมถอยนั้นหาใช่สิ่งถาวรไม่"
+portugal_regeneration.2.f: "พื้นที่รอบเตียงผู้ป่วยเนืองแน่นไปด้วยหมู่ญาติ จนทำให้ฌเอาแทบจะมองไม่เห็นเส้นผมบนศีรษะของคุณปู่ น้ำเสียงของท่านที่เคยทุ้มกังวานกลับแหบเคร่าลงตามกาลเวลา ทว่าท่านยังคงพยายามเปล่งเสียงอย่างสุดความสามารถ และเหล่าผู้คนที่น้ำตาอาบแก้มต่างก็พากันเงียบเสียงเพื่อให้ได้ยินสิ่งที่ท่านพูด\n\n“...เมื่อยามฉันยังเยาว์ ฉันได้รบกับพวกฝรั่งเศส” ท่านกล่าว “และเมืองเอโวราก็ยังไม่มีแม้แต่ไฟถนน แต่บัดนี้เรามีรถไฟที่สามารถพาพวกเจ้าทุกคนมาหาฉันได้ ฉันจะทำสิ่งใดได้นอกจากขอบพระคุณพระผู้เป็นเจ้า ที่ทรงเลือกให้ฉันได้มาอยู่ ณ ที่แห่งนี้และเวลานี้ ท่ามกลางยุคสมัยทั้งปวง”"
+portugal_regeneration.2.a: "ขอให้ [ROOT.GetCountry.GetNameNoFormatting] ที่ได้รับการฟื้นฟูจงเจริญ!"
+portugal_regeneration.2.b: "วีรบุรุษของเราคือผู้ที่ใฝ่ฝันถึงโครงสร้างพื้นฐาน"
+
+portugal_regeneration.3.t: "บันไดสู่อิคารัส"
+portugal_regeneration.3.d: "ช่วงเวลาแห่งเสถียรภาพทางการเมืองและการคลังที่เอื้อให้เกิดโครงการฟื้นฟูประเทศอันทะเยอทะยานได้สิ้นสุดลงแล้ว [ROOT.GetCountry.GetName] ไม่อาจอยู่ในความฝันได้อีกต่อไป"
+portugal_regeneration.3.f: "มันจบสิ้นแล้ว ทุกสิ่งที่ท่านรัฐมนตรีได้ทุ่มเทแรงกายแรงใจ มาตรการทั้งหมดที่เขาใช้เวลาตลอดทศวรรษที่ผ่านมาค่อยๆ ร่างขึ้นอย่างพิถีพิถัน บางทีสถานะของประเทศอาจเกินกว่าจะเยียวยาได้ หรือบางทีมันอาจไร้ประโยชน์มาตั้งแต่ต้น และไม่มีสิ่งใดที่เขาจะทำได้เพื่อฟื้นฟูการทะยานขึ้นสู่ดวงตะวัน หรือที่แย่กว่านั้นคือ มันเป็นสิ่งที่มีทางแก้ไขได้อย่างสิ้นเชิง หากไม่ใช่เพราะอัตตาของพวกนายพลและคนเขลาคนอื่นๆ\n\nเขารู้ดีว่าเหล่านักวิชาการคงจะถกเถียงกันเรื่องนี้ไปอีกศตวรรษหน้า เขาจะต้องทนเห็นหนังสือเกี่ยวกับการฟื้นฟูประเทศที่ถูกล้มเลิกวางอยู่บนชั้น และต้องรู้สึกถึงความปรารถนาอันแรงกล้าที่จะดูว่าพวกเขาเขียนถึงเขาอย่างไร สิ่งใดเล่าที่พึงทำได้นอกจากหลั่งน้ำตา?"
+portugal_regeneration.3.a: "การอยู่รอดนั้นสำคัญเหนือสิ่งอื่นใด"
+
+portugal_regeneration.4.t: "สีสันแห่งความก้าวหน้า"
+portugal_regeneration.4.d: "การปฏิรูปเกษตรกรรมของการฟื้นฟูประเทศได้ช่วยเพิ่มผลิตผลและเปลี่ยนผ่านไปสู่ระบบกรรมสิทธิ์ที่มีความเป็นผู้ประกอบการมากขึ้น ในยามเก็บเกี่ยวบัดนี้จึงเคล้าไปด้วยเสียงอึกทึกของเครื่องจักรและกลุ่มควันอันมั่งคั่ง"
+portugal_regeneration.4.f: "“เอาล่ะ อันตอนียู บอกฉันทีซิว่าคุณได้สิ่งเหล่านี้มาได้อย่างไร?” มารีอากวาดมือของเธอไปทั่วห้องรับแขกเสาหินอ่อน ภาพวาดที่ประดับอยู่ตามฝาผนัง และบันไดไม้เนื้อแข็งอันสง่างาม\n\n“อา คุณจำไร่องุ่นของพ่อฉันได้ไหม? ฉันนำมันเข้าตลาดหุ้น และโชคดีมากที่ได้รับความสนใจจากกลุ่มนักลงทุนชาวอังกฤษ ภายในเวลาสองปี เงินของฉันก็เพิ่มขึ้นเป็นสองเท่า และภายในสี่ปี มันก็เพิ่มขึ้นอีกเป็นสองเท่า บัดนี้ฉันสามารถจ้างคนมาดูแลมันแทนฉันได้แล้ว และด้วยเวลาที่ฉันประหยัดได้...”\n\nนิ้วมือของเขาปัดผ่านหลังมือของเธออย่างแผ่วเบา และเธอรู้สึกได้ว่าใบหน้าของตนเริ่มร้อนผ่าว"
+portugal_regeneration.4.a: "ชนบทที่ไร้ความเปลี่ยนแปลงมาเนิ่นนาน บัดนี้ได้พบกับชีวิตใหม่"
+portugal_regeneration.4.b: "การฟื้นฟูประเทศช่วยยกระดับทุกสิ่งทุกอย่างที่มันย่างกรายไปถึง"
+
+portugal_regeneration.5.t: "หนึ่งพันไมล์"
+portugal_regeneration.5.d: "การฟื้นฟูประเทศได้นำพาทางรถไฟและโทรเลขมาสู่ทุกมณฑลของ [ROOT.GetCountry.GetName] การคมนาคมขนส่งที่แพร่หลายได้เปิดชุมชนที่เคยโดดเดี่ยวให้สามารถแลกเปลี่ยนสินค้าและข้อมูลข่าวสารได้อย่างเสรี"
+portugal_regeneration.5.f: "“เดือนก่อนฉันนั่งรถไฟไปโปร์ตูมาล่ะ”\n\nการ์ลุสหันไปหาเพื่อนบ้านของเขาด้วยสีหน้ากังขา ฟันขาวราวไข่มุกของมานูเอลส่องประกายผ่านคราบเหงื่อและฝุ่นอิฐ เขาดึงเกรียงออกมา แล้วปาดชั้นปูนลงบนจุดถัดไปบนกำแพง\n\n“จริงรึ?” การ์ลุสกล่าว “ค่าตั๋วราคาเท่าไหร่ล่ะ?”\n\n“อา เจ้าเห็นฉันเป็นเศรษฐีเงินล้านรึไง? ฉันเป็นพนักงานช่างไฟบนรถไฟต่างหาก!”"
+portugal_regeneration.5.a: "เราไม่จำเป็นต้องเป็นคนแปลกหน้าต่อกันอีกต่อไป"
+portugal_regeneration.5.b: "การเมืองทั้งมวลอาจสรุปเหลือเพียงเรื่องของการคมนาคมขนส่ง"
+
+portugal_regeneration.6.t: "ลงนามและร่วมลงนาม"
+portugal_regeneration.6.d: "การฟื้นฟูประเทศได้เปลี่ยนโฉมหน้าการบริหารราชการแผ่นดินของ [ROOT.GetCountry.GetAdjective] มีจำนวนนักเรียนเข้าเรียนในแต่ละปีสูงเป็นประวัติการณ์ และผู้สำเร็จการศึกษาจากมหาวิทยาลัยที่จบใหม่จำนวนมากได้กลายเป็นกำลังสำคัญให้แก่ทั้งวิสาหกิจเอกชนและระบบราชการของรัฐ"
+portugal_regeneration.6.f: "เหล่านักศึกษานั่งเรียงแถวอย่างเป็นระเบียบ หนังสือวางอยู่บนตัก สายตามองตรงไปข้างหน้า ไม่มีใครกล้าส่งเสียงแม้แต่น้อย ศาสตราจารย์กวาดสายตามองพวกเขา ก่อนจะเอ่ยปาก น้ำเสียงของเขาตั้งสะท้อนไปตามพื้นกระเบื้องและฝาผนังที่เต็มไปด้วยภาพวาดของอธิการบดีจากศตวรรษก่อน\n\n“จงอธิบายว่าความรับผิดชอบที่ระบุไว้ของสภากอร์เตสในรัฐธรรมนูญปี 1822 แตกต่างจากกฎบัตรรัฐธรรมนูญปี 1828 อย่างไร”\n\nทุกคนต่างเริ่มจรดปากกาลงบนหน้ากระดาษพร้อมกันราวกับนัดหมาย"
+portugal_regeneration.6.a: "ประชาชนของเราจะกลายเป็นผู้ที่มีอารยธรรมสูงส่งที่สุดในยุโรป"
+portugal_regeneration.6.b: "นักกฎหมายสำหรับทุกคน!"
+
+regeneration_begins_tt: "หากต้องการเสร็จสิ้น #b การฟื้นฟูประเทศ#! ให้สำเร็จ [ROOT.GetCountry.GetName] จะต้องรักษาดุลบัญชีให้เป็นบวกเป็นเวลามากกว่าครึ่งหนึ่งของช่วงเวลาที่ [concept_journal_entry] #v $je_portugal_regeneration$#! มีผลบังคับใช้ หรือต้องไม่มีหนี้สิน"
+
+modifier_failed_regeneration: "นักปฏิรูปผู้ถูกลิขิตให้ล้มเหลว"
+modifier_regenerated_portugal: "โปรตุเกสที่ได้รับการฟื้นฟู"
+modifier_regenerated_portugal_half_dummy: "$modifier_regenerated_portugal$"
+modifier_successful_regeneration: "ผู้ฟื้นฟูประเทศที่ได้รับการยกย่อง"
+modifier_regeneration_ig_bonus: "ผู้ได้รับประโยชน์จากการฟื้นฟูประเทศ"
+modifier_regenerated_countryside: "ชนบทที่ได้รับการฟื้นฟู"
+modifier_portugal_rail_network: "จากโปร์ตูถึงอัลการ์วึ"
+modifier_practical_politics: "การเมืองเชิงปฏิบัติ"
+modifier_portugal_education_reforms: "การศึกษาที่ได้รับการฟื้นฟู"
+modifier_portugal_institutions_modifier: "นักกฎหมายสำหรับทุกคน"
+
+por_increased_rural_regenerator_likelihood_50_tt: "[SCOPE.gsInterestGroup('rural_ig').GetName] จะมีโอกาสสร้างตัวละครที่มีอุดมการณ์ [GetIdeology('ideology_modernizer_leader').GetName] มากขึ้น"
+por_increased_intelligentsia_regenerator_likelihood_50_tt: "[SCOPE.gsInterestGroup('intelligentsia_ig').GetName] จะมีโอกาสสร้างตัวละครที่มีอุดมการณ์ [GetIdeology('ideology_modernizer_leader').GetName] มากขึ้น"
+por_increased_pb_regenerator_likelihood_50_tt: "[SCOPE.gsInterestGroup('pb_ig').GetName] จะมีโอกาสสร้างตัวละครที่มีอุดมการณ์ [GetIdeology('ideology_modernizer_leader').GetName] มากขึ้น"
+
+second_liberalism_ideologies_tt: "$two_spains_liberal_ideologies_tt$"
+modifier_portugal_liberal_hegemony: "เสรีนิยมเชิงสถาบัน"
+modifier_portugal_liberal_hegemony_no_voting: "$modifier_portugal_liberal_hegemony$"
+
+je_portugal_and_brazil: "จักรวรรดิเก่า"
+je_portugal_and_brazil_reason: "นับตั้งแต่เราให้การรับรองความเป็นเอกราชในปี 1825 อดีตอาณานิคม [ROOT.GetCountry.GetAdjective] อย่าง [SCOPE.sCountry('brazil_scope').GetName] ก็ได้แผ่อิทธิพลครอบงำทวีปอเมริกาใต้ แม้ว่าช่วงเวลาสั้นๆ ของการร่วมประมุขหลังได้รับเอกราชภายใต้กษัตริย์และจักรพรรดิเปดรูที่ 4 และที่ 1 จะจบลงด้วยความล้มเหลว แต่ความผูกพันทางวัฒนธรรมระหว่าง #b $POR$#! และ #b $BRZ$#! ยังคงเหนียวแน่น ความผูกพันที่มีอยู่นี้จึงเป็นโอกาสอันดีในการสถาปนาความสัมพันธ์ทางเศรษฐกิจและการทูตที่ยั่งยืน"
+has_completed_uk_je_tt: "เสร็จสิ้น [concept_journal_entry] #v $je_portugal_united_kingdom$#!"
+iberia_formation_uk_je_tt: "ประเทศของคุณไม่ใช่ #bold ไอบีเรีย#!"
+portugal_formation_uk_je_tt: "ประเทศของคุณไม่ใช่ #bold โปรตุเกส#!"
+
+je_portugal_united_kingdom: "สหราชอาณาจักร"
+je_portugal_united_kingdom_reason: "ตั้งแต่ปี 1807 ถึง 1821 ราชสำนักของ [ROOT.GetCountry.GetName] ได้ปกครองจากรีโอเดจาเนโร ในความพยายามที่จะตอบสนองต่อข้อกังวลของ [SCOPE.sCountry('brazil_scope').GetAdjective] กษัตริย์ฌเอาที่ 6 จึงทรงยกระดับ #b $BRZ$#! ให้มีฐานะเป็นราชอาณาจักรที่เท่าเทียมกัน ก่อเกิดเป็น #b สหราชอาณาจักรโปรตุเกส บราซิล และแแอลการ์ฟ#! แม้ว่าเอกราชของ #b $BRZ$#! จะทำให้สหราชอาณาจักรแรกสิ้นสุดลง แต่หลังจากนั้นไม่นาน #b $POR$#! และ #b $BRZ$#! ก็ได้รวมอยู่ภายใต้การร่วมประมุขช่วงสั้นๆ ภายใต้กษัตริย์และจักรพรรดิเปดรูที่ 4 และที่ 1\n\nการฟื้นฟูอำนาจของ $POR_ADJ$ เมื่อไม่นานมานี้ และบรรยากาศอันดีในปัจจุบันระหว่างเรากับอดีตอาณานิคม ได้จุดประกายความหวังในการฟื้นฟู #b สหราชอาณาจักร#! ขึ้นมาอีกครั้ง หากกฎหมายการสืบราชสันตติวงศ์ของ #b $BRZ_ADJ$#! ได้รับการแก้ไข ความหวังเหล่านี้ก็อาจกลายเป็นจริงได้\n\nในขณะที่ [concept_journal_entry] นี้ยังมีผลบังคับใช้ เราจะสามารถลงนามใน [concept_treaty] เพื่อ $amend_succession$ กับ [SCOPE.sCountry('brazil_scope').GetName] ซึ่งเป็นการวางรากฐานสำหรับการ [concept_personal_union] ในอนาคต"
+
+por_restoring_union_tt: "กำลังแสวงหาการฟื้นฟูสหภาพ $POR_ADJ$–$BRZ_ADJ$ ด้วยกำลัง"
+por_not_restoring_union_tt: "#b มิได้#! แสวงหาการฟื้นฟูสหภาพ $POR_ADJ$–$BRZ_ADJ$ ด้วยกำลัง"
+
+portugal_ruler_not_in_line_tt: "[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] #b มิได้#! อยู่ในลำดับการสืบราชบัลลังก์ของ [SCOPE.sCountry('brazil_scope').GetAdjective]"
+portugal_ruler_in_line_tt: "[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] อยู่ในลำดับการสืบราชบัลลังก์ของ [SCOPE.sCountry('brazil_scope').GetAdjective]"
+portugal_ruler_in_line_nominal_tt: "[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] อยู่ในลำดับการสืบราชบัลลังก์ของ [SCOPE.sCountry('brazil_scope').GetAdjective] #tooltippable;tooltip:[GetPlayer.GetTooltipTag],brazilian_succession_explanation_tt ในนาม#!"
+portugal_ruler_in_line_securely_tt: "[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] อยู่ในลำดับการสืบราชบัลลังก์ของ [SCOPE.sCountry('brazil_scope').GetAdjective] อย่าง #tooltippable;tooltip:[GetPlayer.GetTooltipTag],brazilian_succession_explanation_tt มั่นคง#!"
+portugal_ruler_is_ruler_tt: "[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] คือ [SCOPE.sCountry('brazil_scope').GetRuler.GetPrimaryRoleTitle] คนปัจจุบันของ [SCOPE.sCountry('brazil_scope').GetName]"
+
+brazilian_succession_explanation_tt: "หาก #b ความคืบหน้า#! ของ [concept_journal_entry] #v $je_pedro_brazil$#! ของ #v $BRZ_ADJ$#! อยู่ที่ #v 50%#! หรือต่ำกว่า (ปัจจุบันคือ [GetPlayer.MakeScope.ScriptValue('brazil_pedropoints_as_percent')|v%0]) #v $BRZ$#! จะเกิดการรัฐประหารฝ่ายสาธารณรัฐเมื่อ #b $Pedro$ $de_Braganca$#! สิ้นพระชนม์ หากเกิดการรัฐประหารนี้ขึ้น [concept_ruler] ของเราจะไม่สามารถสืบทอดราชบัลลังก์ของ #v $BRZ_ADJ$#! ได้สำเร็จ"
+
+lusofonia.1.t: "กลับคืนสู่ระเบียบเรียบร้อย"
+lusofonia.1.d: "ตามเงื่อนไขของ [SCOPE.sTreaty('relevant_treaty_scope').GetName] นั้น [SCOPE.sCharacter('portuguese_monarch_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('portuguese_monarch_scope').GetFullName] และผู้สืบสันดานของ [SCOPE.sCharacter('portuguese_monarch_scope').GetHerHis] ได้รับการคืนสู่ฐานะอันชอบธรรมในลำดับการสืบราชสันตติวงศ์ของ [SCOPE.sCountry('brazil_scope').GetAdjective] แล้ว เมื่อใดที่ [SCOPE.sCharacter('brazil_monarch_scope').GetFullName] สละราชบัลลังก์ กษัตริย์ผู้มีเชื้อสาย [ROOT.GetCountry.GetAdjective] จะได้ปกครองเหนือ [SCOPE.sCountry('brazil_scope').GetNameNoFormatting] อีกครั้งหนึ่ง"
+lusofonia.1.f: "กฎหมายฉบับวันที่ 30 ตุลาคม ก่อนที่จะได้รับการแก้ไข ได้ระบุไว้ว่าห้ามมิให้ชาวต่างชาติครองราชบัลลังก์แห่งบราซิล ซึ่งทำให้พระราชินีมารีอาถูกแยกออกจากลำดับการสืบราชสันตติวงศ์ และทำให้ราชวงศ์บรากังซาต้องแยกออกเป็นสองสาย คือสายโปรตุเกส และสายบราซิลที่เป็นเอกราช\n\nผู้ใดจะสามารถอ้างได้อย่างแท้จริงว่าชาวโปรตุเกสเป็นคนต่างชาติ? พวกชาตินิยมกล่าวว่าใช่ โดยชี้ไปที่มรดกแห่งเอกราชของบราซิล การกดขี่จากสภากอร์เตสของโปรตุเกส และเอกราชที่ได้มาด้วยการต่อสู้อย่างยากลำบาก ทว่าพวกนิยมสหภาพกล่าวว่าไม่ โดยประกาศถึงความเป็นสากลของอัตลักษณ์โปรตุเกส และประวัติศาสตร์อันครอบคลุมหลายทวีป ดินแดนที่ครั้งหนึ่งเคยเป็นที่ตั้งของราชสำนักโปรตุเกสจะถือว่าตนเองเป็นอีกประเทศหนึ่งได้อย่างไร?"
+lusofonia.1.a: "เพื่อครอบครองและรักษาไว้"
+
+lusofonia.2.t: "สายสัมพันธ์สาย $POR_ADJ$"
+lusofonia.2.d: "เมื่อสัมผัสได้ถึงภัยคุกคามจากฝ่ายสาธารณรัฐต่อราชบัลลังก์ สายลับของ [SCOPE.sCountry('portugal_scope').GetName] จึงได้เสนอความช่วยเหลือทางการทูตเพื่อสนับสนุน [SCOPE.sCharacter('pedro_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('pedro_scope').GetFullName]"
+lusofonia.2.f: "“เราตระหนักดีถึงปัญหาที่ท่านกำลังเผชิญอยู่” ชายสวมหมวกปานามากล่าว “บราซิลได้รับประโยชน์จากความมีพระทัยกว้างขององค์จักรพรรดิมาอย่างยาวนาน ทว่าบางคนกลับขาดความเคารพในบทบาทของพระองค์ พวกเขาปรารถนาที่จะผูกขาดอำนาจ และพวกเขาจะทำสิ่งใดกับอำนาจนั้นเล่า?”\n\nพนักงานยกซิการ์คิวบาขึ้นจรดริมฝีปาก แล้วพ่นควันออกมา เขารออยู่ครู่หนึ่งก่อนจะตอบ “แบ่งแยกประเทศ ฉันคิดว่าอย่างนั้นนะ พวกเขาคงทึกทักเอาเองว่าเสรีภาพของปัจเจกบุคคลจะแสดงออกได้ดีที่สุดผ่านเสรีภาพของแต่ละมณฑล”\n\nชายสวมหมวกปานามาพยักหน้า “นั่นเป็นคำพูดของท่าน มิใช่ของฉัน โครงการ #italic ฟื้นฟูประเทศ#! ของเราได้ขยายขีดความสามารถของเราอย่างมาก ท่านเพียงแค่เอ่ยคำมาคำเดียว และเราจะมอบทุกสิ่งที่เราสามารถให้ได้แก่ท่าน”"
+lusofonia.2.a: "ความปรารถนาดีของพวกเขาเป็นที่ซาบซึ้งใจยิ่ง"
+lusofonia.2.b: "We will stand on our own merits."
+
+lusofonia.3.t: "พหุทวีป"
+lusofonia.3.d: "ด้วยการทูตอันชาญฉลาด เราได้กู้คืนสิ่งที่เราเคยคิดว่าสูญเสียไปอย่างไม่มีวันกลับคืนมา [SCOPE.sCountry('portugal_scope').GetName] และ [SCOPE.sCountry('brazil_scope').GetName] ได้กลับมาผูกพันกันอีกครั้งในการสมรสข้ามมหาสมุทร"
+lusofonia.3.d2: "ด้วยการแสดงกำลังอย่างเด็ดขาด เราได้กู้คืนสิ่งที่เราเคยคิดว่าสูญเสียไปอย่างไม่มีวันกลับคืนมา [SCOPE.sCountry('portugal_scope').GetName] และ [SCOPE.sCountry('brazil_scope').GetName] ได้กลับมาผูกพันกันอีกครั้งในสหภาพอันเป็นนิรันดร์"
+lusofonia.3.f: "อันตอนียูยืนเอามือกุมหลัง เฝ้ามองศิลปินขูดขีดกระดาษร่างภาพ สิ่งที่เคยเป็นโครงร่างหยาบๆ บัดนี้เริ่มปรากฏเป็นรายละเอียดที่ชัดเจนขึ้น—สตรีสองนางที่ห่มคลุมด้วยธงของสหราชอาจักร มีกลุ่มดาวกางเขนใต้บนท้องฟ้า และปีกเทวทูตคู่หนึ่ง เมื่อดินสอถ่านวาดผ่านใบหน้าของพวกเธอในรอบแรก เขาก็ขยับลูกกระเดือกไอ\n\n“หืม?” ศิลปินเอ่ยขึ้น สายตายังคงจับจ้องอยู่ที่งานของตน\n\n“พวกเธอจำเป็นต้องจุมพิตกันอย่าง... ดูดดื่มขนาดนั้นเลยหรือ?”\n\n“จำเป็นสิ” ศิลปินตอบ “ฉันขอยืนยันกับท่านเลยว่า มันเป็นสิ่งจำเป็นอย่างที่สุด”"
+lusofonia.3.a: "ขอให้สายสัมพันธ์ของเราแน่นแฟ้นยิ่งกว่าครั้งใดๆ"
+lusofonia.3.b: "จักรวรรดิของเราคือจักรวรรดิที่ห้า และเป็นจักรวรรดิที่ยิ่งใหญ่ที่สุดเหนือสิ่งอื่นใด"
+
+lusofonia.4.t: "สาธารณรัฐแห่งคมดาบ"
+lusofonia.4.d: "ในค่ำคืนก่อนที่ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetFirstName] จะขึ้นครองราชบัลลังก์แห่ง [SCOPE.sCountry('brazil_scope').GetName] ทาง [SCOPE.gsInterestGroup('brz_armed_forces').GetName] ของ [SCOPE.sCountry('brazil_scope').GetAdjectiveNoFormatting] ได้เข้ายึดอำนาจ พวกเขาได้ประกาศตั้งสาธารณรัฐ และปฏิญาณว่าจะปกป้องประเทศจากผู้ปกครองต่างชาติคนใดก็ตามที่คิดจะเข้ามาปกครอง"
+lusofonia.4.f: "ใบหน้าของท่านทูตกระตุกยามอ่านโทรเลข มันช่างเหน็บหนาวเหลือเกิน กองไฟลุกโชนอยู่เบื้องหลังเตาผิงหินอ่อนสีชมพู ทว่าเขาไม่สามารถรับรู้ถึงความอบอุ่นของมันได้อีกต่อไป\n\n“ต้องไม่ใช่ที่นี่” เขากล่าวกับห้องที่ว่างเปล่า “ไม่ใช่ตอนนี้ ไม่ใช่แบบนี้ มันช่างยาวนานเกินไปแล้ว...”\n\nความหนาวเหน็บถูกแทนที่ด้วยบางสิ่งที่ร้อนดั่งไฟแผดเผา เขาลุกขึ้นยืน ก้าวฉับๆ ข้ามห้อง แล้วผลักประตูให้เปิดออกอย่างแรง"
+lusofonia.4.a: "เรียกตัวรัฐมนตรีว่าการกระทรวงทหารเรือ"
+lusofonia.4.b: "ถอนสมอเรือ! เราจะจบเรื่องนี้ลงที่นี่และบัดนี้"
+lusofonia.4.c: "เราได้ทำทุกสิ่งที่เราสามารถทำได้แล้ว"
+
+restore_union_play_tt: "เราจะมีเวลา #v 5 ปี#! ในการเปิดฉาก [concept_diplomatic_play] $dp_restore_union$ ต่อ [SCOPE.sCountry('brazil_scope').GetName]"
+abandon_union_tt: "[concept_journal_entry] #v $je_portugal_united_kingdom$#! จะถูกยกเลิก"
+
+modifier_portugal_transoceanic_empire: "พหุทวีปนิยม"
+modifier_brazil_transoceanic_empire: "พหุทวีปนิยม"
+
+modifier_portugal_fifth_empire: "จักรวรรดิที่ห้า"
+modifier_portugal_fifth_empire_pb: "จักรวรรดิที่ห้า"
+QUINTO_IMPERIO: "กิงตูอิมเปริยู"
+
+tradition_lusitanian: "ลูสิทาเนีย"
+
+pedropoint_danger_tt: "#b $RULER_TITLE_EMPEROR$ $Pedro$ II#! ตกอยู่ในอันตรายจากการถูก #b โค่นล้ม#!"
+
+je_portugal_and_brazil_pursue_united_kingdom_button: "มุ่งสู่การรวมประเทศอีกครั้ง"
+je_portugal_and_brazil_pursue_united_kingdom_button_desc: "เมื่อไม่นานมานี้ #b $POR$#! และ #b $BRZ$#! เคยเป็นหน่วยปกครองที่เท่าเทียมกันภายในสหราชอาณาจักรเดียวกัน แม้ว่าสมัชชาใหญ่ของ #b $BRZ_ADJ$#! จะได้ดำเนินมาตรการเพื่อขัดขวางการฟื้นฟูสหภาพ แต่กฎหมายหาใช่สิ่งที่ไม่สามารถเปลี่ยนแปลงได้—สิ่งที่เป็นไปในอดีตย่อมอาจกลับคืนมาได้อีกครั้ง"
+je_portugal_and_brazil_pedro_button: "สนับสนุนองค์จักรพรรดิเปดรู"
+je_portugal_and_brazil_pedro_button_desc: "จักรพรรดิเปดรูที่ 2 แห่ง #b $BRZ$#! ทรงเป็นผู้สนับสนุนระบอบรัฐธรรมนูญอย่างมั่นคง และทรงทำหน้าที่เป็นศูนย์รวมแห่งความประนีประนอมในการนำอดีตอาณานิคมของเรา หากพระองค์ทรงเผชิญกับภัยคุกคามต่อการปกครอง เราอาจเสนอความช่วยเหลือเพื่อรักษาราชบัลลังก์ของพระองค์ไว้"
+
+je_portugal_and_brazil_complete_header: "จะเสร็จสิ้นหาก:\n"
+
+por_gdp_above_brz_gdp_tt: "[concept_gdp] ของ [ROOT.GetCountry.GetName] (@money! #v [ROOT.GetCountry.GetGDP|D]#!) มีมูลค่ามากกว่า $concept_gdp$ ของ [SCOPE.sCountry('brazil_scope').GetName] (@money! #v [SCOPE.sCountry('brazil_scope').GetGDP|D]#!)"
+por_prestige_above_brz_prestige_tt: "[concept_prestige] ของ [ROOT.GetCountry.GetName] (#v [ROOT.GetCountry.GetPrestige|0]#!) สูงกว่า $concept_prestige$ ของ [SCOPE.sCountry('brazil_scope').GetName] (#v [SCOPE.sCountry('brazil_scope').GetPrestige|0]#!)"
+
+ruled_by_pedro_tt: "[SCOPE.sCountry('brazil_scope').GetName] ปกครองโดย #b $RULER_TITLE_EMPEROR$ $Pedro$ II#!"
+por_prestige_greater_or_equal_brz_tt: "[concept_prestige] ของ [ROOT.GetCountry.GetName] สูงกว่าหรือเท่ากับ $concept_prestige$ ของ [SCOPE.sCountry('brazil_scope').GetName]"
+je_portugal_and_brazil_pedro_button_if_they_decline_tt: "หากพวกเขาปฏิเสธ [concept_relations] ระหว่าง [ROOT.GetCountry.GetName] และ [SCOPE.sCountry('brazil_scope').GetName] จะตกต่ำลง และ [concept_fervor] ของ [GetCulture('brazilian').GetName] จะเพิ่มขึ้น"
+
+modifier_portuguese_diplomatic_assistance: "ความช่วยเหลือทางการทูตจากโปรตุเกส"
+
+notification_brazil_rejects_portuguese_assistance_name: "[SCOPE.sCharacter('pedro_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('pedro_scope').GetFirstName] ปฏิเสธความช่วยเหลือจาก [SCOPE.sCountry('portugal_scope').GetAdjective]"
+notification_brazil_rejects_portuguese_assistance_desc: "[SCOPE.sCharacter('pedro_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('pedro_scope').GetFirstName] แห่ง [SCOPE.sCountry('brazil_scope').GetName] ได้ปฏิเสธข้อเสนอความช่วยเหลือของ [SCOPE.sCountry('portugal_scope').GetAdjective] ในการรักษาราชบัลลังก์ของพระองค์ ส่งผลให้ [concept_relations] ระหว่าง [Concept('concept_country', '$concept_countries$')] ของเราตกต่ำลง"
+notification_brazil_rejects_portuguese_assistance_tooltip: "#header $notification_brazil_rejects_portuguese_assistance_name$#!\n$TOOLTIP_DELIMITER$\n$notification_brazil_rejects_portuguese_assistance_desc$"
+
+notification_brazil_accepts_portuguese_assistance_name: "[SCOPE.sCharacter('pedro_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('pedro_scope').GetFirstName] ยอมรับความช่วยเหลือจาก [SCOPE.sCountry('portugal_scope').GetAdjective]"
+notification_brazil_accepts_portuguese_assistance_desc: "[SCOPE.sCharacter('pedro_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('pedro_scope').GetFirstName] แห่ง [SCOPE.sCountry('brazil_scope').GetName] ได้ยอมรับข้อเสนอความช่วยเหลือของ [SCOPE.sCountry('portugal_scope').GetAdjective] ในการรักษาราชบัลลังก์ของพระองค์ บัดนี้ [SCOPE.sCountry('brazil_scope').GetNameNoFormatting] จึงติด [concept_obligation] ต่อเรา"
+notification_brazil_accepts_portuguese_assistance_tooltip: "#header $notification_brazil_accepts_portuguese_assistance_name$#!\n$TOOLTIP_DELIMITER$\n$notification_brazil_accepts_portuguese_assistance_desc$"
+
+notification_leopold_becomes_king_of_spain_name: "[SCOPE.sCharacter('leopold_von_hohenzollern_scope').GetFullName] ขึ้นครองราชบัลลังก์ [SCOPE.sCountry('spain_scope').GetAdjective]"
+notification_leopold_becomes_king_of_spain_desc: "[SCOPE.sCharacter('leopold_von_hohenzollern_scope').GetFullName] อดีตรัชทายาทแห่งโฮเอินท์ซ็อลเลิร์น-ซิกมาริงเงิน ได้รับพระยศเป็นกษัตริย์แห่ง [SCOPE.sCountry('spain_scope').GetNameNoFormatting] โดยพระองค์ได้เสด็จออกจากเยอรมนีเพื่อไปขึ้นครองราชบัลลังก์ของ [SCOPE.sCountry('spain_scope').GetAdjectiveNoFormatting]"
+notification_leopold_becomes_king_of_spain_tooltip: "#header $notification_leopold_becomes_king_of_spain_name$#!\n$TOOLTIP_DELIMITER$\n$notification_leopold_becomes_king_of_spain_desc$"
+
+has_expelled_brazilian_diplomats_tt: "ได้ขับไล่นักการทูต #b $BRZ_ADJ$#! หรือ #b $BRZ$#! ได้ขับไล่นักการทูต #b $POR_ADJ$#!"
+
+amend_succession: "แก้ไขกฎหมายการสืบราชสันตติวงศ์"
+amend_succession_desc: ""
+amend_succession_effects_desc: "• จัดทำข้อตกลงที่ [concept_country] หนึ่งตกลงที่จะรวมราชวงศ์ของผู้ปกครองของอีก $concept_country$ หนึ่งกลับเข้าสู่ลำดับการสืบราชสันตติวงศ์ของตน"
+amend_succession_article_short_desc: "[SOURCE_COUNTRY.GetNameNoFormatting] จะอนุญาตให้ผู้สมัครจาก [TARGET_COUNTRY.GetAdjectiveNoFormatting] สามารถสืบทอดราชบัลลังก์ของตนได้"
+
+spurned_heir_restored_tt: "[SCOPE.sCharacter('spurned_heir_scope').GetFullName] ได้รับการคืนสู่ตำแหน่ง [SCOPE.sCharacter('spurned_heir_scope').GetHerHis] ในฐานะ [concept_heir] แห่ง [SCOPE.sCountry('withdrawing_country').GetName]"
+
+je_canada_unite_can_button: "จัดตั้งสมาพันธรัฐแคนาดา"
+je_canada_unite_can_button_desc: "[SCOPE.GetRootScope.GetCountry.GetCustom('unite_can_description')]"
+
+je_australia_unite_aus_button: "จัดตั้งสหพันธรัฐออสเตรเลีย"
+je_australia_unite_aus_button_desc: "[SCOPE.GetRootScope.GetCountry.GetCustom('unite_aus_description')]"
+
+independence.1.t: "สงครามกู้เอกราช"
+independence.1.d: "สงครามกู้เอกราชของเราจาก [SCOPE.sCountry('former_colonial_overlord').GetName] ได้ทำให้เศษซากของรัฐบาลอาณานิคมต้องหลบหนีไปยัง [SCOPE.sCountry('former_colonial_government').GetCapital.GetName] หากเราจะเป็นเอกราช เราจักต้องตกลงร่วมกันเกี่ยวกับโครงสร้างที่จะมาแทนที่สุญญากาศนี้"
+independence.1.f: "“พวกเจ้าได้ยินเสียงปืนใหญ่หรือไม่? เสียงปืนแต่ละนัดฟังดูใกล้เข้ามาเรื่อยๆ หรือไม่? จงเปรมปรีดิ์เถิด! มันเป็นโอกาสอันหาได้ยากยิ่งที่บุรุษผู้หนึ่งจะสามารถหยิบปากกาขึ้นมาเพื่อลิขิตโชคชะตาของตนเอง พวกผู้ยึดครองกำลังหลบหนี และเรามีแผ่นกระดาษอันว่างเปล่าอยู่ตรงหน้า บัดนี้ จงเร่งมือเข้าเถิด! ลูกปืนใหญ่กำลังโปรยปั่นลงมา และคงไม่ดีแน่หากภารกิจนี้ต้องถูกล้มเลิกลงตั้งแต่ยามเริ่มต้น”"
+independence.1.a: "จัดตั้งรัฐบาลเฉพาะกาล"
+independence.1.b: "เราจักสถาปนาสาธารณรัฐ ภายใต้การนำของ [ROOT.GetCountry.GetRuler.GetFullName]"
+independence.1.c: "[ROOT.GetCountry.GetRuler.GetFullName] จักได้ครองมงกุฎ หาก [ROOT.GetCountry.GetRuler.GetSheHe] ปรารถนา"
+independence.1.e: "ความสามัคคีระหว่างชนชั้นจักรับประกันชัยชนะของเรา"
+independence.1.g: "ชนกรรมาชีพยืนหยัดอยู่แถวหน้าของการต่อสู้ของเรา"
+independence.1.h: "ความพยายามนี้ได้รับการชี้นำโดย [SCOPE.GetRootScope.GetCountry.GetCustom('GetDivinity')]"
+
+independence.2.t: "วันประกาศอิสรภาพ"
+independence.2.d: "โครงสร้างอาณานิคมแบบเก่าที่เคยปกครองอาณาเขตของเรานั้น ไม่เพียงพออย่างยิ่งสำหรับรัฐเอกราช เราต้องตกลงร่วมกันเกี่ยวกับรากฐานของ [ROOT.GetCountry.GetName] ที่เสรีและเป็นอิสระ"
+independence.2.f: "ท่านผู้ว่าราชการไม่มีเวลาแม้แต่จะเก็บเครื่องเรือนของตนก่อนจะจากไป เก้าอี้ฝรั่งเศสชั้นดีครึ่งโหลตั้งประดับห้องอาหาร ล้อมรอบโต๊ะที่ถูกลอกเครื่องเงินและผ้าไหมออกอย่างลนลานโดยผู้พำนักเดิมที่พากันหลบหนี เก้าอี้ชั้นดีเหล่านั้นบัดนี้เป็นที่นั่งของสุภาพบุรุษชั้นดีหกท่าน บางคนในที่นี้โชคดีพอที่จะได้รับเชิญมาร่วมโต๊ะอาหารของผู้ว่าราชการมาก่อน ส่วนที่เหลือดูหยาบกระด้างและใหม่กว่า หากผู้ใดในที่นี้มีแนวโน้มที่จะเสนอสิ่งอันอาจหาญ ผู้นั้นย่อมเป็นหนึ่งในพวกเขา"
+independence.2.a: "[SCOPE.GetRootScope.GetCountry.GetCustom('country_legislature_name')|U] จักเป็นอำนาจสูงสุด"
+independence.2.b: "We will have a Republic."
+independence.2.c: "[ROOT.GetCountry.GetRuler.GetFullName] จักได้ครองมงกุฎ หาก [ROOT.GetCountry.GetRuler.GetSheHe] ปรารถนา"
+independence.2.e: "ความสามัคคีระหว่างชนชั้นจักรักษาเอกราชของเราไว้"
+independence.2.g: "เป็นชนกรรมาชีพต่างหากที่คว้าชัยชนะมาให้เรา"
+independence.2.h: "[ROOT.GetCountry.GetName] จักได้รับการชี้นำโดยเทวลิขิต"
+
+je_spain_provisional_government: "[ROOT.GetCountry.GetCustom('spa_provisional_government_loc')]"
+je_spain_provisional_government_reason: "[ROOT.GetCountry.GetCustom('spa_provisional_government_reason_loc')] ด้วยราชบัลลังก์ของ [ROOT.GetCountry.GetAdjectiveNoFormatting] ที่ว่างลง รัฐบาลเฉพาะกาลที่เพิ่งประกาศจัดตั้งจึงได้เริ่มภารกิจในการเสาะหาผู้สมัครเพื่อขึ้นดำรงตำแหน่งกษัตริย์"
+je_spain_provisional_government_reason_snippet: "การก่อจลาจลของทหารได้โค่นล้มราชวงศ์ [ROOT.GetCountry.GetCustom('spa_couped_dynasty_loc')] ที่เสื่อมความนิยมลง และส่งให้อดีตผู้ปกครองแห่ง [ROOT.GetCountry.GetName] ต้องหลบหนีไปลี้ภัย"
+je_spain_provisional_government_reason_snippet_2: "การทดลองระบอบสาธารณรัฐอันอายุสั้นใน [ROOT.GetCountry.GetName] ได้ถูกโค่นล้มลง และรัฐบาลของผู้นิยมกษัตริย์ที่เปี่ยมด้วยความมุ่งมั่นได้รับการแต่งตั้งเข้าสู่อำนาจ"
+
+spa_ruling: "ผู้ปกครอง"
+Borbon: "บอร์บอน"
+Savoia: "ซาวอย"
+Braganca: "บรากังซา"
+
+je_spain_provisional_government_portuguese_button: "ทาบทามราชวงศ์บรากังซา"
+je_spain_provisional_government_portuguese_button_desc: "ราชวงศ์บรากังซาสาย “รัฐธรรมนูญ” มีเกียรติประวัติอันโดดเด่นในด้านเสรีนิยมและมีสายสัมพันธ์ทางวัฒนธรรมกับ $SPA$ การอัญเชิญเชื้อพระวงศ์บรากังซาขึ้นสู่ราชบัลลังก์สเปนอาจช่วยส่งเสริมการสถาปนาสหภาพระหว่าง $SPA$ และ $POR$"
+spa_becomes_personal_union_of_por_tt: "[ROOT.GetCountry.GetName] กลายเป็นภาคีฝ่ายรองในการ [concept_personal_union] กับ #v $POR$#!"
+
+summoning_country_becomes_junior_in_personal_union_with_owner_tt: "[SCOPE.sCountry('summoning_country').GetName] กลายเป็นภาคีฝ่ายรองในการ [concept_personal_union] กับ [SCOPE.sCountry('yoink_country').GetName]"
+summoning_country_becomes_senior_in_personal_union_with_owner_tt: "[SCOPE.sCountry('summoning_country').GetName] กลายเป็นภาคีฝ่ายหลักในการ [concept_personal_union] กับ [SCOPE.sCountry('yoink_country').GetName]"
+
+je_spain_provisional_government_espartero_button: "ทาบทามนายพลเอสปาร์เตโร"
+je_spain_provisional_government_espartero_button_desc: "นายพลบัลโดเมโร เอสปาร์เตโร มิใช่เพียงหนึ่งในวีรบุรุษทหารผู้ยิ่งใหญ่ของ $SPA$ เท่านั้น แต่ยังเป็นผู้ฝักใฝ่เสรีนิยมที่มุ่งมั่น และเป็นตัวอย่างที่สร้างแรงบันดาลใจในการเลื่อนฐานะทางสังคม ยิ่งกว่าชาวสเปนสามัญชนคนใด พระองค์ทรงมีเกียรติประวัติอันจำเป็นต่อการสร้างความชอบธรรมให้แก่การขึ้นครองราชย์ การอัญเชิญพระองค์ขึ้นครองบัลลังก์ย่อมเท่ากับการสร้างราชวงศ์ใหม่จากตระกูลช่างไม้"
+
+je_spain_provisional_government_hohenzollern_button: "ทาบทามราชวงศ์โฮเอินท์ซ็อลเลิร์น"
+je_spain_provisional_government_hohenzollern_button_desc: "ราชวงศ์โฮเอินท์ซ็อลเลิร์น ซึ่งเป็นราชวงศ์ผู้ปกครองของ $PRU$ และโฮเอินท์ซ็อลเลิร์น-ซิกมาริงเงิน ถือเป็นตระกูลที่ทรงอิทธิพลสูงสุดในบรรดารัฐเยอรมัน การอัญเชิญเชื้อพระวงศ์โฮเอินท์ซ็อลเลิร์นขึ้นครองราชย์จะทำให้ $SPA$ มีสายสัมพันธ์ที่ใกล้ชิดยิ่งขึ้นกับผู้เป็นใหญ่ในเยอรมนี ทว่าอาจสร้างความหวาดระแวงในเรื่องการถูกปิดล้อมให้แก่ $FRA$"
+
+je_spain_provisional_government_italian_button: "ทาบทามราชวงศ์ซาวอย"
+je_spain_provisional_government_italian_button_desc: "ยิ่งกว่าราชวงศ์อิตาลีอื่นใด ราชวงศ์ซาวอยได้ผูกพันตนเองเข้ากับแนวคิดเรื่องความเป็นชาติอิตาลี การอัญเชิญเจ้าชายแห่งซาวอยขึ้นครองราชย์จะไม่ก่อให้เกิดข้อพิพาทในหมู่มหาอำนาจยุโรป และรับประกันได้ว่า $SPA$ จะได้ผู้มีอำนาจอธิปไตยที่มีความมุ่งมั่นต่อการปกครองในระบอบรัฐธรรมนูญ"
+
+je_spain_provisional_government_isabelist_button: "สถาปนากษัตริย์ฝ่ายอิซาเบล"
+je_spain_provisional_government_isabelist_button_desc: "ราชวงศ์บอร์บอนสาย “รัฐธรรมนูญ” นำโดยอดีตพระราชินีอิซาเบลลาที่ 2 ก่อกำเนิดขึ้นภายหลังข้อพิพาทเรื่องการสืบราชสันตติวงศ์ของเฟอร์ดินานด์ที่ 7 แม้ว่าจะเคยทำหน้าที่เป็นกษัตริย์ภายใต้รัฐธรรมนูญมาระยะหนึ่ง แต่ราชวงศ์บอร์บอนกลับเสื่อมความเลื่อมใสในสายตาของคนจำนวนมากเนื่องจากความล้มเหลวที่นำไปสู่การปฏิวัติอันรุ่งโรจน์ การฟื้นฟูพวกเขากลับสู่ราชบัลลังก์จะถือเป็นการกลับคืนสู่สถานะเดิมก่อนการปฏิวัติ"
+
+je_spain_provisional_government_carlist_button: "สถาปนากษัตริย์ฝ่ายการ์ลิสต์"
+je_spain_provisional_government_carlist_button_desc: "ราชวงศ์บอร์บอนสาย “การ์ลิสต์” นำโดยดอน การ์โลส เด บอร์บอน ก่อกำเนิดขึ้นภายหลังข้อพิพาทเรื่องการสืบราชสันตติวงศ์ของเฟอร์ดินานด์ที่ 7 สายการ์ลิสต์เป็นตัวแทนของแนวคิดจารีตนิยมอันเหนียวแน่น ซึ่งตรงกันข้ามกับแนวคิดรัฐธรรมนูญนิยมของสายอิซาเบล การมีอยู่ของพวกการ์ลิสต์ภายในรัฐบาลเฉพาะกาลทำให้การฟื้นฟูระบอบสมบูรณาญาสิทธิราชย์แบบดั้งเดิมมีความเป็นไปได้จริง การอัญเชิญพวกเขาขึ้นครองราชย์จะช่วยเพิ่มอำนาจให้แก่กองกำลังอนุรักษนิยมในสเปนเพื่อย้อนกลับผลของการปฏิวัติ"
+
+je_spain_provisional_government_bonaparte_button: "ทาบทามราชวงศ์โบนาปาร์ต"
+je_spain_provisional_government_bonaparte_button_desc: "ราชวงศ์โบนาปาร์ตเคยปกครองเหนือ $SPA$ เป็นช่วงเวลาสั้นๆ ระหว่างปี 1808 ถึง 1813 กษัตริย์ในยุคดังกล่าวคือ โจเซฟที่ 1 โบนาปาร์ต ไม่เคยได้รับความยอมรับว่ามีความชอบธรรมจากประชากรส่วนใหญ่ของสเปน และถูกขับไล่ออกจากสเปนด้วยการลุกฮือของประชาชน ทว่าเหตุการณ์ในอดีตย่อมไม่รับประกันผลลัพธ์ในอนาคต หากรัฐบาลเฉพาะกาลปรารถนาที่จะผูกมิตรกับ $FRA$ ก็อาจเชื้อเชิญเจ้าชายโบนาปาร์ตและหวังว่าจะได้รับผลลัพธ์ที่ดีกว่าเดิม"
+
+je_spain_provisional_government_republic_button: "ประกาศตั้งสาธารณรัฐ"
+je_spain_provisional_government_republic_button_desc: "ระบอบสาธารณรัฐเป็นแนวคิดใหม่ใน $SPA$ ซึ่งเพิ่งปรากฏขึ้นเพื่อท้าทายระบอบกษัตริย์ภายใต้รัฐธรรมนูญที่เป็นแบบฉบับในหมู่กลุ่มเสรีนิยมสเปน หากไม่สามารถหากษัตริย์ได้ หรือหากฝ่ายสาธารณรัฐมีอิทธิพลทางการเมืองเหนือกว่าฝ่ายรัฐธรรมนูญนิยม การประกาศตั้งสาธารณรัฐอาจเป็นทางเลือกเดียวที่เหลืออยู่"
+
+successfully_crowned_a_king_tt: "ได้สถาปนา [Concept('concept_ruler','$RULER_TITLE_KING$')] สำเร็จ"
+je_active_for_more_than_five_years_tt: "[concept_journal_entry] นี้มีผลบังคับใช้มานานกว่า #v 5 ปี#! แล้ว"
+
+activate_provisional_government_tt: "จะมีการจัดตั้ง #b รัฐบาลเฉพาะกาล#! เพื่อเลือกตั้ง $RULER_TITLE_KING$"
+already_couped_dynasty_tt: "ราชวงศ์นี้ #b มิได้#! เพิ่งถูกโค่นอำนาจเมื่อไม่นานมานี้"
+
+modifier_government_recently_couped: "รัฐประหารเมื่อไม่นานมานี้"
+
+modifier_declared_republic: "การประกาศตั้งสาธารณรัฐสเปน"
+modifier_declared_republic_negative: "$modifier_declared_republic$"
+modifier_declared_republic_positive: "$modifier_declared_republic$"
+
+spain_provisional_government.1.t: "ราชบัลลังก์ $SPA_ADJ$"
+spain_provisional_government.1.d: "รัฐบาลเฉพาะกาลของ [SCOPE.sCountry('spain_scope').GetName] ได้เสนอราชบัลลังก์ที่ว่างลงของ [SCOPE.sCountry('spain_scope').GetNameNoFormatting] ให้แก่เชื้อพระวงศ์องค์ใดก็ตามในราชวงศ์บรากังซา ที่พร้อมจะปฏิญาณตนว่าจะจงรักภักดีต่อรัฐธรรมนูญของ [SCOPE.sCountry('spain_scope').GetAdjectiveNoFormatting]"
+spain_provisional_government.1.f: "“สภากอร์เตสสถาปนาแห่งชาติ $SPA_ADJ$ เมื่อเสร็จสิ้นภารกิจอันสำคัญและละเอียดอ่อนที่ได้รับมอบหมายจากคะแนนเสียงอันเสรีของประชาชน ในวาระการประชุมอันศักดิ์สิทธิ์และเปิดเผยต่อสาธารณะเมื่อเดือน [SCOPE.GetRootScope.GetCountry.GetCustom('getCurrentMonthName')] ที่ผ่านมา ได้พร้อมใจกันเลือกฝ่าพระบาทเพื่อขึ้นครองราชบัลลังก์ ด้วยความไว้วางใจอันทรงเกียรติของพวกเขา พวกเราจึงมาเพื่ออัญเชิญคะแนนเสียงจากผู้แทนของประชาชนผู้เป็นนายเหนือโชคชะตาของตนเองแด่ฝ่าพระบาท และเพื่อทูลเชิญพระองค์ ด้วยการน้อมรับข้อเสนออันเป็นไปโดยสมัครใจนี้ ในการประดับมงกุฎแห่ง $SPA$ เหนือพระเศียรของฝ่าพระบาท ซึ่งกษัตริย์นับร้อยพระองค์ได้ทรงทำให้รุ่งโรจน์ยิ่งนักด้วยพระราชกรณียกิจอันเกรียงไกร”"
+spain_provisional_government.1.a: "[SCOPE.sCountry('portugal_scope').GetRuler.GetPrimaryRoleTitle] จะน้อมรับมงกุฎดวงที่สอง"
+spain_provisional_government.1.b: "เสนอผู้สมัครจากราชวงศ์ของเรา"
+spain_provisional_government.1.c: "การครองราชบัลลังก์ [SCOPE.sCountry('spain_scope').GetAdjectiveNoFormatting] จะคุกคามอธิปไตยของเรา"
+
+spain_provisional_government.11.t: "วิวาห์แห่งไอบีเรีย"
+spain_provisional_government.11.d_1: "[SCOPE.sCountry('portugal_scope').GetRuler.GetPrimaryRoleTitle] แห่ง [SCOPE.sCountry('portugal_scope').GetName], [SCOPE.sCountry('portugal_scope').GetRuler.GetFullName] ได้น้อมรับข้อเสนอราชบัลลังก์ [SCOPE.sCountry('spain_scope').GetAdjective] ของเรา การขึ้นครองราชย์ของ [SCOPE.sCountry('portugal_scope').GetRuler.GetHerHis|U] จะนำพาประเทศทั้งสองของเราเข้าสู่สหภาพร่วมกันอีกครั้ง"
+spain_provisional_government.11.d_2: "ราชวงศ์บรากังซาได้ยอมรับข้อเสนอราชบัลลังก์ [SCOPE.sCountry('spain_scope').GetAdjective] ของเรา โดยส่ง [SCOPE.sCountry('portugal_scope').GetCustom('getCurrentPeripheralBraganza')] มาขึ้นครองราชย์ ซึ่งจะช่วยรับประกันความสัมพันธ์อันแน่นแฟ้นระหว่างประเทศทั้งสองของเรา"
+spain_provisional_government.11.f: "“ช่างน่าสนใจยิ่งนัก” คนคัดลอกเอกสารกล่าว “ที่ดูเหมือนว่า #italic เซญอร์#! [SCOPE.sCountry('spain_scope').GetRuler.GetLastNameNoFormatting] จะปรารถนาเป็นดั่งการิบาลดี”\n\nการขยับนิ้วอย่างกระสับกระส่ายของเขาขัดกับน้ำเสียงที่เนิบนาบและระมัดระวัง พวกเขาทำงานที่มุมกระดาษแผ่นหนึ่ง พับมันไปมา เสียงกรอบแกรบแผ่วเบาอบอวลอยู่ในอากาศระหว่างคำพูดของเขา\n\nสำหรับฟรันซิสโกแล้ว มันสมเหตุสมผลทุกประการ เขารู้ดีว่าสหายของเขาก็เข้าใจเรื่องนี้เช่นกัน “พวกเขาปรารถนาที่จะช่วงชิงอุดมการณ์ของเรา พวกเขามองไอบีเรียเป็นดั่งเยอรมนีหรืออิตาลีแห่งใหม่ พวกเขารู้ว่าเราต้องการไอบีเรียที่เสรี ทว่าพวกเขาไม่เข้าใจความหมายของคำว่า ‘เสรี’ มันจึงเลือนหายไปจากสายตาของพวกเขา พวกเขาจะได้พบว่า สำหรับประชาชนแล้ว คำๆ นั้นมีความหมายยิ่งใหญ่กว่าเพียงแค่ผืนดินที่เพิ่มมาอีกผืนหนึ่ง”"
+spain_provisional_government.11.a: "ยืนยันการขึ้นครองราชย์ของ [SCOPE.sCountry('portugal_scope').GetRuler.GetPrimaryRoleTitle] และก่อตั้งสหภาพให้เป็นจริง"
+spain_provisional_government.11.b: "ต้องเป็นเชื้อพระวงศ์บรากังซาอย่างแน่นอน"
+spain_provisional_government.11.c: "นี่ไม่ใช่สิ่งที่เราปรารถนา"
+
+ana_de_jesus_maria_de_braganca_loc: "$Ana_de_Jesus_Maria$ $de_Braganca$ พระมาตุจฉาในพระราชินีมารีอาที่ 2 จะขึ้นดำรงพระยศเป็นพระราชินีแห่ง $SPA$ โดย"
+fernando_de_saxe_coburg_gotha_loc: "$Fernando$ $de_SaxO_nia-Coburgo_e_Gota$ พระสวามีและผู้ร่วมปกครองในพระราชินีมารีอาที่ 2 จะขึ้นดำรงพระยศเป็นกษัตริย์แห่ง $SPA$ โดย"
+afonso_de_braganca_loc: "$Afonso$ $de_Braganca$ ดยุกแห่งโปร์ตู จะขึ้นดำรงพระยศเป็นกษัตริย์แห่ง $SPA$ โดย"
+
+spain_provisional_government.2.t: "กษัตริย์ผู้สร้างตนเอง"
+spain_provisional_government.2.d: "จอมพล [SCOPE.sCharacter('espartero_scope').GetFullName] วีรบุรุษแห่งสงครามการ์ลิสต์ ได้ตกลงที่จะขึ้นครองราชย์เป็นกษัตริย์แห่ง [SCOPE.sCountry('spain_scope').GetName] ราชวงศ์เอสปาร์เตโรซึ่งครั้งหนึ่งเคยเป็นเพียงแรงงานผู้ต่ำต้อย บัดนี้ได้กลายเป็นตระกูลขุนนางที่ได้รับเกียรติสูงสุดของ [SCOPE.sCountry('spain_scope').GetNameNoFormatting]"
+spain_provisional_government.2.f: "“เอสปาร์เตโร! เจ้าเชื่อเรื่องนี้หรือไม่?”\n\nนั่นเป็นครั้งที่เก้าที่ฟรันซิสโกได้ยินเรื่องนี้ในวันนี้ ซึ่งมักจะตามด้วยการพรรณนาอย่างละเอียดถี่ถ้วนเกี่ยวกับความอัจฉริยะของทหารเฒ่าผู้นี้ แต่ละครั้งทำเอาความหวาดกลัวตอกลึกลงไปในหัวใจของเขา ผู้เผด็จการที่ไร้ความนิยมย่อมเป็นเรื่องดี—เขาอยากจะออกคำสั่งอะไรก็ปล่อยเขาไป แล้วสุดท้ายก็ถูกขับไล่หนีข้ามพรมแดน ทว่าผู้ที่สามารถสะกดใจมหาชนได้เล่า? ผู้นั้นย่อมสามารถ #italic ปกครอง#! ได้ เขาสามารถเปลี่ยนประชากรในบาร์เซโลนาให้กลายเป็นตำรวจหนึ่งแสนนายได้ เขาสามารถปั่นหัวประชาชนให้มาแขวนคอเขา แขวนคอสหายร่วมปฏิวัติของเขา หรือ...\n\nฟรันซิสโกฝืนยิ้มบนใบหน้า แล้วหันไปหาเสมียนที่เอ่ยปากขึ้นมา “ฉันไม่คาดคิดเป็นอย่างอื่นเลย”"
+spain_provisional_government.2.a: "ขอให้เอสปาร์เตโร จอมพลและกษัตริย์จงเจริญ!"
+
+spain_provisional_government.3.t: "ราชบัลลังก์ $SPA_ADJ$"
+spain_provisional_government.3.d: "รัฐบาลเฉพาะกาลของ [SCOPE.sCountry('spain_scope').GetName] ได้เสนอราชบัลลังก์ที่ว่างลงของ [SCOPE.sCountry('spain_scope').GetNameNoFormatting] ให้แก่เจ้าชายองค์ใดก็ตามในราชวงศ์โฮเอินท์ซ็อลเลิร์น ที่พร้อมจะปฏิญาณตนว่าจะจงรักภักดีต่อรัฐธรรมนูญของ [SCOPE.sCountry('spain_scope').GetAdjectiveNoFormatting]"
+spain_provisional_government.3.f: "$spain_provisional_government.1.f$"
+spain_provisional_government.3.a: "ส่งผู้สมัครชิงราชบัลลังก์"
+spain_provisional_government.3.b: "เราจะไม่ยอมเอาชีวิตคนของเราไปเสี่ยงในประเทศที่ไร้เสถียรภาพเช่นนี้"
+
+spain_provisional_government.31.t: "อ้อมกอดที่ไร้รัก"
+spain_provisional_government.31.d: "การเสนอชื่อเจ้าชายแห่งโฮเอินท์ซ็อลเลิร์นเพื่อขึ้นครองราชบัลลังก์ [SCOPE.sCountry('spain_scope').GetAdjective] กำลังคุกคามที่จะสร้างวงล้อมพันธมิตรของ [SCOPE.sCountry('hohenzollern_scope').GetAdjective] รอบ [SCOPE.sCountry('france_scope').GetName] กระทรวงการสงครามได้ส่งสัญญาณเตือนภัย โดยระบุว่าข้อตกลงดังกล่าวจะก่อให้เกิดความเสี่ยงร้ายแรงต่อบูรณภาพแห่งชาติของเรา"
+spain_provisional_government.31.f: "“พวกเขากำลัง #italic คิด#! อะไรกันอยู่?” ท่านทูตก้มลงมองสำเนาหนังสือพิมพ์ #italic Gaceta de Madrid#! ของตนอีกครั้ง การอ่านจดหมายของสภากอร์เตสไม่ได้ให้คำตอบแก่เขามากไปกว่าในหนแรกเลย\n\nริมฝีปากของรัฐมนตรีต่างประเทศกระตุกไปด้านข้าง หนึ่งครั้ง สองครั้ง สามครั้ง ในท่าทางที่รบกวนหนวดอันดกหนาของเขา เขาไม่ได้ให้คำตอบ สายตาของเขายังคงจับจ้องอยู่ที่โต๊ะ มุ่งมั่นกับการอ่านหนังสือพิมพ์แบบกลับหัว\n\n“รัฐมนตรีการสงครามยืนกรานให้ฉันปฏิเสธที่จะกลับไปยัง [SCOPE.sCountry('spain_scope').GetCapital.GetCityHubName]” ท่านทูตกล่าวต่อ “และฉันขอส่งต่อคำถามนี้ไปยังท่าน เขายืนกรานว่านี่คือการยั่วยุอย่างจงใจ ทว่าฉันเชื่อว่าความเขลาอาจเป็นคำอธิบายที่มีความเป็นไปได้มากกว่า...”"
+spain_provisional_government.31.a: "นี่มันเรื่องอัปยศ! จงเตรียมกองทัพให้พร้อม"
+spain_provisional_government.31.b: "ควรพึงทำอย่างไรดี?"
+
+spain_provisional_government.32.t: "กระทิงและนกอินทรี"
+spain_provisional_government.32.d_1: "ราชวงศ์โฮเอินท์ซ็อลเลิร์นได้ยอมรับข้อเสนอราชบัลลังก์ [SCOPE.sCountry('spain_scope').GetAdjective] ของเรา โดยเสนอเจ้าชายเพื่อขึ้นดำรงตำแหน่งกษัตริย์แห่ง [SCOPE.sCountry('spain_scope').GetNameNoFormatting] ทว่า [SCOPE.sCountry('france_scope').GetName] ซึ่งหวาดกลัวการถูกปิดล้อมโดยพันธมิตรของ [SCOPE.sCountry('hohenzollern_scope').GetAdjective] ได้ขู่ว่าจะประกาศสงครามหากเจ้าชายขึ้นครองราชย์"
+spain_provisional_government.32.d_2: "ราชวงศ์โฮเอินท์ซ็อลเลิร์นได้ยอมรับข้อเสนอราชบัลลังก์ [SCOPE.sCountry('spain_scope').GetAdjective] ของเรา โดยเสนอเจ้าชายเพื่อขึ้นดำรงตำแหน่งกษัตริย์แห่ง [SCOPE.sCountry('spain_scope').GetNameNoFormatting] การยินยอมให้พระองค์ขึ้นครองราชย์จะทำให้ [SCOPE.sCountry('france_scope').GetName] ตื่นตระหนก ทว่าจะเป็นการรับประกันความสัมพันธ์อันแน่นแฟ้นกับ [SCOPE.sCountry('hohenzollern_scope').GetName]"
+spain_provisional_government.32.f: "เริ่มมีเมฆฝนตั้งเค้าเหนือเมืองบาร์เซโลนา ฟรันซิสโกนอนหงายหลังพิงกระเบื้องหลังคา เฝ้ามองท้องฟ้าที่เคยเป็นสีเทากลับกลายเป็นสีดำสนิทดั่งยางมะตอย\n\nเขาได้ยินเสียงฝีเท้ากระทบบนแผ่นกระเบื้องข้างตัว จึงหันศีรษะไปมอง คนคัดลอกเอกสารยืนอยู่ตรงนั้น สองแขนกางออกกว้างเพื่อประคองตัวให้มั่นคง หยาดฝนเม็ดโตที่อวบอิ่มไปด้วยควันจากโรงงานทอผ้า ทิ้งคราบสีเทาเป็นทางยาวลงบนแก้มของเขา มันช่างงดงามอย่างประหลาด\n\n“พวกเรากำลังจะตายกันหมด” เขากล่าว แล้วหันกลับไปมองในทิศทางของเทือกเขาพิเรนีสที่อยู่ห่างไกล ฟรันซิสโกมองตามสายตาของเขา\n\n“...อาจจะนะ” เขากล่าว “ฉันแทบจะไม่ใส่ใจหรอก หากองค์กษัตริย์จะทรงร่วมทางไปกับเราด้วย”"
+spain_provisional_government.32.a: "ต้องเป็นเชื้อพระวงศ์โฮเอินท์ซ็อลเลิร์นอย่างแน่นอน"
+spain_provisional_government.32.b: "ถอนข้อเสนอ—เราไม่อาจเสี่ยงต่อการถูกรุกรานอีกครั้งหนึ่งได้"
+
+spain_provisional_government.4.t: "ราชบัลลังก์ $SPA_ADJ$"
+spain_provisional_government.4.d: "รัฐบาลเฉพาะกาลของ [SCOPE.sCountry('spain_scope').GetName] ได้เสนอราชบัลลังก์ที่ว่างลงของ [SCOPE.sCountry('spain_scope').GetNameNoFormatting] ให้แก่เจ้าชายองค์ใดก็ตามในราชวงศ์ซาวอย ที่พร้อมจะปฏิญาณตนว่าจะจงรักภักดีต่อรัฐธรรมนูญของ [SCOPE.sCountry('spain_scope').GetAdjectiveNoFormatting]"
+spain_provisional_government.4.f: "$spain_provisional_government.1.f$"
+spain_provisional_government.4.a: "$spain_provisional_government.3.a$"
+spain_provisional_government.4.b: "$spain_provisional_government.3.b$"
+
+spain_provisional_government.41.t: "กษัตริย์ผู้ได้รับเลือก"
+spain_provisional_government.41.d: "ราชวงศ์ซาวอยได้ยอมรับข้อเสนอราชบัลลังก์ [SCOPE.sCountry('spain_scope').GetAdjective] ของเรา โดยส่งเจ้าชายมายัง [SCOPE.sCountry('spain_scope').GetCapital.GetCityHubName] เพื่อลงสมัครรับตำแหน่งอย่างเป็นทางการ สภากอร์เตสได้ลงคะแนนเลือกผู้สมัครของพวกเขาเป็นกษัตริย์ด้วยคะแนนเสียงท่วมท้น"
+spain_provisional_government.41.f: "มีความรื่นเริงบันเทิงใจมากเกินไปรอบตัว ฟรันซิสโกคิด บนท้องถนนเนืองแน่นไปด้วยหมวกเบเรต์และหมวกท็อก—ซึ่งเป็นเครื่องแต่งกายของชนชั้นกลางที่กำลังปิติยินดี เขาถูกขัดจังหวะเมื่อข่าวมาถึง แถบริ้วสายรัดปลิวว่อน และระยะทางเดินของเขาก็ยืดออกไปถึงสามเท่า ผ่านแถวหมวกไปอีกแถวหนึ่ง เขาพอมองเห็นจุดหมายปลายทางของตน บ้านทาวน์โฮมสองชั้นที่เป็นที่ตั้งของแท่นพิมพ์สองเครื่อง—เครื่องหนึ่งถูกกฎหมาย อีกเครื่องหนึ่งซ่อนเร้น\n\nเขากระแทกศอกใส่ผู้ร่วมงานรื่นเริงคนหนึ่ง ยัดกุญแจเข้าแม่กุญแจ แล้วรีบแทรกตัวเข้าไปข้างใน\n\n“จงเปรมปรีดิ์เถิด!” เขาตะโกนขึ้นไปบนบันได “เพราะเราได้เดือนกรกฎาคมของเราแล้ว!”"
+spain_provisional_government.41.a: "ขอให้องค์กษัตริย์และสภากอร์เตสจงเจริญ!"
+
+spain_provisional_government.5.t: "การฟื้นฟูราชวงศ์บอร์บอน"
+spain_provisional_government.5.d: "เนื่องจากไม่มีผู้สมัครรายอื่นเสนอตัว สภากอร์เตสจึงได้ลงคะแนนเลือก [ROOT.GetCountry.GetRuler.GetFullName] เชื้อพระวงศ์องค์ถัดไปในราชวงศ์บอร์บอนสาย “รัฐธรรมนูญ” ให้ดำรงพระยศเป็น [ROOT.GetCountry.GetRuler.GetCustom('getQueenKing')] แห่ง [ROOT.GetCountry.GetName]"
+spain_provisional_government.5.f: "ริมถนนเรียงรายไปด้วยแถบริ้วสีแดงและสีเหลือง ทว่ากลับไม่มีผู้ใดให้เห็น ฟรันซิสโกแนบหน้าผากของตนกับหน้าต่างที่เต็มไปด้วยฝุ่น กวาดสายตามองไปทางนี้ทางนั้น เสียงอึกทึกของแท่นพิมพ์ในอีกห้องหนึ่งดังก้องในหู ดับความคิดในหัวของเขาเสียหมดสิ้น เช่นนั้นย่อมดีกว่า เพราะหากจะจับความคิดเหล่านั้นมาเพ่งพินิจอย่างจริงจัง ก็มีแต่จะทำให้เขาจมดิ่งลงสู่เหวร้าวรานยิ่งขึ้น\n\n“พวกมันคาดหวังให้มีการเฉลิมฉลองรึ?” เขาเอ่ยถาม “ชั่วช้าจริง พวกคนทรยศ พวกสัปเหร่อ... ไอพวกระยำ!”\n\nในที่ห่างไกล เสียงแตรสัญญาณทหารดังกังวานขึ้น ตามมาด้วยเสียงย่ำรองเท้าบูต"
+spain_provisional_government.5.a: "ราชวงศ์อันชอบธรรมหวนคืนสู่บัลลังก์"
+
+spain_provisional_government.6.t: "การฟื้นฟูราชวงศ์บอร์บอน"
+spain_provisional_government.6.d: "สภากอร์เตสที่มีความเห็นอกเห็นใจฝ่ายการ์ลิสต์ได้ลงคะแนนเลือก [ROOT.GetCountry.GetRuler.GetFullName] เชื้อพระวงศ์คนปัจจุบันของราชวงศ์บอร์บอนสายการ์ลิสต์ ให้ดำรงพระยศเป็น [ROOT.GetCountry.GetRuler.GetCustom('getQueenKing')] แห่ง [ROOT.GetCountry.GetName] อีกครั้งหนึ่งที่ผู้ฝักใฝ่จารีตนิยมอันเหนียวแน่นจะได้ปกครองเหนือประเทศนี้"
+spain_provisional_government.6.f: "ฟรันซิสโกรีบวิ่งเข้าไปในทาวน์โฮม ดึงประตูปิดตามหลัง เขาต้องใช้ความพยายามอย่างมากเพื่อไม่ให้ปิดประตูดังโครม เพื่อไม่ให้เพื่อนบ้านรู้ถึงความกระสับกระส่ายของตน เสียงฝีเท้ากุลีกุจอแว่วดังมาจากบนบันได นิ้วมือที่ซีดขาวและเรียวดั่งแมงมุมเกาะอยู่ที่มุมกำแพง และดวงตาที่ดูหวาดผวาก็จ้องมองลงมาที่เขา\n\n“บอกฉันทีว่ามันยังไม่จบสิ้น” คนคัดลอกเอกสารกล่าว\n\nฟรันซิสโกส่ายศีรษะ “เจ้าคงต้องเบือนหน้าหนีแล้วล่ะ” เขาตอบ “เพราะฉันไม่อาจโกหกต่อหน้าเจ้าได้”\n\nข้อนิ้วของคนคัดลอกเอกสารเปลี่ยนเป็นสีขาว “การปฏิวัติได้ตายตกแล้ว และพวกเราก็เช่นกัน ขอพระผู้เป็นเจ้าทรงโปรดคุ้มครองเราทุกคนด้วยเถิด”"
+spain_provisional_government.6.a: "$spain_provisional_government.5.a$"
+
+spain_provisional_government.7.t: "ราชบัลลังก์ $SPA_ADJ$"
+spain_provisional_government.7.d: "รัฐบาลเฉพาะกาลของ [SCOPE.sCountry('spain_scope').GetName] ได้เสนอราชบัลลังก์ที่ว่างลงของ [SCOPE.sCountry('spain_scope').GetNameNoFormatting] ให้แก่เจ้าชายองค์ใดก็ตามในราชวงศ์โบนาปาร์ต ที่พร้อมจะปฏิญาณตนว่าจะจงรักภักดีต่อรัฐธรรมนูญของ [SCOPE.sCountry('spain_scope').GetAdjectiveNoFormatting]"
+spain_provisional_government.7.f: "$spain_provisional_government.1.f$"
+spain_provisional_government.7.a: "เราเห็นแล้วว่าในที่สุดพวกเขาก็คิดได้"
+spain_provisional_government.7.b: "$spain_provisional_government.3.b$"
+
+spain_provisional_government.71.t: "การฟื้นฟูราชวงศ์โบนาปาร์ต"
+spain_provisional_government.71.d: "ราชวงศ์โบนาปาร์ตได้ยอมรับข้อเสนอราชบัลลังก์ [SCOPE.sCountry('spain_scope').GetAdjective] ของเรา โดยส่งเจ้าชายมายัง [SCOPE.sCountry('spain_scope').GetCapital.GetCityHubName] เพื่อดำรงตำแหน่งกษัตริย์แห่ง [SCOPE.sCountry('spain_scope').GetNameNoFormatting] ภายหลังการเลือกตั้ง พระองค์ได้สถาปนามงกุฎเหนือพระเศียรด้วยพระองค์เองต่อหน้าสภากอร์เตส"
+spain_provisional_government.71.f:1 "“คาร์ล มาร์กซ์ กล่าวไว้ว่า—เอ่อ เขาอ้างคำพูดของเฮเกล... ว่าบุคคลสำคัญในประวัติศาสตร์โลกมักจะปรากฏตัวขึ้น สองครั้งด้วยกัน” ฟรันซิสโกเดินไปเดินมาในห้อง จ้องมองหนังสือในมือของตนอย่างโกรธแค้น “และเฮเกลลืมที่จะเสริมไปว่า ครั้งแรกเป็นโศกนาฏกรรม ครั้งที่สองเป็นเรื่องตลกงี่เง่า”\n\nคนคัดลอกเอกสารที่มีขอบตาแดงก่ำเฝมองเขาขณะที่เขาเดินไปมา “เจ้ากำลังจะทำพื้นห้องของฉันสึกเป็นรอยแล้วนะ” เขากล่าว “เราต่างรู้ดีว่าสิ่งใดที่ต้องทำ และเราจะลงมือทำมัน”\n\nฟรันซิสโกหยุดเดินวนเวียน แล้ววางหนังสือลงบนเก้าอี้ที่จมอยู่ใต้กองแผ่นพับครึ่งหนึ่ง สายตาของเขาทอดมองไปยังโต๊ะ ไปที่โหลใส่ผงปืนที่กลายมาเป็นจุดศูนย์กลางใหม่ของโต๊ะ และห่อตะปู\n\n“นั่นสินะ” เขากล่าว “นั่นสินะ”"
+spain_provisional_government.71.a: "ทรงพระเจริญ โบนาปาร์ต ในที่สุดก็ได้หวนคืนสู่บัลลังก์!"
+
+spain_provisional_government.8.t: "การประกาศจัดตั้งสาธารณรัฐ"
+spain_provisional_government.8.d: "เนื่องจากไม่มีกษัตริย์มาขึ้นครองราชย์ สภากอร์เตสจึงได้ประกาศตนเป็นสภานิติบัญญัติแห่งสาธารณรัฐสเปน โดยมี [ROOT.GetCountry.GetRuler.GetFullName] เป็นฝ่ายบริหารชั่วคราว"
+spain_provisional_government.8.f: "“เราได้สาธารณรัฐแล้ว!”\n\nเสียงร้องจากถนนเบื้องล่างทำเอาฟรันซิสโกกระเด้งตัวลุกขึ้นยืน ส่งผลให้ปึกกระดาษปลิวว่อนไปทั่วทุกทิศทาง เขาเยื้องก้าวขึ้นบันไดอย่างรวดเร็ว ข้ามพื้นห้องใต้หลังคา ไปยังขอบพรมที่เบียดชิดกับฝาผนัง บนนั้นมีผ้าห่มผืนบาง ซึ่งมีมืออันซีดเผือดกำลังเอื้อมคว้าปืนพกที่เขาซ่อนไว้ในขื่อคา\n\n“เราได้สาธารณรัฐแล้ว!” เขาพูดย้ำด้วยน้ำเสียงที่แทบจะหมดลมหายใจ และมือนั้นก็หยุดลง พลันสะบัดผ้าห่มทิ้ง เผยให้เห็นดวงตาเบิกกว้างที่ขอบตาแดงก่ำคู่หนึ่ง\n\n“พระผู้เป็นเจ้า” คนคัดลอกเอกสารกล่าว “ฉันเกือบจะยิงเจ้าแล้วไหมล่ะ”\n\n“และฉันก็อภัยให้เจ้า!” ฟรันซิสโกระเบิดเสียงหัวเราะออกมา “ลุกขึ้นเถิด อังเฌล! เจ้าเคยบอกมิใช่รึว่าจะไปเต้นรำ?”"
+spain_provisional_government.8.a: "ขอให้เราน้อมรับมันดั่งเช่นดวงตะวัน"
+
+will_cause_diplomatic_issues_with_france_tt: "@warning! การอัญเชิญกษัตริย์ราชวงศ์ #b โฮเอินท์ซ็อลเลิร์น#! ขึ้นครองราชย์ มีแนวโน้มที่จะก่อให้เกิดความร้าวฉานทางการทูตกับ [SCOPE.sCountry('france_scope').GetName]"
+
+modified_by_espartero_age_tt: "เมื่อเขาอายุมากขึ้น #b Baldomero Espartero#! จะมีโอกาสตอบรับมงกุฎ #b น้อยลง#!"
+espartero_refuses_kingship_tt: "#b Baldomero Espartero#! จะปฏิเสธมงกุฎของ [ROOT.GetCountry.GetAdjective]"
+
+not_using_other_interaction_tt: "#b มิได้#! กำลังใช้ปฏิสัมพันธ์อื่นอยู่ในปัจจุบัน"
+
+notification_no_portuguese_monarch_available_name: "ราชวงศ์บรากังซาปฏิเสธราชบัลลังก์ [SCOPE.sCountry('spain_scope').GetAdjective]"
+notification_no_portuguese_monarch_available_desc: "[SCOPE.sCountry('portugal_scope').GetName] ได้ปฏิเสธข้อเสนอของเราในการอัญเชิญเชื้อพระวงศ์ในราชวงศ์บรากังซาขึ้นสู่ราชบัลลังก์ของ [SCOPE.sCountry('spain_scope').GetName]."
+notification_no_portuguese_monarch_available_tooltip: "#header $notification_no_portuguese_monarch_available_name$#!\n$TOOLTIP_DELIMITER$\n$notification_no_portuguese_monarch_available_desc$"
+
+notification_spain_would_rather_not_appoint_a_braganca_king_name: "สเปนปฏิเสธผู้สมัครของเรา"
+notification_spain_would_rather_not_appoint_a_braganca_king_desc: "[SCOPE.sCountry('spain_scope').GetName] ได้ปฏิเสธผู้สมัครที่เราเสนอสำหรับราชบัลลังก์สเปน"
+notification_spain_would_rather_not_appoint_a_braganca_king_tooltip: "#header $notification_spain_would_rather_not_appoint_a_braganca_king_name$#!\n$TOOLTIP_DELIMITER$\n$notification_spain_would_rather_not_appoint_a_braganca_king_desc$"
+
+notification_no_espartero_available_name: "จอมพลเอสปาร์เตโรปฏิเสธราชบัลลังก์ [SCOPE.sCountry('spain_scope').GetAdjective]"
+notification_no_espartero_available_desc: "Baldomero Espartero ได้ปฏิเสธข้อเสนอของเราที่จะมอบพระยศกษัตริย์แห่ง [SCOPE.sCountry('spain_scope').GetName] โดยอ้างถึงความชราภาพและความไม่เหมาะสมสำหรับตำแหน่งดังกล่าว"
+notification_no_espartero_available_tooltip: "#header $notification_no_espartero_available_name$#!\n$TOOLTIP_DELIMITER$\n$notification_no_espartero_available_desc$"
+
+notification_no_german_monarch_available_name: "ราชวงศ์โฮเอินท์ซ็อลเลิร์นปฏิเสธราชบัลลังก์ [SCOPE.sCountry('spain_scope').GetAdjective]"
+notification_no_german_monarch_available_desc: "[SCOPE.sCountry('hohenzollern_scope').GetName] ได้ปฏิเสธข้อเสนอของเราในการอัญเชิญเชื้อพระวงศ์ในราชวงศ์โฮเอินท์ซ็อลเลิร์นขึ้นสู่ราชบัลลังก์ของ [SCOPE.sCountry('spain_scope').GetName]."
+notification_no_german_monarch_available_tooltip: "#header $notification_no_german_monarch_available_name$#!\n$TOOLTIP_DELIMITER$\n$notification_no_german_monarch_available_desc$"
+
+notification_no_italian_monarch_available_name: "ราชวงศ์ซาวอยปฏิเสธราชบัลลังก์ [SCOPE.sCountry('spain_scope').GetAdjective]"
+notification_no_italian_monarch_available_desc: "[SCOPE.sCountry('savoy_scope').GetName] ได้ปฏิเสธข้อเสนอของเราในการอัญเชิญเชื้อพระวงศ์ในราชวงศ์ซาวอยขึ้นสู่ราชบัลลังก์ของ [SCOPE.sCountry('spain_scope').GetName]."
+notification_no_italian_monarch_available_tooltip: "#header $notification_no_italian_monarch_available_name$#!\n$TOOLTIP_DELIMITER$\n$notification_no_italian_monarch_available_desc$"
+
+notification_no_french_monarch_available_name: "ราชวงศ์โบนาปาร์ตปฏิเสธราชบัลลังก์ [SCOPE.sCountry('spain_scope').GetAdjective]"
+notification_no_french_monarch_available_desc: "[SCOPE.sCountry('france_scope').GetName] ได้ปฏิเสธข้อเสนอของเราในการอัญเชิญเชื้อพระวงศ์ในราชวงศ์โบนาปาร์ตขึ้นสู่ราชบัลลังก์ of [SCOPE.sCountry('spain_scope').GetName]."
+notification_no_french_monarch_available_tooltip: "#header $notification_no_french_monarch_available_name$#!\n$TOOLTIP_DELIMITER$\n$notification_no_french_monarch_available_desc$"
+
+ana_de_jesus_maria_de_braganca_tt: "$Ana_de_Jesus_Maria$ $de_Braganca$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_moderate').GetName] ของ [GetInterestGroupVariant('ig_petty_bourgeoisie',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+fernando_de_saxe_coburg_gotha_tt: "$Fernando$ $de_SaxO_nia-Coburgo_e_Gota$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_moderate').GetName] ของ [GetInterestGroupVariant('ig_intelligentsia',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+afonso_de_braganca_tt: "$Afonso$ $de_Braganca$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_moderate').GetName] ของ [GetInterestGroupVariant('ig_armed_forces',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+
+ana_de_jesus_maria_de_braganca_spa_tt: "$Ana_de_Jesus_Maria$ $de_Braganca$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_moderate').GetName] ของ [GetInterestGroupVariant('ig_petty_bourgeoisie',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ #v $SPA_ADJ$#!"
+fernando_de_saxe_coburg_gotha_spa_tt: "$Fernando$ $de_SaxO_nia-Coburgo_e_Gota$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_moderate').GetName] ของ [GetInterestGroupVariant('ig_intelligentsia',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ #v $SPA_ADJ$#!"
+afonso_de_braganca_spa_tt: "$Afonso$ $de_Braganca$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_moderate').GetName] ของ [GetInterestGroupVariant('ig_armed_forces',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ #v $SPA_ADJ$#!"
+
+philippe_de_orleans_of_paris_tt: "$Philippe$ $d_Orleans$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_orleanist').GetName] ของ [GetInterestGroupVariant('ig_armed_forces',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+philippe_de_orleans_of_orleans_tt: "$Philippe$ $d_Orleans$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_orleanist').GetName] ของ [GetInterestGroupVariant('ig_armed_forces',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+jean_de_orleans_tt: "$Jean$ $d_Orleans$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_orleanist').GetName] ของ [GetInterestGroupVariant('ig_armed_forces',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+henri_de_orleans_tt: "$Henri$ $d_Orleans$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_orleanist').GetName] ของ [GetInterestGroupVariant('ig_armed_forces',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+napoleon_eugene_louis_bonaparte_tt: "$Napoleon$ $Bonaparte$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_bonapartist').GetName] ของ [GetInterestGroupVariant('ig_armed_forces',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+victor_bonaparte_tt: "$Victor$ $Bonaparte$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_bonapartist').GetName] ของ [GetInterestGroupVariant('ig_landowners',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+louis_bonaparte_tt: "$Louis$ $Bonaparte$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_bonapartist').GetName] ของ [GetInterestGroupVariant('ig_petty_bourgeoisie',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+henri_de_bourbon_tt: "$Henri$ $de_Bourbon$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_legitimist').GetName] ของ [GetInterestGroupVariant('ig_landowners',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+jean_de_bourbon_tt: "$Jean$ $de_Bourbon$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_legitimist').GetName] ของ [GetInterestGroupVariant('ig_landowners',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+carlos_de_bourbon_tt: "$Charles$ $de_Braganca$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_legitimist').GetName] ของ [GetInterestGroupVariant('ig_landowners',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+jacques_de_bourbon_tt: "$Jacques$ $de_Bourbon$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_legitimist').GetName] ของ [GetInterestGroupVariant('ig_armed_forces',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+alfonso_carlos_de_bourbon_tt: "$Charles$ $de_Braganca$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_legitimist').GetName] ของ [GetInterestGroupVariant('ig_armed_forces',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+alfonso_de_bourbon_tt: "$Alphonse$ $de_Bourbon$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_legitimist').GetName] ของ [GetInterestGroupVariant('ig_armed_forces',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+miguel_i_de_braganca_tt: "$Miguel$ $de_Braganca$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_miguelist').GetName] ของ [GetInterestGroupVariant('ig_landowners',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+maria_das_neves_de_braganca_tt: "$Maria_das_Neves$ $de_Braganca$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_miguelist').GetName] ของ [GetInterestGroupVariant('ig_landowners',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+miguel_januario_de_braganca_tt: "$Miguel$ $de_Braganca$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_miguelist').GetName] ของ [GetInterestGroupVariant('ig_armed_forces',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+duarte_nuno_de_braganca_tt: "$Duarte$ $de_Braganca$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_miguelist').GetName] ของ [GetInterestGroupVariant('ig_landowners',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+pedro_v_de_braganca_tt: "$Pedro$ $de_Braganca$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_modernizer_leader').GetName] ของ [GetInterestGroupVariant('ig_intelligentsia',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+luis_i_de_braganca_tt: "$Luis$ $de_Braganca$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_reformer').GetName] ของ [GetInterestGroupVariant('ig_intelligentsia',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+carlos_i_de_braganca_tt: "$Carlos$ $de_Braganca$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_authoritarian').GetName] ของ [GetInterestGroupVariant('ig_landowners',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+manuel_ii_de_braganca_tt: "$Manuel$ $de_Braganca$ สมาชิกที่มีอุดมการณ์ [GetIdeology('ideology_reformer').GetName] ของ [GetInterestGroupVariant('ig_intelligentsia',GetPlayer).GetName] จะขึ้นครองราชบัลลังก์ [ROOT.GetCountry.GetAdjective]"
+
+continue_search_for_king_tt: "การเสาะหา [Concept('concept_ruler','$RULER_TITLE_KING$')] จะ #b ดำเนินต่อไป#!"
+
+modifier_changed_administrative_language: "เปลี่ยนภาษาทางราชการ"
+modifier_changed_administrative_language_state: "การผลัดเปลี่ยนคณะผู้บริหาร"
+
+spain_ends_regency_tt: "#b รัฐบาลเฉพาะกาล#! จะสิ้นสุดลง และราชวงศ์ใหม่จะขึ้นครองราชบัลลังก์"
+
+je_spanish_anarchism: "กลุ่มอินเตร์นาซิโอนาลิสตา"
+je_spanish_anarchism_reason: "ความยากจนข้นแค้นและความตึงเครียดทางการเมืองที่เป็นปัญหาเรื้อรังใน [ROOT.GetCountry.GetName] ได้สร้างดินอันอุดมสมบูรณ์ให้แก่การเติบโตของ [SelectLocalization(SCOPE.sPoliticalMovement('anarchist_movement_scope').IsValid, SCOPE.sPoliticalMovement('anarchist_movement_scope').GetName, 'movement_anarchist')] เหล่านักปลุกปั่นฝ่ายอนาธิปไตยได้พบฐานเสียงสนับสนุนที่มั่นคงในหมู่ผู้ที่วิถีชีวิตต้องตกอยู่ในความไม่แน่นอนจากการเปลี่ยนผ่านสู่ความทันสมัยของ $SPA$\n\nนับตั้งแต่โรงงานของ [SelectLocalization(SCOPE.sState('relevant_urban_state').IsValid, SCOPE.sState('relevant_urban_state').GetCityHubName, ROOT.GetCountry.GetCapital.GetCityHubName)] ไปจนถึงหมู่บ้านทางใต้ที่หนาแน่นไปด้วยกรรมกรรายวันที่ยากไร้ ใบหน้าที่เหนื่อยล้าจากการทำงานต่างหันไปหาผู้ที่มีแววตาอันลุกโชนและนิ้วมือที่เปรอะคราบเขม่าดินปืน พวกเขารับฟังและเรียนรู้—และหากมีโอกาสเพียงน้อยนิด พวกเขาก็จักลงมือปฏิบัติ"
+
+je_spanish_anarchism_government_victory: "การบรรลุชัยชนะของ #b รัฐบาล#:\n"
+je_spanish_anarchism_on_government_victory: "เมื่อ #b รัฐบาล#! บรรลุชัยชนะ:\n$EFFECT$"
+je_spanish_anarchism_anarchist_victory: "การบรรลุชัยชนะของฝ่าย #b $ideology_anarchist$#:\n"
+je_spanish_anarchism_on_anarchist_victory: "เมื่อฝ่าย #b $ideology_anarchist$#! บรรลุชัยชนะ:\n$EFFECT$"
+
+anarchists_marginal_for_5_years_tt: "#v $movement_anarchist$#! มีสถานะ #b ไม่สำคัญ (Marginal)#! หรือไม่มีอยู่เลยเป็นเวลา #v 60#! เดือนติดต่อกัน (ปัจจุบันคือ [ROOT.GetCountry.MakeScope.Var('anarchist_movement_stamped_out').GetValue|v0])"
+anarchists_marginal_tt: "[ROOT.GetCountry.GetNameNoFlag] #b ไม่มี#! #v $movement_anarchist$#! ที่เคลื่อนไหวอยู่และมีเสียงสนับสนุนเหนือระดับ #b ไม่สำคัญ (Marginal)#!"
+
+anarchism_events.1.t: "ผู้นำสารแห่งความตาย"
+anarchism_events.1.d_1: "ในขณะที่ [SCOPE.sCharacter('propaganda_of_the_deed_victim').GetCustom('anarchist_assassination_circumstances')] ใน [SCOPE.sState('anarchist_terror_state_scope').GetCityHubName] นั้น [SCOPE.sCharacter('propaganda_of_the_deed_victim').GetPrimaryRoleTitle] [SCOPE.sCharacter('propaganda_of_the_deed_victim').GetFullName] ได้ถูกผู้ก่อการร้ายของ [SCOPE.sPoliticalMovement('anarchist_terror_movement_scope').GetName] เข้าประชิดตัว ผู้ก่อการร้ายผู้นั้นได้ลั่นไกปืนพกใส่ [SCOPE.sCharacter('propaganda_of_the_deed_victim').GetPrimaryRoleTitle] ส่งผลให้ [SCOPE.sCharacter('propaganda_of_the_deed_victim').GetHerHim] ได้รับบาดเจ็บสาหัสปางตาย"
+anarchism_events.1.d_2: "ในขณะที่ [SCOPE.sCharacter('propaganda_of_the_deed_victim').GetCustom('anarchist_assassination_circumstances')] ใน [SCOPE.sState('anarchist_terror_state_scope').GetCityHubName] นั้น [SCOPE.sCharacter('propaganda_of_the_deed_victim').GetFullName] ได้ถูกผู้ก่อการร้ายของ [SCOPE.sPoliticalMovement('anarchist_terror_movement_scope').GetName] เข้าประชิดตัว ผู้ก่อการร้ายผู้นั้นได้ลั่นไกปืนพกใส่ [SCOPE.sCharacter('propaganda_of_the_deed_victim').GetLastNameNoFormatting] ส่งผลให้ [SCOPE.sCharacter('propaganda_of_the_deed_victim').GetHerHim] ได้รับบาดเจ็บสาหัสปางตาย"
+anarchism_events.1.f: "[SCOPE.sCharacter('name_a_scope').GetFirstNameNoFormatting] จุดกล้องสูบยาของตน แล้วส่งก้านไม้ขีดที่กำลังจะดับไปทางขวา เพื่อนบ้านของเขาจุดกล้องของตนบ้าง และกลิ่นของยาสูบราคาถูกก็เริ่มอบอวลเข้าสู่จมูกของเขา\n\nชายผู้มาสมทบยกกล้องสูบยาขึ้นจรดริมฝีปาก แล้วพ่นวงควันอันน่าพึงใจออกมา ในที่ห่างไกล ณ สุดขอบเสียงของพวกเขา มีเสียงแหลมดังขึ้น จากนั้นก็อีกเสียงหนึ่ง และตามมาอีกเสียงหนึ่ง\n\n“เจ้าได้ยินเสียงนั้นเหมือนกันใช่ไหม?” เขาเอ่ยถาม ทั้งที่รู้อยู่แก่ใจดีแล้ว และจากนั้น เสียงกรีดร้องอันสยดสยองก็ดังขึ้นเร็วกว่าที่คาดคิด"
+anarchism_events.1.a: "เราต้องตอบโต้อย่างสาสม"
+anarchism_events.1.b: "อนาธิปไตยจงเจริญ!"
+
+anarchism_events.2.t: "และจากนั้น... ก็ไม่มีสิ่งใดเลย"
+anarchism_events.2.d_1: "ผู้ก่อการร้ายของ [SCOPE.sPoliticalMovement('anarchist_terror_movement_scope').GetName] ได้ลอบสังหาร [SCOPE.sCharacter('propaganda_of_the_deed_victim').GetPrimaryRoleTitle] [SCOPE.sCharacter('propaganda_of_the_deed_victim').GetFullName] ณ ถนนหนทางใน [SCOPE.sState('anarchist_terror_state_scope').GetCityHubName] โดยใช้ระเบิดแสวงเครื่อง บรรยากาศแห่งความหวาดกลัวได้แผ่ซ่านลงเหนือเมืองแห่งนี้หลังจากการลอบสังหารดังกล่าว"
+anarchism_events.2.d_2: "ผู้ก่อการร้ายของ [SCOPE.sPoliticalMovement('anarchist_terror_movement_scope').GetName] ได้ลอบสังหาร [SCOPE.sCharacter('propaganda_of_the_deed_victim').GetFullName] ณ ถนนหนทางใน [SCOPE.sState('anarchist_terror_state_scope').GetCityHubName] โดยใช้ระเบิดแสวงเครื่อง บรรยากาศแห่งความหวาดกลัวได้แผ่ซ่านลงเหนือเมืองแห่งนี้หลังจากการลอบสังหารดังกล่าว"
+anarchism_events.2.f: "ในชั่วครู่แห่งความเสียสติอันสั้นหยัด [SCOPE.sCharacter('name_a_scope').GetFirstNameNoFormatting] หลงคิดไปว่าบุรุษผู้นั้นกำลังโบกมือให้ ทว่าจากนั้นนางก็เหลือบเห็นวัตถุบางอย่างลอยอยู่บนอากาศ บุรุษคนดังกล่าวหันหลังวิ่งหนี ส่วน [SCOPE.sCharacter('propaganda_of_the_deed_victim').GetLastNameNoFormatting] ยกมือของ [SCOPE.sCharacter('propaganda_of_the_deed_victim').GetHerHis] ขึ้นเพื่อบดบังใบหน้า แล้วสิ่งนั้นก็ปะทะเข้าอย่างจัง\n\nบังเกิดเสียงกัมปนาทกึกก้องอันน่าสะพรึงกลัว แรงอัดปะทุขึ้นมา พร้อมกลุ่มควันโขมงที่ดูจะเล็กกว่าที่ควรจะเป็นอย่างมาก เสียงวิงเวียนในหูดังอื้ออึงกลบสรรพเสียงอื่นใดจนหมดสิ้น นางเห็น [SCOPE.sCharacter('propaganda_of_the_deed_victim').GetLastNameNoFormatting|U] ก้าวเท้าไปข้างหน้า ออกมาจากกลุ่มควัน และเหม่อมองลงไปยังจุดที่เคยเป็นมือของ [SCOPE.sCharacter('propaganda_of_the_deed_victim').GetHerHis] อย่างไร้สติ แล้วหัวเข่าของ [SCOPE.sCharacter('propaganda_of_the_deed_victim').GetHerHis] ก็ทรุดฮวบลง พร้อมกับหยาดโลหิตสีแดงฉานที่ไหลนองอาบพื้นหินกรวด"
+anarchism_events.2.a: "[SCOPE.sCharacter('propaganda_of_the_deed_victim').GetLastName|U] จักได้รับการชำระแค้น"
+anarchism_events.2.b: "อนาธิปไตยจงเจริญ!"
+
+anarchism_events.3.t: "กรรมอันโฉดชั่วช้าดั่งอเวจี"
+anarchism_events.3.d: "A militant of the [SCOPE.sPoliticalMovement('anarchist_terror_movement_scope').GetName] has carried out a terror attack in [SCOPE.sState('anarchist_terror_state_scope').GetCityHubName], throwing two bombs into the orchestra pit of a packed theatre. Dozens of attendees have been killed or wounded."
+anarchism_events.3.f: "“เจ้าจะอยู่ตรงนี้ไม่ได้” ชายที่อยู่ข้างประตูกล่าว “เจ้าเข้าใจหรือไม่? การกระทำของเจ้าจะนำเอาพวกสุนัขล่าเนื้อของรัฐทั้งหมดลงมาเล่นงานเรา”\n\n[SCOPE.sCharacter('name_a_scope').GetFirstNameNoFormatting] ใบหน้าของเปลี่ยนเป็นบิดเบี้ยวแสยะยิ้ม “เจ้ามันคนขลาดตาขาว” เขาตอบ “ไอคนขลาดเขลาที่เอาแต่คร่ำครวญ ฉันได้เสียสละตนเองเพื่อประโยชน์แห่งความก้าวหน้าของมนุษยชาติ เจ้ามีหน้าที่—”\n\n“จงลดเสียงของเจ้า #italic ลงเสีย#! ความก้าวหน้ารึ... เจ้ามันเป็นคนฆ่าเด็ก และเจ้าจะอยู่ตรงนี้ไม่ได้ เจ้าเข้าใจสิ่งที่คุณทำลงไปหรือไม่? การเข่นฆ่าอย่างไม่เลือกหน้าของเจ้าได้ทำให้ความไว้วางใจที่ประชาชนมีต่อเราถดถอยไปเป็นศตวรรษ... เจ้าได้ผลักดันพวกเขาเข้าสู่อ้อมกอดของรัฐ เจ้าต้องออกไป ณ บัดนี้ #italic ณ บัดนี้#! ”"
+anarchism_events.3.a: "ความหวาดกลัวนี้ไม่อาจยอมรับได้"
+anarchism_events.3.b: "ไม่มีชนชั้นนายทุนผู้ใดที่เป็นผู้บริสุทธิ์"
+
+circumstances_spa: "กำลังพักผ่อนที่สปา"
+circumstances_fair: "กำลังเที่ยวชมงานเทศกาล"
+circumstances_walking: "กำลังเดินเล่น"
+circumstances_parade: "กำลังร่วมชมการสวนสนาม"
+circumstances_store: "กำลังซื้อของที่ห้างสรรพสินค้า"
+
+anarchism_events.4.t: "การโฆษณาชวนเชื่อด้วยการกระทำ"
+anarchism_events.4.d: "เนื่องจากเห็นว่าการจัดตั้งองค์กรทางการเมืองอย่างเปิดเผยเป็นสิ่งที่เป็นไปไม่ได้ [SCOPE.sPoliticalMovement('propaganda_of_the_deed_movement_scope').GetName] จึงได้น้อมรับลัทธิ “การโฆษณาชวนเชื่อด้วยการกระทำ” ขบวนการนี้หวังว่าการลอบสังหารนักการเมืองและนักธุรกิจในที่สาธารณะจะช่วยจุดประกายให้มหาชนก้าวสู่กิจกรรมการปฏิวัติต่อไป"
+anarchism_events.4.f: "ส่วนหน้าของอาคารที่ถูกไฟไหม้จนดำเป็นตอผ้านั้น อ้าปากกว้างต่อหน้านักสืบดั่งปากของสัตว์ประหลาดทะเลตัวใหญ่ที่เกยตื้น ตู้จัดแสดงและราวแขวนเสื้อผ้าที่แตกกระจายและถูกเหวี่ยงลงพื้นกลายเป็นฟันที่หักแหว่งของมัน\n\nแผ่นกระดาษแผ่นหนึ่งที่ปลิวตามลม ขอบกระดาษไหม้เกรียม แนบตัวเองเข้ากับข้างรองเท้าบูตของเขา “#b สงคราม!#!” มันประกาศด้วยรูปแบบตัวอักษรคอปเปอร์เพลตที่เรียบร้อย เขาหยิบมันขึ้นมา แล้วหันหลังให้ลมเพื่อไม่ให้มันปลิว “#b สงครามชนชั้น#!,” มันระบุต่อ “จุดประกายโดย #b พวกเจ้า#!...”\n\nเขาเก็บมันเข้ากระเป๋า บัดนี้ เขาคิด โรงพิมพ์ที่ใกล้ที่สุดอยู่ที่ใดกัน?"
+anarchism_events.4.a: "ยุคสมัยแห่งความรุนแรงกำลังรอคอยเราอยู่"
+anarchism_events.4.b: "นั่นยิ่งเป็นเหตุผลให้เราต้องตื่นตัวเฝ้าระวัง"
+
+anarchist_terrorism_start_tt: "ตราบใดที่ [Concept('concept_activism','$concept_activism_short$')] ของ [SCOPE.sPoliticalMovement('propaganda_of_the_deed_movement_scope').GetName] อยู่เหนือ @activism_red! $RADICALISM_PROTESTING$ (#v [GetDefine('NPolitics', 'RADICALISM_PROTESTING_THRESHOLD')|%0]#!), ขบวนการดังกล่าวอาจดำเนินการ #r โจมตีของผู้ก่อการร้าย#! ต่อ [Concept('concept_executive','$concept_executives$')], [Concept('concept_politician', '$concept_politicians$')] หรือ [concept_ruler] ของเรา"
+
+modifier_propaganda_of_the_deed_security: "กองกำลังความมั่นคงเตรียมพร้อมเฝ้าระวัง"
+
+anarchism_events.5.t: "พายุดำอันบ้าคลั่ง"
+anarchism_events.5.d: "[SCOPE.sPoliticalMovement('anarchist_movement_scope').GetName] ได้จับอาวุธขึ้นสู้ โดยเปิดฉากการต่อสู้ปฏิวัติต่อต้านรัฐบาลจากศูนย์กลางใน [SCOPE.sState('revolutionary_country_capital_scope').GetName]"
+anarchism_events.5.f: "“ไม่มีเวลาแล้ว เราต้องไป ณ บัดนี้ #italic ณ บัดนี้#! ”\n\nฟรันซิสโกกวาดมือข้ามโต๊ะเป็นวงกว้าง ส่งผลให้สิ่งของบนโต๊ะร่วงหล่นลงในกระเป๋าหนังที่ชำรุดของเขา อีกฟากหนึ่งของห้อง สหายของเขากำลังเทขวดบรรจุผงปืนลงในเครื่องจักรของแท่นพิมพ์ เสียงแตรสัญญาณลอยมาจากภายนอก ชายที่กำลังเดินสวนสนามอยู่ห่างออกไป ถัดไปสองถนนรึเปล่า? หรือสาม?\n\n“พอได้แล้ว” เขากล่าว “หยิบไม้ขีดไฟมา เราจะจัดการด้วยสิ่งที่เรามีอยู่”\n\nเขายกกระเป๋าขึ้นสะพายบ่า แล้วรีบวิ่งไปยังประตู โดยมีเสียงฝีเท้าแผ่วเบารีบตามมาติดๆ ความตื่นเต้นคุกคามที่จะระเบิดหัวใจของเขา [SCOPE.sState('revolutionary_country_capital_scope').GetFarmHubName] อยู่ใกล้มากเหลือเกิน และโลกที่เสรีก็อยู่ห่างไปอีกไม่ไกล"
+anarchism_events.5.a: "วีวา เอสปัญญา! (Viva España!)"
+anarchism_events.5.b: "อา ลัส บาร์รีกาดัส! (A las barricadas!)"
+side_with_national_government_tt: "เราจะเข้าข้างรัฐบาลของ [SCOPE.sCharacter('ruler_scope').GetLastName]"
+side_with_anarchists_tt: "เราจะเข้าข้าง [SCOPE.sCountry('revolutionary_country_scope').GetName]"
+side_with_anarchists_noscopes_tt: "เราจะเข้าข้างการก่อกบฏฝ่าย [GetIdeology('ideology_anarchist').GetName]"
+
+anarchism_events.6.t: "โลกที่ดีที่สุดในบรรดาโลกที่เป็นไปได้ทั้งหมด"
+anarchism_events.6.d: "ปีศาจร้ายแห่งอนาธิปไตยได้ถูกขับไล่ออกจากผืนดิน [ROOT.GetCountry.GetAdjective] แล้ว ระเบียบเรียบร้อยได้หวนคืนสู่ท้องถนน และพลเมืองของเราไม่จำเป็นต้องหวาดกลัวต่อภัยก่อการร้ายฝ่ายอนาธิปไตยอีกต่อไป"
+anarchism_events.6.f: "ซุ้มประตูทางเดินของ [ROOT.GetCountry.GetCapital.GetCityHubName] ส่องประกายด้วยกระจกและแสงแก๊ส ร่างที่แต่งกายด้วยชุดไหมฟิตก้าวเดินจากร้านหนึ่งไปยังอีกร้านหนึ่ง ยื่นค่าจ้างของศตวรรษเพื่อแลกกับสร้อยคอหรือหมวก พนักงานเก็บเงินที่ยิ้มแห้งๆ เติมเต็มฝ่ามือด้วยเงินเปเซตาที่ลิขิตให้เข้าสู่กระเป๋าของนายจ้าง\n\nในทุ่งนาภายนอก [SCOPE.sState('agricultural_state_scope').GetFarmHubName] เคียวเกี่ยวข้าวลอยขึ้นและตกลงในระลอกคลื่นที่สะกดจิต แรงงานคนหนึ่งที่อยู่กึ่งกลางแถว ตาพร่ามัวด้วยเหงื่อและแกลบที่ลอยในอากาศ ก้าวพลาดไปข้างหน้าอย่างเก้งก้าง เขาซวนเซลง และเสียงหักของข้อเท้าเขาก็ดังก้องดั่งเสียงปืน\n\nหน้าต่างของร้านพิมพ์แสดงให้เห็นแต่สีน้ำเงินและสีทองเหลือง ตำรวจคนแรกที่ผ่านประตูเข้ามานั้นยังเยาว์วัยเหลือเกิน—ไร้หนวดเครา มีสิวขึ้นเต็มหน้า และน้ำเสียงแหบพร่าขณะที่เขาตะโกน ฟรันซิสโกจ้องเข้าไปในดวงตาของเขา แล้วปักกริชลงบนอกของตนเอง"
+anarchism_events.6.a: "สันติภาพปกแผ่อีกครั้ง"
+anarchism_events.6.b: "นี่คือทั้งหมดที่มีอยู่ และทั้งหมดที่จะคงอยู่ตลอดไป"
+
+anarchism_events.7.t: "กลุ่มอินเตร์นาซิโอนาลิสตา"
+anarchism_events.7.d: "ด้วยความสนใจใน [SCOPE.sPoliticalMovement('anarchist_movement_scope').GetName] ของ [ROOT.GetCountry.GetAdjective] ที่กำลังเติบโต ผู้แทนของสมาคมกรรมกรสากลนามว่า [SCOPE.sCharacter('international_man_scope').GetFullName] ได้เดินทางข้ามพรมแดนมาจาก [SCOPE.sCountry('relevant_border_country').GetName]"
+anarchism_events.7.f: "ผู้แทนสากล [SCOPE.sCharacter('international_man_scope').GetWomanMan] เดินทางมาถึงยามเที่ยงคืน เขาแทรกตัวผ่านหลังร้านราวกับสายลม กล่าวทักทายชายที่รอคอยอยู่ด้วยการผยักหน้าและกระซิบรหัสผ่าน แล้วลอยนวลขึ้นไปชั้นบน\n\nที่นั่น เบื้องหลังความปลอดภัยของม่านที่ดึงปิดไว้ พวกเขาได้แลกเปลี่ยนนามแฝง เรื่องราวเบื้องหลัง และเรื่องเล่าเกี่ยวกับแผลเป็นจากการต่อสู้ พื้นที่แข็งกระด้างย่อมเพียงพอสำหรับตอนนี้ ผู้แทนสากล [SCOPE.sCharacter('international_man_scope').GetWomanMan] กล่าว เจ้าบ้านของเขายิ้มให้กับความกล้าหาญของ [SCOPE.sCharacter('international_man_scope').GetHerHis] และเสนอทำเลที่ดีที่สุดบนพรมผืนเดียวของห้องใต้หลังคาให้แก่เขา คนคัดลอกเอกสารจะทำหน้าที่อยู่ยามกะแรก โดยทรุดตัวลงข้างหน้าต่างพร้อมกับเทียนที่พรางแสงไว้\n\nเมื่อถึงเวลาเจ็ดโมงเช้า [SCOPE.sCharacter('international_man_scope').GetWomanMan] ก็อยู่บนเกวียนมุ่งหน้าลงใต้ และคนในท้องถิ่นต่างพากันแสดงความยินดีกับตนเองในภารกิจที่ลุล่วงไปด้วยดี"
+anarchism_events.7.a: "ยินดีต้อนรับสู่ [ROOT.GetCountry.GetNameNoFormatting] สหาย (camarada)!"
+anarchism_events.7.b: "จงจับตามองชาวต่างชาติผู้นี้อย่างใกล้ชิด"
+
+generate_international_man_tt: "[SCOPE.sCharacter('international_man_scope').GetFullName] ซึ่งเป็น [concept_agitator] สังกัด [SCOPE.sCharacter('international_man_scope').GetInterestGroup.GetName] ที่มีอุดมการณ์ [SCOPE.sCharacter('international_man_scope').GetIdeology.GetName] ปรากฏตัวใน [ROOT.GetCountry.GetName]"
+
+modifier_anarchism_depoliticisation: "การกลับคืนสู่ความปกติสุข"
+modifier_anarchist_terror_attack: "ภัยก่อการร้ายฝ่ายอนาธิปไตย"
+modifier_watched_by_police: "ถูกคุกคามโดยสายลับตำรวจ"
+modifier_anarchist_terror_attack_movement: "$modifier_anarchist_terror_attack$"
+
+modifier_negotiated_with_slave_insurrection: "เจรจากับกลุ่มผู้ก่อการลุกฮือ"
+modifier_crushed_slave_insurrection: "แนวทางไร้ความปรานี"
+modifier_one_way_out_slave_revolt_state: "ทางออกสายเดียว"
+modifier_one_way_out_slave_revolt: "ทางออกสายเดียว"
+
+je_iberia: "สหภาพไอบีเรีย"
+je_iberia_reason: "ในขณะที่กลุ่มชนเยอรมันมุ่งมั่นเพื่อ #v $GER$#! ที่เป็นปึกแผ่น และชาวอิตาลีปรารถนาในสิ่งเดียวกันต่อ #v $ITA$#! กลุ่มชนอันหลากหลายแห่งคาบสมุทรไอบีเรียต่างก็มองไปยัง [GetGeographicRegion('geographic_region_iberia_old').GetName] ที่รวมเป็นหนึ่งเดียวเช่นกัน [GetPlayer.GetCustom('iberian_union_political_text')]\n\nThe การรับรองการรวมชาติอย่างเป็นทางการโดยมหาอำนาจหนึ่งรายหรือมากกว่าบนคาบสมุทร ได้เปลี่ยนสถานะของ $geographic_region_iberia$ ที่รวมเป็นหนึ่งจากความฝันอันห่างไกล ให้กลายเป็นเป้าหมายที่สำเร็จได้ในไม่ช้า—หากมหาอำนาจทั้งหมดบนคาบสมุทรสามารถปรับตัวให้สอดคล้องกันได้\n\n@information! ทุก [Concept('concept_country','$concept_countries$')] ที่มีส่วนร่วมใน [concept_journal_entry] นี้ ต่างเปิดรับแนวคิดบางรูปแบบของ [Concept('concept_unification','$concept_unification_short$')] ในวงกว้าง และเพื่อให้คาบสมุทรสามารถรวมเป็นหนึ่งได้ด้วยวิธีทางการทูต รัฐการเมืองทั้งหมดจะต้องประสาน [Concept('concept_law','$concept_laws$')] ให้สอดคล้องกัน และมี #b หลักการปกครอง#! ที่เข้ากันได้"
+iberia_union_political_text_monarchy: "ในยุครุ่งเรืองสูงสุดของจักรวรรดิสเปนและโปรตุเกส ไอบีเรียทั้งหมดเคยผูกพันร่วมกันภายใต้ #v สหภาพไอบีเรีย#! กลุ่มผู้นิยมการรวมชาติสายราชวงศ์ต่างเรียกร้องให้มีการฟื้นฟูสหภาพนี้ โดยมุ่งหวังที่จะทลายกำแพงเศรษฐกิจที่กีดกันสเปนและโปรตุเกสออกจากกัน เพื่อก้าวเข้าสู่ยุคทองครั้งใหม่"
+iberia_union_political_text_theocracy: "คริสตจักรคาทอลิกอันเป็นสากลอยู่เหนือชาติตั้งปวง กลุ่มผู้นิยมสากลจักรวรรดิอันแรงกล้าต่างเรียกร้องให้มี #v ความตกลงไอบีเรีย#! เพื่อนำพาคาบสมุทรทั้งหมดเข้าสู่สหภาพอันศักดิ์สิทธิ์"
+iberia_union_political_text_republic: "ด้วยแรงบันดาลใจจากแบบอย่างของการปฏิวัติเสรีนิยมในยุโรป กลุ่มสาธารณรัฐนิยมหัวรุนแรงต่างเรียกร้องให้มีการรวมชนชาติทั้งหมดในคาบสมุทรภายใต้ #v สหพันธรัฐไอบีเรีย#! เพียงหนึ่งเดียว"
+iberia_union_political_communist: "ชนกรรมาชีพไร้ซึ่งพรมแดนชาติ—โครงสร้างแบบศักดินาและชนชั้นนายทุนที่ปกครองคาบสมุทรมานานหลายศตวรรษจะต้องถูกทำลายลง และ #v สหพันธรัฐไอบีเรีย#! อันเป็นสังคมนิยมจะถือกำเนิดขึ้นมาจากเเถ้าถ่านเหล่านั้น"
+
+iberia_exists_tt: "#v $IBE$#! ได้ถูก [Concept('concept_nation_formation','$concept_nation_formation_short_past$')] แล้ว"
+
+pursued_iberian_unification_tt: "ได้เลือกที่จะดำเนินแนวทาง [Concept('concept_unification','$concept_unification_short$')] ของ #v $IBE_ADJ$#!"
+je_iberia_activate_tt: "[concept_journal_entry] ระดับโลก #v $je_iberia$#! จะถูกเพิ่มเข้าไปในบันทึกเหตุการณ์ของทุก [Concept('concept_country','$concept_countries$')] ใน [GetGeographicRegion('geographic_region_iberia_old').GetName]"
+upon_researching_pan_nationalism_iberia_tt: "เมื่อวิจัย #v $pan-nationalism$#! แล้ว [concept_journal_entry] ระดับโลก #v $je_iberia$#! จะถูกเพิ่มเข้าไปในบันทึกเหตุการณ์ของทุก [Concept('concept_country','$concept_countries$')] ใน [GetGeographicRegion('geographic_region_iberia_old').GetName]"
+je_iberia_discard_tt: "เราจะเลือกที่จะไม่ดำเนินแนวทาง [Concept('concept_unification','$concept_unification_short$')] ของ #v $IBE_ADJ$#!"
+je_iberia_may_activate_again_warning_tt: "@warning! หากมี [concept_country] อื่นใดใน [GetGeographicRegion('geographic_region_iberia_old').GetName] เลือกที่จะดำเนินแนวทาง [Concept('concept_unification','$concept_unification_short$')] ของ #v $IBE_ADJ$#! [concept_journal_entry] ระดับโลก #v $je_iberia$#! จะถูกเพิ่มเข้าไปในบันทึกเหตุการณ์"
+je_iberia_made_visible_tt: "[concept_journal_entry] ระดับโลก #v $je_iberia$#! จะปรากฏให้เห็นในบันทึกเหตุการณ์"
+
+iberia.1.t: "หนึ่งคาบสมุทร"
+iberia.1.d: "กระแสชาตินิยมรวมกลุ่มชาติพันธุ์ที่กำลังแพร่ขยายไปทั่ว [GetGeographicRegion('geographic_region_europe').GetName] ได้มาถึง [ROOT.GetCountry.GetName] แล้ว ทั้งกลุ่มนิยมการรวมชาติสายราชวงศ์และกลุ่มหัวรุนแรงสากลนิยมต่างพากันเรียกร้องให้มีการรวมชาติใน [GetGeographicRegion('geographic_region_iberia_old').GetName] ภายใต้รูปแบบการปกครองที่พวกเขาปรารถนา"
+iberia.1.f: ""การรวมกันของสเปนและโปรตุเกสเป็นประโยชน์ต่อทั้งสองประเทศ มันเป็นไปตามธรรมชาติ เที่ยงธรรม ชอบธรรม และจำเป็น—แท้จริงแล้ว เราจะกล่าวให้มากกว่านั้นว่า มันเป็นสิ่งที่หลีกเลี่ยงไม่ได้ สิ่งใดก็ตามที่ขัดขวางสหภาพนี้ย่อมเป็นอันตรายต่อประชาชนทั้งสองฝ่าย สิ่งใดก็ตามที่ทำให้มันมั่นคงย่อมเป็นประโยชน์ ความยากลำบากมีเพียงแค่การค้นหาวิถีทางที่จะทำให้แนวคิดอันยิ่งใหญ่นี้เกิดขึ้นจริงอย่างเป็นธรรมชาติ เสรี และมีเกียรติสำหรับทั้งสองฝ่าย"\n\n—Fernández Cuesta"
+iberia.1.a_1: "พวกเราถูกแบ่งแยกมาเนิ่นนานเกินไปแล้ว"
+iberia.1.a_2: "กรรมาชีพทั่วโลก จงสามัคคีกัน!"
+iberia.1.b: "[ROOT.GetCountry.GetNameNoFormatting] เป็นประเทศที่มีอธิปไตย และจะคงอยู่เช่นนั้นสืบไป"
+
+iberia.11.t: "หนึ่งคาบสมุทร"
+iberia.11.d: "ด้วยกระแสรวมชาติพันธุ์ที่กำลังทวีความรุนแรงทั่ว [GetGeographicRegion('geographic_region_iberia_old').GetName] รัฐบาลของ [SCOPE.sCountry('iberia_forming_country').GetName] จึงได้ประกาศให้การรวมชาติบนคาบสมุทรเป็นนโยบายอย่างเป็นทางการ เมื่อท่าทีของ [SCOPE.sCountry('iberia_forming_country').GetNameNoFormatting] ชัดเจนแล้ว เราจึงต้องประกาศท่าทีของเราเอง"
+iberia.11.f: ""การรวมกันของสเปนและโปรตุเกสเป็นประโยชน์ต่อทั้งสองประเทศ มันเป็นไปตามธรรมชาติ เที่ยงธรรม ชอบธรรม และจำเป็น—แท้จริงแล้ว เราจะกล่าวให้มากกว่านั้นว่า มันเป็นสิ่งที่หลีกเลี่ยงไม่ได้ สิ่งใดก็ตามที่ขัดขวางสหภาพนี้ย่อมเป็นอันตรายต่อประชาชนทั้งสองฝ่าย สิ่งใดก็ตามที่ทำให้มันมั่นคงย่อมเป็นประโยชน์ ความยากลำบากมีเพียงแค่การค้นหาวิถีทางที่จะทำให้แนวคิดอันยิ่งใหญ่นี้เกิดขึ้นจริงอย่างเป็นธรรมชาติ เสรี และมีเกียรติสำหรับทั้งสองฝ่าย"\n\n—Fernández Cuesta"
+
+iberia_shared_governance_principles_laws_tt: "ทุก [Concept('concept_country','$concept_countries$')] ที่มีส่วนร่วมใน [GetGeographicRegion('geographic_region_iberia_old').GetName] มี [concept_law] $lawgroup_governance_principles$ เหมือนกัน"
+iberia_sufficient_shared_laws_tt: "ทุก [Concept('concept_country','$concept_countries$')] ที่มีส่วนร่วมใน [GetGeographicRegion('geographic_region_iberia_old').GetName] ใช้ [Concept('concept_law','$concept_laws$')] ที่บังคับใช้อยู่ร่วมกันอย่างน้อย [SCOPE.ScriptValue('iberia_shared_law_requirement')|v0] ข้อ (ปัจจุบันคือ [GetGlobalVariable('iberia_shared_laws_var').GetValue|v0] ข้อ)"
+
+all_iberian_subjects_below_75_ld_tt: "ทุก [Concept('concept_country','$concept_countries$')] ที่เป็น [concept_subject] ใน [GetGeographicRegion('geographic_region_iberia_old').GetName] มี [concept_liberty_desire] ต่ำกว่า #v 75#!"
+all_independent_iberian_countries_above_50_relations_tt: "ทุก [Concept('concept_country','$concept_countries$')] ที่เป็นอิสระใน [GetGeographicRegion('geographic_region_iberia_old').GetName] มี [concept_relations] สูงกว่า [GetDefine('NDiplomacy', 'RELATIONS_THRESHOLD_AMICABLE')|v0] กับ [ROOT.GetCountry.GetNameNoFlag]"
+iberia_all_countries_involved_tt: "ทุก [Concept('concept_country','$concept_countries$')] ใน [GetGeographicRegion('geographic_region_iberia_old').GetName] มีส่วนร่วมใน [concept_journal_entry] นี้"
+
+has_formed_iberia_tt: "ได้จัดตั้ง #v $IBE$#! แล้ว"
+ruler_is_borbon_tt: "[concept_ruler] มาจากราชวงศ์ #v $de_Borbon$#!"
+
+je_iberia_union_button: "สถาปนา [ROOT.GetCountry.GetCustom('iberia_union_name')]"
+iberia_union_type_real_union: "สหภาพที่แท้จริง"
+iberia_union_type_union: "สหภาพ"
+iberia_union_type_federation: "สหพันธรัฐ"
+iberia_union_type_concordat: "ความตกลงประสานมิตร"
+iberia_union_type_confederation: "สมาพันธรัฐ"
+je_iberia_union_button_desc: "[ROOT.GetCountry.GetCustom('iberia_union_desc')]"
+iberia_union_desc_monarchy: "รัฐต่างๆ ในไอบีเรียได้ประสานกฎหมายของตนจนสอดคล้องกันเพียงพอแล้ว ซึ่งเป็นการสร้างรากฐานสำหรับประมวลกฎหมายไอบีเรีย บัดนี้เราอาจนำราชบัลลังก์ต่างๆ มารวมเข้าเป็นสหภาพอันถาวรได้แล้ว"
+iberia_union_desc_theocracy: "รัฐต่างๆ ในไอบีเรียได้ประสานกฎหมายของตนจนสอดคล้องกันเพียงพอแล้ว ซึ่งเป็นการสร้างรากฐานสำหรับประมวลกฎหมายไอบีเรีย บัดนี้เราอาจลงนามในความตกลงประสานมิตรเพื่อนำพวกเขามารวมกันเป็นหนึ่งเดียว"
+iberia_union_desc_republic: "รัฐต่างๆ ในไอบีเรียได้ประสานกฎหมายของตนจนสอดคล้องกันเพียงพอแล้ว ซึ่งเป็นการสร้างรากฐานสำหรับประมวลกฎหมายไอบีเรีย บัดนี้เราอาจประกาศใช้รัฐธรรมนูญฉบับใหม่ จัดตั้งสภากลางแห่งสหพันธรัฐ และมอบอำนาจนิติบัญญัติสูงสุดเหนือคาบสมุทรให้แก่สภานี้"
+iberia_union_desc_communist: "สาธารณรัฐต่างๆ ในไอบีเรียได้ประสานนโยบายของตนจนสอดคล้องกันเพียงพอแล้ว ซึ่งเป็นการเปิดเส้นทางทางการบริหารมุ่งสู่การรวมชาติ บัดนี้เราอาจจัดตั้งสภาแห่งคณะกรรมการชุดใหม่สำหรับไอบีเรีย และนำสาธารณรัฐต่างๆ เข้าสู่ระบบสหพันธรัฐ"
+iberia_union_desc_anarchy: "คอมมูนต่างๆ ในไอบีเรียได้ประสานนโยบายของตนจนสอดคล้องกันเพียงพอแล้ว และบรรลุฉันทามติในวงกว้างเพื่อมุ่งสู่การรวมชาติ บัดนี้เราอาจพิจารณาให้พวกเขารวมตัวกันเป็นหน่วยย่อยภายในสมาพันธรัฐไอบีเรียเพียงหนึ่งเดียว"
+
+je_iberia_preserve_union_button: "คงรัฐร่วมประมุขไว้"
+je_iberia_preserve_union_button_desc: "รัฐร่วมประมุขที่มีอยู่ในปัจจุบันระหว่างรัฐต่างๆ ในไอบีเรียถือเป็นรากฐานที่เพียงพอแล้วสำหรับโครงสร้างทางการเมืองของคาบสมุทร เราจะประกาศใช้รัฐธรรมนูญที่ประดิษฐานสหภาพอย่างหลวมๆ นี้ไว้อย่างถาวร และรับประกันสิทธิการปกครองตนเองภายในอย่างเต็มที่สำหรับสมาชิก"
+retained_personal_union_tt: "ทุก [Concept('concept_country','$concept_countries$')] ที่มีส่วนร่วมใน [GetGeographicRegion('geographic_region_iberia_old').GetName] ได้เลือกที่จะคง [concept_personal_union] ของตนไว้"
+
+end_iberia_je_tt: "[concept_journal_entry] #v $je_iberia$#! จะสิ้นสุดลงด้วยการคง [concept_personal_union] ที่มีอยู่ในปัจจุบันไว้"
+
+create_iberia_tt: "ทุก [Concept('concept_country','$concept_countries$')] ที่มีส่วนร่วมใน [GetGeographicRegion('geographic_region_iberia_old').GetName] จะถูกรวมเข้าด้วยกันเป็น [SCOPE.sCountry('iberia_root_country').GetCustom('iberia_name_to_be')] ภายใต้ [SCOPE.sCountry('iberia_root_country').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('iberia_root_country').GetRuler.GetFullName]"
+iberia_laws_origin_tt: "#v $IBE$#! จะสืบทอด [Concept('concept_law','$concept_laws$')] และ [Concept('concept_character', '$concept_characters$')] ทั้งหมดของ [SCOPE.sCountry('iberia_root_country').GetAdjectiveNoFlag]"
+
+iberia_adopts_esperanto_tt: "เมื่อเสร็จสิ้น [concept_journal_entry] นี้ [GetCulture('iberian').GetName] จะกลายเป็น [Concept('concept_primary_cultures','$concept_primary_culture$')] ของ #v $IBE$#!"
+esperanto_optional_tt: "เมื่อเสร็จสิ้น [concept_journal_entry] นี้ $esperanto_optional_on_complete_tt$"
+esperanto_mandatory_tt: "เมื่อเสร็จสิ้น [concept_journal_entry] นี้ $esperanto_mandatory_on_complete_tt$"
+esperanto_optional_on_complete_tt: "[GetCulture('iberian').GetName] จะกลายเป็น [Concept('concept_primary_cultures','$concept_primary_culture$')] ของ #v $IBE$#!"
+esperanto_mandatory_on_complete_tt: "[GetCulture('iberian').GetName] จะกลายเป็น [Concept('concept_primary_cultures','$concept_primary_culture$')] เพียงหนึ่งเดียวของ #v $IBE$#!"
+gain_variable_radicals_tt: "@warning! [Concept('concept_pop', '$concept_pops$')] ของเราในจำนวนที่แปรผันได้จะมีความเป็น [concept_radical] มากยิ่งขึ้น"
+
+all_iberian_states_become_esperanto_tt: "ทุก [Concept('concept_state_region', '$concept_state_regions$')] ใน [GetGeographicRegion('geographic_region_iberia_old').GetName] จะกลายเป็น [Concept('concept_homeland','$concept_homelands$')] ของวัฒนธรรม [GetCulture('iberian').GetName]"
+remove_all_non_esperanto_primaries_tt: "ทุก [Concept('concept_culture', '$concept_cultures$')] ที่ไม่ใช่ [GetCulture('iberian').GetName] จะสิ้นสุดสถานะการเป็น [concept_primary_cultures] ของ #v $IBE$#!"
+25_percent_of_bureaucrats_and_academics_assimilate_esperanto_tt: "#v 25%#! ของ [Concept('concept_pop', '$concept_pops$')] ประเภท [GetPopType('bureaucrats').GetName] และ [GetPopType('academics').GetName] จะกลืนกลายเข้าสู่ [concept_culture] [GetCulture('iberian').GetName]"
+1_percent_of_pops_assimilate_esperanto_tt: "#v 1%#! ของ [Concept('concept_pop', '$concept_pops$')] ทั้งหมดของ #v $IBE_ADJ$#! จะกลืนกลายเข้าสู่ [concept_culture] [GetCulture('iberian').GetName]"
+
+iberia.2.t: "รุ่งอรุณแห่งไอบีเรีย"
+iberia.2.d_1: "รัฐชาติอันต่ำต้อยแห่งไอบีเรียได้ถูกปราบราบคาบ และคาบสมุทรได้รับการปลดปล่อยโดยเหล่ากรรมกรผู้ร่วมใจกันแห่ง[ROOT.GetCountry.GetCustom('to_the_or_not_to_the')] [ROOT.GetCountry.GetName] จากอเลนเตโคไปจนถึงเทือกเขาพิเรนีส ธงดำโบกสะบัดอย่างสง่างามและเป็นเสรี"
+iberia.2.d_2: "ชนกรรมาชีพแห่งไอบีเรียได้ร่วมแรงร่วมใจกันภายใต้ [ROOT.GetCountry.GetName] เพียงหนึ่งเดียว คาบสมุทรแห่งนี้จะไม่ถูกแบ่งแยกตามพระราชโองการหรือคำสั่งของเหล่ากษัตริย์และนายพลผู้ต่ำต้อยอีกต่อไป"
+iberia.2.d_3: "ราชบัลลังก์แห่ง $SPA$ และ $POR$ ตกเป็นของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] เพียงพระองค์เดียวอีกครั้ง [ROOT.GetCountry.GetName] โฉมใหม่นี้ให้คำมั่นสัญญาถึงยุคทองครั้งใหม่ของคาบสมุทร ซึ่งจะยิ่งใหญ่กว่ายุคใดๆ ที่เคยมีมา"
+iberia.2.d_4: "[ROOT.GetCountry.GetName] ได้นำพาผู้ศรัทธาทั้งมวลบนคาบสมุทมารวมกันในสมาคมอันยิ่งใหญ่ จากอเลนเตโคไปจนถึงเทือกเขาพิเรนีส เสียงระฆังโบสถ์ดังกังวานเป็นสัญญาณประกาศรุ่งอรุณแห่งยุคทองครั้งใหม่"
+iberia.2.d_5: "ในท้ายที่สุด $SPA$ และ $POR$ ก็ได้รวมเป็นหนึ่งภายใต้ [ROOT.GetCountry.GetName] จากอเลนเตโคไปจนถึงเทือกเขาพิเรนีส ประชาชนชาวไอบีเรียต่างตั้งตารอคอยยุคทองครั้งใหม่"
+iberia.2.f: "เมื่อก้อนหินกระทบผิวน้ำของแม่น้ำโดรู มันได้สาดสายน้ำขนาดใหญ่ขึ้นมาจนทำให้คนคุมเรือบดเปียกโชกไปถึงผิวหนัง กลุ่มตะกอนและฝูงปลาที่ตื่นตระหนกพวยพุ่งขึ้นมาจากก้นแม่น้ำ เปลี่ยนน้ำรอบลำเรือให้กลายเป็นสีเขียวปนน้ำตาลขุ่น\n\nพวกเขามุ่งหวังว่าในอีกหนึ่งสัปดาห์ เสาเข็มจะโผล่พ้นน้ำขึ้นมาสามเมตร ในอีกหนึ่งเดือน จะมีอีกห้าต้นตามมา โดยแต่ละต้นจะเชื่อมต่อกันด้วยโครงคานค้ำยัน เมื่อสิ้นปี สิ่งนี้จะกลายเป็นสะพาน ซึ่งเป็นหนึ่งในสิ่งปลูกสร้างใหม่นับสิบที่ทอดยาวข้ามอดีตพรมแดน เหล่าคนคุมเรือบดเฝ้ามองหินเหล่านั้นจมตัวลงอย่างเหนื่อยล้าแต่เปี่ยมด้วยความชัยชนะ ก่อนจะยกไม้พายของพวกเขาขึ้นมาเริ่มงานใหม่อีกครั้ง"
+iberia.2.a: "ชัก @ibe_republic_1_flag_small! #tooltippable;tooltip:[GetPlayer.GetTooltipTag],ibe_republic_1_tt ธงแห่งสหภาพ#!! ขึ้นสู่ยอดเสา"
+iberia.2.b: "ให้ @ibe_republic_2_flag_small! #tooltippable;tooltip:[GetPlayer.GetTooltipTag],ibe_republic_2_tt ธงสามสี#!! โบกสะบัด"
+iberia.2.c: "พวกเราขอทำความเคารพต่อ @ibe_republic_3_flag_small! #tooltippable;tooltip:[GetPlayer.GetTooltipTag],ibe_republic_3_tt ธงสหพันธรัฐ#!!"
+iberia.2.e: "สันติภาพจงมีแก่พวกเรา สงครามจงมีแก่เหล่าทรราช!"
+iberia.2.g: "¡Viva Ibérica!"
+
+iberia.3.t: "มนุษย์ทุกคนคือพี่น้องกัน"
+iberia.3.d: "ผ่านการรวมชาติของ [GetGeographicRegion('geographic_region_iberia_old').GetName] เรามุ่งหวังที่จะสร้างสังคมใหม่บนหลักการสากลนิยมของชนกรรมาชีพ ภาษาประดิษฐ์อย่าง #b $language_esperanto$#! ซึ่งเป็นที่นิยมในหมู่ผู้นิยมสังคมนิยมไอบีเรีย อาจทำหน้าที่เป็นภาษาสากลที่เหมาะสมสำหรับการบริหารราชการ"
+iberia.3.f: ""มันจะเป็นเรื่องยาก" ผู้ปราศรัยเริ่มกล่าว "เราจำเป็นต้องเริ่มต้นความพยายามครั้งยิ่งใหญ่เพื่อสั่งสอนภาษานี้ พวกปฏิกิริยาจะดึงดันยึดติดกับภาษาประจำชาติตั้งเดิม และพรางตัวอยู่เบื้องหลังมวลชนที่ยังไม่ได้เรียนรู้ภาษาเอสเปรันโต แต่การปฏิวัติก็เป็นความพยายามครั้งยิ่งใหญ่เช่นกันไม่ใช่หรือ? และเราก็ไม่ได้หวาดกลัวต่อมันเพราะการต่อต้านที่เราเผชิญ ข้าพเจ้าขอวิงวอนท่านเหล่าสมาชิกสภา โปรดให้เราได้มีส่วนร่วมในวิถีแห่งการปฏิวัตินี้ และทำลายล้างสังคมเก่าเสีย ในปีต่อๆ ไป ขอให้ลูกหลานของเราได้กล่าวว่า—#italic proletoj de la mondo, unuiĝu!#!""
+iberia.3.a: "ประกาศให้ภาษาเอสเปรันโตเป็นภาษาทางการ"
+iberia.3.b: "ภาษาประจำชาติ วัฒนธรรมของพวกนายทุน... ทั้งหมดนั้นต้องหมดสิ้นไป"
+iberia.3.c: "ความหวัง เหนือสิ่งอื่นใด คือสิ่งที่นิยามพวกเรา"
+
+je_iberia_adopt_esperanto_language: "รับภาษาเอสเปรันโตมาใช้"
+je_iberia_adopt_esperanto_language_desc: "นักสังคมนิยมไอบีเรียมีประวัติศาสตร์ความสนใจใน #b $language_esperanto$#! ซึ่งเป็นภาษาประดิษฐ์ที่มุ่งหวังให้เป็นภาษาช่วยสากล การรับ $language_esperanto$ มาเป็นภาษาทางการจะเป็นก้าวสำคัญสู่การจัดตั้งสหพันธรัฐที่เป็นสากลอย่างแท้จริง"
+
+je_iberia_forsake_unification: "ละทิ้งการรวมชาติ"
+je_iberia_forsake_unification_desc: "การรวมชาติของ [GetGeographicRegion('geographic_region_iberia_old').GetName] เป็นเรื่องที่สูญเปล่า ให้เรามุ่งเน้นความพยายามของเราไปยังเรื่องที่มีโอกาสเห็นผลมากกว่าดีกว่า"
+
+nobody_cares_about_iberia_tt: "ไม่มี [concept_country] ใดใน [GetGeographicRegion('geographic_region_iberia_old').GetName] ที่มีส่วนร่วมใน [concept_journal_entry] นี้"
+
+flag_texticon_blanks: "                            "
+ibe_republic_1_tt: "$flag_texticon_blanks$\n\n@ibe_republic_1_flag!"
+ibe_republic_2_tt: "$flag_texticon_blanks$\n\n@ibe_republic_2_flag!"
+ibe_republic_3_tt: "$flag_texticon_blanks$\n\n@ibe_republic_3_flag!"
+
+iberia_with_union_flag_tt: "[ROOT.GetCountry.GetNameNoFlag] จะใช้ @ibe_republic_1_flag_small! #tooltippable;tooltip:[GetPlayer.GetTooltipTag],ibe_republic_1_tt ธงแห่งสหภาพ#!"
+iberia_with_tricolor_flag_tt: "[ROOT.GetCountry.GetNameNoFlag] จะใช้ @ibe_republic_2_flag_small! #tooltippable;tooltip:[GetPlayer.GetTooltipTag],ibe_republic_2_tt ธงสามสี#!"
+iberia_with_federal_flag_tt: "[ROOT.GetCountry.GetNameNoFlag] จะใช้ @ibe_republic_3_flag_small! #tooltippable;tooltip:[GetPlayer.GetTooltipTag],ibe_republic_3_tt ธงสหพันธรัฐ#!"
+
+the: " "
+
+esperantia_tt: "#v $IBE$#! จะเป็นที่รู้จักในนาม #v เอสเปรันเตีย#!"
+
+ruler_is_bonapartist_claimant_tt: "[concept_ruler] ของ [ROOT.GetCountry.GetName] คือ $bonapartist_claimant$"
+ruler_is_orleanist_claimant_tt: "[concept_ruler] ของ [ROOT.GetCountry.GetName] คือ $orleanist_claimant$"
+ruler_is_legitimist_claimant_tt: "[concept_ruler] ของ [ROOT.GetCountry.GetName] คือ $legitimist_claimant$"
+ruler_is_carlist_claimant_tt: "[concept_ruler] ของ [ROOT.GetCountry.GetName] คือ $carlist_claimant$"
+ruler_is_isabellist_claimant_tt: "[concept_ruler] ของ [ROOT.GetCountry.GetName] คือ $isabelline_claimant$"
+ruler_is_miguelist_claimant_tt: "[concept_ruler] ของ [ROOT.GetCountry.GetName] คือ $miguelist_claimant$"
+ruler_is_constitutionalist_claimant_tt: "[concept_ruler] ของ [ROOT.GetCountry.GetName] คือ $constitutionalist_claimant$"
+
+ig_sufficiently_upset_tt: "[concept_approval] ของ [concept_interest_group] ต่ำกว่า #v 0#!"
+
+pending_coup_event_tt:1 "ต้อง #b ไม่มี#! เหตุการณ์ [concept_coup] ที่รอดำเนินการ"
+doing_coup_for_player_tt:1 "[concept_commander] ต้อง #b ไม่#! อยู่ในระหว่างดำเนินการสร้างสถานการณ์ [concept_coup] ในปัจจุบัน"
+
+decision_depose_ruling_dynasty: "ถอดถอนราชวงศ์ผู้ปกครอง"
+decision_depose_ruling_dynasty_desc: "ความชอบธรรมของราชวงศ์ที่ครองบัลลังก์ในปัจจุบันถูกคัดค้านโดยองค์ประกอบบางส่วนภายในกองทัพ หากได้รับการรับประกันความสำเร็จ พวกเขาอาจลงมือเพื่อเปลี่ยนตัวผู้ครองบัลลังก์"
+
+begin_dynastic_coup_tt: "[SCOPE.sCharacter('temp_golpista').GetPrimaryRoleTitle] [SCOPE.sCharacter('temp_golpista').GetFullName] จะเริ่มการ [concept_coup] เพื่อสถาปนา [SCOPE.sCharacter('temp_golpista').GetCustom('dynasty_to_instate')] ขึ้นสู่บัลลังก์ของ [ROOT.GetCountry.GetName]"
+
+legitimist_claimant: "ผู้อ้างสิทธิ์สาย [GetIdeology('ideology_legitimist').GetName]"
+orleanist_claimant: "ผู้อ้างสิทธิ์สาย [GetIdeology('ideology_orleanist').GetName]"
+bonapartist_claimant: "ผู้อ้างสิทธิ์สาย [GetIdeology('ideology_bonapartist').GetName]"
+carlist_claimant: "ผู้อ้างสิทธิ์สาย [GetIdeology('ideology_carlist').GetName]"
+isabelline_claimant: "ผู้อ้างสิทธิ์สาย #b อิซาเบลลา#!"
+miguelist_claimant: "ผู้อ้างสิทธิ์สาย [GetIdeology('ideology_miguelist').GetName]"
+constitutionalist_claimant: "ผู้อ้างสิทธิ์สาย #b รัฐธรรมนูญนิยม#!"
+
+coup_popularity_tt: "[concept_popularity] ของ [concept_commander]"
+coup_num_army_units_tt: "สัดส่วนของกองทัพบก [Concept('concept_unit','$concept_units$')] ทั้งหมดที่อยู่ใต้บังคับบัญชา"
+coup_num_navy_units_tt: "สัดส่วนของกองทัพเรือ [Concept('concept_unit','$concept_units$')] ทั้งหมดที่อยู่ใต้บังคับบัญชา"
+coup_commander_rank_tt: "[Concept('concept_commander_rank', '$concept_commander_rank_short$')] ของ [concept_commander]"
+coup_commander_core_location_tt: "ประจำการอยู่ใน [concept_strategic_region] ของ [concept_capital_state]"
+coup_commander_periphery_location_tt: "ประจำการอยู่ใน [concept_strategic_region] ที่มี [Concept('concept_incorporated_state', '$concept_incorporated_states$')] ในครอบครอง"
+coup_commander_colony_location_tt: "ประจำการอยู่ใน [concept_strategic_region] ที่ไม่มี [Concept('concept_incorporated_state', '$concept_incorporated_states$')] ในครอบครอง"
+coup_commander_no_location_tt: "อยู่ระหว่างการเคลื่อนกำลังพลหรืออยู่บน [concept_front]"
+coup_commander_unassigned_location_tt: "ไม่ได้ถูกมอบหมายหน้าที่ใน [Concept('concept_military_formation', 'Field Command')]"
+coup_clout_tt: "[concept_clout] ของ [concept_interest_group]"
+coup_legitimacy_tt: "[concept_legitimacy] ของ [concept_government]"
+
+coup_strength_modifier_tt: "ตัวแก้ไข $character_coup_strength_mult$"
+coup_resistance_modifier_tt: "ตัวแก้ไข $country_coup_resistance_mult$"
+coup_strength_modifier_add_tt: "$character_coup_strength_add$ จากเหตุการณ์หรือปัจจัยอื่นๆ"
+coup_resistance_modifier_add_tt: "$country_coup_resistance_add$ จาก [Concept('concept_institution', '$concept_institutions$')] หรือปัจจัยอื่นๆ"
+
+commander_coup_strength_tt: "[concept_coup_strength] ของ [concept_commander] คณะรัฐประหาร ([GetPlayer.MakeScope.ScriptValue('commander_coup_strength_country_display')|2v]): #indent_newline:3 \n[GetPlayer.MakeScope.GetScriptValueDesc('commander_coup_strength_country_display')]#!"
+country_coup_resistance_tt: "ค่า [concept_coup_resistance] ของ [concept_country] ([GetPlayer.MakeScope.ScriptValue('country_coup_resistance')|2v]): #indent_newline:3 \n[GetPlayer.MakeScope.GetScriptValueDesc('country_coup_resistance_reversed')]#!"
+orchestrate_coup_aborted: "การสนับสนุนจากต่างแดนสำหรับ [concept_coup] ถูกยกเลิก"
+
+modifier_dynastic_coup: "กำลังก่อรัฐประหารสายราชวงศ์"
+
+begin_dynastic_coup_scopeless_tt: "[concept_commander] จะเริ่มการ [concept_coup] เพื่อเปลี่ยนตัว [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ที่ดำรงตำแหน่งอยู่ ด้วยผู้อ้างสิทธิ์ในราชวงศ์ที่ตนปรารถนา"
+coup_strength_greater_than_coup_resistance_tt: "[concept_coup_strength] ของ [concept_commander] มีค่ามากกว่าหรือเท่ากับ [concept_coup_resistance] ของ [concept_country] ([GetPlayer.MakeScope.ScriptValue('country_coup_resistance')|2v])"
+
+modifier_preempetive_coup: "สถานการณ์บีบบังคับ"
+modifier_successful_coup: "คณะรัฐประหารผู้มีชัย"
+modifier_reckless_promises: "คำมั่นสัญญาอันประมาทเลินเล่อ"
+
+caciquismo_add_tt: "#b ลด#! ความคืบหน้าในการถอดถอน #b $amendment_electoral_clientelism$#! ออกจาก [SCOPE.sLaw('election_law_scope').GetName] (ปัจจุบันคือ [ROOT.GetCountry.MakeScope.Var('electoral_fraud_abolish_var').GetValue|v0]/#v 5#!)"
+caciquismo_subtract_tt: "#b เพิ่ม#! ความคืบหน้าในการถอดถอน #b $amendment_electoral_clientelism$#! ออกจาก [SCOPE.sLaw('election_law_scope').GetName] (ปัจจุบันคือ [ROOT.GetCountry.MakeScope.Var('electoral_fraud_abolish_var').GetValue|v0]/#v 5#!)"
+free_elections_add_tt: "#b เพิ่ม#! ความคืบหน้าในการเพิ่ม #b $amendment_tradition_of_free_elections$#! เข้าไปยัง [SCOPE.sLaw('election_law_scope').GetName] (ปัจจุบันคือ [ROOT.GetCountry.MakeScope.Var('electoral_fraud_abolish_var').GetValue|v0]/#v 5#!)"
+free_elections_subtract_tt: "#b ลด#! ความคืบหน้าในการเพิ่ม #b $amendment_tradition_of_free_elections$#! เข้าไปยัง [SCOPE.sLaw('election_law_scope').GetName] (ปัจจุบันคือ [ROOT.GetCountry.MakeScope.Var('electoral_fraud_abolish_var').GetValue|v0]/#v 5#!)"
+
+caciquismo.1.t: "ได้เลยครับเจ้านาย"
+caciquismo.1.d: "เมื่อฤดูกาลเลือกตั้งเริ่มต้นขึ้น เครือข่ายระบบอุปถัมภ์ที่แฝงอยู่ทั่วพื้นที่ชนบทของ [ROOT.GetCountry.GetName] ต่างก็ตื่นตัวเตรียมพร้อม เหล่า [ROOT.GetCountry.GetCustom('get_political_boss_name')] ต่างรอคอยคำสั่งเคลื่อนไหวจากผู้ว่าการมณฑล"
+caciquismo.1.f: "บรรจุกระสุนและบรรยากาศในบ่อนคาสิโนอบอวลไปด้วยควันหนาทึบ ที่ซุ้มตรงมุมห้อง ชายสวมหมวกปานามาโบกซิการ์คิวบาไปมาในอากาศ ใบหน้าแสร้งทำเป็นโศกเศร้า\n\n"พวกเราชาวเสรีนิยม ต่างปักใจเชื่อมั่นว่าเราจะชนะการเลือกตั้ง ทว่าน้ำพระทัยของพระผู้เป็นเจ้ากลับเป็นอื่น"\n\nเขาคาบซิการ์เข้าปากแล้วพ่นควันออกมา รอยยิ้มปรากฏขึ้นรอบริมฝีปากของเขา\n\n"ดูเหมือนว่าพวกเราชาวอนุรักษ์นิยมต่างหาก ที่ชนะการเลือกตั้ง""
+caciquismo.1.a: "มอบการสนับสนุนของเราให้แก่ [SCOPE.sParty('party_1_scope').GetName]"
+caciquismo.1.b: "[SCOPE.sParty('party_2_scope').GetName] ควรได้รับโอกาสบริหารรัฐบาลสักวาระหนึ่ง"
+caciquismo.1.c: "จัดสรรตำแหน่งหน้าที่ในหมู่สมาชิก [SCOPE.sParty('party_3_scope').GetName]"
+caciquismo.1.e: "[SCOPE.sParty('party_4_scope').GetName] กำลังต้องการความช่วยเหลือ"
+caciquismo.1.g: "ปล่อยให้เป็นไปตามยถากรรม"
+caciquismo.1.h: "$caciquismo.1.g$"
+
+boss_caciques: "กาซีเก"
+boss_kazikes: "กาซีเก"
+boss_mandaos: "มันเดา"
+boss_bosses: "หัวหน้ากลุ่ม"
+
+caciquismo.2.t: "ผลลัพธ์ที่ถูกต้อง"
+caciquismo.2.d: "ฤดูกาลเลือกตั้งได้เริ่มต้นขึ้นแล้วใน [ROOT.GetCountry.GetName] - และพร้อมกันนั้นคือการวางกลยุทธ์ของผู้จัดการผลประโยชน์ของรัฐบาล หากเราปรารถนา เราอาจใช้อำนาจแห่งรัฐเพื่อรับประกันผลลัพธ์ที่เอื้อประโยชน์ต่อเราได้"
+caciquismo.2.f: "บนโต๊ะ แผนที่ของ [SCOPE.sState('rural_state').GetNameNoFormatting] กางแผ่อยู่ท่ามกลางหนังสือ แก้วน้ำเปล่า และอุปกรณ์เขียนแบบที่กระจัดกระจาย ชายสี่คนยืนล้อมวงคุยกันเสียงดังเกี่ยวกับแนวโน้มคะแนนเสียงของ [SCOPE.sState('rural_state').GetFarmHubName] พวกเขาลงความเห็นว่าคะแนนจะตกเป็นของรัฐบาลอย่างแน่นอน - แต่จะมากเท่าใดเล่า? พวกเขาจะสามารถเค้นคะแนนเสียงเพิ่มอีกสักพันเสียงจากแถบชานเมืองได้หรือไม่? และการสะสมตัวของแรงงานในพื้นที่เมื่อไม่นานมานี้จะส่งผลต่อรูปแบบการลงคะแนนอย่างไร?\n\nหลังผ่านไปครึ่งชั่วโมงจากเวลาที่ตั้งใจให้เป็นเพียงการพักเที่ยง พวกเขาก็บรรลุข้อตัดสิน เมืองนี้จะมอบคะแนนเสียงให้พรรคของพวกเขาแปดพันคะแนน โดยมีกลุ่มต่อต้านที่เหนียวแน่นแต่ไร้ผลในย่านชนชั้นแรงงาน ซึ่งดูมีรสนิยมกว่าตัวเลขผู้มาใช้สิทธิ์ 101% มากนัก"
+caciquismo.2.a: "[SCOPE.sParty('party_1_scope').GetName] คือพรรคการเมืองที่เกิดมาเพื่อการปกครองโดยธรรมชาติ"
+caciquismo.2.b: "เอื้อประโยชน์ให้แก่ [SCOPE.sParty('party_2_scope').GetName]"
+caciquismo.2.c: "เปลี่ยนเส้นทาง - มอบโอกาสให้ [SCOPE.sParty('party_3_scope').GetName] ได้ครองอำนาจสักวาระหนึ่ง"
+caciquismo.2.e: "[SCOPE.sParty('party_4_scope').GetName] กำลังต้องการความช่วยเหลือ"
+caciquismo.2.g: "[SCOPE.sParty('party_5_scope').GetName] จะได้รับการสนับสนุนจากเรา"
+caciquismo.2.h: "หากเราต้องการจะบรรลุสิ่งใด การเลือกตั้งต้องเป็นไปอย่างเสรี"
+caciquismo.2.i: "$caciquismo.1.h$"
+
+caciquismo_cannot_be_abolished_tt: "[ROOT.GetCountry.GetName] ยัง #b ไม่#! มีความคืบหน้าเพียงพอที่จะสถาปนา #b $amendment_tradition_of_free_elections$#! (ปัจจุบันคือ [ROOT.GetCountry.MakeScope.Var('electoral_fraud_abolish_var').GetValue|v0]/#v 5#!)"
+caciquismo_can_be_abolished_tt: "[ROOT.GetCountry.GetName] มีความคืบหน้าเพียงพอที่จะสถาปนา #b $amendment_tradition_of_free_elections$#! (ปัจจุบันคือ [ROOT.GetCountry.MakeScope.Var('electoral_fraud_abolish_var').GetValue|v0]/#v 5#!)"
+can_abolish_caciquismo_next_election_tt: "#b $amendment_tradition_of_free_elections$#! อาจถูกจัดตั้งขึ้นเมื่อเริ่มต้นการ [concept_election] ครั้งต่อไป"
+
+mutes_all_election_events_tt: "[ROOT.GetCountry.GetName] จะไม่ได้รับเหตุการณ์ [concept_election] เพิ่มเติมในช่วง $concept_election$ นี้"
+
+notification_summoned_character_leaves_country_name: "[SCOPE.sCharacter('summoned_character_scope').GetFullName] ออกเดินทางจาก [ROOT.GetCountry.GetName]"
+notification_summoned_character_leaves_country_desc: "เนื่องจากถูกเรียกตัวโดยต่างประเทศเพื่อปฏิบัติภารกิจอันสำคัญยิ่ง [SCOPE.sCharacter('summoned_character_scope').GetFullName] จึงได้เดินทางออกจาก [ROOT.GetCountry.GetName] ไปสู่โอกาสใหม่ที่ดีกว่า"
+notification_summoned_character_leaves_country_tooltip: "#header $notification_summoned_character_leaves_country_name$#!\n$TOOLTIP_DELIMITER$\n$notification_summoned_character_leaves_country_desc$"
+
+notification_colonial_governor_cycle_name: "วาระการดำรงตำแหน่งของ [SCOPE.sCountry('colony_scope').GetRuler.GetPrimaryRoleTitle] สิ้นสุดลง"
+notification_colonial_governor_cycle_desc: "วาระการดำรงตำแหน่งของ [SCOPE.sCharacter('current_governor').GetFullName] ในฐานะ [SCOPE.sCountry('colony_scope').GetRuler.GetPrimaryRoleTitle] ของ [SCOPE.sCountry('colony_scope').GetName] ได้สิ้นสุดลงแล้ว [SCOPE.sCharacter('current_governor').GetSheHe|U] ได้ถูกแทนที่โดย [SCOPE.sCharacter('current_governor').GetCustom('get_special_colonial_trait')]"
+notification_colonial_governor_cycle_tooltip: "#header $notification_colonial_governor_cycle_name$#!\n$TOOLTIP_DELIMITER$\n$notification_colonial_governor_cycle_desc$"
+
+special_character_colonial_plantation_loc: "[GetCharacterTrait('special_character_colonial_plantation').GetName] อีกคนหนึ่ง"
+special_character_colonial_local_loc: "[GetCharacterTrait('special_character_colonial_local').GetName] อีกคนหนึ่ง"
+special_character_colonial_extraction_loc: "[GetCharacterTrait('special_character_colonial_extraction').GetName] อีกคนหนึ่ง"
+special_character_colonial_business_loc: "[GetCharacterTrait('special_character_colonial_business').GetName] อีกคนหนึ่ง"
+special_character_colonial_military_loc: "[GetCharacterTrait('special_character_colonial_military').GetName] อีกคนหนึ่ง"
+special_character_colonial_fallback_loc: "[concept_politician] จากแผ่นดินใหญ่"
+
+had_glorious_revolution_tt: "ได้ผ่านการ #b ปฏิวัติอันรุ่งโรจน์#! แล้ว"
+achievement_unanimity_tt: "ได้ขจัดกลุ่มต่อต้านหลักทั้งหมดต่อกฎหมายที่กำลังประกาศใช้ในปัจจุบัน"
+achievement_portugal_is_not_a_small_country_1_tt: "ครอบครองรัฐอย่างน้อย #v 12#! รัฐใน [GetGeographicRegion('geographic_region_africa').GetName]"
+achievement_portugal_is_not_a_small_country_2_tt: "ครอบครอง [Concept('concept_state','$concept_states$')] ทั้งหมดใน [GetGeographicRegion('geographic_region_angola').GetName] และ [GetGeographicRegion('geographic_region_mozambique').GetName]"
+achievement_portugal_is_not_a_small_country_3_tt: "ได้สถาปนาเส้นทางเชื่อมต่อทางบกเข้าระหว่าง [GetGeographicRegion('geographic_region_angola').GetName] และ [GetGeographicRegion('geographic_region_mozambique').GetName]"
+achievement_one_more_time_tt: "ได้บูรณะ [GetBuildingType('building_manila_cathedral_monument').GetName] แล้ว"
+achievement_personal_union_with_spain_tt: "ได้สถาปนา [concept_personal_union] ร่วมกับ #v $SPA$#!"
+achievement_personal_union_with_brazil_tt: "ได้สถาปนา [concept_personal_union] ร่วมกับ #v $BRZ$#!"
+achievement_deconquista_tt: "#v $SPA$#! มี [GetReligion('sunni').GetName], [GetReligion('shiite').GetName] หรือ [GetReligion('ibadi').GetName] เป็น [concept_state_religion]"
+achievement_regeneration_tt: "ทำ [concept_journal_entry] #b การฟื้นฟูเศรษฐกิจ#! สำเร็จลุล่วงโดยไม่ใช้การโต้ตอบของ $je_spa_economic_regeneration_reduce_economic_objectives_button$ หรือ $je_spa_economic_regeneration_cheat_button$"
+achievement_a_las_barricadas_tt: "ได้เปลี่ยนไปควบคุม [concept_country] ในช่วง [concept_civil_war]"
+achievement_spanish_lake_tt: "ทำ [concept_journal_entry] #b เรคอนกิสตา#! สำเร็จลุล่วงแล้ว"
+
+modifier_enthroned_preferred_candidate: "สถาปนาผู้สมัครรับเลือกที่ปรารถนาขึ้นสู่บัลลังก์"
+
+modifier_recent_election_initialisation: "$setting_up_election_system$"
+
+decision_reorganize_iberian_crowns: "จัดระเบียบบัลลังก์แห่งไอบีเรียใหม่"
+decision_reorganize_iberian_crowns_desc: "เมื่ออดีตบัลลังก์แห่งคาสตีลอยู่ใต้การควบคุมของเรา เราจึงมีโอกาสที่จะกำหนดทิศทางในอนาคตของ [GetGeographicRegion('geographic_region_iberia_old').GetNameNoFormatting] ทางเลือกหนึ่งตรงหน้าเราคือการส่งสมาชิกราชวงศ์ [GetPlayer.GetRuler.GetLastNameNoFormatting] ขึ้นสู่บัลลังก์ของ #v $SPA$#! เพื่อสถาปนาราชอาณาจักร #v $SPA$#! ที่มีฐานะเท่าเทียมกันในสหภาพร่วมกับ #v $POR$#!"
+
+decision_restore_kingdom_of_brazil: "ฟื้นฟูราชอาณาจักรบราซิล"
+decision_restore_kingdom_of_brazil_desc: "#v $BRZ$#! ได้ตกอยู่ใต้อำนาจอธิปไตยของ $POR_ADJ$ อีกครั้ง เพื่อลดความตึงเครียดของการบริหารราชการข้ามมหาสมุทร และเพื่อเอาใจผู้ที่ปรารถนาสิทธิ์ปกครองตนเองของ $BRZ_ADJ$ เราอาจสถาปนาราชอาณาจักร #v $BRZ$#! ที่มีฐานะเท่าเทียมกันขึ้นมาใหม่ในสหภาพร่วมกับ #v $POR$#!"
+
+spa_does_not_exist_tt: "#v $SPA$#! ต้อง #b ไม่#! มีตัวตนอยู่"
+brz_does_not_exist_tt: "#v $BRZ$#! ต้อง #b ไม่#! มีตัวตนอยู่"
+
+portugal_spawn_spain_tt: "#v $SPA$#! จะได้รับดินแดนของ [GetGeographicRegion('geographic_region_castile').GetName] และ [GetGeographicRegion('geographic_region_aragon').GetName] และถูกจัดให้อยู่ใน [concept_personal_union] ร่วมกับ [ROOT.GetCountry.GetName]"
+portugal_spawn_brazil_tt: "#v $BRZ$#! จะได้รับดินแดนของ [GetGeographicRegion('geographic_region_brazil').GetName] และถูกจัดให้อยู่ใน [concept_personal_union] ร่วมกับ [ROOT.GetCountry.GetName]"
+
+je_spain_glorious_revolution_dummy: "$two_spains.4.t_1$"
+je_spain_glorious_revolution_dummy_reason: "N/A"
+
+has_gov_regency_tt: "มี #b $gov_regency_ethiopia_ras$#! ที่เปิดใช้งานอยู่"
+has_gov_regency_not_tt: "ต้อง #b ไม่มี#! #b $gov_regency_ethiopia_ras$#! ที่เปิดใช้งานอยู่"
+je_glorious_revolution_has_gov_regency_not_tt: "ต้อง #b ไม่มี#! #b $gov_regency_ethiopia_ras$#! #!"
+
+ruler_is_not_ferdinand_i_tt: "[concept_ruler] ต้อง #b ไม่ใช่#! $Ferdinand$ $von_Habsburg_Lothringen$"

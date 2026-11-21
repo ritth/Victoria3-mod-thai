@@ -1,0 +1,33 @@
+﻿l_english: 
+ decree_road_maintenance:0 "การบำรุงรักษาถนน"
+ decree_road_maintenance_desc:0 "ขยายและบำรุงรักษาโครงข่ายถนน"
+ decree_greener_grass_campaign:0 "โครงการส่งเสริมการย้ายถิ่นฐาน"
+ decree_greener_grass_campaign_desc:0 "ส่งเสริมรัฐในฐานะสถานที่อันพึงปรารถนาสำหรับการย้ายถิ่นฐาน"
+ decree_promote_social_mobility:0 "ส่งเสริมการเลื่อนชั้นทางสังคม"
+ decree_promote_social_mobility_desc:0 "ส่งเสริมให้ประชากรขวนขวายเพื่อให้ได้คุณวุฒิทางอาชีพที่สูงขึ้น"
+ decree_promote_national_values:0 "ส่งเสริมค่านิยมของชาติ"
+ decree_promote_national_values_desc:0 "เพิ่มอัตราการหลอมรวมทางวัฒนธรรมและการเปลี่ยนศาสนา"
+ decree_emergency_relief:0 "การบรรเทาทุกข์ฉุกเฉิน"
+ decree_emergency_relief_desc:0 "ส่งเสริมการสนับสนุนเพื่อการกุศลและการดูแลผู้ด้อยโอกาสที่สุดของรัฐ"
+ decree_encourage_manufacturing_industry:0 "ส่งเสริมอุตสาหกรรมการผลิต"
+ decree_encourage_manufacturing_industry_desc:0 "เพิ่มปริมาณผลผลิตของภาคการผลิตและบริการ"
+ decree_encourage_agricultural_industry:0 "ส่งเสริมอุตสาหกรรมการเกษตร"
+ decree_encourage_agricultural_industry_desc:0 "เพิ่มปริมาณผลผลิตของภาคการเกษตรและสวนเพาะปลูก"
+ decree_encourage_resource_industry:0 "ส่งเสริมอุตสาหกรรมทรัพยากร"
+ decree_encourage_resource_industry_desc:0 "เพิ่มปริมาณผลผลิตของภาคทรัพยากร"
+ decree_enlistment_efforts:1 "ส่งเสริมการสมัครเป็นทหาร"
+ decree_enlistment_efforts_desc:1 "สร้างแรงจูงใจในการสรรหาและฝึกฝนกองกำลังท้องถิ่นผ่านแรงจูงใจทางการเงินและการให้สิทธิพิเศษ"
+ decree_violent_suppression:0 "การปราบปรามอย่างรุนแรง"
+ decree_violent_suppression_desc:0 "ใช้กองกำลังพิทักษ์ชาติเพื่อควบคุมฝูงชนที่โกรธแค้น"
+
+ move_capital_lens_option:0 "เปลี่ยนเมืองหลวง"
+ move_capital_lens_option_tooltip:0 "#header $move_capital_lens_option$#!\n$TOOLTIP_DELIMITER$\n#concept คุณสามารถเปลี่ยน [concept_capital_state] ของคุณได้ ซึ่งจะมอบสิทธิประโยชน์บางอย่างให้กับรัฐนั้น#!"
+
+ move_market_capital_lens_option:0 "ย้ายศูนย์กลางตลาด"
+ move_market_capital_lens_option_tooltip:0 "#header $move_market_capital_lens_option$#!\n$TOOLTIP_DELIMITER$\n#concept คุณสามารถเปลี่ยน [concept_market_capital] ของ [concept_market] แห่งชาติของคุณได้#!"
+
+ reset_production_methods_lens_option:0 "รีเซ็ตวิธีการผลิต"
+ reset_production_methods_lens_option_tooltip:0 "#header $reset_production_methods_lens_option$#!\n$TOOLTIP_DELIMITER$\n#concept รีเซ็ต [Concept('concept_production_method','$concept_production_methods$')] ของ [Concept('concept_building','$concept_buildings$')] ใน [concept_state] เพื่อให้ตรงกับมาตรฐานส่วนใหญ่ของประเทศ#!"
+
+ decree_establish_missions: "จัดตั้งคณะผู้แทนเผยแผ่ศาสนา"
+ decree_establish_missions_desc: "เปลี่ยนศาสนาของประชากรในท้องถิ่น"

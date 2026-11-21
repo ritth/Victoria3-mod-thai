@@ -1,0 +1,641 @@
+﻿l_english: 
+  je_risorgimento: "ริซอร์จิเมนโต"
+  je_risorgimento_reason:2 "กระแสชาตินิยมที่พัดผ่านยุโรปได้เริ่มเคลื่อนผ่าน [ROOT.GetCountry.GetName] และเป็นแรงบันดาลใจให้บุคคลสำคัญทั้งในและนอกรัฐบาลของเรามุ่งหวังที่จะฟื้นฟูอิตาลีให้เป็นหนึ่งเดียวอีกครั้ง\n\nในขณะที่บันทึกนี้ยังมีผลอยู่ การมี [concept_revolution] ที่กำลังดำเนินอยู่ซึ่งเกิดจาก [SelectLocalization(SCOPE.sPoliticalMovement('italian_national_movement').IsValid, SCOPE.sPoliticalMovement('italian_national_movement').GetName, 'movement_italian_national')] จะนำไปสู่การยึดอำนาจรัฐบาล [ROOT.GetCountry.GetAdjective] โดยนักปฏิวัติรวมชาติอิตาลี[ROOT.GetCountry.GetCustom('italy_fate_loc')]"
+  austrian_radicals_cooldown_tt: "ไม่ได้ใช้การตัดสินใจ #bold สนับสนุนชาตินิยมอิตาลี#! ในช่วง #v [GetPlayer.MakeScope.ScriptValue('risorgimento_action_cooldown_years')]#! ปีที่ผ่านมา"
+  italian_radicals_cooldown_tt: "ไม่ได้ใช้การตัดสินใจ #bold ส่งเสริมความรู้สึกสนับสนุนการรวมชาติ#! ในช่วง #v [GetPlayer.MakeScope.ScriptValue('risorgimento_action_cooldown_years')]#! ปีที่ผ่านมา"
+  is_italy_tt: "ได้ก่อตั้งชาติ #bold อิตาลี#! แล้ว"
+  italy_will_get_couped_custom: " และการสถาปนา #bold สาธารณรัฐประชาธิปไตย#!"
+  italy_will_get_annexed_custom: " และการ #red ผนวกรวม#! เข้ากับรัฐอิตาลีที่เป็นผู้นำ"
+  owns_italian_homelands_tt: "เป็นเจ้าของรัฐ [concept_homeland] ของ [GetCulture('north_italian').GetName] หรือ [GetCulture('south_italian').GetName]"
+  je_risorgimento_italian_minors_tt: "ชาติน้อยใหญ่ #b $ITA_ADJ$#! อาจรวมชาติกับเราได้หากเรากลายเป็น #b ผู้สมัครรวมชาติ#! [concept_unification_candidate] #b $ITA_ADJ$#! เพียงหนึ่งเดียว"
+
+  je_risorgimento_austrian_radicals_button: "สนับสนุนชาตินิยมอิตาลี"
+  je_risorgimento_austrian_radicals_button_desc: "นับตั้งแต่สิ้นสุดสงครามนโปเลียน ดินแดนของอิตาลีก็ถูกครอบครองโดยมหาอำนาจต่างชาติ การเดินทางเพื่อรวมคาบสมุทรเป็นหนึ่งเดียวของเราอาจเป็นแรงบันดาลใจให้พวกเขาจับอาวุธต่อสู้กับผู้กดขี่ของตนเอง"
+  je_risorgimento_italian_radicals_button: "ส่งเสริมความรู้สึกสนับสนุนการรวมชาติ"
+  je_risorgimento_italian_radicals_button_desc: "ทั่วทั้งคาบสมุทรอิตาลี มวลชนกำลังค่อยๆ ตื่นตัวและหันมาสนใจแนวคิดเรื่องอิตาลีที่เป็นปึกแผ่น หากผู้ปกครองของพวกเขาไม่โน้มเอียงที่จะทำตามเสียงเรียกร้อง บางทีประชาชนของพวกเขาอาจจะทำ"
+  ausrad_cooldown_year_tt: "การตัดสินใจนี้จะกลับมาใช้ได้อีกครั้งใน #v [GetPlayer.MakeScope.ScriptValue('risorgimento_action_cooldown_years')] ปี#!"
+  itarad_cooldown_year_tt: "การตัดสินใจนี้จะกลับมาใช้ได้อีกครั้งใน #v [GetPlayer.MakeScope.ScriptValue('risorgimento_action_cooldown_years')] ปี#!"
+
+  owns_no_italian_homelands_tt: "#b ไม่ได้#! เป็นเจ้าของรัฐ [concept_homeland] ของ [GetCulture('north_italian').GetName] หรือ [GetCulture('south_italian').GetName]"
+
+ russia_monarchy.1.t: "การขึ้นครองราชย์ของอเล็กซานเดอร์ที่ 2"
+ russia_monarchy.1.d: "เมื่อสิ้นสุดรัชสมัยของนิโคลัสที่ 1 [SCOPE.sCharacter('tsar_scope').GetFullName] ได้เสด็จขึ้นสู่ราชบัลลังก์ [ROOT.GetCountry.GetAdjective] ในฐานะซาร์อเล็กซานเดอร์ที่ 2 ซาร์แห่งรัสเซียทั้งปวง ข้าราชการฝ่ายเสรีนิยมจำนวนมากต่างหวังว่ารัชสมัยของ [SCOPE.sCharacter('tsar_scope').GetHerHis|U] จะนำไปสู่ยุคใหม่แห่งการปฏิรูป"
+ russia_monarchy.1.f: ""ต่อเบื้องพระพักตร์พระเจ้าผู้ทรงสถิตอยู่กับเราอย่างที่ตามองไม่เห็น เราขอรับคำสัตย์ปฏิญาณอันศักดิ์สิทธิ์ที่จะมีสวัสดิภาพแห่งปิตุภูมิของเราเป็นเป้าหมายหนึ่งเดียวเสมอ\n\nขอให้เราสถาปนารัสเซียให้อยู่ในระดับสูงสุดแห่งอำนาจและเกียรติยศ โดยได้รับการชี้นำและอุปถัมภ์จากพระผู้เป็นเจ้าผู้ทรงเรียกเรามาสู่การรับใช้อันยิ่งใหญ่นี้ ขอให้ความปรารถนาและทัศนะอันแน่วแน่ของบรรพบุรุษผู้ทรงเกียรติของเรา ผู้ซึ่งได้รับพรและจะมิมีวันลืมเลือน ได้รับการเติมเต็มผ่านทางเรา"" #- แถลงการณ์ราชาภิเษกของอเล็กซานเดอร์
+ russia_monarchy.1.a: "ซาร์ทรงพระเจริญ!"
+
+ russia_monarchy.2.t: "อาการประชวร"
+ russia_monarchy.2.d: "ในระหว่างเสด็จประพาส [SCOPE.sCharacter('nicholas_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('nicholas_scope').GetFullName] ทรงมีอาการประชวรซึ่งทรุดลงอย่างรวดเร็ว เหล่าแพทย์เกรงว่าพระชนม์ชีพของ [SCOPE.sCharacter('nicholas_scope').GetPrimaryRoleTitle] ที่ทรงอ่อนแอลงอย่างรวดเร็วจะตกอยู่ในอันตราย"
+ russia_monarchy.2.f: "พระองค์ทรงประชวรขณะเสด็จประพาสตามแนวชายฝั่งทะเลเมดิเตอร์เรเนียน ทรงถูกลมเค็มซึ่งเคยได้รับการยกย่องว่ามีคุณสมบัติทางยาทำร้าย พระองค์ทรงบรรทมห่มผ้าห่ม สั่นเทาแม้เหงื่อจะไหลจากพระนลาฏจนชุ่มพระเขนย\n\nพยาบาลที่ยืนอยู่ข้างพระแท่นได้ยินพระราชดำรัสของพระองค์ที่เปล่งออกมาผ่านริมฝีปากที่สั่นเทา แต่ก็จับใจความไม่ได้เลย"
+ russia_monarchy.2.a: "วันสุดท้ายของพระองค์จะต้องอบอุ่นและสบาย"
+ russia_monarchy.2.b: "รักษาพระองค์ด้วยยาที่ล้ำสมัยที่สุดของเรา"
+ nicholas_lives_tt: "[SCOPE.sCharacter('nicholas_scope').GetPrimaryRoleTitle] จะทรงหายจากอาการประชวร"
+
+ russia_monarchy.3.t: "การขึ้นครองราชย์ของนิโคลัสที่ 2"
+ russia_monarchy.3.d: "อดีตซาเรวิช [SCOPE.sCharacter('tsar_scope').GetFullName] ได้เสด็จขึ้นสู่ราชบัลลังก์ [ROOT.GetCountry.GetAdjective] ในฐานะซาร์นิโคลัสที่ 2 อดีตพระอาจารย์ของซาร์องค์ใหม่ได้ยกย่องทัศนะอันรอบรู้ของ [SCOPE.sCharacter('tsar_scope').GetHerHis] ซึ่งให้คำมั่นถึงรัชสมัยแห่งเสรีภาพและภูมิธรรม"
+ russia_monarchy.3.f: ""ข้าแต่พระเจ้าแห่งบรรพบุรุษของเรา และจอมกษัตริย์ผู้ทรงสร้างสรรพสิ่งด้วยพระวจนะของพระองค์ ขอให้ปัญญาซึ่งเป็นของบัลลังก์ของพระองค์สถิตอยู่กับเรา ขอทรงส่งปัญญานั้นมาจากสวรรค์อันศักดิ์สิทธิ์ของพระองค์ เพื่อเราจะได้รู้ว่าสิ่งใดเป็นที่พอพระทัยในสายพระเนตรของพระองค์ และสิ่งใดถูกต้องตามพระบัญญัติของพระองค์"" #- คำอธิษฐานของซาร์
+ russia_monarchy.3.a: "เพื่อผู้พิทักษ์ความจริงของเรา ขอพระเจ้าทรงคุ้มครองพวกเขา!"
+
+ russia_monarchy.4.t: "การขึ้นครองราชย์ของอเล็กซานเดอร์ที่ 3"
+ russia_monarchy.4.d: "ซาเรวิชผู้สืบทอดตำแหน่งจากการสิ้นพระชนม์อันน่าสลดใจของพระเชษฐา [SCOPE.sCharacter('tsar_scope').GetFullName] ได้เสด็จขึ้นสู่ราชบัลลังก์ [ROOT.GetCountry.GetAdjective] ในฐานะซาร์อเล็กซานเดอร์ที่ 3 คาดว่ารัชสมัยของ [SCOPE.sCharacter('tsar_scope').GetHerHis|U] จะเป็นยุคแห่งความรักชาติอย่างรุนแรงและอนุรักษนิยมต่อต้านการปฏิวัติ"
+ russia_monarchy.4.f: ""ท่ามกลางความโศกเศร้าอันใหญ่หลวงของเรา เสียงของพระเจ้าบัญชาให้เราลุกขึ้นยืนหยัดอย่างเบิกบานเพื่องานของรัฐบาลด้วยความหวังในพระผู้เป็นเจ้า ด้วยศรัทธาในความแข็งแกร่งและความจริงแห่งอำนาจของเรา ซึ่งเราถูกเรียกมาเพื่อยืนยันและปกป้องเพื่อประโยชน์ของประชาชนจากการรุกล้ำใดๆ"" #- แถลงการณ์โพเบโดนอสเซฟ
+ russia_monarchy.4.a: "แด่ผู้ปราบคนหยิ่งยโส ขอทรงประทานทุกสิ่ง!"
+
+ russia_monarchy.5.t: "การขึ้นครองราชย์ของนิโคลัสที่ 2"
+ russia_monarchy.5.d: "[SCOPE.sCharacter('tsar_scope').GetFullName] ได้สืบทอดราชสมบัติต่อจากพระราชบิดาในฐานะซาร์แห่ง [ROOT.GetCountry.GetName] คาดว่ารัชสมัยของซาร์นิโคลัสที่ 2 ที่เพิ่งเสด็จขึ้นครองราชย์จะนำมาซึ่งความทันสมัยทางเศรษฐกิจ การรวมอำนาจทางการเมือง และการเสริมสร้างอำนาจของสถาบันกษัตริย์"
+ russia_monarchy.5.f: ""ขอให้ทุกคนรู้ว่า ในการอุทิศกำลังทั้งหมดของเราเพื่อความดีของประชาชน เราจะปกป้องรากฐานการปกครองของเราอย่างมั่นคงและไม่สั่นคลอนดังที่พระราชบิดาผู้ล่วงลับที่ไม่อาจลืมเลือนของเราได้ทรงปกป้องไว้ ขอพระเจ้าผู้ทรงเมตตาโปรดช่วยเราในภารกิจของเรา ขอทรงเสริมกำลังเรา และขอทรงอวยพรให้เรามีพระชนม์ชีพที่ยืนยาวและเกิดผล""
+ russia_monarchy.5.a: "ขอพระเจ้าคุ้มครองซาร์และรัสเซียออร์โธดอกซ์!"
+
+ russia_monarchy.6.t: "การประสูติของอเล็กเซย์"
+ russia_monarchy.6.d: "พระชายาของ [SCOPE.sCharacter('nicholas_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('nicholas_scope').GetFullName] ได้ประสูติพระโอรสในที่สุด พระกุมารแรกประสูติ [SCOPE.sCharacter('alexei_scope').GetFullName] จะได้รับการเลี้ยงดูในฐานะ [SCOPE.sCharacter('alexei_scope').GetPrimaryRoleTitle] องค์ใหม่แห่ง [ROOT.GetCountry.GetName]"
+ russia_monarchy.6.f: ""ทารกน้อยนอนอยู่บนหมอนผ้าทองคำที่แขวนไว้บนพระอังสาของเจ้าหญิงด้วยแถบทองคำกว้าง พระองค์ทรงคลุมด้วยเสื้อคลุมผ้าทองคำหนักบุด้วยขนเออร์มินซึ่งสวมโดยรัชทายาทแห่งราชบัลลังก์ พระองค์ทรงกันแสงเสียงดังเช่นทารกทั่วไป เมื่อคุณพ่อยานิเชฟผู้ชราจุ่มพระองค์ลงในอ่างศีล"" #- โซฟี บุกซ์โฮเวเดน
+ russia_monarchy.6.a: "ซาร์ประสูติแล้ว"
+ alexei_becomes_heir_tt: "#variable อเล็กเซย์ โรมานอฟ#! กลายเป็นรัชทายาทแห่งราชบัลลังก์ [SCOPE.sCountry('rus_scope').GetAdjective]"
+
+ russia_monarchy.7.t: "อาการประชวรของ [SCOPE.sCharacter('nicholas_scope').GetFullName]"
+ russia_monarchy.7.d: "ความยากลำบากที่ชาติ [ROOT.GetCountry.GetAdjective] กำลังเผชิญอยู่ได้ส่งผลกระทบอย่างหนักต่อ [SCOPE.sCharacter('nicholas_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('nicholas_scope').GetFullName] [SCOPE.sCharacter('nicholas_scope').GetSheHe|U] ทรงประชวรด้วยโรคปอดบวมอย่างรุนแรงและทรงปฏิเสธการรักษา"
+ russia_monarchy.7.f: ""พระองค์จะไม่ฟังคำคัดค้านของเรา พระองค์เสด็จไปตรวจเยี่ยมทหารของพระองค์ ท่ามกลางอากาศที่หนาวเย็นลงเรื่อยๆ พระองค์ทรงประชวรครั้งแรกและครั้งที่สอง แต่ก็ยังทรงปฏิเสธที่จะพักผ่อน สามารถพบพระองค์ได้ในห้องทรงงาน หรือในสนามรบ"\n\nดวงตาของแพทย์เหลือบไปด้านข้าง ไม่ไว้วางใจความลับของห้องโถง\n\n"นี่- นี่มันเลวร้ายยิ่งกว่าความตาย - ข้ากลัวว่านี่คือการฆ่าตัวตาย!""
+ russia_monarchy.7.a: "ไม่มีเวลามาเสียไปกับการนอนป่วยอยู่บนเตียง"
+ russia_monarchy.7.b: "เกลี้ยกล่อมให้ [SCOPE.sCharacter('nicholas_scope').GetHerHim] เข้ารับการรักษา"
+
+ russia_monarchy.8.t: "การขับขี่ที่อาจถึงแก่ชีวิต"
+ russia_monarchy.8.d: "[SCOPE.sCharacter('georgy_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('georgy_scope').GetFullName] ซึ่งเป็นที่รู้จักกันดีว่ามีพระพลานามัยที่ไม่แข็งแรง ได้หายเข้าไปในชนบทพร้อมกับรถจักรยานยนต์ของพระองค์ เหล่าข้าราชบริพารในวังต่างเป็นห่วงพระพลานามัยของพระองค์"
+ russia_monarchy.8.f: "เสียงเครื่องยนต์แผ่วเบาลงเรื่อย ๆ ยามที่รถจักรยานยนต์แล่นขึ้นสู่ยอดเนินเขาที่ทอดตัวสลับซับซ้อนลูกหนึ่ง ก่อนจะลับหายไปเบื้องหลังเนินเขานั้น [SCOPE.sCharacter('georgy_scope').GetPrimaryRole.GetName] ได้อันตรธานหายไปในก้นบึ้งอันเขียวขจี ควบทะยานไปเพื่อหลบหนีจากความเจ็บปวดที่ค่อย ๆ หลั่งรินอย่างอุ่น ๆ ภายในอกของเขา"
+ russia_monarchy.8.a: "ตามหาพระองค์และนำเสด็จกลับวัง"
+ russia_monarchy.8.b: "รีบนำพระองค์ส่งโรงพยาบาลใหม่ของเรา"
+ michael_becomes_heir_tt: "#variable มิคาอิล โรมานอฟ#! กลายเป็นรัชทายาทแห่งราชบัลลังก์ [SCOPE.sCountry('rus_scope').GetAdjective]"
+ georgy_lives_tt: "[SCOPE.sCharacter('nicholas_scope').GetPrimaryRoleTitle] จะทรงหายจากอาการประชวร"
+
+ russia_monarchy.9.t: "การขึ้นครองราชย์ของอเล็กเซย์ที่ 2"
+ russia_monarchy.9.d: "เมื่อสิ้นสุดรัชสมัยของนิโคลัสที่ 2 พระโอรสองค์แรกและองค์เดียวของพระองค์ [SCOPE.sCharacter('tsar_scope').GetFullName] ได้เสด็จขึ้นสู่ราชบัลลังก์ [ROOT.GetCountry.GetAdjective] ในฐานะซาร์อเล็กเซย์ที่ 2 ซาร์หนุ่มผู้ทรงใฝ่การทหารได้ประกาศเจตจำนงที่จะขยายเกียรติยศทางการทหารอันยาวนานของ [ROOT.GetCountry.GetAdjectiveNoFormatting]"
+ russia_monarchy.9.f: ""ข้าแต่พระเจ้าแห่งบรรพบุรุษของเรา ขอให้หัวใจของเราอยู่ในพระหัตถ์ของพระองค์ เพื่อบรรลุทุกสิ่งที่เพื่อผลประโยชน์ของประชาชนที่ทรงมอบหมายให้เราดูแลและเพื่อพระสิริของพระองค์ เพื่อที่ในวันพิพากษาของพระองค์ เราจะได้ถวายรายงานการดูแลของเราแด่พระองค์โดยปราศจากตำหนิ"" #- คำอธิษฐานของซาร์
+ russia_monarchy.9.a: "พระองค์จะทรงขับไล่ผู้ไม่คู่ควร และประทานความแข็งแกร่งแก่เรา!"
+
+ russia_monarchy.10.t: "การขึ้นครองราชย์ของมิคาอิลที่ 2"
+ russia_monarchy.10.d: "การสิ้นสุดรัชสมัยของนิโคลัสที่ 2 ได้นำ [SCOPE.sCharacter('tsar_scope').GetFullName] มาสืบทอดราชสมบัติต่อจากพระเชษฐาในฐานะซาร์แห่ง [ROOT.GetCountry.GetName] คาดว่ารัชสมัยของมิคาอิลที่ 2 ผู้ทรงสุขุมจะนำมาซึ่งการปฏิรูปรัฐธรรมนูญอย่างระมัดระวังและการปกครองที่มีความรับผิดชอบ"
+ russia_monarchy.10.f: ""ด้วยแรงบันดาลใจร่วมกับประชาชนทั้งมวลในความเชื่อว่าสวัสดิภาพของประเทศของเราต้องอยู่เหนือสิ่งอื่นใด เราขอพรจากพระเจ้ามาสู่ปวงชนชาวรัสเซีย และยอมรับคำสัตย์ปฏิญาณอันศักดิ์สิทธิ์ที่จะปกป้องปิตุภูมิของเราด้วยอำนาจที่มอบให้แก่เรา"" #- ฉบับแก้ไขการสละราชสมบัติของมิคาอิลที่ 2
+ russia_monarchy.10.a: "แด่ผู้พิทักษ์ผู้อ่อนแอ ขอทรงประทานทุกสิ่ง!"
+
+ russia_monarchy.11.t: "การขึ้นครองราชย์ของจอร์จที่ 1"
+ russia_monarchy.11.d: "เมื่อสิ้นสุดรัชสมัยของนิโคลัสที่ 2 [SCOPE.sCharacter('tsar_scope').GetFullName] ได้เสด็จขึ้นสู่ราชบัลลังก์แห่ง [ROOT.GetCountry.GetName] แม้จะมีพระพลานามัยที่ไม่แข็งแรงอยู่เสมอ แต่จอร์จที่ 1 ที่เพิ่งเสด็จขึ้นครองราชย์ก็ทรงเห็นสมควรที่จะสนับสนุนความก้าวหน้าทางวิทยาศาสตร์และการปฏิรูปแนวสมัยใหม่อย่างหนักแน่น"
+ russia_monarchy.11.f: ""ข้าแต่พระเจ้าผู้ทรงสร้างสรรพสิ่งด้วยพระวจนะของพระองค์ และด้วยพระปรีชาญาณของพระองค์ได้ทรงสร้างมนุษย์ เพื่อเขาจะได้ดำเนินชีวิตอย่างเที่ยงธรรมและปกครองโลกของพระองค์อย่างชอบธรรม พระองค์ได้ทรงเลือกเราเป็นซาร์และผู้พิพากษาเหนือประชากรของพระองค์ เรายอมรับพระประสงค์อันสุดจะหยั่งถึงของพระองค์ที่มีต่อเรา และน้อมคำนับด้วยความขอบคุณต่อเบื้องพระพักตร์ของพระองค์"" #- คำอธิษฐานของซาร์
+ russia_monarchy.11.a: "ขอให้พระองค์ทรงมีพระชนม์ชีพยืนยาว"
+
+ modifier_alexander_ii: "มหาปฏิรูป"
+ modifier_nicholas_tsesarevich: "มงกุฎแห่งความสมบูรณ์แบบ"
+ modifier_alexander_iii: "ผู้สร้างสันติ"
+ modifier_nicholas_ii: "ซาร์ผู้ผิดยุคสมัย"
+ modifier_george_i: "กษัตริย์ผู้มองการณ์ไกล"
+ modifier_michael_ii: "ผู้รักชาติผู้มีปัญหา"
+ modifier_alexei_ii: "ซาร์นักรบ"
+
+ alexander_ii_enthroned_tt: "ตัวละครที่มีแนวคิดเสรีนิยมการตลาดจะปรากฏตัวใน [SCOPE.sCountry('russia_scope').GetName] บ่อยขึ้นตลอดรัชสมัยของ [SCOPE.sCharacter('tsar_scope').GetFullName]"
+ alexander_iii_enthroned_tt: "ตัวละครที่มีแนวคิดจารีตนิยมจะปรากฏตัวใน [SCOPE.sCountry('russia_scope').GetName] บ่อยขึ้นตลอดรัชสมัยของ [SCOPE.sCharacter('tsar_scope').GetFullName]"
+ alexei_ii_enthroned_tt: "ตัวละครที่มีแนวคิดชาตินิยมเชิงรุกจะปรากฏตัวใน [SCOPE.sCountry('russia_scope').GetName] บ่อยขึ้นตลอดรัชสมัยของ [SCOPE.sCharacter('tsar_scope').GetFullName]"
+
+ sweden_monarchy.1.t: "การขึ้นครองราชย์ของออสการ์ที่ 1"
+ sweden_monarchy.1.d: "เมื่อสิ้นสุดรัชสมัยของคาร์ล โยฮัน [SCOPE.sCharacter('oscar_scope').GetFullName] ได้เสด็จขึ้นสู่ราชบัลลังก์ [ROOT.GetCountry.GetAdjective] ในฐานะกษัตริย์ออสการ์ที่ 1 กษัตริย์ [ROOT.GetCountry.GetCustom('get_king_sweden_norway')] ข้าราชการจำนวนมากต่างหวังว่ารัชสมัยของ [SCOPE.sCharacter('oscar_scope').GetHerHis|U] จะนำไปสู่ยุคใหม่แห่งการปฏิรูป"
+ sweden_monarchy.1.f: "อาร์ชบิชอปเจิมกษัตริย์บนพระนลาฏ พระอุระ พระขมับ และพระกร โดยตรัสว่า:\n\n"ขอพระเจ้าผู้ทรงฤทธานุภาพโปรดประทานพระวิญญาณบริสุทธิ์ของพระองค์ลงในจิตวิญญาณและจิตใจ แผนการ และกิจการของพระองค์ ด้วยของประทานของพระองค์ ขอให้พระองค์ทรงปกครองแผ่นดินและราชอาณาจักรเพื่อเป็นเกียรติและพระสิริแด่พระเจ้า รักษาความยุติธรรมและความเสมอภาค และเพื่อประโยชน์ของแผ่นดินและประชาชน" \n\n จากนั้นกษัตริย์ก็ทรงลุกขึ้นและกลับไปประทับบนราชบัลลังก์ \n\n"บัดนี้ [SCOPE.sCharacter('oscar_scope').GetFullNameNoFormatting] ได้รับการสวมมงกุฎเป็นกษัตริย์แห่งชาวสวีด เกียท และเวนด์ พระองค์และไม่มีผู้ใดอื่น"" #- แถลงการณ์ราชาภิเษกของสวีเดน
+ sweden_monarchy.1.a: "กษัตริย์ทรงพระเจริญ!"
+
+ sweden_monarchy.2.t: "การสวรรคตของกษัตริย์"
+ sweden_monarchy.2.d: "รัชสมัยของออสการ์ที่ 1 ได้สิ้นสุดลง หลังจากทรงประชวรด้วยโรคภัยไข้เจ็บ อาการก็ค่อยๆ ทรุดลง นำไปสู่พระอาการอัมพาตและการสวรรคต [SCOPE.sCharacter('relevant_heir').GetFullName] ได้เสด็จขึ้นสู่ราชบัลลังก์ [ROOT.GetCountry.GetAdjective] ในฐานะกษัตริย์คาร์ลที่ 15 กษัตริย์ [ROOT.GetCountry.GetCustom('get_king_sweden_norway')] ข้าราชการจำนวนมากต่างหวังว่ารัชสมัยของ [SCOPE.sCharacter('relevant_heir').GetHerHis|U] จะนำไปสู่ยุคใหม่แห่งการปฏิรูป"
+ sweden_monarchy.2.f: "อาร์ชบิชอปเจิมกษัตริย์บนพระนลาฏ พระอุระ พระขมับ และพระกร โดยตรัสว่า:\n\n"ขอพระเจ้าผู้ทรงฤทธานุภาพโปรดประทานพระวิญญาณบริสุทธิ์ของพระองค์ลงในจิตวิญญาณและจิตใจ แผนการ และกิจการของพระองค์ ด้วยของประทานของพระองค์ ขอให้พระองค์ทรงปกครองแผ่นดินและราชอาณาจักรเพื่อเป็นเกียรติและพระสิริแด่พระเจ้า รักษาความยุติธรรมและความเสมอภาค และเพื่อประโยชน์ของแผ่นดินและประชาชน" \n\n จากนั้นกษัตริย์ก็ทรงลุกขึ้นและกลับไปประทับบนราชบัลลังก์ \n\n"บัดนี้ [SCOPE.sCharacter('relevant_heir').GetFullNameNoFormatting] ได้รับการสวมมงกุฎเป็นกษัตริย์แห่งชาวสวีด เกียท และเวนด์ พระองค์และไม่มีผู้ใดอื่น"" #- แถลงการณ์ราชาภิเษกของสวีเดน
+ sweden_monarchy.2.a: "กษัตริย์ทรงพระเจริญ!"
+
+ sweden_monarchy.3.t: "การสวรรคตอย่างไม่คาดคิด"
+ sweden_monarchy.3.d: "รัชสมัยของคาร์ลที่ 15 ได้สิ้นสุดลง [SCOPE.sCharacter('oscar_relevant_ruler').GetFullName] ได้เสด็จขึ้นสู่ราชบัลลังก์ [ROOT.GetCountry.GetAdjective] ในฐานะกษัตริย์ออสการ์ที่ 2 กษัตริย์ [ROOT.GetCountry.GetCustom('get_king_sweden_norway')] ข้าราชการจำนวนมากต่างหวังว่ารัชสมัยของ [SCOPE.sCharacter('oscar_relevant_ruler').GetHerHis|U] จะนำไปสู่ยุคใหม่แห่งการปฏิรูป"
+ sweden_monarchy.3.f: "อาร์ชบิชอปเจิมกษัตริย์บนพระนลาฏ พระอุระ พระขมับ และพระกร โดยตรัสว่า:\n\n"ขอพระเจ้าผู้ทรงฤทธานุภาพโปรดประทานพระวิญญาณบริสุทธิ์ของพระองค์ลงในจิตวิญญาณและจิตใจ แผนการ และกิจการของพระองค์ ด้วยของประทานของพระองค์ ขอให้พระองค์ทรงปกครองแผ่นดินและราชอาณาจักรเพื่อเป็นเกียรติและพระสิริแด่พระเจ้า รักษาความยุติธรรมและความเสมอภาค และเพื่อประโยชน์ของแผ่นดินและประชาชน" \n\n จากนั้นกษัตริย์ก็ทรงลุกขึ้นและกลับไปประทับบนราชบัลลังก์ \n\n"บัดนี้ [SCOPE.sCharacter('oscar_relevant_ruler').GetFullNameNoFormatting] ได้รับการสวมมงกุฎเป็นกษัตริย์แห่งชาวสวีด เกียท และเวนด์ พระองค์และไม่มีผู้ใดอื่น"" #- แถลงการณ์ราชาภิเษกของสวีเดน
+ sweden_monarchy.3.a: "กษัตริย์ทรงพระเจริญ!"
+
+ sweden_migration.1.t: "การอพยพของชาวสวีเดน"
+ sweden_migration.1.d: "สภาพความเป็นอันแร้นแค้นใน [SCOPE.sCountry('migration_country').GetName] ได้ทำให้การอพยพไปยัง [SCOPE.sState('migration_target_state').GetName] กลายเป็นทางเลือกที่ดึงดูดใจอย่างยิ่ง ประชากรชาว [SCOPE.sCulture('migration_culture').GetName] นับพันคนได้ออกเดินทางข้ามน้ำข้ามทะเลมุ่งสู่ทวีปอเมริกา"
+ sweden_migration.1.f: "ชาวนาชาว [SCOPE.sCulture('migration_culture').GetNameNoFormatting] มารวมตัวกันก้าวลงมาจากเรือลำล่าสุด มีผู้คนหลายหมื่นคนได้เดินทางมาก่อนหน้าพวกเขาแล้ว และยังมีอีกหลายหมื่นคนที่กำลังอยู่ระหว่างการเดินทาง\nสำหรับชาวสวีเดนแล้ว มินนิโซตาดูราวกับเป็นสรวงสวรรค์บนดิน ผืนดินอันดำขลับและอุดมสมบูรณ์ของมันให้ดอกผลเก็บเกี่ยวที่มากพอจะขจัดความอดอยากและทำให้หัวใจพองโต"
+ sweden_migration.1.a: "ชีวิตที่ดีกว่าคือสิ่งที่เราต้องการในเวลานี้"
+ sweden_migration.1.b: "นิวยอร์กก็ดูจะเหมาะสมดีทีเดียว"
+ sweden_migration: "การอพยพของชาวสวีเดน"
+
+ sweden_law.1.t: "ชีววิทยาชาติพันธุ์"
+ sweden_law.1.d: "สถาบันแห่งรัฐด้านชีววิทยาชาติพันธุ์แห่ง [SCOPE.sCountry('sweden_law_country').GetAdjective] ได้รับมอบหมายให้ค้นหาชนวนเหตุของอาชญากรรม โรคพิษสุราเรื้อรัง และปัญหาสุขภาพจิต ข้อกล่าวอ้างของสถาบันได้นำพาให้สภาริกส์ดักผ่านพ้นนโยบายควบคุมการกำเนิดของประชากรชาว [SCOPE.sCulture('sweden_law_culture').GetName]"
+ sweden_law.1.f: "In โถงบรรยายแห่งอุปซาลา เหล่าศาสตราจารย์ชูเครื่องมือวัดขนาดศีรษะราวกับว่าพวกมันเป็นคำพยากรณ์ พวกเขาคลี่แผนภูมิรูปพรรณสัณฐานใบหน้าและชี้ไปยังภาพแต่ละภาพตามลำดับ\nภาพนี้คือชาวสวีเดนสายเลือดบริสุทธิ์ มีช่วงรยางค์ที่ยาวและจิตใจที่สมบูรณ์แข็งแรง ภาพนี้คือผู้ที่แปดเปื้อนจากการผสมข้ามสายพันธุ์ ถูกตราหน้าให้ต้องเผชิญกับชะตากรรมของโรคพิษสุราเรื้อรัง ภาพแรกคืออนาคตของชาติ ภาพหลังถูกกำหนดให้ต้องอันตรธานหายไปอย่างเงียบเชียบ\nมันคงจะเป็นการกระทำที่มีมนุษยธรรมที่สุดแล้ว ศาสตราจารย์กล่าวต่อไป จงมองดูที่กราฟและตัวเลขที่จัดเรียงไว้อย่างเป็นระเบียบเหล่านี้เถิด ประเทศชาติต้องการจากเรามากกว่าสิ่งที่คนผู้นั้นจะสามารถให้ได้"
+ sweden_law.1.a: "คนเขลาเพียงสามชั่วอายุคนก็เกินพอแล้ว"
+ sweden_law.1.b: "เราจำเป็นต้องควบคุมสถานการณ์นี้"
+ sweden_law_birth: "ความภาคภูมิใจของชาติ"
+ sweden_law_birth_two: "บัญชีหางว่าวแห่งความอัปยศ"
+
+ king_of_sweden_and_norway_key: "แห่งสวีเดนและนอร์เวย์"
+ king_of_sweden_key: "แห่งสวีเดน"
+ king_of_sweden_denmark_and_norway_key: "แห่งสวีเดน เดนมาร์ก และนอร์เวย์"
+
+ oscar_i_death_tt: "ออสการ์ที่ 1 สวรรคต"
+ charles_xv_death_tt: "คาร์ลที่ 15 สวรรคต"
+
+ unfriendly_nation_with_interest_in_alaska_tt: "[concept_country] ที่ไม่เป็นมิตรซึ่งมี [concept_rank] สูงกว่าเรามี [concept_interest] ใน #bold ชายฝั่งแปซิฟิก#! [concept_strategic_region]"
+ friendly_nation_with_interest_in_alaska_tt: "[concept_great_power] #bold แห่งอเมริกาเหนือ#! ที่มี [concept_incorporated_state] ใน #bold ชายฝั่งแปซิฟิก#! [concept_strategic_region] มี [concept_relations] ในเชิงบวกกับเรา"
+ sold_alaska_tt: "เราขาย #bold อะแลสกา#! ได้สำเร็จแล้ว"
+ not_sold_alaska_tt: "เรา #bold ยังไม่#! ขาย #bold อะแลสกา#! ได้สำเร็จ"
+ alaska_transaction_ongoing_tt: "ในขณะนี้ไม่มีประเทศใดที่กำลังยื่นข้อเสนอสำหรับ #b อะแลสกา#!"
+
+ has_alaska_sale_cooldown_tt: "ไม่ได้ใช้การกระทำนี้ในช่วง #bold ปี#! ที่ผ่านมา"
+
+  notification_alaska_negotiations_fail_name: "ข้อเสนอสำหรับอะแลสกาถูกปฏิเสธ"
+  notification_alaska_negotiations_fail_desc: "[SCOPE.sCountry('alaska_buyer').GetName] ได้ถอนตัวจากการเจรจาขายอะแลสกา ดินแดนจะยังคงอยู่ภายใต้การควบคุมของเราจนกว่าจะมีความพยายามอีกครั้ง"
+  notification_alaska_negotiations_fail_tooltip: "#header $notification_alaska_negotiations_fail_name$#!\n$TOOLTIP_DELIMITER$\n$notification_alaska_negotiations_fail_desc$"
+
+ je_sale_of_alaska: "การขายอะแลสกา"
+ je_sale_of_alaska_reason: "[SCOPE.sState('alaska_scope').GetName] ดินแดนอันโดดเดี่ยวบนขอบของ [SCOPE.sCountry('alaska_owner_scope').GetName] ได้ตกอยู่ภายใต้การคุกคามของการยึดครองโดยมหาอำนาจต่างชาติที่ไม่เป็นมิตรในช่วงไม่กี่ปีที่ผ่านมา\n\nเพื่อสกัดผลกำไรบางส่วนออกจากดินแดนและหลีกเลี่ยงความอัปยศอดสูจากการถูกศัตรูของเรายึดครองในกรณีที่เกิดสงคราม เจ้าหน้าที่ในรัฐบาลของ [SCOPE.sCharacter('ruler_scope').GetPrimaryRoleTitle] ได้เสนอให้หาผู้ซื้อ [SCOPE.sState('alaska_scope').GetName]"
+
+ je_sell_alaska_button: "หาผู้ซื้อ"
+ je_sell_alaska_button_desc: "ดินแดนอะแลสกาเป็นภาระมากกว่าผลประโยชน์ต่อรัฐของเรา การหาผู้ซื้ออะแลสกาจะเป็นประโยชน์ต่อทั้งคลังของเราและความมั่นคงของชาติ"
+
+ selling_alaska_tt: "เราจะได้รับค่าตอบแทนเป็นเงินจำนวนมากสำหรับ [SCOPE.sState('alaska_scope').GetName] และ [concept_relations] ที่ดีขึ้นกับ #bold ผู้ซื้อ#!"
+
+ je_buy_alaska_button: "ยื่นข้อเสนอสำหรับอะแลสกา"
+ je_buy_alaska_button_desc: "ปัจจุบันอะแลสกาถูกครอบครองเป็นดินแดนอาณานิคมโดยชาติที่เป็นมิตร เราอาจสามารถใช้ประโยชน์จากความสัมพันธ์ของเราเพื่อซื้อดินแดนนี้ได้"
+
+ foster_national_agitation: "ปลุกระดมความปั่นป่วนในชาติ"
+ foster_national_agitation_desc: "#lore มอบหมายให้ [Character.GetFullName] ปลุกปั่นในหมู่ประชากร [Character.GetCulture.GetName] ของมหาอำนาจต่างชาติ"
+ not_homeland_of_states_tt: "เจ้าของรัฐนี้ไม่มี [SCOPE.sCulture('agitator_culture').GetName] เป็น [Concept('concept_primary_cultures','$concept_primary_culture$')]"
+ is_rival_of_owner_tt: "เจ้าของรัฐนี้มี [concept_rivalry] กับเรา"
+ 
+ italian_unification.4.t: "ธงไตรรงค์เหนือ [SCOPE.sState('capital_scope').GetCityHubName]"
+ italian_unification.4.d_annex: "ด้วยแรงบันดาลใจจากเสียงเรียกร้องให้รวมชาติอิตาลีอีกครั้ง กลุ่มกบฏชาตินิยมได้เข้ายึดครอง [SCOPE.sState('capital_scope').GetCityHubName] และได้สาบานตนต่ออิตาลีที่เป็นปึกแผ่นภายใต้การนำของ [SCOPE.sCountry('italian_leader').GetRuler.GetFullName] แห่ง [SCOPE.sCountry('italian_leader').GetName]"
+ italian_unification.4.d_coup: "ด้วยแรงบันดาลใจจากเสียงเรียกร้องให้รวมชาติอิตาลีอีกครั้ง กลุ่มกบฏชาตินิยมได้เข้ายึดครอง [SCOPE.sState('capital_scope').GetCityHubName] และประกาศว่ารัฐบาลของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetFullName] ได้ล่มสลายลงแล้ว"
+ italian_unification.4.f: ""คนทรยศ! มีคนทรยศอยู่ท่ามกลางพวกเรา! ส่งสัญญาณเตือนภัย เรียกทหารยามมาเดี๋ยวนี้!"\n\n"ท่านหมายถึงชายในชุดสูทข้างๆ ข้าหรือ ท่านผู้เจริญ? ข้าก็หวังว่าจะเป็นเช่นนั้น เพราะท่านโง่พอที่จะประกาศตัวตนของท่านออกมา บัดนี้ ข้าจะพูดให้ชัดเจน เนื่องจากความไร้ความสามารถอันบ้าคลั่งของท่านได้บีบบังคับให้เราต้องลงมือก่อน: อิตาลีที่เป็นปึกแผ่นกำลังผงาดขึ้น มันต้องการที่ยืนบนเวทีโลก และมันจะไม่ได้รับการดูแลจากคนประเภทที่ไม่เหมาะสมเช่นท่าน""
+ italian_unification.4.a: "เราจะลุกขึ้นสู้อีกครั้ง เป็นส่วนหนึ่งของทั้งหมด"
+ italian_unification.4.b: "อิตาลีจงเจริญ!"
+ italian_unification.4.c: "เราจะลุกขึ้นสู้อีกครั้ง เป็นส่วนหนึ่งของทั้งหมด"
+
+ italian_unification.5.t: "กลุ่มชาตินิยมอิตาลียึด [SCOPE.sState('capital_scope').GetCityHubName]"
+ italian_unification.5.d: "ด้วยแรงบันดาลใจจากการเรียกร้องให้ก่อตั้งชาติอิตาลีที่เป็นหนึ่งเดียว กลุ่มกบฏชาตินิยมได้ยึด [SCOPE.sCountry('italian_pannational_country').GetName] และให้คำมั่นว่าจะรวมชาติอิตาลีภายใต้ร่มธงของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetFullName]"
+ italian_unification.5.f: "อิตาลีที่เป็นปึกแผ่นไม่เคยห่างไกลจากปากของคนบ้าและคนทะเยอทะยาน แท้จริงแล้ว การฟื้นคืนชีพอันรุ่งโรจน์ของคาบสมุทรจะทำให้แม้แต่พระเจ้าองค์เดียวต้องหยุดชะงัก ความพยายามเช่นนี้เคยเป็นความโง่เขลาในอดีต แต่ในเสียงกระซิบกระซาบ มีความเชื่อว่าอาจมีความหวังสำหรับโรมใหม่ที่จะผงาดขึ้น"
+ italian_unification.5.a: "เราขอต้อนรับพี่น้องของเรา"
+ italian_unification.5.b: "เป็นการดีที่สุดที่จะไม่ทำให้เพื่อนบ้านของเราตกใจ"
+
+ italian_unification.6.t: "กลุ่มชาตินิยมอิตาลีโค่นล้มรัฐบาล [SCOPE.sCountry('italian_pannational_country').GetAdjective]"
+ italian_unification.6.d: "ด้วยแรงบันดาลใจจากเสียงเรียกร้องให้รวมชาติอิตาลีอีกครั้ง กลุ่มกบฏชาตินิยมได้ยึด [SCOPE.sCountry('italian_pannational_country').GetCapital.GetCityHubName] และประกาศตั้งสาธารณรัฐเหนือดินแดนอธิปไตยเดิม"
+ italian_unification.6.f: "สิ่งที่ผู้ช่วยนำมาให้เขาดูนั้นช่างเหลือเชื่อ: ความพยายามอีกครั้งที่จะนำคาบสมุทรอิตาลีมาอยู่ภายใต้ร่มธงเดียวกัน มันดูเหมือนเป็นไปไม่ได้ ที่ถูกแบ่งแยกระหว่างขุนนางและนครรัฐเล็กๆ อย่างน้อยครึ่งโหลที่พร้อมจะบีบคอกันเองพอๆ กับยุโรป แต่เมื่อผู้ช่วยพูด มันก็ชัดเจนว่านี่ไม่ใช่การโอ้อวดที่ไร้สาระ ไม่เลย นี่สมควรแก่การส่งทูต ไม่ว่าจะถือดาบกลาดิอุสหรือกิ่งมะกอกก็ตาม"
+ italian_unification.6.a: "แสดงความเห็นใจต่อระบอบการปกครองใหม่"
+ italian_unification.6.b: "เราไม่มีเหตุผลร่วมกับผู้ก่อการร้ายเหล่านี้"
+
+ italian_unification.7.t: "ห้าวันใน [SCOPE.sState('rsm_capital_scope').GetCityHubName]"
+ italian_unification.7.d: "หลังเกิดความไม่สงบในหมู่ประชากรอิตาลีในลอมบาร์ดี-เวเนเชีย กลุ่มกบฏชาตินิยมได้ประกาศจัดตั้ง [SCOPE.sCountry('rsm_scope').GetName] ซึ่งเป็นรัฐปฏิวัติที่ก่อตั้งขึ้นเพื่อยึดเอกราชจากการปกครองของ [ROOT.GetCountry.GetAdjective]"
+ italian_unification.7.f: "นักขี่ม้าในชุดขาวขี่ม้าตัวเมียสีขาว ผ่านไปตามพื้นที่ใกล้กับที่ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] เสวยพระกระยาหารเช้าในวันนั้น คนรับใช้ที่เข้าเฝ้า [ROOT.GetCountry.GetRuler.GetHerHim] พร้อมเหงื่อที่ไหลซึมจากทุกรูขุมขนที่แตกแห้งถือจดหมายสีแดงเลือด การครอบครองของอิตาลีได้เข้าสู่การลุกฮือ ผู้ช่วยที่เหงื่อท่วมตัวคนต่อไปที่เข้ามาถือรายงานอีกฉบับ: ดินแดนที่ลุกฮือเหล่านี้เรียกร้องกำลังเสริม กำลังเสริมที่ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetFirstNameNoFormatting] รู้ว่าจะต้องมาถึงอย่างแน่นอน"
+ italian_unification.7.a: "ไปยังจัตุรัสจตุรัสทันที!"
+ italian_unification.7.b: "วีว่า ซาน มาร์โก!"
+
+ italian_states_choose_sides_tt: "รัฐ #bold อิตาลี#! จะได้รับโอกาสในการสนับสนุน [SCOPE.sCountry('rsm_scope').GetName]"
+ italian_states_choose_sides_danger_tt: "@warning! ความสัมพันธ์กับรัฐ #bold อิตาลี#! อาจเสื่อมลงอย่างรวดเร็ว"
+
+ italian_unification.8.t: "สงครามประกาศอิสรภาพของอิตาลี"
+ italian_unification.8.d: "นักปฏิวัติใน [SCOPE.sCountry('rsm_scope').GetCapital.GetCityHubName] ได้ประกาศจัดตั้ง [SCOPE.sCountry('rsm_scope').GetName] เป็นอิสระจากการปกครองของ [SCOPE.sCountry('rsm_revolted_scope').GetName] พวกเขาเรียกร้องความช่วยเหลือจากรัฐอิตาลีทั้งหมดในการต่อสู้ของพวกเขา"
+ italian_unification.8.f: ""ท่านแม่... ลูกตัดสินใจแล้ว ลูกจะไปเวนิส ไม่ว่าท่านจะอวยพรหรือไม่ก็ตาม"\n\n"ดี ไปเลย! ไม่มีลูกชายคนไหนของแม่ที่จะเสียชีวิตไปกับเรื่องไร้สาระอย่างธงชาติ แม่เสียพี่ชายน้องชายและลุงไปกับการตัดสินเรื่องความยาวของปากกาที่ไร้ประโยชน์แบบนี้แล้ว อยู่ที่นี่และปลอดภัยเถอะ!"\n\n"มันไม่ไร้สาระเลยนะแม่! เรามีโอกาสที่จะเป็นอิตาลีหนึ่งเดียวอีกครั้ง เราสามารถไปได้ทุกที่ ทำอะไรก็ได้อีกครั้ง เราจะมี #bold อะไรบางอย่าง#! อีกครั้ง!""
+ italian_unification.8.a: "พวกเขายืนหยัดเพื่อเรา และเราเพื่อพวกเขา"
+ italian_unification.8.b: "เราจะไม่หลั่งเลือดของ [ROOT.GetCountry.GetAdjectiveNoFormatting] เพื่อ [SCOPE.sCountry('rsm_scope').GetCapital.GetCityHubName]"
+
+ italian_unification.10.t: "เสียงกระซิบแห่งริซอร์จิเมนโต"
+ italian_unification.10.d: "กระแสแห่งชาตินิยมได้เริ่มพัดผ่านรัฐที่แตกแยกมานานของคาบสมุทรอิตาลี ผู้รักชาติ [ROOT.GetCountry.GetAdjective] และนักวิชาการสายโรแมนติกต่างเริ่มเรียกร้องให้มีการรวมชาติอิตาลีเป็นหนึ่งเดียว"
+ italian_unification.10.f: ""ไม่ ท่านผู้เจริญ ข้าไม่ใช่คนต่างชาติ และข้าไม่ใช่ [ROOT.GetCountry.GetAdjectiveNoFormatting] ข้าเป็นชาวอิตาลี และชาวอิตาลีในอิตาลีไม่เคยเป็นคนต่างชาติ""
+ italian_unification.10.a: "อิตาลีต้องได้รับการฟื้นฟูจากการถูกลืมเลือน"
+ italian_unification.10.b: "เราจะไม่ยอมเสี่ยงเพื่อเรื่องนี้"
+
+ modifier_risorgimento_supporters: "การสนับสนุนริซอร์จิเมนโต"
+ modifier_risorgimento_support: "การสนับสนุนริซอร์จิเมนโต"
+ modifier_risorgimento_opponents: "การต่อต้านริซอร์จิเมนโต"
+ modifier_risorgimento_opposition: "การต่อต้านริซอร์จิเมนโต"
+
+ risorgimento_support: "การสนับสนุนริซอร์จิเมนโต"
+ veiled_protectorate_ottomans_support: "การสนับสนุนให้ออตโตมันยึดอียิปต์คืน"
+ veiled_protectorate_egypt_support: "การสนับสนุนเอกราชของอียิปต์"
+ german_leadership_neutrality: "ไม่มีเหตุผลที่จะเข้าไปเกี่ยวข้องในเกมการทูต #v $dp_leadership_germany$#!"
+
+ unlock_national_agitation_tt: "ปลดล็อกปฏิสัมพันธ์ตัวละคร 'ปลุกระดมความปั่นป่วนในชาติ' สำหรับ [Concept('concept_agitator','$concept_agitators$')]"
+ risorgimento_unifying_stance_tt: "ได้เลือกที่จะ #bold สนับสนุน#! ริซอร์จิเมนโต"
+ risorgimento_unifying_stance_set_tt: "เราจะสามารถดำเนินการเพิ่มเติมเพื่อ #bold สนับสนุน#! ริซอร์จิเมนโต"
+ risorgimento_opposing_stance_tt: "ไม่ได้เลือกที่จะ #bold สนับสนุน#! ริซอร์จิเมนโต"
+
+ notification_ita_italian_unification_intent_name: "[SCOPE.sCountry('italian_unifier_candidate').GetName] สนับสนุนการรวมชาติอิตาลี"
+ notification_ita_italian_unification_intent_desc: "รัฐบาลของ [SCOPE.sCountry('italian_unifier_candidate').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('italian_unifier_candidate').GetRuler.GetFullName] ได้ส่งสัญญาณสนับสนุนการรวมคาบสมุทรอิตาลีเป็นชาติเดียว"
+ notification_ita_italian_unification_intent_tooltip: "#header $notification_ita_italian_unification_intent_name$#!\n$TOOLTIP_DELIMITER$\n$notification_ita_italian_unification_intent_desc$"
+
+  notification_nationalism_national_agitation_occurred_name: "ความไม่สงบของ [SCOPE.sCulture('agitation_culture').GetName] ใน [SCOPE.sState('agitation_state').GetName]"
+  notification_nationalism_national_agitation_occurred_desc: "ความไม่สงบของกลุ่มชาตินิยม [SCOPE.sCulture('agitation_culture').GetName] ได้เพิ่มขึ้นอย่างรวดเร็วใน [SCOPE.sState('agitation_state').GetName] มีการสงสัยว่าสายลับของ [SCOPE.sCountry('agitation_sponsor').GetName] เป็นผู้ส่งเสริมพฤติกรรมปลุกระดมนี้"
+  notification_nationalism_national_agitation_occurred_tooltip: "#header $notification_nationalism_national_agitation_occurred_name$#!\n$TOOLTIP_DELIMITER$\n$notification_nationalism_national_agitation_occurred_desc$"
+
+  notification_nationalism_decision_agitation_occurred_name: "ความไม่สงบในภูมิภาค #bold อิตาลี#!"
+  notification_nationalism_decision_agitation_occurred_desc: "[Concept('concept_activism', '$concept_activism_short$')] ของกลุ่มชาตินิยม #bold อิตาลี#! ได้เพิ่มขึ้นอย่างรวดเร็วในดินแดน #bold อิตาลี#! ของเรา สงสัยว่าโฆษณาชวนเชื่อของ [SCOPE.sCountry('saboteur_country').GetAdjective] เป็นรากเหง้าของความไม่สงบนี้"
+  notification_nationalism_decision_agitation_occurred_tooltip: "#header $notification_nationalism_decision_agitation_occurred_name$#!\n$TOOLTIP_DELIMITER$\n$notification_nationalism_decision_agitation_occurred_desc$"
+
+  notification_sabotage_decision_agitation_occurred_name: "ความไม่สงบที่สนับสนุนการรวมชาติโจมตี [SCOPE.sCountry('victim_country').GetName]"
+  notification_sabotage_decision_agitation_occurred_desc: "ด้วยแรงบันดาลใจจากการเรียกร้องให้รวมชาติอิตาลีจาก [SCOPE.sCountry('saboteur_country').GetName] [Concept('concept_activism', '$concept_activism_short$')] ของ [SCOPE.sPoliticalMovement('italian_nationalist_movement').GetName] ได้เพิ่มขึ้น"
+  notification_sabotage_decision_agitation_occurred_tooltip: "#header $notification_sabotage_decision_agitation_occurred_name$#!\n$TOOLTIP_DELIMITER$\n$notification_sabotage_decision_agitation_occurred_desc$"
+
+  italian_nationalist_movements_list_tt: "[Concept('concept_political_movement','$concept_political_movements$')] ที่เข้ากันได้กับ #v การรวมชาติ#! [concept_unification] #v $ITA_ADJ$#! ประกอบด้วย:\n• $movement_liberal$\n• $movement_radical$\n• $movement_anti_slavery$\n• $movement_positivist$\n• $movement_labor$\n• $movement_cultural_majority$\n• $movement_fascist$\n• $movement_modernizer$\n• $movement_socialist$\n• $movement_communist$\n• $movement_anarchist$\n• $movement_nihilist$"
+
+  modifier_italian_unificationist_sentiment: "ความรู้สึกชาตินิยมอิตาลี"
+  movement_compatible_with_italian_unification_tt: "ขบวนการ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],italian_nationalist_movements_list_tt เข้ากันได้#! กับ #v การรวมชาติ#! [concept_unification] #v $ITA_ADJ$#!"
+
+  je_confederation_of_the_rhine: "สมาพันธรัฐแห่งลุ่มแม่น้ำไรน์"
+  je_confederation_of_the_rhine_reason: "ตั้งแต่ปี 1806 ถึง 1813 ด้วยการออกแบบของนโปเลียน โบนาปาร์ต รัฐเยอรมันได้รวมกันเป็นหนึ่งภายใต้รัฐบาลเดียว - #bold สมาพันธรัฐแห่งลุ่มแม่น้ำไรน์#! สิ่งก่อสร้างนี้ช่วยเสริมสร้างการควบคุมเยอรมนีของนโปเลียนโดยผ่านตัวแทน ซึ่งจำกัดอำนาจของทั้ง #bold ปรัสเซีย#! และ #bold ออสเตรีย#! การฟื้นฟูการจัดระเบียบนี้จะช่วยรักษาอำนาจของ [SCOPE.sCountry('rhine_overlord').GetName] ภายในเยอรมนี และหลีกเลี่ยงการออกแบบเยอรมนีที่รวมเป็นหนึ่งเดียวซึ่งไม่สามารถควบคุมได้"
+
+  rhine_formed_tt: "เราได้สนับสนุนการสร้าง #bold สมาพันธรัฐแห่งลุ่มแม่น้ำไรน์#! ในฐานะรัฐในอารักขาของ [SCOPE.sCountry('rhine_overlord').GetName]"
+
+  je_confederation_of_the_rhine_confederate_button: "จัดตั้งสมาพันธรัฐ"
+  je_confederation_of_the_rhine_confederate_button_desc: "การควบคุมของเราเหนือการเมืองเยอรมันที่คัดเลือกมาแล้วช่วยให้เราสามารถจัดระเบียบดินแดนใหม่เป็น #bold สมาพันธรัฐแห่งลุ่มแม่น้ำไรน์#! ที่ได้รับการฟื้นฟูและปรับปรุงให้มีเหตุผล เพื่อหยุดยั้งความทะเยอทะยานของปรัสเซียหรือออสเตรียในภูมิภาค"
+
+  je_confederation_of_the_rhine_expand_button: "ขยายสมาพันธรัฐ"
+  je_confederation_of_the_rhine_expand_button_desc: "การได้มาซึ่งดินแดนเยอรมันใหม่ของเราช่วยให้เราสามารถขยายขอบเขตอำนาจของรัฐบริวารของเราในภูมิภาคได้"
+
+  rhine_annexes_subjects_tt: "#bold สมาพันธรัฐแห่งลุ่มแม่น้ำไรน์#! จะผนวกรวมรัฐในอารักขาทั้งหมดที่เป็น [SCOPE.sCulture('north_german_scope').GetName] และ [SCOPE.sCulture('south_german_scope').GetName] ภายใต้อำนาจสูงสุดของเรา"
+  rhine_annexes_states_tt: "#bold สมาพันธรัฐแห่งลุ่มแม่น้ำไรน์#! จะผนวกรวมดินแดนมาตุภูมิ [SCOPE.sCulture('north_german_scope').GetName] และ [SCOPE.sCulture('south_german_scope').GetName] ทั้งหมดที่ไม่ได้ผนวกรวมและไม่มีการอ้างสิทธิ์ซึ่งควบคุมโดยชาติของเรา"
+
+  rhine_confederation.1.t: "สนธิสัญญาไรน์บุนด์อัคเทอฉบับที่สอง"
+  rhine_confederation.1.d: "ด้วยการลงนามในสนธิสัญญาไรน์บุนด์อัคเทอฉบับใหม่ภายใต้การกำกับดูแลของ [ROOT.GetCountry.GetAdjective] [SCOPE.sCountry('rhine_scope').GetName] ได้รวมตัวกันอีกครั้งจากรัฐเยอรมันที่กระจัดกระจาย"
+  rhine_confederation.1.f: "“เมื่อต้องเผชิญกับอนาคตอันไม่แน่นอน ความสามัคคีคือโอสถขนานเอกสำหรับภัยคุกคามนานัปการที่มาประชิดประตูบ้าน แม่น้ำสายนี้—ชีวิตของเรา บ้านของเรา หัวใจอันแท้จริงของเรา!—ควรเป็นแบบอย่างให้แก่เรายามที่เราก้าวเข้าสู่ยุคสมัยใหม่ เราจะเคลื่อนไหวเป็นหนึ่งเดียวเพื่อมุ่งสู่จุดหมายอันยิ่งใหญ่กว่า เราจะเกื้อกูลและเลี้ยงดูซึ่งกันและกันจนกว่าจะถึงจุดหมายนั้น และหากเราต้องเผชิญกับเภทภัยและศัตราวุธ เราย่อมจะได้พบกับที่หลบภัยภายในอ้อมอกของมัน”"
+  rhine_confederation.1.a: "อำนาจของ [ROOT.GetCountry.GetAdjectiveNoFormatting] ขยายไปทางตะวันออกอย่างไม่หยุดยั้ง"
+  rhine_confederation.1.b: "รุ่งอรุณใหม่สำหรับเยอรมนี"
+
+  modifier_fall_of_germany: "ความล้มเหลวที่แม่น้ำไรน์"
+
+  no_confederation_of_the_rhine_tt: "#bold สมาพันธรัฐแห่งลุ่มแม่น้ำไรน์#! ไม่มีอยู่"
+  root_has_german_subjects_tt: "เรามี [Concept('concept_subject', '$concept_subjects$')] ที่มี [concept_primary_cultures] เป็น [SCOPE.sCulture('north_german_scope').GetName] หรือ [SCOPE.sCulture('south_german_scope').GetName]"
+  root_has_german_states_tt: "เราควบคุม [Concept('concept_state', '$concept_states$')] ที่เป็น [concept_homeland] ของ [SCOPE.sCulture('north_german_scope').GetName] หรือ [SCOPE.sCulture('south_german_scope').GetName] ซึ่งไม่ได้ผนวกรวมและไม่มีการอ้างสิทธิ์"
+  no_german_great_powers_tt: "ไม่มีชาติ [SCOPE.sCulture('north_german_scope').GetName] หรือ [SCOPE.sCulture('south_german_scope').GetName] ที่มี [concept_rank] สูงกว่า [concept_major_power]"
+  rhine_expansion_cooldown_tt: "ไม่ได้ใช้การตัดสินใจนี้ในช่วง #bold 3#! ปีที่ผ่านมา"
+  confederation_of_rhine_cooldown_year_tt: "การตัดสินใจนี้จะกลับมาใช้ได้อีกครั้งใน #bold 3 ปี#!"
+
+  patagonia_campaign: "การทัพปาตาโกเนีย"
+
+  KOR_declare_korean_empire: "ประกาศจัดตั้งจักรวรรดิเกาหลี"
+  KOR_declare_korean_empire_desc: "เกาหลีถูกล้อมรอบด้วยอาณาจักรของจักรพรรดิสองพระองค์ เพื่อปกป้องอธิปไตยของเรา เราต้องยกระดับตนเองให้ทัดเทียมกับพวกเขา"
+
+  korea.1.t: "ยุคควางมู"
+  korea.1.d: "ที่ศาลเจ้าฮวังกูดันที่สร้างขึ้นใหม่ จักรพรรดิ [SCOPE.sCharacter('korea_emperor_scope').GetFullName] ที่เพิ่งสวมมงกุฎได้ประกาศสิ้นสุดยุคของ [ROOT.GetCountry.GetName] และการก่อตั้งจักรวรรดิเกาหลีใหม่"
+  korea.1.f: "หลายทศวรรษของเสียงกระซิบ หลายปีของแผนการ และหลายเดือนของการเตรียมการ ทั้งหมดมาถึงช่วงเวลานี้: การเกิดใหม่ที่ยิ่งใหญ่ของจิตวิญญาณของประชาชน ท่ามกลางดอกไม้ไฟ ผ้าไหมเนื้อดี และเพลงพื้นบ้านของบ้านเกิด ผู้แทนต่างชาติไม่กี่คนที่มาร่วมพิธีได้ยกถ้วยของตนด้วยการยอมรับอย่างเงียบๆ และสายตาที่ขุ่นเคือง"
+  korea.1.a: "วันที่สดใสและรุ่งโรจน์"
+
+  yangban_dissolution_tt: "ชนชั้น [SCOPE.gsInterestGroup('yangban_scope').GetName] จะถูกแทนที่ด้วย #bold เจ้าของที่ดิน#!"
+
+  KOR_korean_empire_tooltip: "ประเทศนี้จะถูกเรียกว่า #bold จักรวรรดิเกาหลี#!"
+
+  modifier_korean_empire: "ปวงประกาศกแห่งยุคควางมู"
+
+  modifier_egalitarian_workers_movement: "สหภาพแรงงานที่ยึดหลักความเสมอภาค"
+
+  je_chinese_missions: "คณะเผยแผ่ศาสนาในจีน"
+  je_chinese_missions_reason: "การเปิดเมือง [ROOT.GetCountry.GetAdjective] บางแห่งให้กับชาวตะวันตกได้อนุญาตให้มิชชันนารี [GetReligion('protestant').GetName] แทรกซึมลึกเข้าไปในประเทศของเรา องค์ประกอบต่างๆ ทั่วทั้งสังคม [ROOT.GetCountry.GetAdjectiveNoFormatting] ได้เริ่มมองว่ามิชชันนารีเหล่านี้เป็นแนวหน้าของการแทรกแซงจากตะวันตกในระเบียบที่จัดตั้งขึ้น"
+  missionary_ban_tt: "ได้ขับไล่มิชชันนารีออกจากจีนแล้ว"
+  CHI_deport_missionaries_button: "ขับไล่มิชชันนารีคริสเตียน"
+  CHI_deport_missionaries_button_desc: "เมื่อความรับผิดชอบตามสนธิสัญญาของเราต่อมหาอำนาจตะวันตกถูกยกเลิก ตอนนี้เราสามารถเนรเทศมิชชันนารีต่างชาติในประเทศของเราได้โดยไม่ต้องกลัวการแทรกแซง"
+  modifier_chi_deporting_missionaries: "การขับไล่มิชชันนารีคริสเตียน"
+  modifier_china_state_evangelisation: "ความพยายามในการเผยแผ่ศาสนาคริสต์"
+  open_to_missionaries_tt: "[SCOPE.sState('forbidden_state').GetName] จะถูกเปิดให้มีความพยายามในการเผยแผ่ศาสนา"
+  missionaries_forbidden_10_years_tt: "มิชชันนารีต่างชาติจะไม่พยายามเข้าถึง [SCOPE.sState('forbidden_state').GetName] ในอีก #variable 10#! ปีข้างหน้า"
+  modifier_chi_missionary_hospitals: "โรงพยาบาลมิชชันนารี"
+  modifier_chi_missionary_schools: "โรงเรียนมิชชันนารี"
+  modifier_chi_rebuked_christian_missionaries: "ตำหนิมิชชันนารีต่างชาติ"
+  missionaries_enough_time_tt: "มิชชันนารี [GetReligion('protestant').GetName] ได้ดำเนินการในประเทศของเรามาเป็นเวลาอย่างน้อย #bold หลายปี#!"
+
+  modifier_taiping_hiring_bonus: "กองทัพกบฏ"
+
+  CHI_missionaries.1.t: "กิจกรรมของมิชชันนารีใน [SCOPE.sState('evangelisation_state').GetName]"
+  CHI_missionaries.1.d: "กิจกรรมของมิชชันนารี [GetReligion('protestant').GetName] ใน [SCOPE.sState('evangelisation_state').GetName] ได้เริ่มพบผู้ฟังใหม่ๆ ในขณะที่ชาวต่างชาติใช้สิทธิ์ในการเข้าถึงภูมิภาค"
+  CHI_missionaries.1.f: "เป็นดีคอนในทุกแง่มุม เมื่อพิจารณาจากสร้อยประคำที่แกะสลักไม่ดีนักซึ่งแขวนอยู่รอบคอของเขา ถึงกระนั้น มันก็เป็นสิ่งที่เขาทำด้วยมือของเขาเองและเป็นความภาคภูมิใจในการผจญภัยหลายครั้ง เขากำมันแน่นขณะก้าวเข้าสู่เส้นทางของ [SCOPE.sState('evangelisation_state').GetNameNoFormatting] พระเจ้าทรงโปรด เขาคิด แม้แต่หูที่เปิดรับเพียงข้างเดียวก็จะเป็นส่วนเสริมที่น่ายินดีสำหรับฝูงแกะของพระเยซู"
+  CHI_missionaries.1.a: "เสียงจากโลกอันไกลโพ้น"
+  CHI_missionaries.1.b: "พวกเขาควรทิ้งคำเทศนาไว้กับฝิ่นของพวกเขา"
+
+  CHI_missionaries.2.t: "การละเมิดชายแดนใน [SCOPE.sState('forbidden_state').GetName]"
+  CHI_missionaries.2.d: "กลุ่มมิชชันนารี [GetReligion('protestant').GetName] ที่มาจาก [SCOPE.sCountry('missionary_country').GetName] ถูกจับได้หลายไมล์เลยชายแดนของมณฑล [SCOPE.sState('forbidden_state').GetName] ซึ่งห้ามชาวต่างชาติเข้า"
+  CHI_missionaries.2.f: ""นั่นเป็นคนที่สิบสามที่เราจับได้ในสิบสามสัปดาห์ คนนี้เป็นชาว [SCOPE.sCountry('missionary_country').GetAdjectiveNoFormatting] คนแรกที่มาในรอบสักพัก"\n\n"เดี๋ยวก่อน... ดูเอกสารพวกนี้สิ คนนี้ได้รับการคุ้มครอง เราจะทำอะไรได้บ้าง?"\n\n"มันจะสำคัญอะไร? แค่คริสเตียนหลงทางที่อ่านหนังสือไม่ออก กฎหมายของเรามีผลบังคับใช้ ของเขาไม่มี""
+  CHI_missionaries.2.a: "นำพวกเขาไปที่ชายแดนและประหารชีวิตเสีย"
+  CHI_missionaries.2.b: "บังคับใช้มาตราที่หกของกฎหมายต่อต้านความเชื่องมงายของเรา"
+  CHI_missionaries.2.c: "เปิดมณฑลให้เดินทางได้อย่างจำกัด"
+
+  deport_to_central_asia_tt: "มิชชันนารีจะถูกเนรเทศไปยัง [SCOPE.sState('deportation_state').GetName] เพื่อรับใช้เป็นทาส"
+
+  CHI_missionaries.3.t: "โรงเรียนมิชชันนารี [SCOPE.sState('missionary_schools_state').GetName]"
+  CHI_missionaries.3.d: "มิชชันนารี [GetReligion('protestant').GetName] ได้เปิดโรงเรียนการกุศลหลายแห่งใน [SCOPE.sState('missionary_schools_state').GetName] โดยให้การศึกษาด้านศาสนาและวิทยาศาสตร์ตะวันตก"
+  CHI_missionaries.3.f: ""ข้าจะเรียกมันว่าเซนต์จูด ถ้าไม่มีใครตอบคำอธิษฐานในตะวันออก ก็ขอให้มันไปถึงผู้ที่จะค้นหาคำอธิษฐานไกลถึงเพียงนี้"\n\n"แล้วเซนต์จูดคนนี้ล่ะ? เขาเป็นใคร? ข้าคิดว่าเขาเป็นคนที่ทรยศพระเยซูของท่าน"\n\n"ไม่ใช่ ยูดาสอีกคน แต่เขาเป็นที่รู้จักในการช่วยเหลือในยามคับขัน และโรงเรียนนี้ แม้จะมีความเป็นไปได้น้อย แต่ก็ยังคงตั้งอยู่ได้""
+  CHI_missionaries.3.a: "ยินดีให้พวกเขาดำเนินการในภูมิภาคนี้"
+  CHI_missionaries.3.b: "ห้ามพลเมืองของเราเข้าเรียน"
+
+  CHI_missionaries.4.t: "โรงพยาบาลมิชชันนารีเปิดใน [SCOPE.sState('missionary_hospitals_state').GetCityHubName]"
+  CHI_missionaries.4.d: "มิชชันนารี [GetReligion('protestant').GetName] ได้เปิดโรงพยาบาลการกุศลใน [SCOPE.sState('missionary_hospitals_state').GetCityHubName] เพื่อเผยแพร่ข่าวประเสริฐของพวกเขาในขณะที่ให้การรักษาฟรีแก่ผู้ป่วยและผู้บาดเจ็บ"
+  CHI_missionaries.4.f: "#bold พระเจ้าทรงต้อนรับทุกคนสู่บ้านแห่งการเยียวยาของพระองค์! #!\n\nโรงพยาบาลแห่งใหม่ใน [SCOPE.sState('missionary_hospitals_state').GetNameNoFormatting] สำหรับผู้ที่ต้องการความช่วยเหลือมากที่สุด พระเยซูทรงต้อนรับทุกคน\n\n#italic และพระองค์ทรงเรียกสาวกสิบสองคนของพระองค์มาและประทานอำนาจให้พวกเขาเหนือวิญญาณชั่วร้าย เพื่อขับไล่พวกมันออกไป และเพื่อรักษาโรคภัยไข้เจ็บทุกชนิด (มัทธิว 10:1) #!"
+  CHI_missionaries.4.a: "ยินดีให้พวกเขาดำเนินการในภูมิภาคนี้"
+  CHI_missionaries.4.b: "หยุดการก่อสร้างที่ไม่ได้รับอนุญาตนี้"
+
+  CHI_missionaries.5.t: "มิชชันนารีถูกจับกุมใน [SCOPE.sState('missionary_strife_state').GetName]"
+  CHI_missionaries.5.d: "เจ้าหน้าที่ท้องถิ่นใน [SCOPE.sState('missionary_strife_state').GetName] ได้จับกุมมิชชันนารี [GetReligion('protestant').GetName] ชาว [SCOPE.sCountry('missionary_country').GetAdjective] หลายคนในข้อหาสร้างความขัดแย้งกับคนในท้องถิ่น พวกเขาได้ขอคำแนะนำเกี่ยวกับวิธีการปฏิบัติต่อชาวต่างชาติ"
+  CHI_missionaries.5.f: "ตำรวจในชุดสีเขียวนำหีบที่อบด้วยน้ำหอมออกมาวางไว้หน้ามิชชันนารีที่ถูกใส่กุญแจมือ คนหนึ่งงัดฝาเปิดออกและโบกมือไปรอบๆ เอกสารข้างใน มิชชันนารีทุกคนยกเว้นคนหนึ่งขมวดคิ้วและส่ายหัว คนที่อยู่ตรงกลางสะดุ้ง: ลายมือภาษาละตินที่เรียบร้อยนั้นเป็นของเขาอย่างไม่ต้องสงสัย ในบรรดาจดหมายที่ขอความช่วยเหลือจากพระคาร์ดินัลมีรายงานที่ให้รายละเอียดเกี่ยวกับนิสัยของผู้พิพากษาท้องถิ่น"
+  CHI_missionaries.5.a: "ส่งพวกเขากลับไปยังพื้นที่สัมปทานที่ใกล้ที่สุด"
+  CHI_missionaries.5.b: "พวกเขาจะได้รับการปฏิบัติเหมือนอาชญากรทั่วไป"
+
+  warlord_china_events.200.t: "ศตวรรษแห่งชัยชนะ"
+  warlord_china_events.200.d: "ช่วงเวลาแห่งความพยายามอย่างขยันขันแข็งในการปรับปรุงให้ทันสมัยและรวมศูนย์อำนาจในที่สุดก็ยุติความเสี่ยงที่ขุนศึกรายย่อยจะทำลายรัฐ แม้จะมีความพยายามของศัตรูทั้งภายในและภายนอก [ROOT.GetCountry.GetName] ก็ยังคงยืนหยัดอย่างไม่ยอมแพ้และเป็นปึกแผ่น"
+  warlord_china_events.200.f: "ที่ขอบฟ้าซึ่งสว่างไสวด้วยแสงอาทิตย์อัสดงคือเรือต่างชาติลำสุดท้าย ธงของพวกเขาถูกลดลงครึ่งเสา เป็นสัญญาณที่แน่นอนว่าพวกเขาวิ่งหนีอย่างหางจุกตูด ต่อต้านพวกเขาในทะเลคือธงจีนที่โบกสะบัดสูงบนดินแดนจีน ข้อความสำหรับโลกนั้นชัดเจน: อาณัติของจีนยังคงอยู่ในมือของตนเอง ประชาชนของตนเท่านั้นที่จะขับเคลื่อนอนาคตของตน"
+  warlord_china_events.200.a: "รัฐที่จะคงอยู่ไปจนสิ้นกาลเวลา"
+  warlord_china_events.200.b: "ความเฉลียวฉลาดของประชาชนของเราจะนำเราไปได้ไกลยิ่งขึ้น"
+  modifier_century_of_triumph_politics: "ศตวรรษแห่งชัยชนะ"
+  modifier_century_of_triumph_technology: "ศตวรรษแห่งชัยชนะ"
+
+  modifier_government_accident_attempt: "ความพยายามลอบสังหารล้มเหลว"
+
+  arrange_accident: "จัดฉากอุบัติเหตุ"
+  arrange_accident_desc: "#lore มอบหมายให้ [GetLawType('law_secret_police').GetName] ที่ภักดีของเราลอบสังหาร [Character.GetFullName]#!\n\n@information! โอกาสความสำเร็จของปฏิสัมพันธ์นี้จะ #b เพิ่มขึ้น#! ตามระดับของ $institution_home_affairs$ [concept_institution] ของเรา"
+
+  notification_arranged_accident_failed_name: "ความพยายามลอบสังหาร [SCOPE.sCharacter('assassinated_scope').GetFullName] ล้มเหลว"
+  notification_arranged_accident_failed_desc: "ความพยายามลอบสังหาร [SCOPE.sCharacter('assassinated_scope').GetFullName] ของ [GetLawType('law_secret_police').GetName] ของเราล้มเหลว เป้าหมายไม่ทราบถึงการเฉียดตายของ [SCOPE.sCharacter('assassinated_scope').GetHerHis]"
+  notification_arranged_accident_failed_tooltip: "#header $notification_arranged_accident_failed_name$#!\n$TOOLTIP_DELIMITER$\n$notification_arranged_accident_failed_desc$"
+
+  notification_arranged_accident_failed_incrimination_name: "ความพยายามลอบสังหาร [SCOPE.sCharacter('assassinated_scope').GetFullName] ถูกเปิดโปง"
+  notification_arranged_accident_failed_incrimination_desc: "ความพยายามลอบสังหาร [SCOPE.sCharacter('assassinated_scope').GetFullName] ของ [GetLawType('law_secret_police').GetName] ของเราล้มเหลว ความพยายามที่ล้มเหลวนี้ถูกสังเกตเห็นและประณามโดย [SCOPE.gsInterestGroup('relevant_ig').GetName] ที่กำลังโกรธแค้น"
+  notification_arranged_accident_failed_incrimination_tooltip: "#header $notification_arranged_accident_failed_incrimination_name$#!\n$TOOLTIP_DELIMITER$\n$notification_arranged_accident_failed_incrimination_desc$"
+
+  assassination_attempt_failed_tt: "ความพยายาม #bold ลอบสังหาร#! ของเราจะล้มเหลว แต่ยังไม่ถูกตรวจพบ"
+  assassination_attempt_failed_loud_tt: "ความพยายาม #bold ลอบสังหาร#! ของเราจะล้มเหลว และก่อให้เกิดเรื่องอื้อฉาวครั้งใหญ่"
+
+  would_be_accepted_under_national_supremacy_tt: "วัฒนธรรมของ [concept_pop] นี้ มี [Concept('concept_discrimination_trait','$concept_discrimination_trait_short$')] ทั้ง [Concept('concept_heritage_trait','$concept_heritage_trait_short$')] และ [Concept('concept_language_trait','$concept_language_trait_short$')] ร่วมกันกับหนึ่งใน [concept_primary_cultures] ของประเทศนี้"
+  capitalist_in_british_india_tt: "[concept_profession] คือ [GetPopType('capitalists').GetName] ใน #b อินเดีย#! ยุคอาณานิคม"
+
+  resign_from_office: "ลาออกจากตำแหน่ง"
+  resign_from_office_desc: "ตัวละครนี้จะลาออกจากตำแหน่ง[Character.GetHerHis]ในฐานะ [Character.GetPrimaryRoleTitle] ของ [Character.GetCountry.GetName]"
+
+  resignation.1.t: "จดหมายลาออก"
+  resignation.1.d1: "ด้วยการสนับสนุนจาก [SCOPE.sCharacter('resigning_politician').GetInterestGroup.GetName] ที่ล่มสลายโดยสิ้นเชิง [SCOPE.sCharacter('resigning_politician').GetFullName] ได้ประกาศการลาออกจากตำแหน่ง [SCOPE.sCharacter('resigning_politician').GetPrimaryRoleTitle] ของ [SCOPE.sCharacter('resigning_politician').GetHerHis]"
+  resignation.1.d2: "หลังจากเรื่องอื้อฉาวที่ร้ายแรงหลายครั้งและความนิยมในหมู่ประชาชนที่ตกต่ำ [SCOPE.sCharacter('resigning_politician').GetFullName] ได้ประกาศการลาออกจากตำแหน่ง [SCOPE.sCharacter('resigning_politician').GetPrimaryRoleTitle] ของ [SCOPE.sCharacter('resigning_politician').GetHerHis]"
+  resignation.1.d3: "โดยอ้างเหตุผลด้านสุขภาพ [SCOPE.sCharacter('resigning_politician').GetFullName] ได้ประกาศการลาออกจากตำแหน่ง [SCOPE.sCharacter('resigning_politician').GetPrimaryRoleTitle] ของ [SCOPE.sCharacter('resigning_politician').GetHerHis]"
+  resignation.1.d4: "โดยอ้างถึงความปรารถนาที่จะใช้เวลากับครอบครัวมากขึ้น [SCOPE.sCharacter('resigning_politician').GetFullName] ได้ประกาศการลาออกจากตำแหน่ง [SCOPE.sCharacter('resigning_politician').GetPrimaryRoleTitle] ของ [SCOPE.sCharacter('resigning_politician').GetHerHis]"
+  resignation.1.f: "ปฏิกิริยาต่อการประกาศนั้นมีหลากหลายรูปแบบ บรรดาผู้สนับสนุนของ [SCOPE.sCharacter('resigning_politician').GetPrimaryRole.GetName] ต่างพยายามสะกดกลั้นความรู้สึกปราชัยและความวิตกกังวล ฝ่ายค้านแตกแยกกันระหว่างการแสดงความเห็นอกเห็นใจและความตื่นเต้นต่อโอกาสที่จะได้ช่วงชิงที่นั่งของ [SCOPE.sCharacter('resigning_politician').GetHerHis] ทว่าสำหรับเจ้าหน้าที่ประจำสภาแล้ว สิ่งเดียวที่เรื่องนี้หมายถึงคือสัปดาห์อันยาวนานอีกสัปดาห์หนึ่งในการหลบเลี่ยงผู้สื่อข่าวและจัดย้ายเครื่องเรือน"
+  resignation.1.a: "ขอให้ผู้สืบทอดตำแหน่งของ [SCOPE.sCharacter('resigning_politician').GetHerHis] มีสุขภาพแข็งแรงและโชคดี"
+  resignation.1.b: "หายนะที่ยาวนานได้สิ้นสุดลงแล้ว"
+  resignation.1.c: "จัดการเลือกตั้งทันทีเพื่อจัดตั้งคณะรัฐมนตรีใหม่"
+
+  leader_resigns_from_office_tt: "[SCOPE.sCharacter('resigning_politician').GetFullName] จะลาออกจากตำแหน่ง [SCOPE.sCharacter('resigning_politician').GetPrimaryRoleTitle]"
+
+  modifier_disastrous_administration: "การบริหารที่หายนะ"
+  modifier_best_of_luck: "การส่งท้ายที่อบอุ่น"
+
+  unlock_arrange_accident_tt: "ปลดล็อกปฏิสัมพันธ์ตัวละคร 'จัดฉากอุบัติเหตุ'"
+
+  caudillo.6.t: "การท้าทายผู้นำ"
+  caudillo.6.d: "[SCOPE.sCharacter('leadership_challenge_commander').GetPrimaryRoleTitle] [SCOPE.sCharacter('leadership_challenge_commander').GetFullName] ผู้บัญชาการทหารระดับสูงผู้มีชื่อเสียง ได้เริ่มท้าทายความเป็นผู้นำพลเรือนของ [SCOPE.gsInterestGroup('leadership_challenge_ig').GetName] ภายใต้การนำของ [SCOPE.sCharacter('leadership_challenge_politician').GetFullName] ความทะยานอยากของ [SCOPE.sCharacter('leadership_challenge_commander').GetPrimaryRoleTitle] ผู้นี้ข่มขู่ว่าจะขยายการปกครองแบบผู้นำทหารไปสู่ภาคส่วนอื่น ๆ ของสังคม"
+  caudillo.6.f: "#bold การรุกคืบทางทหารครั้งใหม่: สำนักงานพลเรือนตกเป็นเป้าโจมตี! #!\n\nเสียงแตรสัญญาณอันแปลกประหลาดดังก้องขึ้นในเช้าวันนี้ ยามที่ [SCOPE.sCharacter('leadership_challenge_commander').GetPrimaryRole.GetName] [SCOPE.sCharacter('leadership_challenge_commander').GetFullNameNoFormatting] ประกาศความเจตจำนงของ [SCOPE.sCharacter('leadership_challenge_commander').GetHerHis] ที่จะนำเสนอการปฏิรูปอย่างขุดรากถอนโคนในหมู่การเมืองปัจจุบันภายใต้ [SCOPE.sCharacter('leadership_challenge_politician').GetFullNameNoFormatting] เสียงกระซิบกระซาบจากท้องถนนใน [ROOT.GetCountry.GetCapital.GetCityHubName] เกี่ยวกับความเป็นผู้นำของ [SCOPE.sCharacter('leadership_challenge_politician').GetFullNameNoFormatting] ได้กลายเป็นเสียงกู่ร้องขับไล่ให้ก้าวลงจากตำแหน่ง ซึ่งดังก้องไปพร้อม ๆ กับการประณามต่อ [SCOPE.sCharacter('leadership_challenge_commander').GetPrimaryRole.GetName] [SCOPE.sCharacter('leadership_challenge_commander').GetLastNameNoFormatting] (อ่านต่อหน้า 3)"
+  caudillo.6.a: "เชื่อมั่นในความกล้าหาญของ [SCOPE.sCharacter('leadership_challenge_commander').GetPrimaryRoleTitle] [SCOPE.sCharacter('leadership_challenge_commander').GetLastName]"
+  caudillo.6.b: "[SCOPE.gsInterestGroup('leadership_challenge_ig').GetName] ต้องอยู่ภายใต้การควบคุมของพลเรือน"
+  politician_gets_pushed_out_tt: "[SCOPE.sCharacter('leadership_challenge_politician').GetFullName] จะกลายเป็น [concept_politician]"
+
+
+  resignation.2.t: "ยอมแพ้"
+  resignation.2.d: "ด้วยการล่มสลายของระเบียบพลเรือนใน [ROOT.GetCountry.GetName] [SCOPE.sCharacter('resigning_politician').GetFullName] ได้ประกาศการลาออกจากตำแหน่ง [SCOPE.sCharacter('resigning_politician').GetPrimaryRoleTitle] ของ [SCOPE.sCharacter('resigning_politician').GetHerHis] สุญญากาศทางอำนาจได้เกิดขึ้นใน [ROOT.GetCountry.GetCapital.GetCityHubName] และทั้งนักปฏิวัติและผู้ภักดีต่างแย่งชิงกันเพื่อเติมเต็ม"
+  resignation.2.f: ""กลุ่มคนร้ายได้ผ่านเขตใจกลางเมืองไปเมื่อชั่วโมงที่แล้ว ตอนนี้พวกเขามีโคมไฟ แต่มันเป็นเพียงการนำไปสู่ปืนไรเฟิลและกระบอง"\n\n"งั้นก็แค่นั้น การปกครองของเราสิ้นสุดลงแล้ว ดีมาก งั้นเราจะไปหาพวกเขาพร้อมกับการยอมจำนนอย่างเป็นทางการ แต่จงอยู่กับข้าเพื่อดื่มครั้งสุดท้ายเถิด สหายเก่า เราจะต้องการความกล้าหาญสำหรับสิ่งที่จะตามมา""
+  resignation.2.a: "[SCOPE.sCharacter('resigning_politician').GetSheHe|U] ยอมจำนนแล้ว แต่ [ROOT.GetCountry.GetName] ยังไม่ยอม"
+  resignation.2.b: "เราหมดหนทางต่อหน้าพายุที่กำลังจะมาถึง"
+  resignation.2.c: "ไม่มีเวลาสำหรับมาตรการครึ่งๆ กลางๆ ออกประกาศอำนาจฉุกเฉิน"
+
+  resignation.3.t: "การสละราชสมบัติของ [ROOT.GetCountry.GetRuler.GetFullName]"
+  resignation.3.d: "ด้วยการล่มสลายของระเบียบพลเรือนใน [ROOT.GetCountry.GetName] [SCOPE.sCharacter('abdicating_monarch').GetPrimaryRoleTitle] [SCOPE.sCharacter('abdicating_monarch').GetFullName] ได้ประกาศการสละราชสมบัติจากราชบัลลังก์ของ [ROOT.GetCountry.GetName] ของ [SCOPE.sCharacter('abdicating_monarch').GetHerHis] สุญญากาศทางอำนาจได้เกิดขึ้นใน [ROOT.GetCountry.GetCapital.GetCityHubName] และทั้งนักปฏิวัติและผู้ภักดีต่างแย่งชิงกันเพื่อเติมเต็ม"
+  resignation.3.f: "เป็นที่ประจักษ์ชัดจากระเบียงชั้นสามของพระราชวังว่าอาณัติแห่งสวรรค์ได้ส่งผ่านไปยังฝูงชนแล้ว [SCOPE.sCharacter('abdicating_monarch').GetFullNameNoFormatting] ไม่ใช่ [SCOPE.sCharacter('abdicating_monarch').GetPrimaryRoleTitle] อีกต่อไป [SCOPE.sCharacter('abdicating_monarch').GetSheHe] คิดว่า การก้าวลงจากตำแหน่งในตอนนี้ที่ฝูงชนจะยอมรับการยอมจำนน ดีกว่าการถูกลากไปที่บ่วงบาศ"
+  resignation.3.a: "ความหวังของเราต้องฝากไว้กับ [SCOPE.sCharacter('heir_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('heir_scope').GetFirstName]"
+  resignation.3.b: "หนีข้ามพรมแดนไปในขณะที่ยังมีเวลา"
+  resignation.3.c: "ผู้สืบทอดของ [SCOPE.sCharacter('abdicating_monarch').GetHerHis|U] ต้องครองราชย์ด้วยความเข้มแข็งที่ [SCOPE.sCharacter('abdicating_monarch').GetSheHe] ขาดไป"
+
+  leader_abdicates_the_throne_tt: "[SCOPE.sCharacter('abdicating_monarch').GetPrimaryRoleTitle] [SCOPE.sCharacter('abdicating_monarch').GetFullName] จะสละราชสมบัติจากราชบัลลังก์ของ [SCOPE.sCountry('country_scope').GetName]"
+  leader_abdicates_the_throne_display_tt: "[concept_ruler] ของเราจะสละราชบัลลังก์"
+
+  ideology_not_too_close_tt: "[concept_ideology] ของ [Concept('concept_character','$concept_character_possessive$')] ผู้นี้ #b มิได้#! คล้ายคลึงกับของ [concept_ruler] ของเราจนเกินไป"
+  ideology_not_too_far_tt: "[concept_ideology] ของ [Concept('concept_character','$concept_character_possessive$')] ผู้นี้ #b มิได้#! แตกต่างจากของ [concept_ruler] ของเราจนเกินไป"
+  ruler_disapproves_of_revolutionary_law: "[concept_ruler] หรือ [concept_interest_group] ของพวกเขาต้องไม่เห็นด้วยกับการประกาศใช้ [SCOPE.sLawType('revolutionary_law').GetFullName]"
+  ruler_disapproves_of_revolutionary_law_contextless: "[concept_ruler] หรือ [concept_interest_group] ของพวกเขาต้องไม่เห็นด้วยกับเป้าหมายการประกาศใช้ [concept_law] ของ $concept_political_movement_short$ นี้"
+
+  modifier_exiled_leader: "ผู้นำที่ถูกเนรเทศ"
+
+  modifier_revolution_defeated_light: "การปฏิวัติโดยไม่เสียเลือดเนื้อ"
+  modifier_ruler_abdicated: "ผู้ปกครองสละราชสมบัติ"
+  modifier_ruler_resigned: "ผู้ปกครองลาออก"
+
+  modifier_revolution_victorious_light: "ผู้ชนะการปฏิวัติ"
+
+  chi_add_1_fragile_unity_tt:1 "แถบความคืบหน้าของ [concept_journal_entry] #Bold เอกภาพที่เปราะบาง#! เพิ่มขึ้น #Bold 1#!"
+  chi_remove_1_fragile_unity_tt:1 "แถบความคืบหน้าของ [concept_journal_entry] #Bold เอกภาพที่เปราะบาง#! ลดลง #Bold 1#!"
+
+  missionary_activities_begin_tt: "#bold กิจกรรมของมิชชันนารี#! [GetReligion('protestant').GetName] จะเริ่มขึ้นในรัฐที่อยู่ติดกับ [Concept('concept_treaty_port','$concept_treaty_ports$')] ของต่างชาติในชาติของเรา"
+
+  owner_is_christian_tt: "เจ้าของมี [concept_religion] ที่มีลักษณะ #variable คริสเตียน#!"
+
+  modifier_last_minute_compromise: "การประนีประนอมในนาทีสุดท้าย"
+
+  government_collapse.1.t: "พรรคสั่นคลอน"
+  government_collapse.1.d: "หลังจากการที่ [SCOPE.gsInterestGroup('relevant_ig').GetName] เข้าสู่การก่อกบฏอย่างเปิดเผย อำนาจที่ [SCOPE.sParty('relevant_party').GetName] มีเหนือชาติ [ROOT.GetCountry.GetAdjective] ก็ถูกทำลายลงอย่างสิ้นเชิง เจ้าหน้าที่รัฐบาลผู้ภักดีได้เสนอให้ยุบพรรคเพื่อรักษารัฐไว้"
+  government_collapse.1.f: ""เราได้ผูกตัวเองเข้ากับพวกเขา และตอนนี้พบว่าตัวเองต้องเดินกะโผลกกะเผลกจากการจากไปของพวกเขา เราต้องลงมือทำ! เราจะกอบกู้สิ่งของเล็กๆ น้อยๆ เหล่านี้ หรือเราจะไม่กอบกู้อะไรเลย"\n\n[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] พิจารณารายงานความสิ้นหวังและการแปรพักตร์ที่เคลือบอยู่บนโต๊ะทำงานของ [ROOT.GetCountry.GetRuler.GetHerHis] และตัดสินใจ"
+  government_collapse.1.a: "เราต้องจัดตั้งรัฐบาลฉุกเฉิน"
+  government_collapse.1.b: "ยื่นกิ่งมะกอกก่อนที่จะสายเกินไป"
+
+  is_in_other_market_tt: "เป็น [concept_junior_partner] ใน [concept_customs_union] ของประเทศอื่น"
+  is_not_in_other_market_tt: "ไม่ใช่ [concept_junior_partner] ใน [concept_customs_union] ของประเทศอื่น"
+
+  modifier_india_company_rule: "การปกครองโดยบริษัท"
+  modifier_india_crown_rule: "การปกครองโดยราชสำนัก"
+
+  ### Corporate State ###
+
+  modifier_corporate_state_national_unions: "สหภาพแรงงานแนวบรรษัทนิยม"
+  modifier_corporate_state_opposition_discredited: "กลุ่มบรรษัทนิยมกำลังรวมอำนาจ"
+  modifier_corporate_state_socialisation: "แผนการโอนเป็นของสังคม"
+  modifier_corporate_state_no_socialisation: "แผนการโอนเป็นของสังคมถูกปฏิเสธ"
+  modifier_corporate_state_harmed_by_socialisation: "ถูกคุกคามจากการโอนเป็นของสังคม"
+  modifier_corporate_state_labor_abuses: "การละเมิดแรงงาน"
+  modifier_corporate_state_labor_abuses_suppressed: "การละเมิดแรงงานที่ถูกระงับ"
+  modifier_corporate_state_legal_prosecution: "เจ้าของที่ถูกดำเนินคดี"
+  modifier_corporate_state_labor_chauvinism: "ความคลั่งชาติของแรงงาน"
+  modifier_corporate_state_productive_labor: "เชิดชูแรงงานผู้ผลิต"
+  modifier_corporate_state_class_unity: "ชนชั้นผู้ผลิตที่รวมเป็นหนึ่ง"
+  modifier_corporate_state_trade_unions_bias: "รัฐบรรษัท: เข้าข้างสหภาพแรงงาน"
+  modifier_corporate_state_industrialists_bias: "รัฐบรรษัท: เข้าข้างนักอุตสาหกรรม"
+  modifier_corporate_state_intelligentsia_bias: "รัฐบรรษัท: เข้าข้างปัญญาชน"
+  modifier_corporate_state_favoured_in_nominating_bodies: "ได้รับการสนับสนุนในองค์กรเสนอชื่อ"
+  modifier_corporate_state_disfavoured_in_nominating_bodies: "ไม่ได้รับการสนับสนุนในองค์กรเสนอชื่อ"
+  modifier_corporate_state_unbiased_nominating_bodies: "ลดอคติให้เหลือน้อยที่สุด"
+  modifier_corporate_state_private_property_rights: "ข้อเสนอที่อ่อนลง"
+  modifier_corporate_state_private_property_carveouts: "ข้อยกเว้นตามสถานการณ์"
+  modifier_corporate_state_private_property_ignored_ig: "ทรัพย์สินส่วนบุคคลถูกคุกคาม"
+
+  corporate_state.1.t: "สหภาพแรงงานแห่งชาติ"
+  corporate_state.1.d: "ส่วนต่างๆ ของ [SCOPE.gsInterestGroup('trade_unions_ig').GetName] ได้แสดงการสนับสนุนการยอมรับแรงงานอย่างเป็นทางการภายใต้ [SCOPE.sLaw('current_law_scope').GetName] ที่เสนอ พวกเขาทำหน้าที่เป็นตัวถ่วงดุลที่มีค่าต่อต้านฝ่ายค้านคอมมิวนิสต์"
+  corporate_state.1.d1: "ส่วนหนึ่งของ [SCOPE.gsInterestGroup('trade_unions_ig').GetName] ได้เปล่งเสียงสนับสนุนให้มีการยอมรับบทบาทของแรงงานภายในรัฐของเราอย่างเป็นทางการ พวกเขาทำหน้าที่เป็นพลังคานอำนาจอันล้ำค่าเพื่อต่อต้านฝ่ายค้านคอมมิวนิสต์"
+  corporate_state.1.f: ""วันนี้ชนชั้นกระฎุมพีเองก็แสดงความเห็นอกเห็นใจและความโน้มเอียง ซึ่งไม่ได้ไร้เหตุผลเลย ต่อการรวมตัวกันของชนชั้นแรงงาน แท้จริงแล้ว ส่วนที่ฉลาดกว่าของชนชั้นกระฎุมพีจะยอมรับการปฏิรูปรัฐและกลไกตัวแทนอย่างเต็มใจ เพื่อให้มีที่ว่างมากขึ้นสำหรับสหภาพแรงงานที่ 'ไม่เกี่ยวกับการเมือง' และแม้กระทั่งการอ้างสิทธิ์ในการควบคุมระบบการผลิต ชนชั้นกระฎุมพีรู้สึกว่า ตราบใดที่การกระทำของชนชั้นกรรมาชีพสามารถจำกัดอยู่แค่ข้อเรียกร้องทางเศรษฐกิจในทันทีที่หยิบยกขึ้นมาในแต่ละสหภาพ มันจะช่วยรักษาสภาพที่เป็นอยู่และหลีกเลี่ยงการก่อตัวของจิตสำนึก 'ทางการเมือง' ที่เป็นอันตราย..."" # - อามาเดโอ บอร์ดีกา, พรรคและชนชั้น [1921]
+  corporate_state.1.a: "การสนับสนุนของพวกเขาน่ายินดี"
+  corporate_state.1.b: "ใช้พวกเขาเพื่อสรรหาคนเข้าองค์กรแรงงานแห่งชาติของเรา"
+  corporate_state.1.c: "โอกาสอันยอดเยี่ยมที่จะทำลายความน่าเชื่อถือของฝ่ายตรงข้าม"
+
+  corporate_state.2.t: "การโอนเป็นของสังคม"
+  corporate_state.2.d: "องค์ประกอบในรัฐบาลของเราได้เริ่มถกเถียงเรื่องการโอนอุตสาหกรรมหลักเป็นของรัฐภายใต้โครงสร้างของ [SCOPE.sLaw('current_law_scope').GetName] ที่เสนอ ผู้ประกอบการเอกชนจำนวนมากได้โต้แย้งข้อเสนอนี้"
+  corporate_state.2.f: "เจ้าของโรงงานเป็นชายร่างเล็กที่ดูตัวใหญ่ขึ้นด้วยรองเท้าส้นสูง ใบหน้าที่อวบอ้วน และหมวกที่น่าประทับใจ ซึ่งเป็นผลประโยชน์ที่ชัดเจนจากตำแหน่งอันโชคดีของเขา และเป็นความจริงที่เขาตระหนักดี\n\n"ข้าเป็นช่างทำรองเท้าตั้งแต่อายุสิบสาม" เขาเริ่มพลางชี้มือไปที่หน้าต่างของโรงงานอย่างบ้าคลั่ง "และอาจารย์ของข้าเป็นชายผู้ยิ่งใหญ่ ข้าได้รับมรดกร้านจากเขาตอนอายุยี่สิบ และซื้อโรงงานนี้เก้าปีต่อมา เมืองนี้จะไม่มีอะไรเลยถ้าไม่มีข้า ท่านเข้าใจไหม? ข้าจะไม่ฟังเรื่องนี้ ข้าจะไม่ยอม""
+  corporate_state.2.a: "สนับสนุนการโอนธุรกิจที่มีพนักงานมากกว่าร้อยคนเป็นของสังคม"
+  corporate_state.2.b: "ส่งเสริมการจัดตั้งสภาในร้านค้าเพื่อประสานงานธุรกิจขนาดเล็ก"
+  corporate_state.2.c: "รับรองการโอนกิจการที่เป็นของชาวต่างชาติโดยเฉพาะเป็นของรัฐ"
+  corporate_state.2.e: "องค์กรเอกชนสามารถควบคุมกิจการของตนเองได้"
+
+  corporate_state.3.t: "ความแตกต่างที่เข้ากันไม่ได้"
+  corporate_state.3.d: "ข่าวการละเมิดแรงงานอย่างโหดร้ายใน [SCOPE.sBuilding('relevant_building').GetName] ของ [SCOPE.sState('relevant_state').GetName] ได้แพร่กระจายไปทั่วประเทศ ผู้เห็นต่างได้ชี้ให้เห็นว่านี่เป็นข้อพิสูจน์ว่า [SCOPE.sLaw('current_law_scope').GetName] ที่รัฐบาลเสนอไม่สามารถเชื่อถือได้ว่าจะปกป้องสิทธิของคนงาน"
+  corporate_state.3.f: ""ทุกวัน เราได้ยินเรื่องราวเกี่ยวกับพี่น้องชนชั้นของเราที่เสียชีวิต ไม่ว่าจะทั้งหมดหรือบางส่วน จากการปล้นสะดมของนายจ้างของพวกเขา ต่อนายจ้างข้อสังเกตนี้โต้กลับว่าพวกเขาก็มีภาระเช่นกัน และพวกเขาจัดหาให้เรามากเท่ากับที่เราจัดหาให้พวกเขา แล้วทำไมเราไม่เคยได้ยินว่าเจ้าของเสียน้ำใจหรือสายตาของพวกเขาเลยล่ะ? ทำไมพวกเขาถึงตายเมื่ออายุหกสิบห้าในขณะที่เราตายเมื่ออายุสามสิบ? มันกลายเป็นเรื่องปกติที่ศพของเราถูกเข็นออกจากโรงงานของพวกเขา ในขณะที่สิ่งที่เลวร้ายที่สุดที่พวกเขาอาจต้องทนทุกข์คือการกลายเป็นหนึ่งในพวกเรา!""
+  corporate_state.3.a: "ประกาศดำเนินการทางกฎหมายกับเจ้าของ"
+  corporate_state.3.b: "ระงับเรื่องนี้ก่อนที่มันจะแพร่กระจายต่อไป"
+  corporate_state.3.c: "เราจะไปสนใจอะไรกับคนไร้ค่าชาว [SCOPE.sPop('relevant_pop').GetCulture.GetName]?"
+
+  corporate_state.4.t: "หมวดหมู่ที่เหลือ"
+  corporate_state.4.d: "ด้วยการสนับสนุนภาคการจ้างงานที่ถือว่ามีประสิทธิผลอย่างเห็นได้ชัด รัฐบาลประสบความสำเร็จในการสร้างการสนับสนุนสำหรับการจัดตั้ง [SCOPE.sLaw('current_law_scope').GetName] ฝ่ายตรงข้ามของพวกเขาถูกประณามว่าไม่มีประสิทธิผลและเป็นปรสิต"
+  corporate_state.4.f: ""เมื่อวิเคราะห์ผลรวมของการผลิตในเศรษฐกิจทุนนิยม จะได้ข้อสรุปว่ามีสองหมวดหมู่หลักที่สามารถแบ่งประชากรออกได้ หมวดหมู่ผู้ผลิต - ผู้ที่สร้างการเปลี่ยนแปลงทางวัตถุของธรรมชาติ - และหมวดหมู่ที่เหลือ ผู้ที่ไม่ได้ทำเช่นนั้น หมวดหมู่แรกสร้างมูลค่า หมวดหมู่หลังบริโภคมันอย่างตะกละตะกลาม\n\nหมวดหมู่หลังนี้รวมถึงในสังคมทุนนิยม พวกนายทุนเอง ข้าราชการทุกประเภท กองกำลังความมั่นคง เสมียน ผู้เชี่ยวชาญ และ 'คนงานบริการ' หมวดหมู่แรกให้เหตุผลการมีอยู่ของตนโดยการสร้างเงื่อนไขเพื่อสืบพันธุ์ตัวเอง - แต่หมวดหมู่หลังทำอย่างไร?"" #- รวมคำพูดที่ดัดแปลงอย่างหนักจาก Dialectical Economics ของ Lyndon LaRouche
+  corporate_state.4.a: "งานที่มีคุณภาพเป็นประเพณีของชาว [SCOPE.sCulture('primary_culture_scope').GetName]"
+  corporate_state.4.b: "เพื่อระบอบที่ซื่อสัตย์ของชนชั้นผู้ผลิต!"
+
+  corporate_state.5.t: "องค์กรเสนอชื่อ"
+  corporate_state.5.d: "ในขณะที่รัฐบาลกำลังถกเถียงเรื่องการจัดตั้ง [SCOPE.sLaw('current_law_scope').GetName] องค์กรต่างๆ ได้ยื่นเรื่องเพื่อขอเป็นตัวแทนในองค์กรบรรษัทมากขึ้น ซึ่งรวมถึงองค์กรของคนงาน สมาคมนายจ้าง และมหาวิทยาลัย"
+  corporate_state.5.f: "แผนภูมิที่ผู้เสนอญัตติกฎหมายแสดงให้เห็นนั้นน่าเกรงขามเมื่อมองดู กำแพงหมึกสีดำ รายชื่อสหภาพแรงงานและสมาพันธ์นายจ้าง [ROOT.GetCountry.GetAdjectiveNoFormatting] ที่ได้รับการยอมรับอย่างเป็นทางการทุกแห่ง เส้นเชื่อมโยงพวกเขากับบล็อกขนาดใหญ่ยี่สิบสองบล็อก ทั้งหมดจัดอยู่ภายใต้องค์กรประสานงานหลายแห่งและคณะรัฐมนตรีที่เสนอ สมาชิกสภาชั่วคราวแต่ละคนที่เห็นมันมีความคิดเดียวกัน - พวกเขาจะเติมชื่อของตัวเองลงในช่องว่างได้อย่างไร?"
+  corporate_state.5.a: "สนับสนุนองค์กรแรงงานและ [SCOPE.gsInterestGroup('trade_unions_ig').GetName]"
+  corporate_state.5.b: "อุปถัมภ์สมาคมนายจ้างและ [SCOPE.gsInterestGroup('industrialists_ig').GetName]"
+  corporate_state.5.c: "สนับสนุนข้อเสนอของมหาวิทยาลัยและ [SCOPE.gsInterestGroup('intelligentsia_ig').GetName]"
+  corporate_state.5.e: "เราจะไม่ลำเอียงในกระบวนการเสนอชื่อ"
+
+  on_enactment_trade_unions_bonus_tt: "เมื่อประกาศใช้กฎหมายนี้ [SCOPE.gsInterestGroup('trade_unions_ig').GetName] จะได้รับโบนัส [concept_political_strength] ตราบเท่าที่กฎหมายยังมีผลบังคับใช้"
+  on_enactment_industrialists_bonus_tt: "เมื่อประกาศใช้กฎหมายนี้ [SCOPE.gsInterestGroup('industrialists_ig').GetName] จะได้รับโบนัส [concept_political_strength] ตราบเท่าที่กฎหมายยังมีผลบังคับใช้"
+  on_enactment_intelligentsia_bonus_tt: "เมื่อประกาศใช้กฎหมายนี้ [SCOPE.gsInterestGroup('intelligentsia_ig').GetName] จะได้รับโบนัส [concept_political_strength] ตราบเท่าที่กฎหมายยังมีผลบังคับใช้"
+  corporate_state_trade_unions_bias_tt: "[GetInterestGroupVariant('ig_trade_unions',GetPlayer).GetName] จะได้รับโบนัส [concept_political_strength] ตราบเท่าที่กฎหมายนี้มีผลบังคับใช้"
+  corporate_state_industrialists_bias_tt: "[GetInterestGroupVariant('ig_industrialists',GetPlayer).GetName] จะได้รับโบนัส [concept_political_strength] ตราบเท่าที่กฎหมายนี้มีผลบังคับใช้"
+  corporate_state_intelligentsia_bias_tt: "[GetInterestGroupVariant('ig_intelligentsia',GetPlayer).GetName] จะได้รับโบนัส [concept_political_strength] ตราบเท่าที่กฎหมายนี้มีผลบังคับใช้"
+
+  corporate_state.6.t: "ขาดคุณสมบัติในการเป็นผู้นำ"
+  corporate_state.6.d: "ข้อเสนอที่จะจัดตั้ง [SCOPE.sLaw('current_law_scope').GetName] ได้รับการต่อต้านจาก [SCOPE.gsInterestGroup('relevant_ig').GetName] ซึ่งอ้างว่าข้อเสนอนี้จะอนุญาตให้คนงานที่ไม่มีคุณสมบัติมีความควบคุมมากเกินไปในกิจการของพวกเขา"
+  corporate_state.6.f: ""เท่าที่ข้าจำได้ เรายึดมั่นในสัญญาเดียวกัน เราให้ทิศทางแก่ผู้ที่ทำงานให้เรา และคุณภาพของทิศทางนี้ขึ้นอยู่กับดุลยพินิจของข้า ข้ามีโชคที่ได้ทำงานในสาขาการทำเฟอร์นิเจอร์มาสี่สิบปี... คนเหล่านี้ที่ท่านต้องการให้มีอำนาจเท่าข้า มีกี่คนที่อ่านออกเขียนได้? มีกี่คนที่มีปริญญา?"\n\nข้าราชการที่อยู่หลังโต๊ะพยักหน้าตามที่เจ้าของพูด คิ้วขมวด ชายคนนี้รู้สึกถูกคุกคาม เขาย้ำเตือนตัวเอง และเขามีเจตนาดีที่สุด ไม่ว่านั่นจะเป็นความจริงหรือไม่ก็ไม่สำคัญ - มันคือมนต์เองที่ทำให้เขามีสมาธิ\n\n"งั้นเรามาคุยเรื่องผู้บริหารระดับกลางของท่านตอนนี้กันดีไหม?""
+  corporate_state.6.a: "ให้ความมั่นใจกับพวกเขาเกี่ยวกับความมุ่งมั่นของเราในเรื่องสิทธิในทรัพย์สินส่วนบุคคล"
+  corporate_state.6.b: "ออกข้อยกเว้นสำหรับกิจการเหล่านี้"
+  corporate_state.6.c: "พวกเขาไม่มีสิทธิ์พูดเรื่องคุณสมบัติ"
+
+  corporatist_leaders_boost_tt: "[SCOPE.gsInterestGroup('trade_unions_ig').GetName] จะมีแนวโน้มที่จะเลือกตัวละคร [GetIdeology('ideology_corporatist').GetName] มากขึ้น"
+  every_investing_country_upset_tt: "ความสัมพันธ์กับทุกประเทศที่เป็นเจ้าของมากกว่า #b 1%#! ของ [concept_gdp] ทั้งหมดของเราจะเสื่อมลง #r 15#!"
+
+  je_reunify_china: "ยุคขุนศึก"
+  je_reunify_china_reason: "การล่มสลายของอำนาจรัฐบาลกลางได้นำไปสู่การเกิดขึ้นของอำนาจทางทหารที่แข่งขันกันต่างๆ ทั่วประเทศจีน หากเราจะฟื้นฟูประเทศจีนจากซากปรักหักพัง เราต้องสถาปนาตนเองให้เป็นมากกว่าแค่ #bold $gov_warlord_state$#! อีกแห่งหนึ่ง\n\nในขณะที่ [concept_journal_entry] นี้มีผล รัฐขุนศึกที่ทรงอำนาจน้อยกว่าจะมีแนวโน้มที่จะช่วยเหลือซึ่งกันและกันเพื่อต่อต้านรัฐที่ทรงอำนาจมากกว่า"
+
+  warlord_china_events.101.t: "การรวมชาติจีน"
+  warlord_china_events.101.d: "ด้วยความขยันหมั่นเพียรของประชาชนของเราและความกล้าหาญของทหารของเรา กองทัพขุนศึกสุดท้ายได้พ่ายแพ้หรือยอมจำนน [ROOT.GetCountry.GetName] ได้รวมเป็นหนึ่งอีกครั้ง แข็งแกร่งกว่าที่เคยเป็นมา"
+  warlord_china_events.101.f: "เธอไม่เคยเห็นแสงสว่างบนท้องฟ้ามากขนาดนี้มาก่อน ทะเลแห่งประกายไฟสีแดง เหลือง และชมพูเปลี่ยนกลางคืนให้เป็นกลางวัน สลับกับเสียงระเบิดของดอกไม้ไฟที่ดังขึ้นอีก ในถนนใต้บ้านของเธอ เพื่อนบ้านของเธอปล่อยโคมไฟเป็นฝูงเรืองแสงขนาดใหญ่ที่พบกับดอกไม้ไฟที่จุดสูงสุด\n\nเทศกาลจะสิ้นสุดลงในที่สุดแน่นอน เนื่องจากเสบียงมีจำกัดและความต้องการนอนหลับ แต่โอกาสที่มันเป็นสัญลักษณ์จะไม่สิ้นสุด จีนเป็นหนึ่งเดียวกันอีกครั้ง - แบ่งแยกไม่ได้ มีอธิปไตย และเป็นนิรันดร์"
+  warlord_china_events.101.a: "ชาติของเราต้องแบ่งแยกไม่ได้ตลอดไป"
+  warlord_china_events.101.b: "ขอให้เราอุทิศความพยายามทั้งหมดของเราในการสร้างชาติใหม่"
+
+  modifier_chinese_warlord_era: "ยุคขุนศึก"
+  modifier_end_of_warlord_period: "จีนที่รวมเป็นปึกแผ่น"
+  alignment_politics: "การเมืองแบบเข้าข้าง"
+
+  china_shattered_tt: "#v $CHI$#! ล้มเหลวใน [concept_journal_entry] $je_warlord_china$"
+  central_government_defeated_tt: "#bold รัฐบาลกลาง#! ใน [GetGlobalVariable('chinese_central_government').GetCountry.GetName|v] พ่ายแพ้แล้ว"
+  has_formed_china_tt: "ได้ก่อตั้งชาติ #v $CHI$#! แล้ว"
+
+  no_independent_chinese_countries_tt: "ทุก [concept_country] ที่มี [concept_primary_cultures] เป็น [GetCulture('han').GetName], [GetCulture('manchu').GetName], [GetCulture('yue').GetName], [GetCulture('yi').GetName] หรือ [GetCulture('hakka').GetName] ได้ถูกผนวกหรือกลายเป็น [concept_subject] ของเราแล้ว"
+
+  je_great_reformer: "มหาปฏิรูป"
+  je_great_reformer_reason: "การขึ้นครองราชย์ของ [SCOPE.sCharacter('alexander_ii_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('alexander_ii_scope').GetFullName] สู่ราชบัลลังก์ [ROOT.GetCountry.GetAdjectiveNoFormatting] ได้รับการยกย่องจากนักปฏิรูปจำนวนมากว่าเป็นโอกาสในการเปลี่ยนแปลงโครงสร้างที่ล้าสมัยของรัฐ [ROOT.GetCountry.GetAdjectiveNoFormatting] อย่างสิ้นเชิง [SCOPE.sCharacter('alexander_ii_scope').GetPrimaryRoleTitle] ผู้มีแนวคิดปฏิรูปได้สร้างคณะกรรมการจำนวนมากเพื่อศึกษาและดำเนินการข้อเสนอการปฏิรูปต่างๆ หาก "มหาปฏิรูป" เหล่านี้ประสบความสำเร็จ [ROOT.GetCountry.GetNameNoFormatting] ที่ได้รับการฟื้นฟูอาจก้าวข้ามมหาอำนาจยุโรปอื่นๆ\n\nตลอดรัชสมัยของ [SCOPE.sCharacter('alexander_ii_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('alexander_ii_scope').GetFullNameNoFormatting] ตัวละคร [GetIdeology('ideology_market_liberal').GetName] จะมีแนวโน้มที่จะปรากฏตัวใน [ROOT.GetCountry.GetName] มากขึ้น"
+  je_great_reformer_goal: "สำเร็จ #v 3#! มหาปฏิรูป [Concept('concept_journal_entry', '$concept_journal_entries$')]"
+
+  je_great_reforms_serfdom: "มหาปฏิรูป: การปฏิรูปชาวนา"
+  je_great_reforms_serfdom_reason: "ความไม่พอใจต่อการปฏิบัติของ [GetLawType('law_serfdom').GetName] มีมานานแล้วในแวดวงนักปฏิรูป [GetPopType('aristocrats').GetName] ฝ่ายเสรีนิยมได้วิพากษ์วิจารณ์การปฏิบัตินี้ว่าเป็นการผูกมัดเงินทุนจำนวนมหาศาลไว้กับการเป็นเจ้าของทาสติดที่ดินที่ไม่มีประสิทธิผล ซึ่งจำกัดความสามารถของชนชั้นสูงในการลงทุนในภาคส่วนที่มีประสิทธิผลมากกว่า ตราบใดที่การปฏิบัตินี้ยังคงดำเนินต่อไป มันจะเป็นภาระต่อศักยภาพของรัฐในการปรับปรุงเศรษฐกิจให้ทันสมัย\n\nเพื่อให้ทันกับความก้าวหน้าทางเศรษฐกิจของยุโรปตะวันตก ทาสติดที่ดินต้องได้รับการปลดแอก และเศรษฐกิจต้องถูกปรับทิศทางไปสู่จุดหมายที่มีประสิทธิผลมากขึ้น"
+  je_great_reforms_military: "มหาปฏิรูป: การปฏิรูปการทหาร"
+  je_great_reforms_military_reason: "#b กองทัพจักรวรรดิรัสเซีย#! ซึ่งส่วนใหญ่ประกอบด้วย [GetLawType('law_peasant_levies').GetName] ที่ได้รับการฝึกฝนมาไม่ดี ได้ล้าหลังกองกำลังทหารที่เป็นมืออาชีพมากขึ้นของยุโรปไปเรื่อยๆ เมื่อเวลาผ่านไป เพื่อชดเชยข้อบกพร่องเหล่านี้ คุณภาพของอาวุธยุทโธปกรณ์และการฝึกอบรมของกองทัพต้องได้รับการปรับปรุง และการเกณฑ์ทหารต้องได้รับการปฏิรูปเพื่อสร้างกองกำลังทหารที่มีประสบการณ์จำนวนมากขึ้น"
+  je_great_reforms_bureaucratic: "มหาปฏิรูป: การปฏิรูประบบราชการ"
+  je_great_reforms_bureaucratic_reason: "แม้จะมีความพยายามของซาร์องค์ก่อนในการเสริมสร้างระบบราชการของรัฐ แต่กลไกรัฐของ [ROOT.GetCountry.GetAdjective] ยังคงพึ่งพาองค์กรท้องถิ่นที่ไร้หลักการและล้าสมัยมากเกินไป เพื่อให้การปฏิรูปอื่นๆ ของเรามีประสิทธิภาพสูงสุด การปกครองที่เท่าเทียมกันของกฎหมายและอำนาจของรัฐต้องได้รับการรับรองทั่วทั้งดินแดนอันกว้างใหญ่ของเรา\n\nระบบการจัดเก็บภาษี ซึ่งปัจจุบันขึ้นอยู่กับเจ้าของที่ดินในท้องถิ่นที่เก็บภาษีจากชาวนา ต้องถูกนำมาไว้ในมือของรัฐ ในทำนองเดียวกัน ผู้บริหารท้องถิ่นต้องมีความรับผิดชอบ และสิทธิพิเศษในการบริหารของขุนนางต้องถูกลดลง"
+
+  je_great_reforms_serfdom_complete_tt: "สำเร็จ #b $je_great_reforms_serfdom$#! แล้ว"
+  je_great_reforms_military_complete_tt: "สำเร็จ #b $je_great_reforms_military$#! แล้ว"
+  je_great_reforms_bureaucratic_complete_tt: "สำเร็จ #b $je_great_reforms_bureaucratic$#! แล้ว"
+
+  ruler_not_alexander_ii_tt: "[SCOPE.sCharacter('alexander_ii_scope').GetFullName] ไม่ใช่ [SCOPE.sCharacter('alexander_ii_scope').GetPrimaryRoleTitle] ของ [ROOT.GetCountry.GetName] อีกต่อไป"
+
+  advances_great_reforms_tt: "ทำให้ [concept_journal_entry] #b $je_great_reformer$#! ก้าวหน้า"
+
+  paralegal_discrimination.1.t: "เพื่อนบ้านใหม่ ความแค้นใหม่"
+  paralegal_discrimination.1.d: "กลุ่มชนกลุ่มน้อยชาว [SCOPE.sCulture('newcomer_culture').GetName] ได้เข้ามาตั้งรกรากในรัฐ [ROOT.GetState.GetName] เมื่อไม่นานมานี้ เพื่อแสวงหาอนาคตที่ดีกว่า อย่างไรก็ตาม ชนชั้นสูงในท้องถิ่นชาว [SCOPE.sCulture('biggest_primary_culture').GetName] กำลังปลุกปั่นความไม่พอใจ โดยอ้างว่าผู้มาใหม่ชาว [SCOPE.sCulture('newcomer_culture').GetNameNoFormatting] จะทำลายวิถีชีวิตดั้งเดิม"
+  paralegal_discrimination.1.f:1 "“พวกเขาไม่ได้มีส่วนเกี่ยวข้องกับที่นี่! ขนบธรรมเนียมชาว [SCOPE.sCulture('biggest_primary_culture').GetNameNoFormatting] ของเรา วิถีชีวิตของเรา... สิ่งเหล่านั้นจักสูญสิ้นไปหากเราปล่อยให้พวก [SCOPE.sCulture('newcomer_culture')GetCustom('getPluralDemonym')] เข้ามาตั้งรกราก!” ถ้อยคำดังกล่าวซึ่งเอ่ยโดยเจ้าของที่ดินผู้มีชื่อเสียงคนหนึ่ง ดังกึกก้องไปทั่วโรงเหล้าใน [ROOT.GetState.GetCityHubName] ในวันถัดมา ถ้อยคำเหล่านั้นแพร่กระจายไปตามตลาด และในวันต่อมา มันก็ปรากฏอยู่บนริมฝีปากของเหล่าเลขานุการประจำศาลากลางเมือง ยามที่กลุ่มผู้มาเยือนใหม่เดินผ่านท้องถนน พวกเขาต่างต้องเผชิญกับบานประตูที่ปิดสนิทและสายตาอันเย็นชา"
+ 
+  paralegal_discrimination.1.a: "ชาว [SCOPE.sCulture('newcomer_culture').GetName] ต้องยอมรับชะตากรรมของตน"
+  paralegal_discrimination.1.b: "เราต้องส่งเสริมความสามัคคีระหว่างประชาชน ไม่ว่าจะเป็นชาว [SCOPE.sCulture('newcomer_culture').GetName] หรือชาว [SCOPE.sCulture('biggest_primary_culture').GetName]"
+  paralegal_discrimination.1.c: "วิถีเก่าแก่ของชาว [SCOPE.sCulture('biggest_primary_culture').GetName] ไม่สามารถครอบงำชาติสมัยใหม่ของเราต่อไปได้"
+
+  great_reformer.1.t: "มหาปฏิรูป"
+  great_reformer.1.d: "การปฏิรูปที่สำคัญที่สุดของ [SCOPE.sCharacter('alexander_ii_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('alexander_ii_scope').GetFullName] ได้ผ่านพ้นไปแล้ว ข้าราชการฝ่ายเสรีนิยมเฉลิมฉลองว่าเป็นหนทางไปสู่ความทันสมัยใน [ROOT.GetCountry.GetName]"
+  great_reformer.1.f: ""ในเมืองที่ห่างไกลที่สุด ซึ่งจนถึงขณะนี้ผลประโยชน์ที่สำคัญทั้งหมดประกอบด้วยไพ่ วอดก้า สินบน และการนินทา ห้องสมุดสาธารณะ นิตยสาร และหนังสือพิมพ์ได้ปรากฏขึ้น ชีวิตทางปัญญาได้ถูกปลุกให้ตื่นและฟื้นคืนขึ้นมาทุกหนทุกแห่ง"" #- บทความจาก Severnaya Pchela
+  great_reformer.1.a: "ซาร์ต้องได้รับการยกย่องในผลงานของพระองค์"
+  great_reformer.1.b: "หลังการปฏิรูป คือการปฏิวัติ"
+
+  modifier_great_reforms_complete: "มหาปฏิรูปเสร็จสมบูรณ์"
+
+  most_european_pops_abandon_alaska_tt: "[Concept('concept_pop','$concept_pops$')] #bold ชาวุโรป#! จำนวนมากจะอพยพออกจาก [SCOPE.sState('capital_scope').GetName]"
+  some_european_pops_abandon_alaska_tt: "[Concept('concept_pop','$concept_pops$')] #bold ชาวุโรป#! บางส่วนจะอพยพออกจาก [SCOPE.sState('capital_scope').GetName]"
+  inherit_characters_from_athabaska_tt: "สืบทอด [Concept('concept_character', '$concept_characters$')] ทั้งหมดจาก #v $ATB$#!"
+
+  alaskan_declaration_of_independence_tt: "เราจะประกาศอธิปไตยของเราในฐานะ #bold สาธารณรัฐอาลยัสกา#!"
+  modifier_alyaska_republic: "ประกาศจัดตั้งสาธารณรัฐอาลยัสกา"
+
+  alk_breakup.1.t: "เดียวดายในความหนาวเหน็บ"
+  alk_breakup.1.d: "ไร้ทิศทางและปราศจากเส้นเลือดใหญ่ที่สำคัญซึ่งจัดหาโดยเจ้าอาณานิคม การดำเนินงานต่อไปของ [ROOT.GetCountry.GetName] ในขณะนี้ดูเหมือนจะไม่สามารถทำได้ ผู้ตั้งถิ่นฐานชาวยุโรปกำลังเตรียมที่จะอพยพออกไปเป็นจำนวนมาก"
+  alk_breakup.1.f: ""เรามีเพียงไม่กี่พันคน ถูกล้อมรอบด้วยทวีปที่ว่างเปล่า หากไม่มีการสนับสนุน อาหารของเราย่อมเน่าเสีย และบ้านของเราต้องพังทลาย เมื่อฤดูหนาวมาถึง เราจะทำอย่างไร? หากเรารวดเร็ว เราอาจไปถึงอีร์คุตสค์ได้ก่อนหน้านั้น - หรือหากเราเต็มใจที่จะกล้าเผชิญกับฟยอร์ด ก็ไปแวนคูเวอร์""
+  alk_breakup.1.a: "ถอยทัพอย่างเป็นระเบียบจากอะแลสกา"
+  alk_breakup.1.b: "อดทนรอโดยหวังว่าเจ้าอาณานิคมของเราจะกลับมา"
+  alk_breakup.1.c: "หยิบปากกาและเครื่องเขียนมา เราจะทำให้ดินแดนนี้เป็นของเราเอง!"
+  alk_breakup.1.e: "มอบดินแดนให้แก่ชนพื้นเมือง"
+
+  modifier_ryotwari_system: "ระบบไรยอตวารี"
+
+  ### Utopians
+
+  modifier_utopian_commune: "อาณานิคมยูโทเปีย"
+
+  utopian.1.t: "หน้าต่างสู่สังคมอุดมคติ"
+  utopian.1.d: "กลุ่มคนที่ได้รับแรงบันดาลใจจากทฤษฎี [GetIdeology('ideology_utopian').GetName] ของ [SCOPE.sCharacter('utopian_leader_scope').GetFullName] ได้จัดตั้งอาณานิคมทดลองในชนบทของ [SCOPE.sState('utopian_community_state_scope').GetName] อาณานิคมนี้เรียกตัวเองว่าเป็นหน้าต่างสู่สังคมในอนาคตอันงดงาม"
+  utopian.1.f: ""ตำแหน่ง 'มหาดเล็ก' มอบให้กับผู้ที่รับใช้กษัตริย์ มันเหมาะสมกว่าสำหรับผู้ที่รับใช้ฟาลังสเตอรี เพราะฟาลังสเตอรีคือพระเจ้าในทางปฏิบัติ มันคือจิตวิญญาณของพระเจ้า เนื่องจากมันประกอบด้วยกิเลสทั้งสิบสองที่ประสานกัน โดยแรงดึงดูดทางกิเลส ความจริงในทางปฏิบัติ ความยุติธรรมทางคณิตศาสตร์ และเอกภาพของการกระทำ\n\nด้วยเหตุนี้ การรับใช้ฟาลังสเตอรีร่วมกันจึงเป็นการรับใช้พระเจ้า และด้วยเหตุนี้ หน้าที่ในบ้านจึงถูกมองในความสามัคคี หากสาขาอุตสาหกรรมดั้งเดิมนี้ถูกดูถูกเหมือนในปัจจุบัน ความสมดุลทางกิเลสจะกลายเป็นไปไม่ได้"" # คำพูดที่แก้ไขจาก Charles Fourier
+  utopian.1.a: "สร้างแรงบันดาลใจ"
+  utopian.1.b: "ไม่มีอะไรจะเกิดขึ้นจากมัน"
+  utopian.1.c: "การก่อการร้ายที่กำลังก่อตัว"
+
+  utopian.2.t: "ปราศจากภาพลวงตา"
+  utopian.2.d: "ในหมู่สังคมนิยมรุ่นปัจจุบัน รูปแบบการวิเคราะห์ที่ยึดตามความขัดแย้งทางชนชั้นได้เข้ามาแทนที่แนวคิด [GetIdeology('ideology_utopian').GetName] ที่หลากหลายในอดีต การฝันอย่างเดียวไม่เพียงพออีกต่อไป"
+  utopian.2.f: ""สำหรับนักสังคมนิยมยูโทเปีย สังคมนิยมคือการแสดงออกถึงความจริงสัมบูรณ์ เหตุผล และความยุติธรรม ซึ่งทั้งหมดนี้แตกต่างกันไปตามผู้ก่อตั้งแต่ละสำนัก และเนื่องจากความจริงสัมบูรณ์ เหตุผล และความยุติธรรมชนิดพิเศษของแต่ละคนถูกกำหนดโดยความเข้าใจส่วนตัวของเขา สภาพการดำรงอยู่ของเขา ระดับความรู้ของเขา และการฝึกฝนทางปัญญาของเขา จึงไม่มีจุดจบอื่นใดที่เป็นไปได้ในความขัดแย้งของความจริงสัมบูรณ์นี้นอกจากว่าพวกมันจะต้องแยกออกจากกัน"" #- คำพูดที่แก้ไขจาก Engels, Socialism: Utopian and Scientific
+  utopian.2.a: "สังคมนิยมได้วิวัฒนาการไปแล้ว และผู้สนับสนุนก็ต้องเป็นเช่นนั้น"
+  utopian.2.b: "การปลดปล่อยปัจเจกบุคคลจะนำมาซึ่งสังคมอุดมคติ"
+  utopian.2.c: "สังคมใหม่จะถือกำเนิดขึ้นจากความร่วมมือระหว่างชนชั้น"
+  utopian.2.e: "ในยามมืดมิด เราต้องยึดมั่นในสิ่งที่สร้างแรงบันดาลใจ"
+
+  non_pb_utopians_go_communist_tt: "[Concept('concept_character', '$concept_characters$')] [GetIdeology('ideology_utopian').GetName] ทั้งหมดที่ #b ไม่ได้#! สังกัด [GetInterestGroupVariant('ig_petty_bourgeoisie',GetPlayer).GetName] จะยอมรับ [concept_ideology] [GetIdeology('ideology_communist').GetName]"
+  non_pb_utopians_go_anarchist_tt: "[Concept('concept_character', '$concept_characters$')] [GetIdeology('ideology_utopian').GetName] ทั้งหมดที่ #b ไม่ได้#! สังกัด [GetInterestGroupVariant('ig_petty_bourgeoisie',GetPlayer).GetName] จะยอมรับ [concept_ideology] [GetIdeology('ideology_anarchist').GetName]"
+  pb_utopians_go_corporatist_tt: "[Concept('concept_character', '$concept_characters$')] [GetIdeology('ideology_utopian').GetName] ทั้งหมดที่สังกัด [GetInterestGroupVariant('ig_petty_bourgeoisie',GetPlayer).GetName] จะยอมรับ [concept_ideology] [GetIdeology('ideology_corporatist').GetName]"
+  utopians_go_corporatist_tt: "[Concept('concept_character', '$concept_characters$')] [GetIdeology('ideology_utopian').GetName] ทั้งหมดจะยอมรับ [concept_ideology] [GetIdeology('ideology_corporatist_leader').GetName]"
+  utopians_stay_utopian_tt: "[Concept('concept_character', '$concept_characters$')] [GetIdeology('ideology_utopian').GetName] ทั้งหมดที่มีอยู่จะยังคงรักษา [concept_ideology] ปัจจุบันของตนไว้"
+  no_more_utopians_tt: "[Concept('concept_character', '$concept_characters$')] [GetIdeology('ideology_utopian').GetName] จะไม่ปรากฏในประเทศนี้อีกต่อไป"
+
+  expedition_status_loc_leader_and_location: "คณะสำรวจของ [ROOT.Var('expedition_leader_storage_var').GetCharacter.GetFullName] ได้เดินทางถึง [ROOT.Var('current_expedition_location_var').GetState.GetStateRegion.GetName]"
+  expedition_status_loc_location: "คณะสำรวจได้เดินทางมาถึง [ROOT.Var('current_expedition_location_var').GetState.GetStateRegion.GetName] แล้ว"
+  expedition_status_loc_leader: "คณะสำรวจของ [ROOT.Var('expedition_leader_storage_var').GetCharacter.GetFullName] เพิ่งออกเดินทาง"
+  expedition_status_loc_blank: "คณะสำรวจของ [ROOT.Var('expedition_leader_storage_var').GetCharacter.GetFullName] ได้เดินทางถึง [ROOT.Var('current_expedition_location_var').GetState.GetStateRegion.GetName]"
+  expedition_status_loc_antarctica_leader_towards: "คณะสำรวจของ [ROOT.Var('expedition_leader_storage_var').GetCharacter.GetFullName] กำลังมุ่งหน้าไปยังขั้วโลกใต้"
+  expedition_status_loc_antarctica_leader_away: "คณะสำรวจของ [ROOT.Var('expedition_leader_storage_var').GetCharacter.GetFullName] ได้เดินทางถึงขั้วโลกใต้แล้ว"
+
+  italy_move_capital_to_rome: "ย้ายเมืองหลวงไปยังโรม"
+  italy_move_capital_to_rome_desc: "โรมเป็นศูนย์กลางดั้งเดิมของอิตาลีมาโดยตลอด เมื่อชาติของเรารวมเป็นหนึ่งอีกครั้ง เราอาจฟื้นฟูเมืองให้กลับสู่สถานะที่คู่ควรในฐานะเมืองหลวง"
+
+  modifier_restored_capital_to_rome: "ฟื้นฟูโรม"
+
+  election_generic.1.t: "ประเด็นเร่งด่วน"
+  election_generic.1.d: "การเลือกตั้งที่กำลังดำเนินอยู่ได้ดึงดูดความสนใจไปที่นโยบายของพรรคต่างๆ ที่แข่งขันกัน ทั่วทั้ง [ROOT.GetCountry.GetName] ผู้มีสิทธิ์เลือกตั้งกำลังถกเถียงกันว่าพรรคใดควรค่าแก่การไว้วางใจให้จัดตั้งรัฐบาลในสมัยหน้า"
+  election_generic.1.f: ""สิ่งแรกที่ข้าคำนึงถึงคือความปลอดภัยของการลงทุนของข้า หากพรรคใดจะนำมาซึ่งความโกลาหล ข้าก็สามารถตัดทิ้งได้อย่างปลอดภัย"\n\nนายหน้าค้าหุ้นเคาะซิการ์ที่ขอบที่เขี่ยบุหรี่แล้วพูดต่อ นักข่าวจดบันทึกขณะที่เขาพูด\n\n"นโยบายภาษีศุลกากรของรัฐบาลชุดใหม่จะส่งผลต่อการนำเข้าที่จำเป็นของข้าอย่างไร? พวกเขาต้องการจะขึ้นภาษีที่อาจกระตุ้นความไม่แน่นอนหรือไม่? พวกเขาต้องการที่จะเริ่มการผจญภัยทางทหารหรือไม่? การผจญภัยเหล่านี้จะทำกำไรหรือจะนำไปสู่ความหายนะ? มีเรื่องให้พิจารณามากมาย""
+  election_generic.1.a: "[SCOPE.sParty('party_1_scope').GetName] มีข้อโต้แย้งที่เด็ดขาด"
+  election_generic.1.b: "ผู้มีสิทธิ์เลือกตั้งไว้วางใจนโยบายของ [SCOPE.sParty('party_2_scope').GetName]"
+  election_generic.1.c: "นโยบายของ [SCOPE.sParty('party_3_scope').GetName] มีข้อดี"
+  election_generic.1.e: "ข้อโต้แย้งที่ดีที่สุดเป็นของ [SCOPE.sParty('party_4_scope').GetName]"
+
+  election_generic.2.t: "การแข่งขันความนิยม"
+  election_generic.2.d: "สายตาของผู้มีสิทธิ์เลือกตั้งได้หันไปยังผู้สมัครที่ต้องการดำรงตำแหน่งหัวหน้ารัฐบาล ในขณะที่การเลือกตั้งใกล้เข้ามา ผู้มีสิทธิ์เลือกตั้งกำลังถกเถียงกันว่าใครจะให้ความเป็นผู้นำที่ดีที่สุดสำหรับ [ROOT.GetCountry.GetName]"
+  election_generic.2.f: ""ข้าค่อนข้างชอบ [SCOPE.gsInterestGroup('party_1_ig_scope').GetLeader.GetLastNameNoFormatting] นะ" ชายคนหนึ่งที่บาร์ครุ่นคิด "ข้าบอกไม่ได้ว่าข้าเห็นด้วยกับ [SCOPE.gsInterestGroup('party_1_ig_scope').GetLeader.GetHerHim] เรื่องอะไร แต่ข้าคิดว่า [SCOPE.gsInterestGroup('party_1_ig_scope').GetLeader.GetSheHe] มีหัวคิดดีอยู่บนบ่า[SCOPE.gsInterestGroup('party_1_ig_scope').GetLeader.GetHerHis]ของตนเอง"\n\nเพื่อนบ้านของเขาพูดขึ้นว่า, "มากพอที่จะมองข้ามพวกพ้องที่เขาคบหาด้วยงั้นหรือ?"\n\n"ทำไมจะไม่ได้ล่ะ? [SCOPE.GetRootScope.GetCountry.GetCustom('GetDivinity')] ก็รู้ว่าเจ้าก็พูดแบบเดียวกันเกี่ยวกับพวกเราคนใดก็ได้ ไม่มีใครจะรับมือคนโง่ได้ดีไปกว่าเพื่อนของเขาหรอก""
+  election_generic.2.a: "[SCOPE.gsInterestGroup('party_1_ig_scope').GetLeader.GetFullName] คือ [SCOPE.gsInterestGroup('party_1_ig_scope').GetLeader.GetWomanMan] แห่งยุค"
+  election_generic.2.b: "การบริหารงานหนึ่งสมัยของ [SCOPE.gsInterestGroup('party_2_ig_scope').GetLeader.GetFullName] คือสิ่งที่ประเทศต้องการ"
+  election_generic.2.c: "[SCOPE.gsInterestGroup('party_3_ig_scope').GetLeader.GetFullName] มีคุณสมบัติเหมาะสมกับงานนี้"
+  election_generic.2.e: "[SCOPE.gsInterestGroup('party_4_ig_scope').GetLeader.GetFullName] ควรค่าแก่การรับฟัง"
+
+  modifier_election_popularity_boost: "เป็นที่ชื่นชอบของผู้มีสิทธิ์เลือกตั้ง"

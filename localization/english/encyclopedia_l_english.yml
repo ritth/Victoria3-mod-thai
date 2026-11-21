@@ -1,0 +1,21 @@
+﻿l_english: 
+ HEADING_ENCYCLOPEDIA:0 "วิกกีพีเดีย"
+
+ ENCYCLOPEDIA_PAGE_GAME_CONCEPTS:0 "แนวคิดเกม"
+
+ ENCYCLOPEDIA_PAGE_TUTORIAL_LESSONS:0 "บทเรียนสอนเล่น"
+
+ TOOLTIP_CLOSE_ENCYCLOPEDIA:0 "ปิดสารานุกรม"
+ ENCYCLOPEDIA_CONTENTS:0 "สารบัญ"
+ ENCYCLOPEDIAGE_CURRENT_PAGE:0 "หน้าปัจจุบัน"
+ ENCYCLOPEDIAGE_PREVIOUS_PAGE:0 "หน้าก่อนหน้า"
+ ENCYCLOPEDIAGE_NEXT_PAGE:0 "หน้าถัดไป"
+ SEARCH_ENCYCLOPEDIA:0 "ค้นหา"
+ SEARCH_ENCYCLOPEDIA_TOOLTIP:0 "#T $SEARCH_ENCYCLOPEDIA$\n#!ค้นหารายการใน '[EncyclopediaPage.GetTitle]' ที่มีหัวข้อตรงกับข้อความที่ป้อน"
+  ### v3 replacement
+ RESET_SEARCH_ENCYCLOPEDIA_TOOLTIP:0 "#T ล้างการค้นหา#!"
+  # RESET_SEARCH_ENCYCLOPEDIA_TOOLTIP: "$CHARACTER_LIST_CLEAR$"
+  ### to here
+ ENCYCLOPEDIA_ALL_PAGES:0 "หน้าทั้งหมด"
+ ENCYCLOPEDIA_PREVIOUS_SEARCH_TOOLTIP:0 "#T ย้อนกลับในประวัติการค้นหา#!"
+ ENCYCLOPEDIA_NEXT_SEARCH_TOOLTIP:0 "#T ไปข้างหน้าในประวัติการค้นหา#!"

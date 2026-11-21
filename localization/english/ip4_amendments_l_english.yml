@@ -1,0 +1,11 @@
+﻿l_english: 
+ amendment_test: "ทดสอบ $concept_amendment$"
+ amendment_test_desc: "นี่คือคำอธิบายสำหรับการทดสอบข้อแก้ไขเพิ่มรัฐธรรมนูญ"
+
+ REPEAL_AMENDMENT_PENDING: "[concept_amendment] ไม่ได้เป็นส่วนหนึ่งของ [concept_law] ที่มีผลบังคับใช้"
+ REPEAL_AMENDMENT_NO_GOVERNMENT_OPPOSITION: "ไม่มี [Concept('concept_interest_group', '$concept_interest_groups$')] ใน [concept_government] ที่คัดค้าน [concept_amendment]"
+ REPEAL_AMENDMENT_WEAK_GOVERNMENT_OPPOSITION: "[Concept('concept_interest_group', '$concept_interest_groups$')] ใน [concept_government] ที่คัดค้าน [concept_amendment] มี [concept_clout] น้อยกว่ากลุ่มที่สนับสนุน"
+ REPEAL_AMENDMENT_ON_COOLDOWN: "ไม่สามารถยกเลิกได้จนกว่าจะถึงวันที่ $DATE|v$"
+ REPEAL_AMENDEMENT_CONFIRMATION: "คุณต้องการที่จะ [Concept('concept_amendment_repeal', '$concept_repeal$')] [Amendment.GetName] หรือไม่?[ConcatIfNeitherEmpty('\n\n$DATA_AMENDMENTS_REPEAL_HEADER$\n', Amendment.GetOnRepealEffectsDesc)]  "
+ SPONSOR_MODIFIER_HEADER: "#title [concept_interest_group] ผู้สนับสนุน:#!"
+

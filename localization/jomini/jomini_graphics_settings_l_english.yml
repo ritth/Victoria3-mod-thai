@@ -1,0 +1,8 @@
+﻿l_english: 
+ SETTING_REFRACTION: "การหักเห"
+ SETTING_REFRACTION_QUALITY: "คุณภาพการหักเห"
+ SETTING_MAPOBJECT_QUALITY: "วัตถุบนแผนที่"
+ SETTING_MAP_SSAO: "SSAO บนแผนที่"
+ SETTING_DOF: "ระยะชัดลึก"
+ SETTING_LENS_FLARE: "เลนส์แฟลร์"
+ SETTING_SECONDARY_LENS_FLARE: "เลนส์แฟลร์รอง"

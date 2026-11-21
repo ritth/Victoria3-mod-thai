@@ -1,0 +1,11 @@
+﻿l_english: 
+ JOMINI_LOAD_GAME_FAILED_TITLE: "โหลดเซฟเกมล้มเหลว"
+ JOMINI_LOAD_GAME_FAILED_DESC: "ไม่สามารถโหลดเซฟเกมได้ อาจเนื่องมาจากสาเหตุต่อไปนี้:\n#indent_newline:2 • เซฟเกมถูกสร้างด้วยเกมเวอร์ชันที่เข้ากันไม่ได้\n• เซฟเกมใช้ชุด DLC ที่แตกต่างกัน\n• ไฟล์เซฟเสียหาย#!"
+ JOMINI_LOAD_INCOMPATIBLE_GAME_TITLE: "เซฟเกมอาจเข้ากันไม่ได้"
+ JOMINI_LOAD_INCOMPATIBLE_GAME_DESC: "เซฟเกมอาจไม่สามารถโหลดได้เนื่องจาก:\n\n$REASON$\n\nคุณต้องการโหลดต่อหรือไม่?"
+ JOMINI_DELETE_PLAYTHROUGH_CONFIRMATION_TITLE: "ลบการเล่น"
+ JOMINI_DELETE_PLAYTHROUGH_CONFIRMATION_DESC: "การเล่น ($NAME$) และเซฟเกมที่อยู่ภายในจะถูกลบ\n\nคุณแน่ใจหรือไม่?"
+ JOMINI_DELETE_SAVEGAME_CONFIRMATION_TITLE: "ลบเซฟเกม"
+ JOMINI_DELETE_SAVEGAME_CONFIRMATION_DESC: "($NAME$) จะถูกลบ\n\nคุณแน่ใจหรือไม่?"
+ JOMINI_OVERWRITE_SAVEGAME_CONFIRMATION_TITLE: "เขียนทับเซฟเกม"
+ JOMINI_OVERWRITE_SAVEGAME_CONFIRMATION_DESC: "($NAME$) จะถูกเขียนทับ\n\nคุณแน่ใจหรือไม่?"

@@ -1,0 +1,11 @@
+﻿l_english: 
+ no_veterancy: "พลทหารใหม่"
+ veterancy1: "ประจำการ"
+ veterancy2: "เจนศึก"
+ veterancy3: "ทหารผ่านศึก"
+ veterancy4: "ชั้นยอด"
+ ship_veterancy_none: "$no_veterancy$"
+ ship_veterancy_1: "$veterancy1$"
+ ship_veterancy_2: "$veterancy2$"
+ ship_veterancy_3: "$veterancy3$"
+ ship_veterancy_4: "$veterancy4$"

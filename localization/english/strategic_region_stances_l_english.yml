@@ -1,0 +1,19 @@
+﻿l_english: 
+# Stances
+ stance_none: "ไม่มี"
+ stance_conquer_region: "พิชิตภูมิภาค"
+ stance_protect_region: "ปกป้องภูมิภาค"
+ stance_colonize_region: "ตั้งอาณานิคมในภูมิภาค"
+
+# AI Values
+ AI_REGION_STANCE_BASE_VALUE: "#b ค่าพื้นฐาน#!"
+ AI_REGION_STANCE_NUMBER_OF_CLAIMS: "จำนวนของ [Concept('concept_claim', '$concept_claims$')]"
+ AI_REGION_STANCE_CAPITAL_REGION: "[Concept('concept_capital_state', '$concept_capital_state_short$')] [Concept('concept_strategic_region', '$concept_strategic_region_short$')]"
+ AI_REGION_STANCE_WANTS_TO_OPEN_UP_JAPAN: "ต้องการเปิดประเทศ #b $JAP$#!"
+ AI_REGION_STANCE_IS_LOYAL_SUBJECT: "เป็น [concept_subject] ที่ #b ภักดี#!"
+ AI_REGION_STANCE_FREE_REAL_ESTATE: "[Concept('concept_state', '$concept_states$')] ที่ถือครองโดย [Concept('concept_decentralized_nation', '$concept_decentralized_nations$')] และ [Concept('concept_unrecognized_power', '$concept_unrecognized_powers$')]"
+ AI_REGION_STANCE_CIVILIZING_MISSION_RESEARCHED: "วิจัย [GetTechnology('civilizing_mission').GetName] แล้ว"
+ AI_REGION_STANCE_QUININE_RESEARCHED: "วิจัย [GetTechnology('quinine').GetName] แล้ว"
+ AI_REGION_STANCE_EXISTING_REGION_STANCES: "$concept_strategic_region_stances_short$ ที่มีอยู่"
+ AI_REGION_STANCE_SMALL_COUNTRY: "#v [Country.GetNameNoFormatting]#! เป็น [concept_country] ขนาดเล็ก"
+ AI_REGION_STANCE_COLONIAL_COUNTRY: "#v [Country.GetNameNoFormatting]#! เป็น [concept_colony]"

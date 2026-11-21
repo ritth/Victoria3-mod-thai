@@ -1,0 +1,12 @@
+﻿l_english: 
+ MODIFIERNODE_NAME:0 "#v $NAME$#!"
+
+ MODIFIERNODE_SHOW_DETAILS:0 "คลิกเพื่อแสดงรายละเอียด"
+  
+ MODIFIERNODE_GRAPH_ITEM_TOOLTIP:0 "#header $NAME$#!\n\nจำนวนทั้งหมด: #v $TOTAL_COUNT$#!\nจำนวนที่อัปเดต: #v $UPDATED_COUNT$#!\nขึ้นอยู่กับ: $DEPENDENCIES$\nสิ่งที่ขึ้นต่อ: $DEPENDENTS$\n\n$MODIFIERNODE_SHOW_DETAILS$"
+
+ MODIFIERNODE_NAME_HEADER:0 "ชื่อ"
+ MODIFIERNODE_TOTAL_COUNT_HEADER:0 "จำนวนทั้งหมด"
+ MODIFIERNODE_TOTAL_COUNT_TOOLTIP:0 "จำนวนโหนดตัวปรับแต่งของหมวดหมู่นี้ที่มีอยู่ในเกมขณะนี้"
+ MODIFIERNODE_UPDATED_COUNT_HEADER:0 "จำนวนที่อัปเดต"
+ MODIFIERNODE_UPDATED_COUNT_TOOLTIP:0 "จำนวนโหนดตัวปรับแต่งของหมวดหมู่นี้ที่ถูกอัปเดตระหว่าง tick ล่าสุด"

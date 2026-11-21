@@ -1,0 +1,9 @@
+﻿l_english: 
+ custom_loc_great_power:0 "มหาอำนาจ"
+ custom_loc_major_power:0 "มหาอำนาจหลัก"
+ custom_loc_minor_power:0 "อำนาจรอง"
+ custom_loc_insignificant_power:0 "อำนาจที่ไม่สำคัญ"
+  
+ qualifications_officers_peasant_levies:0 "[concept_pop_qualifications] ของ [GetPopType('officers').GetName] ส่วนใหญ่จะมาจาก [GetPopType('aristocrats').GetName]"
+
+ custom_loc_five_year_plan_goal:0 "[SCOPE.sCountry('five_year_plan_country').GetNameNoFlag] ได้เพิ่ม [Concept('concept_gdp', '$concept_gdp_short$')] ของตนขึ้น 25%"

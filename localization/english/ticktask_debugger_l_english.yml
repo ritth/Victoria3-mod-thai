@@ -1,0 +1,33 @@
+﻿l_english: 
+ TICKTASK_NAME:0 "#v $NAME$#!"
+
+ TICKTASK_RATE_TICK:0 "ทุกรอบประมวลผล"
+ TICKTASK_RATE_DAY:0 "วันละครั้ง"
+ TICKTASK_RATE_WEEK:0 "สัปดาห์ละครั้ง"
+ TICKTASK_RATE_MONTH:0 "เดือนละครั้ง"
+ TICKTASK_RATE_QUARTER: "ไตรมาสละครั้ง"
+ TICKTASK_RATE_YEAR:0 "ปีละครั้ง"
+  
+ TICKTASK_PRIO_EARLY:0 "ก่อน"
+ TICKTASK_PRIO_DEFAULT:0 "ปกติ"
+ TICKTASK_PRIO_LATE:0 "หลัง"
+  
+ TICKTASK_PERSISTED:0 "บันทึกไว้ในเซฟเกม"
+  
+ TICKTASK_SHOW_DETAILS:0 "คลิกเพื่อแสดงรายละเอียด"
+  
+ TICKTASK_GRAPH_ITEM_TOOLTIP:0 "#header $NAME$#!\nดัชนี: #v $INDEX$#!\n\nบันทึกไว้: #v $PERSISTED$#!\nลำดับความสำคัญ: #v $PRIORITY$#!\nความถี่: #v $RATE$#!\n\nประมวลผลหลัง: #v $AFTER$#!\nประมวลผลก่อน: #v $BEFORE$#!\nขึ้นอยู่กับ: $DEPENDENCIES$\nงานที่ขึ้นต่อ: $DEPENDENTS$\n\n$TICKTASK_SHOW_DETAILS$"
+
+ TICKTASK_INDEX_HEADER:0 "ดัชนี"
+ TICKTASK_INDEX_TOOLTIP:0 "ลำดับที่งานต่างๆ จะถูกประมวลผล"
+ TICKTASK_NAME_HEADER:0 "ชื่อ"
+ TICKTASK_EXECUTION_RATE_HEADER:0 "ความถี่"
+ TICKTASK_EXECUTION_RATE_TOOLTIP:0 "ความถี่ที่งานต่างๆ จะถูกประมวลผล"
+ TICKTASK_EXECUTION_PRIORITY_HEADER:0 "ลำดับ"
+ TICKTASK_EXECUTION_PRIORITY_TOOLTIP:0 "ส่งผลต่อลำดับการประมวลผลของงาน"
+ TICKTASK_HIGHEST_LOCK_TIME_HEADER:0 "เวลาล็อก"
+ TICKTASK_HIGHEST_LOCK_TIME_TOOLTIP:0 "เวลาสูงสุดในหน่วยมิลลิวินาทีที่งานนี้ได้ล็อกสภาวะเกม"
+ TICKTASK_AVERAGE_TIME_HEADER:0 "เวลาประมวลผล"
+ TICKTASK_AVERAGE_TIME_TOOLTIP:0 "ผลรวมเฉลี่ยของเวลาในการประมวลผลในหน่วยมิลลิวินาทีสำหรับงานนี้"
+ TICKTASK_TIMES_EXECUTED_HEADER:0 "## ครั้งที่ประมวลผล"
+ TICKTASK_TIMES_EXECUTED_TOOLTIP:0 "จำนวนครั้งที่งานนี้ถูกประมวลผล"

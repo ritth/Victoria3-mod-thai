@@ -1,0 +1,56 @@
+﻿l_english: 
+ CHARACTER_INTERACTION_HEADER: "#header [CharacterInteraction.GetName]#!\n$TOOLTIP_DELIMITER$\n"
+ CHARACTER_INTERACTION_ERRORS: "[AddTextIf(And(Not(CharacterInteraction.ShouldShowRequirements), Not(StringIsEmpty(CharacterInteraction.GetCommandDesc(Character.Self)))), Concatenate(Localize('CHARACTER_INTERACTION_ERRORS_IMPL'), '\n\n'))]"
+ CHARACTER_INTERACTION_ERRORS_IMPL: "#title ข้อกำหนด:#!\n[CharacterInteraction.GetCommandDesc(Character.Self)]"
+ CHARACTER_INTERACTION_REQUIREMENTS: "[AddTextIf(And(CharacterInteraction.ShouldShowRequirements, Not(StringIsEmpty(CharacterInteraction.GetRequirements(Character.Self)))), Concatenate(Localize('CHARACTER_INTERACTION_REQUIREMENTS_IMPL'), '\n\n'))]"
+ CHARACTER_INTERACTION_REQUIREMENTS_IMPL: "#title ข้อกำหนด:#!\n[CharacterInteraction.GetRequirements(Character.Self)][AddTextIf(CharacterInteraction.IsOnCooldown(Character.Self), Concatenate('\n\n@red_cross! ', CharacterInteraction.GetCooldownDesc(Character.Self)))]"
+ CHARACTER_INTERACTION_COOLDOWN_DURATION_INFO: "[AddLocalizationIf(Not(StringIsEmpty(CharacterInteraction.GetCooldownDuration(Character.Self))), 'CHARACTER_INTERACTION_COOLDOWN_DURATION_INFO_IMPL')]"
+ CHARACTER_INTERACTION_COOLDOWN_DURATION_INFO_IMPL: "@information! การกระทำนี้สามารถทำได้เพียงครั้งเดียวทุกๆ [CharacterInteraction.GetCooldownDuration(Character.Self)]\n\n"
+ CHARACTER_INTERACTION_INFO: "[ConcatIfNeitherEmpty(CharacterInteraction.GetInfo, '\n\n')]"
+ CHARACTER_INTERACTION_EFFECTS: "#title ผลกระทบ:#!\n[Select_CString(Not(StringIsEmpty(CharacterInteraction.GetEffects(Character.Self))), CharacterInteraction.GetEffects(Character.Self), Localize('CHARACTER_INTERACTION_NO_EFFECT'))]"
+ CHARACTER_INTERACTION_NO_EFFECT: "#italic ไม่มีผลกระทบ#!"
+ CHARACTER_INTERACTION_DESC: "[AddTextIf(Not(StringIsEmpty(CharacterInteraction.GetDesc)), Concatenate('\n\n', CharacterInteraction.GetDesc))]"
+ CHARACTER_INTERACTION_TOOLTIP: "$CHARACTER_INTERACTION_HEADER$$CHARACTER_INTERACTION_ERRORS$$CHARACTER_INTERACTION_REQUIREMENTS$$CHARACTER_INTERACTION_COOLDOWN_DURATION_INFO$$CHARACTER_INTERACTION_INFO$$CHARACTER_INTERACTION_EFFECTS$$CHARACTER_INTERACTION_DESC$"
+ CHARACTER_INTERACTION_CONFIRMATION: "$CHARACTER_INTERACTION_HEADER$$CHARACTER_INTERACTION_ERRORS$$CHARACTER_INTERACTION_COOLDOWN_DURATION_INFO$$CHARACTER_INTERACTION_INFO$$CHARACTER_INTERACTION_EFFECTS$$CHARACTER_INTERACTION_DESC$\n\nท่านแน่ใจหรือไม่?"
+ CHARACTER_INTERACTION_ON_COOLDOWN: "[CharacterInteraction.GetName|v] อยู่ระหว่างคูลดาวน์จนถึง [Date.GetString|v]"
+ CHARACTER_INTERACTION_NAME: "[CharacterInteraction.GetName][AddLocalizationIf(CharacterInteraction.IsOnCooldown(Character.Self), 'INTERACTION_COOLDOWN')]"
+ INTERACTION_COOLDOWN: " ([CharacterInteraction.GetCooldownRemaining(Character.Self)])"
+
+ grant_command_to_ruler: "มอบตำแหน่งผู้บังคับบัญชา"
+ remove_command_from_ruler: "ปลดจากการบังคับบัญชา"
+ retire_commander: "ปลดเกษียณผู้บังคับบัญชา"
+ retire_commander_info: "หากถูกปลดจากตำแหน่งผู้บังคับบัญชา [Character.GetFullName] จะสูญเสียบทบาทในฐานะ [concept_general] และจะหยุดส่งผลกระทบต่อ [concept_clout] ของ [Character.GetInterestGroup.GetName] ผ่านทาง [concept_commander_rank] ของพวกเขา"
+
+# Exile Interactions
+ exile_character: "เนรเทศผู้เห็นต่าง"
+ exile_character_info: "หาก [Concept( 'concept_exile', 'exiled' )] [Character.GetFullName] จะออกจาก [Character.GetCountry.GetName] และ [Concept('concept_country', '$concept_countries$')] อื่นๆ จะสามารถรับสมัครได้ในฐานะ [concept_agitator]"
+ exile_dissident_tt: "[Character.GetFullName] จะถูกส่งตัวไป $concept_exile$"
+ invite_exile: "เชิญผู้ลี้ภัย"
+ invite_exile_start_join_movement_effect: "[SelectLocalization(Character.PredictMovementToJoin(GetPlayer.Self).IsValid, 'invite_exile_join_movement', 'invite_exile_do_not_join_movement')]"
+ invite_exile_do_not_join_movement: "[SelectLocalization(Character.PredictMovementTypeToStart(GetPlayer.Self).IsValid, 'invite_exile_start_movement', 'invite_exile_no_movement')]"
+ invite_exile_start_movement: "จะเริ่มต้น [Character.PredictMovementTypeToStart(GetPlayer.Self).GetName]"
+ invite_exile_join_movement: "จะเข้าร่วม [Character.PredictMovementToJoin(GetPlayer.Self).GetName]"
+ invite_exile_no_movement: "จะ #b ไม่#! เริ่มต้นหรือเข้าร่วม [concept_political_movement]"
+ invite_exile_info: "[Concept( 'concept_character_role', '$concept_character_roles$' )]: #v [Character.GetAllRoleNames]#!\n[concept_interest_group]: [Character.GetInterestGroup.GetName]\n[concept_ideology]: [Character.GetIdeology.GetName]\n[concept_popularity]: #v #tooltip:[Character.GetTooltipTag],POPULARITY_BREAKDOWN [LabelingHelper.GetLabelForPopularityCFixedPoint(Character.GetPopularity)]#!#! (#v #tooltippable #tooltip:[Character.GetTooltipTag],POPULARITY_BREAKDOWN [Character.GetPopularity|0]#!#!#!)\n\n$concept_popularity$ ของ [concept_agitator] จะส่งผลต่อขนาดของการสนับสนุนที่จะมอบให้กับ $concept_political_movement$ ที่ $concept_agitator$ เริ่มต้นหรือเข้าร่วม"
+ invite_exile_devout_tt: "[Concept('concept_character', '$concept_characters$')] ที่ศรัทธาในศาสนาจะต้องมี [concept_state_religion] ของเรา"
+ invite_exile_state_religion_tt: "ในขณะที่เรามีกฎหมาย State Religion [concept_law] ตัวละครจะต้องมี [concept_state_religion] ของเรา"
+ adopt_random_antigovernment_ideology_tt: "[concept_character] นี้จะยอมรับ [concept_ideology] ที่ต่อต้านรัฐบาลของเรา"
+
+ notification_exile_notification_name: "[SCOPE.sCharacter('exile_scope').GetFullName] ถูกเนรเทศจาก [SCOPE.sCountry('exiling_country_scope').GetName]"
+ notification_exile_notification_desc: "[SCOPE.sCharacter('exile_scope').GetFullName] ถูกส่งตัวไป [concept_exile] โดย [SCOPE.sCountry('exiling_country_scope').GetName]"
+ notification_exile_notification_tooltip: "#header $notification_exile_notification_name$#!\n$TOOLTIP_DELIMITER$\n$notification_exile_notification_desc$"
+
+# Agitator Interactions
+ grant_leadership_to_agitator: "มอบตำแหน่งผู้นำ"
+ grant_leadership_to_agitator_info: "[concept_ideology]: [Character.GetIdeology.GetName]\n[concept_popularity]: #v #tooltip:[Character.GetTooltipTag],POPULARITY_BREAKDOWN [LabelingHelper.GetLabelForPopularityCFixedPoint(Character.GetPopularity)]#!#! (#v #tooltippable #tooltip:[Character.GetTooltipTag],POPULARITY_BREAKDOWN [Character.GetPopularity|0]#!#!#!)\n\nหากได้รับตำแหน่งผู้นำ $concept_ideology$ ของ [Character.GetFullName] จะถูกเพิ่มเข้าไปใน [Character.GetInterestGroup.GetName] และ $concept_popularity$ ของ [Character.GetHerHis] จะส่งผลต่อ [concept_interest_group_attraction] ของพวกเขา"
+ make_agitator_ig_leader_tt: "กลายเป็น [concept_leader] ของ [Character.GetInterestGroup.GetName]"
+ grant_command_to_agitator: "มอบตำแหน่งผู้บังคับบัญชา"
+ grant_command_to_agitator_info: "หากได้รับตำแหน่งผู้บังคับบัญชา [Character.GetFullName] จะยังคงเป็น [concept_agitator] แต่จะได้รับความสามารถในการนำกองทัพในฐานะ [concept_general] ด้วย โดยที่ [concept_commander_rank] ของพวกเขาจะส่งผลต่อ [concept_clout] ของ [Character.GetInterestGroup.GetName]"
+
+# Monarch interactions
+ marry_ruler_or_heir: "แสวงหาการอภิเษกสมรส"
+ marry_ruler_or_heir_info: "การอภิเษกสมรสจะช่วยเพิ่ม [concept_relations] ระหว่าง [Character.GetCountry.GetName] และ [concept_country] บ้านเกิดของคู่สมรสองค์ใหม่ของ [Character.GetPrimaryRoleTitle] [Character.GetFullName] รวมถึงอาจเพิ่ม [concept_popularity] ของ [Character.GetHerHis] ด้วย"
+ marry_ruler_or_heir_desc: "#lore [Character.GetFullName] จะแสวงหาคู่ครองจากตระกูลขุนนางของชาติที่เป็นมิตร#!"
+ abdicate_monarch: "สละราชสมบัติ"
+ abdicate_monarch_info: "[concept_ruler] จะสละราชสมบัติแห่ง [Character.GetCountry.GetName] โดยส่งต่อบทบาทของ [Character.GetPrimaryRoleTitle] ให้กับ [concept_heir] ของ [Character.GetHerHis]"
+

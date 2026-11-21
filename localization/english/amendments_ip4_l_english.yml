@@ -1,0 +1,190 @@
+﻿l_english: 
+ amendment_corporate_state_nominating_body_tu: "อคติฝักใฝ่ฝ่ายแรงงาน"
+ amendment_corporate_state_nominating_body_tu_desc: "องค์กรผู้เสนอชื่อสำหรับสภาบรรษัทของรัฐมีอคติอย่างเป็นระบบต่อสมาคมแรงงานและสหภาพแรงงาน"
+
+ amendment_corporate_state_nominating_body_id: "อคติฝักใฝ่ฝ่ายนายจ้าง"
+ amendment_corporate_state_nominating_body_id_desc: "องค์กรผู้เสนอชื่อสำหรับสภาบรรษัทของรัฐมีอคติอย่างเป็นระบบต่อสมาคมนายจ้างและภาคอุตสาหกรรม"
+
+ amendment_corporate_state_nominating_body_it: "อคติฝักใฝ่ฝ่ายมหาวิทยาลัย"
+ amendment_corporate_state_nominating_body_it_desc: "องค์กรผู้เสนอชื่อสำหรับสภาบรรษัทของรัฐมีอคติอย่างเป็นระบบต่อมหาวิทยาลัยและสมาคมวิชาการ"
+
+ amendment_ragged_schools: "โรงเรียนสำหรับเด็กยากไร้"
+ amendment_ragged_schools_desc: "ระบบโรงเรียนได้รับการสนับสนุนเพิ่มเติมโดย "โรงเรียนสำหรับเด็กยากไร้" ที่ดำเนินงานโดยองค์กรทางศาสนา ซึ่งมุ่งเน้นไปที่เด็กกำพร้าและบุตรหลานของบิดามารดาผู้ใช้แรงงานที่ยากจน"
+
+ amendment_religious_workhouses: "โรงทำงานทางศาสนา"
+ amendment_religious_workhouses_desc: "ความรับผิดชอบในการดำเนินงานของโรงทำงานได้รับการมอบหมายให้แก่เจ้าหน้าที่ทางศาสนา ผู้ซึ่งมุ่งหวังที่จะยกระดับศีลธรรมของผู้พำนักภายใน"
+
+ amendment_veterans_pensions: "บำนาญทหารผ่านศึก"
+ amendment_veterans_pensions_desc: "ระบบสวัสดิการจัดสรรเงินบำนาญของรัฐอย่างเอื้อเฟื้อให้แก่หญิงหม้ายจากสงครามและทหารผ่านศึกที่รอดชีวิตของกองทัพ"
+
+ amendment_agricultural_communes: "คอมมูนเกษตรกรรม"
+ amendment_agricultural_communes_desc: "In rural areas, state power has been replaced by networks of autonomous agrarian communes which make use of novel agricultural techniques."
+
+ amendment_cult_of_personality: "ลัทธิบูชาตัวบุคคล"
+ amendment_cult_of_personality_desc: "ด้วยเสน่ห์อันเป็นธรรมชาติของตนเองและความพยายามของกลไกการโฆษณาชวนเชื่อของรัฐ ผู้ปกครองได้สร้างลัทธิบูชาตัวบุคคลที่ขยายวงกว้าง"
+
+ amendment_farmers_cooperatives: "สหกรณ์ชาวนา"
+ amendment_farmers_cooperatives_desc: "ผู้ได้รับผลประโยชน์จากการปฏิรูปที่ดินมีแนวโน้มที่จะจัดตั้งสหพันธ์สหกรณ์เกษตรกรรมขนาดเล็ก ซึ่งเป็นการจำกัดความสามารถของบรรษัทขนาดใหญ่ในการเข้ามามีบทบาทในภาคเกษตรกรรม"
+
+ amendment_vertically_integrated_agriculture: "เกษตรกรรมแบบรวมกลุ่มตามแนวดิ่ง"
+ amendment_vertically_integrated_agriculture_desc: "เศรษฐกิจเกษตรกรรมมีลักษณะเฉพาะโดยบรรษัทขนาดใหญ่บางแห่งที่รักษาความเป็นเจ้าของในห่วงโซ่อุปทานทั้งหมดของตน"
+
+ amendment_sovereign_of_the_nation: "องค์อธิปัตย์แห่งชาติ"
+ amendment_sovereign_of_the_nation_desc: "องค์พระมหากษัตริย์ทรงได้รับความชอบธรรมจากอุดมการณ์ชาตินิยม โดยทรงสถาปนาพระองค์เป็นผู้แทนสูงสุดของชาติ"
+
+ amendment_malthusian_foundations: "รากฐานแบบมัลธัส"
+ amendment_malthusian_foundations_desc: "ระบบสวัสดิการตั้งอยู่บนข้อสมมติฐานที่บอกเป็นนัยว่า การเติบโตของประชากรที่ไม่สามารถควบคุมได้จะนำไปสู่การขาดแคลนทรัพยากรอย่างรุนแรง ระบบนี้จึงมุ่งยับยั้งการเติบโตของประชากรในกลุ่มชนชั้นล่าง"
+
+ amendment_welfare_pro_employer_bias: "อคติฝักใฝ่ฝ่ายนายจ้าง"
+ amendment_welfare_pro_employer_bias_desc: "ผลประโยชน์ที่ระบบสวัสดิการมอบให้นั้นถูกจำกัดไว้โดยเจตนา ด้วยความประสงค์ที่จะลดอำนาจต่อรองของแรงงานและส่งผู้ว่างงานกลับเข้าสู่ระบบการทำงานอย่างรวดเร็ว"
+
+ amendment_migration_religious_restrictions: "ข้อจำกัดทางศาสนา"
+ amendment_migration_religious_restrictions_desc: "ระบบการย้ายถิ่นฐานปฏิเสธสิทธิการพำนักระยะยาวแก่ผู้ที่นับถือศาสนาต่างชาติบางศาสนา"
+
+ amendment_migration_tariff_exemptions: "การยกเว้นภาษีศุลกากร"
+ amendment_migration_tariff_exemptions_desc: "เพื่อเอาใจผู้สนับสนุนการค้าเสรี กฎหมายนี้รับประกันการเคลื่อนย้ายสินค้าอย่างเสรี—แม้จะไม่รวมถึงผู้คนก็ตาม"
+
+ amendment_short_term_tax_cuts: "การลดภาษีระยะสั้น"
+ amendment_short_term_tax_cuts_desc: "เพื่อบรรเทาภาระของระบบภาษีที่ได้รับการปฏิรูปใหม่ต่อผู้เสียภาษี การปฏิรูปนี้จึงมาพร้อมกับการลดภาษีหลายระลอกซึ่งจะหมดอายุลงตามกาลเวลา"
+
+ amendment_draconian_blasphemy_laws: "กฎหมายต่อต้านการลบหลู่ศาสนาที่รุนแรงทารุณ"
+ amendment_draconian_blasphemy_laws_desc: "รัฐยังคงโทษประหารชีวิตสำหรับอาชญากรรมทางศาสนาหลายประเภท ซึ่งเป็นการมอบอำนาจชี้ขาดความเป็นความตายให้แก่เจ้าหน้าที่ทางศาสนา"
+
+ amendment_degenerate_art: "ศิลปะเสื่อมทรามที่ถูกควบคุม"
+ amendment_degenerate_art_desc: "รูปแบบของศิลปะที่เกี่ยวข้องกับชนกลุ่มน้อยที่ถูกเลือกปฏิบัติจะถูกปราบปรามอย่างเข้มงวด ในทางกลับกัน รัฐจะส่งเสริมศิลปะที่มีแก่นเรื่องชาตินิยมและประเพณีดั้งเดิม"
+
+ amendment_prussian_education: "การศึกษาแบบปรัสเซีย"
+ amendment_prussian_education_desc: "ระบบการศึกษาถูกจัดตั้งขึ้นโดยมุ่งเน้นไปที่การหล่อหลอมพลเมืองที่มีระเบียบวินัยและเชื่อฟังปฏิบัติตาม"
+
+ amendment_co_ed_schools: "โรงเรียนสหศึกษา"
+ amendment_co_ed_schools_desc: "นักเรียนทุกเพศจะได้รับการศึกษาร่วมกันในโรงเรียนของรัฐ"
+
+ amendment_single_sex_education: "การศึกษาแยกชายหญิง"
+ amendment_single_sex_education_desc: "รัฐยังคงรักษาระบบการศึกษาที่คู่ขนานกันโดยแยกตามเพศ"
+
+ amendment_state_anti_clericalism: "คริสตจักรปฏิปักษ์โดยรัฐ"
+ amendment_state_anti_clericalism_desc: "รัฐดำเนินความพยายามอย่างแข็งขันเพื่อขจัดอิทธิพลทางศาสนาออกจากกิจการของรัฐ ส่งผลให้เกิดการเผชิญหน้าอย่างรุนแรงกับสถาบันทางศาสนา"
+
+ amendment_voting_age_18: "เกณฑ์อายุผู้มีสิทธิเลือกตั้งที่ 18 ปี"
+ amendment_voting_age_18_desc: "อายุขั้นต่ำในการลงคะแนนเสียงเลือกตั้งถูกกำหนดไว้ที่ 18 ปี"
+
+ amendment_voting_age_21: "เกณฑ์อายุผู้มีสิทธิเลือกตั้งที่ 21 ปี"
+ amendment_voting_age_21_desc: "อายุขั้นต่ำในการลงคะแนนเสียงเลือกตั้งถูกกำหนดไว้ที่ 21 ปี"
+
+ amendment_voting_age_25: "เกณฑ์อายุผู้มีสิทธิเลือกตั้งที่ 25 ปี"
+ amendment_voting_age_25_desc: "อายุขั้นต่ำในการลงคะแนนเสียงเลือกตั้งถูกกำหนดไว้ที่ 25 ปี"
+
+ amendment_generic_sponsor_polstr_increase: "การผ่อนปรนทางการเมือง"
+ amendment_generic_sponsor_polstr_increase_desc: "กฎหมายนี้ขยายการผ่อนปรนทางการเมืองบางประการให้แก่กลุ่มผลประโยชน์ที่มีส่วนช่วยในการผ่านกฎหมาย"
+
+ amendment_voter_suppression_policies: "นโยบายจำกัดสิทธิผู้เลือกตั้ง"
+ amendment_voter_suppression_policies_desc: "แม้จะมีสิทธิเลือกตั้งสากลในนาม แต่ระบบการเลือกตั้งกลับสร้างอุปสรรคต่อการลงคะแนนเสียง ซึ่งส่งผลกระทบต่อชนชั้นล่างอย่างไม่เป็นสัดส่วน"
+
+ amendment_homestead_acts: "กฎหมายสิทธิถือครองที่ดินทำกิน"
+ amendment_homestead_acts_desc: "รัฐจัดหาช่องทางอย่างเป็นทางการให้แก่ผู้ตั้งถิ่นฐานในการได้มาซึ่งกรรมสิทธิ์ในที่ดินสาธารณะในดินแดนที่ยังไม่ได้รวมเข้าเป็นรัฐย่อย"
+
+ amendment_extraterritoriality_rights: "สิทธิสภาพนอกอาณาเขต"
+ amendment_extraterritoriality_rights_desc: "นักลงทุนด้านเกษตรกรรมที่พำนักในต่างประเทศได้รับยกเว้นจากกฎหมายในประเทศบางฉับ โดยจะอยู่ภายใต้บังคับกฎหมายของประเทศตนเองแทน"
+
+ amendment_open_legal_questions: "ประเด็นข้อกฎหมายที่ยังคลุมเครือ"
+ amendment_open_legal_questions_desc: "การร่างกฎหมายนี้ก่อให้เกิดประเด็นข้อกฎหมายหลายประการเกี่ยวกับการบังคับใช้กฎหมายในประเทศเปรียบเทียบกับกฎหมายต่างประเทศ ซึ่งสร้างความกังวลเรื่องความขัดแย้งทางกฎหมายที่มีค่าใช้จ่ายสูงในหมู่นักลงทุนต่างชาติ"
+
+ amendment_generic_sponsor_polstr_approval_increase: "$amendment_generic_sponsor_polstr_increase$"
+ amendment_generic_sponsor_polstr_approval_increase_desc: "$amendment_generic_sponsor_polstr_increase_desc$"
+
+ amendment_generic_sponsor_polstr_increase_negotiation_1: "$amendment_generic_sponsor_polstr_increase$"
+ amendment_generic_sponsor_polstr_increase_negotiation_1_desc: "$amendment_generic_sponsor_polstr_increase_desc$"
+
+ amendment_generic_sponsor_polstr_increase_negotiation_2: "$amendment_generic_sponsor_polstr_increase$"
+ amendment_generic_sponsor_polstr_increase_negotiation_2_desc: "$amendment_generic_sponsor_polstr_increase_desc$"
+
+ amendment_generic_sponsor_polstr_increase_negotiation_3: "$amendment_generic_sponsor_polstr_increase$"
+ amendment_generic_sponsor_polstr_increase_negotiation_3_desc: "$amendment_generic_sponsor_polstr_increase_desc$"
+
+ amendment_industrial_socialization: "ลัทธิสังคมนิยมอุตสาหกรรม"
+ amendment_industrial_socialization_desc: "ธุรกิจบางประเภทที่มีพนักงานมากกว่าหนึ่งร้อยคนอาจถูกโอนเป็นของรัฐหรืออยู่ภายใต้การควบคุมของสหภาพแรงงานที่จัดตั้งโดยรัฐได้ตามใจชอบ"
+
+ amendment_shop_councils: "สภาร้านค้า"
+ amendment_shop_councils_desc: "ธุรกิจขนาดเล็กบางแห่งถูกควบรวมเข้าด้วยกันภายใต้สภาร้านค้าที่จัดตั้งโดยรัฐ ซึ่งโดยทั่วไปประกอบด้วยอดีตเจ้าของธุรกิจเหล่านั้น"
+
+ amendment_foreign_investment_seizures: "การยึดทรัพย์สินการลงทุนของต่างชาติ"
+ amendment_foreign_investment_seizures_desc: "วิสาหกิจที่ต่างชาติเป็นเจ้าของอาจถูกโอนเป็นของรัฐหรืออยู่ภายใต้การควบคุมของสหภาพแรงงานที่จัดตั้งโดยรัฐได้ตามใจชอบ"
+
+ amendment_redemption_payments: "การจ่ายค่าไถ่ถอนโดยรัฐ"
+ amendment_redemption_payments_desc: "เพื่อเป็นการตอบแทนที่รัฐจ่ายค่าชดเชยให้แก่อดีตเจ้าที่ดินของพวกเขา อดีตทาสติดที่ดินจึงจำเป็นต้องจ่ายภาษีพิเศษ"
+
+ amendment_individual_redemption_payments: "การจ่ายค่าไถ่ถอนโดยส่วนบุคคล"
+ amendment_individual_redemption_payments_desc: "ภาระทางการเงินสำหรับการเลิกทาสติดที่ดินถูกผลักไปที่ตัวอดีตทาสติดที่ดินโดยตรง ซึ่งผูกมัดพวกเขาไว้ในสัญญาโดยตรงกับอดีตเจ้าที่ดิน"
+
+ amendment_provided_school_supplies: "การจัดสรรอุปกรณ์การเรียน"
+ amendment_provided_school_supplies_desc: "ระบบการศึกษาจัดซื้ออุปกรณ์การเรียนโดยตรงด้วยเงินภาษี เพื่อแจกจ่ายให้แก่นักเรียนและครูตามความจำเป็น"
+
+ amendment_unfunded_school_supplies: "อุปกรณ์การเรียนที่ไม่มีงบประมาณสนับสนุน"
+ amendment_unfunded_school_supplies_desc: "ระบบการศึกษาบังคับให้ครอบครัวของนักเรียนต้องจัดซื้ออุปกรณ์การเรียนด้วยตนเองเป็นรายบุคคล"
+
+ amendment_workhouse_regulations: "กฎระเบียบโรงทำงาน"
+ amendment_workhouse_regulations_desc: "มีการกำหนดกฎระเบียบเกี่ยวกับสภาพการทำงานและชั่วโมงการทำงานภายในโรงทำงาน"
+
+ amendment_nativist_labour_market: "กฎระเบียบแรงงานแบบชาตินิยมท้องถิ่น"
+ amendment_nativist_labour_market_desc: "กฎระเบียบแรงงานถูกออกแบบมาเพื่อส่งเสริมการจ้างงานพลเมืองที่เกิดในประเทศ และจำกัดโอกาสสำหรับแรงงานต่างด้าว"
+
+ amendment_preserved_bureaucratic_caste: "ชนชั้นข้าราชการที่ถูกอนุรักษ์ไว้"
+ amendment_preserved_bureaucratic_caste_desc: "การปฏิรูประบบราชการเมื่อเร็ว ๆ นี้ส่งผลให้โครงสร้างก่อนการปฏิรูปยังคงสภาพเดิมเป็นส่วนใหญ่ ข้าราชการระดับสูงจำนวนมากเป็นผู้ที่หลงเหลือมาจากระบบเก่า"
+
+ amendment_restricted_colonial_outsourcing: "การจำกัดการจ้างงานภายนอกในอาณานิคม"
+ amendment_restricted_colonial_outsourcing_desc: "มีการนำกฎระเบียบมาใช้เพื่อคุ้มครองแรงงานในประเทศจากการแข่งขันกับแรงงานราคาถูกในอาณานิคม"
+
+ amendment_church_organised_schools: "โรงเรียนที่จัดตั้งโดยคริสตจักร"
+ amendment_church_organised_schools_desc: "ระบบโรงเรียนรัฐบาลส่วนใหญ่ถูกสร้างขึ้นบนโครงสร้างเดิมที่จัดตั้งขึ้นโดยเจ้าหน้าที่ทางศาสนา ระบบนี้ยังคงรักษารูปแบบหลายประการของการศึกษาทางศาสนาเอาไว้"
+
+ amendment_secular_school_system: "ระบบโรงเรียนแบบฆราวาส"
+ amendment_secular_school_system_desc: "ระบบโรงเรียนรัฐบาลถูกสร้างขึ้นใหม่ตั้งแต่ต้นให้เป็นสถาบันทางฆราวาส ซึ่งเป็นการลดทอนอิทธิพลของเจ้าหน้าที่ทางศาสนาในการศึกษา"
+
+ ### Starting Amendments
+ amendment_american_second_amendment: "บทบัญญัติแก้ไขเพิ่มเติมรัฐธรรมนูญครั้งที่สอง"
+ amendment_american_second_amendment_desc: ""กองกำลังติดอาวุธที่ได้รับการจัดระเบียบอย่างดี มีความจำเป็นต่อความมั่นคงของรัฐที่เสรี สิทธิของประชาชนในการเก็บรักษาและพกพาอาวุธจะถูกละเมิดมิได้""
+
+ amendment_american_fugitive_slaves_act: "กฎหมายทาสหลบหนี"
+ amendment_american_fugitive_slaves_act_desc: "เจ้าของทาสมีสิทธิตามกฎหมายในการติดตามทาสที่หลบหนีกลับคืนมา โดยไม่คำนึงถึงกฎหมายท้องถิ่นใด ๆ ที่ห้ามไม่ให้มีสถาบันทาส"
+
+amendment_200_franc_suffrage: "สิทธิเลือกตั้งแบบ 200 ฟรังก์"
+amendment_200_franc_suffrage_desc: "สิทธิเลือกตั้งจำกัดเฉพาะชายที่มีอายุมากกว่า 25 ปีขึ้นไป ผู้ซึ่งเสียภาษีประจำปีเป็นจำนวนเงินตั้งแต่ 200 ฟรังก์ขึ้นไป"
+
+amendment_chamber_of_procurators: "สภาผู้แทนพรอคิวเรเตอร์"
+amendment_chamber_of_procurators_desc: "การเลือกตั้งสภาผู้แทนราษฎรของกอร์เตส เคเนราเลส ดำเนินการผ่านกระบวนการทางอ้อมแบบสองขั้นตอน ผู้มีสิทธิเลือกตั้งที่เป็นผู้เสียภาษีรายใหญ่และสมาชิกสภาเมืองจะเลือกผู้แทนจำนวน 950 คน ซึ่งจะทำหน้าที่แต่งตั้งผู้แทนเข้าสู่สภาผู้แทนพรอคิวเรเตอร์ต่อไป"
+
+amendment_chamber_of_gentleman_deputies: "สภาผู้แทนสุภาพบุรุษ"
+amendment_chamber_of_gentleman_deputies_desc: "การเลือกตั้งสภาผู้แทนราษฎรของกอร์เตส เชไรส์ ดำเนินการผ่านกระบวนการทางอ้อมแบบสองขั้นตอน ผู้มีสิทธิเลือกตั้งที่เป็นผู้เสียภาษีรายใหญ่จะเลือกสมาชิกสภาจังหวัด ซึ่งจะทำหน้าที่แต่งตั้งผู้แทนเข้าสู่สภาผู้แทนสุภาพบุรุษต่อไป"
+
+amendment_haiti_polish_naturalization: "การแปลงสัญชาติของชาวโปแลนด์"
+amendment_haiti_polish_naturalization_desc: "ทายาทของทหารกองพลโปแลนด์ที่ร่วมรบเคียงบ่าเคียงไหล่กับนักปฏิวัติเฮติ ได้รับสถานะทางกฎหมายเช่นเดียวกับคนผิวดำภายใต้รัฐธรรมนูญ โดยสามารถถือครองทรัพย์สินและมีสัญชาติได้"
+
+amendment_racialized_subjecthood: "การแบ่งแยกทางเชื้อชาติในอาณานิคม"
+amendment_racialized_subjecthood_desc: "เพื่อประโยชน์ในการรักษาการปกครองอาณานิคม ฝ่ายบริหารได้นำวิธีการแบ่งแยกทางเชื้อชาติมาใช้ในการจัดประเภทของผู้อยู่ใต้ปกครอง ทุกคนที่มีมรดกทางเชื้อชาติร่วมกับสัญชาติของผู้ปกครองจะถือว่าเป็นส่วนหนึ่งของชนชั้นปกครองในอาณานิคม"
+
+amendment_geheime_staatskonferenz: "Geheime Staatskonferenz"
+amendment_geheime_staatskonferenz_desc: "เนื่องจากจักรพรรดิแฟร์ดีนันท์ที่ 1 ทรงถูกประเมินว่าไม่มีความสามารถในการปกครองอย่างมีประสิทธิภาพ พระราชพินัยกรรมของอดีตจักรพรรดิฟรันทซ์ที่ 1 จึงได้จัดตั้งสภาการประชุมแห่งรัฐลับขึ้นเพื่อทำหน้าที่เป็นคณะผู้สำเร็จราชการร่วมและคณะรัฐมนตรีผู้ปกครองโดยพฤตินัย จนกว่าอาร์ชดยุกฟรันทซ์ โยเซ็ฟ จะทรงบรรลุนิติภาวะ"
+
+amendment_geheime_staatskonferenz_metternich: "สภาการประชุมแห่งรัฐลับที่ได้รับการปฏิรูป"
+amendment_geheime_staatskonferenz_metternich_desc: "เนื่องจากจักรพรรดิแฟร์ดีนันท์ที่ 1 ทรงถูกประเมินว่าไม่มีความสามารถในการปกครองอย่างมีประสิทธิภาพ พระราชพินัยกรรมของอดีตจักรพรรดิฟรันทซ์ที่ 1 จึงได้จัดตั้งสภาการประชุมแห่งรัฐลับขึ้นเพื่อทำหน้าที่เป็นคณะผู้สำเร็จราชการร่วมและคณะรัฐมนตรีผู้ปกครองโดยพฤตินัย จนกว่าอาร์ชดยุกฟรันทซ์ โยเซ็ฟ จะทรงบรรลุนิติภาวะ\n\nสภาการประชุมแห่งรัฐ (Staatskonferenz) นี้ได้รับการปฏิรูปโดยอัครเสนาบดี เคลเมนส์ ฟอน เมทเทอร์นิช ซึ่งช่วยปรับปรุงระบบการทำงานและมอบตำแหน่งผู้นำสูงสุดอย่างไม่มีข้อกังขาให้แก่เมทเทอร์นิช"
+
+amendment_geheime_staatskonferenz_kolowrat: "สภาการประชุมแห่งรัฐลับที่ได้รับการปฏิรูป"
+amendment_geheime_staatskonferenz_kolowrat_desc: "เนื่องจากจักรพรรดิแฟร์ดีนันท์ที่ 1 ทรงถูกประเมินว่าไม่มีความสามารถในการปกครองอย่างมีประสิทธิภาพ พระราชพินัยกรรมของอดีตจักรพรรดิฟรันทซ์ที่ 1 จึงได้จัดตั้งสภาการประชุมแห่งรัฐลับขึ้นเพื่อทำหน้าที่เป็นคณะผู้สำเร็จราชการร่วมและคณะรัฐมนตรีผู้ปกครองโดยพฤตินัย จนกว่าอาร์ชดยุกฟรันทซ์ โยเซ็ฟ จะทรงบรรลุนิติภาวะ\n\nสภาการประชุมแห่งรัฐ (Staatskonferenz) นี้ได้รับการปฏิรูปโดยรัฐมนตรี ฟรันทซ์ อันทอน ฟอน โโคโลวราต และราชวงศ์ โดยมอบอำนาจการควบคุมสภาให้แก่โคโลวราต และขับไล่อัครเสนาบดีเมทเทอร์นิชไปดูแลเพียงกิจการต่างประเทศ"
+
+amendment_electoral_clientelism: "ระบบอุปถัมภ์ในการเลือกตั้ง"
+amendment_electoral_clientelism_desc: "ผลการเลือกตั้งถูกควบคุมโดยเครือข่ายหัวคะแนนทางการเมืองที่มีอิทธิพลซึ่งมีความสัมพันธ์แบบพึ่งพาอาศัยกันกับพรรคการเมืองที่บริหารประเทศ หัวคะแนนเหล่านี้สามารถระดมผู้คนในชุมชนของตนผ่านการเสนอผลประโยชน์วัตถุและการบังคับขู่เข็ญผสมผสานกัน เพื่อรับประกันชัยชนะของพรรคการเมืองนั้น ๆ"
+
+amendment_tradition_of_free_elections: "ประเพณีการเลือกตั้งเสรี"
+amendment_tradition_of_free_elections_desc: "ประเทศนี้มีประเพณีการเลือกตั้งที่เสรีและเป็นธรรม รวมถึงมีสถาบันที่ทำให้การแทรกแซงการเลือกตั้งทั่วประเทศทำได้ยาก"
+
+ruler_wants_dictatorship_tt: "[concept_ruler] สนับสนุนการตรากฎหมาย [GetLawType('law_autocracy').GetName], [GetLawType('law_technocracy').GetName] หรือ [GetLawType('law_single_party_state').GetName]"
+any_government_ig_wants_dictatorship_tt: "[concept_interest_group] ที่ [concept_powerful] ซึ่ง [concept_in_government] สนับสนุนการตรากฎหมาย [GetLawType('law_autocracy').GetName], [GetLawType('law_technocracy').GetName] หรือ [GetLawType('law_single_party_state').GetName]"
+
+amendment_reinstated_fueros: "การคืนสิทธิฟูเอรอส"
+amendment_reinstated_fueros_desc: "สิทธิตามประเพณีดั้งเดิมที่มีมานานหลายศตวรรษของแคว้นบาสก์ ซึ่งเป็นที่รู้จักในนาม ฟูเอรอส (Fueros) ได้รับการฟื้นฟูคืนมาโดยพระบรมราชโองการ"
+
+amendment_economic_regeneration_1: "มรดกแห่งการฟื้นฟู"
+amendment_economic_regeneration_1_desc: "ความสำเร็จของการฟื้นฟูนำไปสู่ความเชื่อมั่นของนักลงทุนที่เพิ่มขึ้นอย่างรวดเร็ว ตราบใดที่รัฐยังคงดำเนินตามแนวทางปัจจุบัน รัฐจะมีทุนรอนเหลือเฟือ"
+
+amendment_economic_regeneration_2: "มรดกแห่งการฟื้นฟู"
+amendment_economic_regeneration_2_desc: "ความสำเร็จของการฟื้นฟูนำไปสู่ความเชื่อมั่นของนักลงทุนที่เพิ่มขึ้นอย่างรวดเร็ว ตราบใดที่รัฐยังคงดำเนินตามแนวทางปัจจุบัน รัฐจะมีทุนรอนเหลือเฟือ"
