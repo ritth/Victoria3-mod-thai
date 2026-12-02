@@ -1,10 +1,14 @@
-﻿l_english: 
+﻿l_english:
  journal_entry_goal_progress_integer:0 "[JournalEntry.GetGoalProgressValue|0] / [JournalEntry.GetGoalAddValue|0]"
  journal_entry_goal_progress_money:0 "@money![JournalEntry.GetGoalProgressValue|D] / @money![JournalEntry.GetGoalAddValue|D]"
 
  JOURNAL_ENTRY_NAME_CONTEXTLESS: "$NAME$"
  JOURNAL_ENTRY_NAME_COUNTRY_CONTEXT: "$NAME$"
 
+ JOURNAL_ENTRY_DEFAULT_ADVANCE_HEADER: "ความคืบหน้า:"
+ JOURNAL_ENTRY_DEFAULT_DEPLETION_HEADER: "การถดถอย:"
+ PROGRESS_CONDITIONS_HEADER: "เงื่อนไขความคืบหน้า"
+ PROGRESS_BAR_CONDITIONS_BAR_HEADER: "#title $NAME$#!"
  INVOLVED_COUNTRIES: "มีส่วนร่วม $concept_countries$"
  INACTIVE_JOURNAL_ENTRY_INVOLVED_COUNTRIES_DESC: "คาดการณ์ $INVOLVED_COUNTRIES$:\n$LIST$"
  ACTIVE_JOURNAL_ENTRY_INVOLVED_COUNTRIES_DESC: "$INVOLVED_COUNTRIES$:\n$LIST$"
@@ -12,6 +16,50 @@
  INACTIVE_JOURNAL_ENTRY_INVOLVED_COUNTRY_EFFECT_DESC: "$ACTIVE_JOURNAL_ENTRY_INVOLVED_COUNTRY_EFFECT_DESC$"
  ACTIVE_JOURNAL_ENTRY_INVOLVED_COUNTRY_LIST: "#header $INVOLVED_COUNTRIES$#!\n$AMOUNT|v$ ใน $NAME|v$\n$TOOLTIP_DELIMITER$\n$LIST$"
  ACTIVE_JOURNAL_ENTRY_INVOLVED_COUNTRY_EFFECT_DESC: "ทั้งหมด #tooltippable;tooltip:$BREAKDOWN_TAG$ $INVOLVED_COUNTRIES$#!\n$DETAILS$"
+
+ JOURNAL_FILTER_DESC_ALL: "ทั้งหมด"
+ JOURNAL_FILTER_DESC_ACTIVE_POTENTIAL: "$ACTIVE$ และ $POTENTIAL$"
+ JOURNAL_FILTER_DESC_ACTIVE_CONCLUDED: "$ACTIVE$ และ $CONCLUDED$"
+ JOURNAL_FILTER_DESC_POTENTIAL_CONCLUDED: "$POTENTIAL$ และ $CONCLUDED$"
+
+ JOURNAL_ENTRY_ACTIVATION_DESC_HEADER: "#title จะเปิดใช้งานหาก:#!"
+ JOURNAL_ENTRY_ACTIVATION_HEADER: "#title จะเปิดใช้งานหาก:\n#!"
+ JOURNAL_ENTRY_INVALIDATION_HEADER: "#title จะกลายเป็นโมฆะหาก:\n#!"
+ JOURNAL_ENTRY_TIMEOUT: "#title จะหมดเวลาใน #v $TIMELEFT_STRING$#!#!"
+ JOURNAL_ENTRY_WILL_BE_ACTIVATED: "เงื่อนไขทั้งหมดในการเปิดใช้งาน$concept_journal_entry$นี้ครบถ้วนแล้ว และจะเปิดใช้งานในไม่ช้า"
+ JOURNAL_ENTRY_WITH_GROUP: "[JournalEntry.GetType.GetGroup.GetName]\n[concept_journal_entry]"
+ JOURNAL_ENTRY_TYPE_WITH_GROUP: "[JournalEntryType.GetGroup.GetName]\n[concept_journal_entry]"
+ CONCLUDED_JOURNAL_ENTRY_WITH_GROUP: "[ConcludedJournalEntry.GetType.GetGroup.GetName]\n[concept_journal_entry]"
+ JOURNAL_ENTRY_CONCLUDED_LABEL: "สิ้นสุดเมื่อ [ConcludedJournalEntry.GetConclusionDateDesc|v]"
+ JOURNAL_ENTRY_OUTCOME_HISTORICAL_TOOLTIP: "ผลลัพธ์นี้คือสิ่งที่เกิดขึ้นจริงในประวัติศาสตร์"
+ JOURNAL_ENTRY_OUTCOME_HISTORICAL_OPEN_URL_TOOLTIP: "$JOURNAL_ENTRY_OUTCOME_HISTORICAL_TOOLTIP$\n\nการดำเนินการนี้จะเปิดลิงก์ต่อไปนี้ในเว็บเบราว์เซอร์ของคุณ\n\n[JournalEntryOutcome.GetHistoricalUrl|v]"
+ JOURNAL_ENTRY_CONCLUDED_HISTORICAL_OPEN_URL_TOOLTIP: "$JOURNAL_ENTRY_OUTCOME_HISTORICAL_TOOLTIP$\n\nการดำเนินการนี้จะเปิดลิงก์ต่อไปนี้ในเว็บเบราว์เซอร์ของคุณ\n\n[ConcludedJournalEntry.GetHistoricalUrl|v]"
+
+ JOURNAL_WINDOW_HEADER: "บันทึก"
+ JOURNAL_ENTRY_HEADING: "[concept_journal_entry] ของ [JournalEntry.GetType.GetGroup.GetName]"
+ JOURNAL_ENTRY_TYPE_HEADING: "[concept_journal_entry][JournalEntryType.GetGroup.GetName]"
+
+ JOURNAL_ENTRY_ON_ACTIVATION: "#title หากเปิดใช้งาน:#!\n$EFFECT$"
+ JOURNAL_ENTRY_ON_INVALIDATION: "#title หากเป็นโมฆะ:#!\n$EFFECT$"
+ JOURNAL_ENTRY_ON_TIMEOUT: "#title หากหมดเวลา:#!\n$EFFECT$"
+ JOURNAL_ENTRY_TIMEOUT_CONCLUSION_DESC: "$concept_journal_entry$หมดเวลาแล้ว"
+ JOURNAL_ENTRY_EVENT_OUTCOMES: "#tooltippable #tooltip:$BREAKDOWN_TAG$ ผลกระทบของเหตุการณ์ที่เป็นไปได้#!#!"
+ JOURNAL_ENTRY_EVENT_OUTCOMES_TOOLTIP: "#header ผลกระทบของเหตุการณ์ที่เป็นไปได้ของ $JOURNAL_ENTRY_NAME$#!\n$TOOLTIP_DELIMITER$\n$DETAILS$"
+ JOURNAL_ENTRY_ON_TIMEOUT_LONG: "[JournalEntry.GetOnTimeoutTooltip]\n\nจะหมดเวลาใน #v [LabelingHelper.GetMultiTypeGameTimeDifferenceFromDays( JournalEntry.GetTimeoutDaysLeft, '(int32)5', '' )]#!"
+ JOURNAL_ENTRY_MODIFIERS_HEADER: "#title ผลลัพธ์ต่อไปนี้จะมีผลบังคับใช้ขณะเปิดใช้งาน:#!"
+ HAS_ON_PULSE:0 "#debug ดีบัก: บันทึกข้อความนี้มี OnPulse บางอย่าง#!"
+ DEBUG_NO_CHARACTER_IN_GBR_IS_VICTORIA:0 "#debug ดีบัก: ไม่มีตัวละครใดใน GBR ที่เป็นวิกตอเรีย#!"
+
+ SCALING_MODIFIER_ENTRY: "$DESC$#indent_newline:3 \n $MULT_ICON$#variable $SCALE|^$#! ตัวคูณปรับขนาดปัจจุบัน#!"
+
+ DEBUG_JOURNAL_ENTRY_ID: "#debug ดีบัก: คีย์บันทึกเหตุการณ์คือ [JournalEntry.GetType.GetKey] และ ID คือ [JournalEntry.GetIDString]#!"
+
+ je_standard_completion_header: "#title จะสำเร็จหาก:\n#!"
+ je_standard_failure_header: "#title จะล้มเหลวหาก:\n#!"
+ je_standard_on_completion_header: "#title หากสำเร็จ:#!\n$EFFECT$"
+ je_standard_on_failure_header: "#title หากล้มเหลว:#!\n$EFFECT$"
+ je_standard_completion_conclusion_desc: "$concept_journal_entry$เสร็จสิ้นลงด้วยดี"
+ je_standard_failure_conclusion_desc: "$concept_journal_entry$ล้มเหลว"
 
  je_group_global_test: "ลิพเพอมีมากเกินไป"
  je_global_test: "วิกฤตการณ์ลิพเพอ"
@@ -29,18 +77,14 @@
  je_secret_police_research_identification_reason:0 "ตำรวจลับต้องการให้มีการวิจัย$identification_documents$"
  notification_je_secret_police_research_identification_complete_name:0 "$identification_documents$สำหรับตำรวจลับ"
  notification_je_secret_police_research_identification_complete_desc:0 "คุณได้วิจัย$identification_documents$สำหรับตำรวจลับสำเร็จแล้ว"
- notification_je_secret_police_research_identification_complete_tooltip:0 "คุณได้วิจัย$identification_documents$สำหรับตำรวจลับสำเร็จแล้ว ซึ่งมอบตัวปรับแต่ง$modifier_secret_police_supported$ให้แก่คุณ"
  notification_je_secret_police_research_identification_fail_desc:0 "คุณล้มเหลวในการวิจัย$identification_documents$"
- notification_je_secret_police_research_identification_fail_tooltip:0 "คุณล้มเหลวในการวิจัย$identification_documents$สำหรับตำรวจลับ"
 
  je_make_schools_secular:0 "เปลี่ยนกฎหมายการศึกษาให้เป็นแบบฆราวาส"
  je_make_schools_secular_reason:0 "กลุ่ม$intelligentsia$ต้องการให้การศึกษาเป็นแบบฆราวาส"
  notification_je_make_schools_secular_complete_name:0 "การศึกษาแบบฆราวาส"
  notification_je_make_schools_secular_complete_desc:0 "คุณได้เปลี่ยนกฎหมายการศึกษาของคุณให้เป็นแบบฆราวาสสำเร็จแล้ว"
- notification_je_make_schools_secular_complete_tooltip:0 "คุณได้เปลี่ยนกฎหมายการศึกษาของคุณให้เป็นแบบฆราวาสสำเร็จแล้ว ซึ่งมอบตัวปรับแต่ง$modifier_religious_schools_abolished_intelligentsia$และ$modifier_religious_schools_abolished_devout$ให้แก่คุณ"
  notification_je_make_schools_secular_fail_name:0 "ล้มเหลวในการได้รับการศึกษาแบบฆราวาส"
  notification_je_make_schools_secular_fail_desc:0 "คุณล้มเหลวในการเปลี่ยนไปใช้กฎหมายการศึกษาแบบฆราวาส"
- notification_je_make_schools_secular_fail_tooltip:0 "คุณล้มเหลวในการเปลี่ยนไปใช้กฎหมายการศึกษาแบบฆราวาส"
 
  je_group_iberia: "การรวมชาติไอบีเรีย"
  je_group_historical_content: "วาระแห่งชาติ"
@@ -66,5 +110,8 @@
  je_group_russia_expansion: "ผู้ปกครองแห่งบูรพาทิศ"
  je_group_france_divided_monarchists: "กลุ่มนิยมกษัตริย์ที่แตกแยก"
  je_group_france_expansion: "พรมแดนธรรมชาติของฝรั่งเศส"
+ je_group_tsarpoints: "จักรพรรดิและจอมเผด็จการ"
+ je_group_great_game: "มหาเกมชิงอำนาจ"
+ je_group_socialism: "ขบวนการสังคมนิยม"
 
  je_group_global_international_situations: "สถานการณ์ระหว่างประเทศ"

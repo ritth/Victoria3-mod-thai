@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  ld_level_low: "ต่ำ"
  ld_level_moderate: "ปานกลาง"
  ld_level_high: "สูง"
@@ -20,8 +20,8 @@
  TOOLTIP_TYPE_LIBERTY_DESIRE_LEVEL: "ระดับความปรารถนาในเอกราช"
 
  LIBERTY_DESIRE_WEEKLY_CHANGE_BASE: "พื้นฐาน"
- LIBERTY_DESIRE_WEEKLY_CHANGE_VALUE_FORMAT: "[SelectLocalization(GreaterThan_CFixedPoint('(CFixedPoint)$VALUE$','(CFixedPoint)0'),'$VALUE|bo=2$','$VALUE|bu=2$')] จาก $KEY$"
- LIBERTY_DESIRE_WEEKLY_CHANGE_DESC: "[concept_liberty_desire] คาดการณ์ว่าจะเปลี่ยนแปลง [SelectLocalization(GreaterThan_CFixedPoint('(CFixedPoint)$VALUE$','(CFixedPoint)0'),'$VALUE|bo=2$','$VALUE|bu=2$')] ต่อสัปดาห์เนื่องจาก:\n$BREAKDOWN$"
+ LIBERTY_DESIRE_WEEKLY_CHANGE_VALUE_FORMAT: "[SelectLocalization(GreaterThan_CFixedPoint('(CFixedPoint)$VALUE|q$','(CFixedPoint)0'),'$VALUE|bo=2q$','$VALUE|bu=2q$')] จาก $KEY$"
+ LIBERTY_DESIRE_WEEKLY_CHANGE_DESC: "[concept_liberty_desire] คาดว่าจะเปลี่ยนแปลงไป [SelectLocalization(GreaterThan_CFixedPoint('(CFixedPoint)$VALUE|q$','(CFixedPoint)0'),'$VALUE|bo=2q$','$VALUE|bu=2q$')] ต่อสัปดาห์ เนื่องจาก:\n$BREAKDOWN$"
  LIBERTY_DESIRE_WEEKLY_CHANGE_DESC_ADDITIONAL_ADDS: "#indent_newline:3 ข้อตกลงเพิ่มเติม:\n[SCOPE.GetRootScope.GetDiplomaticPact.GetSecondCountry.GetModifier.GetDescFor('country_liberty_desire_add')]#!"
  LIBERTY_SUBJECT_DESIRE_WEEKLY_CHANGE_DESC_ADDITIONAL_ADDS: "#indent_newline:3 ข้อตกลงเพิ่มเติม:\n[SCOPE.GetRootScope.GetDiplomaticPact.GetFirstCountry.GetModifier.GetDescFor('country_liberty_desire_of_subjects_add')]#!"
  LIBERTY_DESIRE_WEEKLY_CHANGE_DESC_ADDITIONAL_MULTS: "#indent_newline:3 ข้อตกลงเพิ่มเติม:\n[SCOPE.GetRootScope.GetDiplomaticPact.GetSecondCountry.GetModifier.GetDescFor('country_liberty_desire_add')][SCOPE.GetRootScope.GetDiplomaticPact.GetSecondCountry.GetModifier.GetDescFor('country_liberty_desire_increase_mult')][SCOPE.GetRootScope.GetDiplomaticPact.GetSecondCountry.GetModifier.GetDescFor('country_liberty_desire_decrease_mult')]#!"
@@ -55,13 +55,14 @@
  LIBERTY_DESIRE_WEEKLY_CHANGE_FROM_SUPPORTING_INDEPENDENCE_BREAKDOWN: "#header [Country.GetWeeklyLibertyDesireChangeFromSupportIndependence|v:=] จาก [GetArticleType('support_independence').GetName]#!\n$TOOLTIP_DELIMITER$\n[Country.GetWeeklyLibertyDesireChangeFromSupportIndependenceDesc]"
  LIBERTY_DESIRE_WEEKLY_CHANGE_FROM_SUPPORTING_INDEPENDENCE_MAX_LIMIT: "จำนวนถูกจำกัดไว้สูงสุดที่ $AMOUNT_MAX|v$"
  LIBERTY_DESIRE_WEEKLY_CHANGE_FROM_COUNTRY_SUPPORTING_INDEPENDENCE: "#tooltippable #tooltip:$BREAKDOWN_TAG$ $VALUE|v:=$#!#! จาก [Country.GetName]"
+ LIBERTY_DESIRE_WEEKLY_CHANGE_FROM_LOW_WAR_SUPPORT: "[concept_war_support] ต่ำใน [concept_war] ของ [SCOPE.GetRootScope.GetDiplomaticPact.GetFirstCountry.GetAdjective]"
  LIBERTY_DESIRE_WEEKLY_CHANGE_ISOLATED_FROM_MARKET: "[SCOPE.GetRootScope.GetDiplomaticPact.GetSecondCountry.GetCapital.GetName] ถูกตัดขาดจาก [SCOPE.GetRootScope.GetDiplomaticPact.GetFirstCountry.GetMarket.GetName]"
  LIBERTY_DESIRE_WEEKLY_CHANGE_ECONOMIC_DEPENDENCE: "[concept_economic_dependence] ต่อ [concept_overlord] ([SCOPE.GetRootScope.GetDiplomaticPact.GetSecondCountry.GetEconomicDependenceOn(SCOPE.GetRootScope.GetDiplomaticPact.GetFirstCountry)])"
  LIBERTY_DESIRE_WEEKLY_CHANGE_TRUCE: "[concept_truce] กับ [SCOPE.GetRootScope.GetDiplomaticPact.GetFirstCountry.GetName] จนถึง [SCOPE.GetRootScope.GetDiplomaticPact.GetSecondCountry.GetTruceDate(SCOPE.GetRootScope.GetDiplomaticPact.GetFirstCountry)]"
- LIBERTY_DESIRE_WEEKLY_CHANGE_PRO_LOBBY_INTEREST_GROUP_IN_GOVERNMENT: "[concept_clout] ของ [Concept('concept_interest_group','$concept_interest_groups$')] [concept_political_lobby] ฝ่ายสนับสนุน [concept_overlord] ที่ [concept_in_government] (#v x2#!)"
- LIBERTY_DESIRE_WEEKLY_CHANGE_ANTI_LOBBY_INTEREST_GROUP_IN_GOVERNMENT: "[concept_clout] ของ [Concept('concept_interest_group','$concept_interest_groups$')] [concept_political_lobby] ฝ่ายต่อต้าน [concept_overlord] ที่ [concept_in_government] (#v x2#!)"
- LIBERTY_DESIRE_WEEKLY_CHANGE_PRO_LOBBY_INTEREST_GROUP_IN_OPPOSITION: "[concept_clout] ของ [Concept('concept_interest_group','$concept_interest_groups$')] [concept_political_lobby] ฝ่ายสนับสนุน [concept_overlord] ที่ [concept_in_opposition]"
- LIBERTY_DESIRE_WEEKLY_CHANGE_ANTI_LOBBY_INTEREST_GROUP_IN_OPPOSITION: "[concept_clout] ของ [Concept('concept_interest_group','$concept_interest_groups$')] [concept_political_lobby] ฝ่ายต่อต้าน [concept_overlord] ที่ [concept_in_opposition]"
+ LIBERTY_DESIRE_WEEKLY_CHANGE_PRO_LOBBY_INTEREST_GROUP_IN_GOVERNMENT: "[concept_clout] ของ [Concept('concept_interest_group','$concept_interest_groups|q$')] ใน [concept_political_lobby] ฝ่ายสนับสนุน [concept_overlord] ที่อยู่ [concept_in_government] (#v x2#!)"
+ LIBERTY_DESIRE_WEEKLY_CHANGE_ANTI_LOBBY_INTEREST_GROUP_IN_GOVERNMENT: "[concept_clout] ของ [Concept('concept_interest_group','$concept_interest_groups|q$')] ใน [concept_political_lobby] ฝ่ายต่อต้าน [concept_overlord] ที่อยู่ [concept_in_government] (#v x2#!)"
+ LIBERTY_DESIRE_WEEKLY_CHANGE_PRO_LOBBY_INTEREST_GROUP_IN_OPPOSITION: "[concept_clout] ของ [Concept('concept_interest_group','$concept_interest_groups|q$')] ใน [concept_political_lobby] ฝ่ายสนับสนุน [concept_overlord] ที่อยู่ [concept_in_opposition]"
+ LIBERTY_DESIRE_WEEKLY_CHANGE_ANTI_LOBBY_INTEREST_GROUP_IN_OPPOSITION: "[concept_clout] ของ [Concept('concept_interest_group','$concept_interest_groups|q$')] ใน [concept_political_lobby] ฝ่ายต่อต้าน [concept_overlord] ที่อยู่ [concept_in_opposition]"
  LIBERTY_DESIRE_WEEKLY_CHANGE_SCALING_LOW: "[concept_change_rate_scaling] จาก [concept_liberty_desire] ที่ต่ำ"
  LIBERTY_DESIRE_WEEKLY_CHANGE_SCALING_HIGH: "[concept_change_rate_scaling] จาก [concept_liberty_desire] ที่สูง"
 
@@ -80,8 +81,10 @@
  LIBERTY_DESIRE_WEEKLY_CHANGE_ARMY_POWER_PROJECTION_BIC_NEGATIVE: "[concept_army_power_projection] ของเจ้าผู้เหนือหัว สูงกว่า #v 5.0x#! ของ [SCOPE.GetRootScope.GetDiplomaticPact.GetSecondCountry.GetName] (ปัจจุบัน #v [SCOPE.GetRootScope.GetDiplomaticPact.GetSecondCountry.MakeScope.ScriptValue('army_projection_comparison')|v1]x#!)"
  LIBERTY_DESIRE_SHARED_PRIMARY_CULTURE: "[concept_fervor] ของ [concept_primary_cultures] ที่มีร่วมกัน"
  LIBERTY_DESIRE_SHARED_PRIMARY_CULTURE_MIX: "[concept_fervor] ของการผสมผสาน [concept_primary_cultures]"
- LIBERTY_DESIRE_NEGATIVE_OVERLORD_ALLIANCES: "[Concept('concept_alliance','$concept_alliances$')] และ [Concept('concept_defensive_pact','$concept_defensive_pacts$')] ของ [SCOPE.GetRootScope.GetDiplomaticPact.GetFirstCountry.GetName]"
+ LIBERTY_DESIRE_NEGATIVE_OVERLORD_ALLIANCES: "[Concept('concept_alliance','$concept_alliances|q$')] และ [Concept('concept_defensive_pact','$concept_defensive_pacts|q$')] ของ [SCOPE.GetRootScope.GetDiplomaticPact.GetFirstCountry.GetName]"
  LIBERTY_DESIRE_OVERLORD_ARMY_POWER_PROJECTION_DIFFERENCE_10_0_NEGATIVE: "[concept_army_power_projection] ของเจ้าผู้เหนือหัวของ [SCOPE.GetRootScope.GetDiplomaticPact.GetFirstCountry.GetName] ([SCOPE.GetRootScope.GetDiplomaticPact.GetFirstCountry.GetOverlord.GetName]) สูงกว่า #v 10.0x#! ของ [SCOPE.GetRootScope.GetDiplomaticPact.GetSecondCountry.GetName] (ปัจจุบัน #v [SCOPE.GetRootScope.GetDiplomaticPact.GetSecondCountry.MakeScope.ScriptValue('overlords_overlord_army_projection_comparison')|v1]x#!)"
 
 # Overlord laws & thingamabobs
  LIBERTY_DESIRE_WEEKLY_CHANGE_OVERLORD_ISOLATIONISM: "ประเทศเจ้าอาณานิคมมี [concept_law] [GetLawType('law_isolationism').GetName]"
+ LIBERTY_DESIRE_WEEKLY_CHANGE_OVERLORD_COMMUNIST: "ผู้ปกครองมี [Concept('concept_law','$concept_laws|q$')] สังคมนิยมปฏิวัติ"
+ LIBERTY_DESIRE_WEEKLY_CHANGE_SUBJECT_COMMUNIST: "รัฐในอาณัติมี [Concept('concept_law','$concept_laws|q$')] สังคมนิยมปฏิวัติ"

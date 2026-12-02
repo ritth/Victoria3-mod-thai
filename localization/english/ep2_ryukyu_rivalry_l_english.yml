@@ -1,9 +1,9 @@
-﻿l_english: 
+﻿l_english:
 
 # Progress Bars
  je_ryukyu_rivalry_score_bar: "#tooltippable;tooltip:ryukyu_rivalry_sway_tt #b อิทธิพลชักจูง#!#! เหนือ [SCOPE.sCountry('ryukyu_scope').GetName]"
- je_ryukyu_rivalry_score_bar_desc: "[SCOPE.sCountry('japan_scope').GetNameNoFormatting]"
- je_ryukyu_rivalry_score_bar_second_desc: "[SCOPE.sCountry('china_scope').GetNameNoFormatting]"
+ je_ryukyu_rivalry_score_bar_desc: "[SelectLocalization(SCOPE.sCountry('japan_scope').IsValid, SCOPE.sCountry('japan_scope').GetName, 'JAP')]"
+ je_ryukyu_rivalry_score_bar_second_desc: "[SelectLocalization(SCOPE.sCountry('china_scope').IsValid, SCOPE.sCountry('china_scope').GetName, 'CHI')]"
 
  je_ryukyu_rivalry_progress_bar: "ความ #tooltippable;tooltip:ryukyu_rivalry_assertiveness_tt #b ยืนหยัดในตนเอง#!#! ของริวกิว"
  je_ryukyu_rivalry_progress_bar_desc: "ริวกิวยืนกรานความเป็นกลาง #v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%]#!"
@@ -21,7 +21,7 @@ je_ryukyu_rivalry_reaffirm_suzerainty_china: "ตอกย้ำพันธะ�
  ryukyu_rivalry_medium_influence_loss_self_tt: "[ROOT.GetCountry.GetName] สูญเสีย #tooltippable;tooltip:ryukyu_rivalry_sway_tt #b อิทธิพลชักจูง#!#! #red 2#!"
  ryukyu_rivalry_large_influence_loss_self_tt: "[ROOT.GetCountry.GetName] สูญเสีย #tooltippable;tooltip:ryukyu_rivalry_sway_tt #b อิทธิพลชักจูง#!#! #red 10#!"
 
- ryukyu_rivalry_large_influence_loss_japan_tt: "[SCOPE.sCountry('japan_scope').GetName] สูญเสีย #tooltippable;tooltip:ryukyu_rivalry_sway_tt #b อิทธิพลชักจูง#!#! #red 10#!"
+ ryukyu_rivalry_large_influence_loss_japan_tt: "[SCOPE.sCountry('japan_scope').GetName] สูญเสีย #tooltippable;tooltip:ryukyu_rivalry_sway_tt #b อิทธิพลชักจูง#!#! #red 10#!" 
  ryukyu_rivalry_large_influence_loss_china_tt: "[SCOPE.sCountry('china_scope').GetName] สูญเสีย #tooltippable;tooltip:ryukyu_rivalry_sway_tt #b อิทธิพลชักจูง#!#! #red 10#!"
 
  ryukyu_rivalry_send_general_tt: "[ROOT.GetCountry.GetName] มอบหมายหน้าที่ให้ [concept_general] ประจำการใน [SCOPE.sCountry('ryukyu_scope').GetName] เป็นการถาวร"
@@ -61,7 +61,7 @@ ryukyu_rivalry.1.f: "กล่องที่ปิดผนึกอย่า�
  ryukyu_rivalry.1.e: "เรื่องนี้ไม่จำเป็นต้องเข้าไปแทรกแซง"
  ryukyu_rivalry.1.tt1: "[SCOPE.sCountry('ryukyu_scope').GetName] เป็นรัฐในปกครองของ [ROOT.GetCountry.GetName] โดยมี [concept_liberty_desire] ต่ำกว่า #v 25#!"
  ryukyu_rivalry.1.tt2: "[SCOPE.sCountry('ryukyu_scope').GetName] ไม่ใช่รัฐในปกครองของ [ROOT.GetCountry.GetName] และมีความสัมพันธ์อย่างน้อยระดับ #v เป็นมิตร#! [concept_relations]"
- ryukyu_rivalry.1.tt3: "[ROOT.GetCountry.GetName] เป็นเจ้าของ [Concept('concept_building','$concept_buildings$')] อย่างน้อย 3 แห่งใน [SCOPE.sCountry('ryukyu_scope').GetCapital.GetName]"
+ ryukyu_rivalry.1.tt3: "[ROOT.GetCountry.GetName] เป็นเจ้าของ [Concept('concept_building','$concept_buildings|q$')] อย่างน้อย 3 แห่งใน [SCOPE.sCountry('ryukyu_scope').GetCapital.GetName]"
 
 ryukyu_rivalry.2.t: "การแข่งขันที่ท่าเรือ"
 ryukyu_rivalry.2.d: "การปรากฏตัวของทูตจาก [SCOPE.sCountry('rival_scope').GetAdjective] ณ ท่าเรือของ [SCOPE.sCountry('ryukyu_scope').GetName] ได้ดึงดูดความสนใจและความร่วมมือจากพ่อค้า [GetCulture('ryukyuan').GetName] จำนวนมาก ซึ่งช่วยเสริมสร้างสถานะของพวกเขาในสายตาของราชสำนัก ส่งผลให้อิทธิพลชักจูงของเราลดน้อยลงตามไปด้วย"
@@ -80,15 +80,15 @@ ryukyu_rivalry.4.f: "$ryukyu_rivalry.3.f$"
 ryukyu_rivalry.4.a: "จับตาดูพวกเขาอย่างใกล้ชิด"
 ryukyu_rivalry_officer_arrives: "[concept_general] จาก [SCOPE.sCountry('from_scope').GetName] พร้อมปฏิบัติหน้าที่"
 
-ryukyu_rivalry.5.t: "ชะตากรรมของ [SCOPE.sCountry('ryukyu_scope').GetNameNoFormatting]"
-ryukyu_rivalry.5.d_victor: "ความพยายามของเราใน [SCOPE.sCountry('ryukyu_scope').GetName] สัมฤทธิผลแล้ว จากแรงกดดันอย่างต่อเนื่องทั้งทางการทูต เศรษฐกิจ และการเมือง บัดนี้ราชสำนักของพวกเขาหันมาพึ่งพาคำแนะนำจากเรา และประเด็นเรื่องอธิปไตยของพวกเขาได้รับการแก้ไขโดยเป็นประโยชน์ต่อฝ่ายเรา"
-ryukyu_rivalry.5.d_loser: "แม้เราจะพยายามอย่างเต็มที่แล้ว แต่ [SCOPE.sCountry('victor_scope').GetName] กลับสามารถครองอิทธิพลชักจูงอย่างเด็ดขาดเหนือ [SCOPE.sCountry('ryukyu_scope').GetName] ราชสำนักของพวกเขาได้ยอมรับความจริงทางการเมืองรูปแบบใหม่ ส่งผลให้หมู่เกาะเหล่านี้ตกอยู่ภายใต้ขอบเขตอิทธิพลของ [SCOPE.sCountry('victor_scope').GetNameNoFormatting] อย่างมั่นคง"
-ryukyu_rivalry.5.d_ryu: "ดุลยภาพที่เราพยายามจะรักษาไว้ไม่อาจคงอยู่ได้อีกต่อไป ภายใต้แรงกดดันที่ทวีขึ้นจาก [SCOPE.sCountry('victor_scope').GetName] ราชสำนักของเราได้ยอมรับข้อตกลงทางการเมืองรูปแบบใหม่ อนาคตของ [SCOPE.sCountry('ryukyu_scope').GetName] บัดนี้จะดำเนินไปภายใต้อำนาจครอบงำของพวกเขา"
-ryukyu_rivalry.5.f_annexed: "คำประกาศซึ่งเขียนด้วยน้ำหมึกที่ยังไม่แห้งสนิทบนตราประทับที่ออกใน [SCOPE.sCountry('victor_scope').GetCapital.GetName] ถูกอ่านขึ้น ณ จัตุรัสตลาดของนาฮา ธงทิวของ [SCOPE.sCountry('ryukyu_scope').GetAdjectiveNoFormatting] ถูกปลดลงและแทนที่ด้วยธงประจำพระองค์ของผู้ปกครอง เมื่อพลบค่ำ สำนักงานบริหารได้รับการจัดตั้งขึ้น พร้อมกับมีการปิดประกาศพระราชกฤษฎีกาฉบับใหม่"
-ryukyu_rivalry.5.f_subject: "คำประกาศซึ่งเขียนด้วยน้ำหมึกที่ยังไม่แห้งสนิทบนตราประทับที่ออกใน [SCOPE.sCountry('victor_scope').GetCapital.GetNameNoFormatting] ถูกอ่านขึ้น ณ จัตุรัสตลาดของนาฮา แต่ละกฤษฎีกาจะเป็นตัวกำหนดฐานะใหม่ของ [SCOPE.sCountry('ryukyu_scope').GetName] ภายในอาณาจักร จากที่เคยเป็นรัฐบรรณาการต่อราชสำนักอันห่างไกลมาอย่างยาวนาน บัดนี้ราชอาณาจักรได้เห็นเหล่าตุลาการของตนต้องผูกพันตามพันธกรณีอย่างเป็นทางการต่อมหาอำนาจที่ยิ่งใหญ่กว่า เมื่อพลบค่ำ เส้นทางของมันก็ได้ถูกกำหนดไว้แล้ว"
-ryukyu_rivalry_ryukyu_vassalise_tt: "[SCOPE.sCountry('ryukyu_scope').GetName] กลายเป็น [concept_puppet] ของ [SCOPE.sCountry('victor_scope').GetName]"
-ryukyu_rivalry_ryukyu_transfer_subject_tt: "[SCOPE.sCountry('ryukyu_scope').GetName] ถูกโอนย้ายในฐานะ [concept_subject] ไปยัง [SCOPE.sCountry('victor_scope').GetName]"
-ryukyu_rivalry_ryukyu_annex_tt: "[SCOPE.sCountry('victor_scope').GetName] จะผนวกดินแดน [SCOPE.sCountry('ryukyu_scope').GetName]"
+ryukyu_rivalry.5.t: "ชะตากรรมของ [SelectLocalization(SCOPE.sCountry('ryukyu_scope').IsValid, SCOPE.sCountry('ryukyu_scope').GetNameNoFormatting, 'RYU')]"
+ryukyu_rivalry.5.d_victor: "ความพยายามของเราใน [SelectLocalization(SCOPE.sCountry('ryukyu_scope').IsValid, SCOPE.sCountry('ryukyu_scope').GetName, 'RYU')] ได้ผลิดอกออกผลแล้ว ด้วยแรงกดดันทางการทูต เศรษฐกิจ และการเมืองอย่างต่อเนื่อง บัดนี้ราชสำนักของพวกเขาล้วนหันมาพึ่งพาการชี้นำจากเรา และปัญหาเรื่องอธิปไตยของพวกเขาก็ได้รับการคลี่คลายไปในทางที่เป็นประโยชน์แก่เรา"
+ryukyu_rivalry.5.d_loser: "แม้เราจะพยายามอย่างเต็มที่ แต่ [SCOPE.sCountry('victor_scope').GetName] ก็สามารถกุมอำนาจเหนือ [SelectLocalization(SCOPE.sCountry('ryukyu_scope').IsValid, SCOPE.sCountry('ryukyu_scope').GetName, 'RYU')] ได้อย่างเด็ดขาด ราชสำนักของพวกเขายอมรับความเป็นจริงทางการเมืองใหม่ ส่งผลให้หมู่เกาะแห่งนี้ตกอยู่ภายใต้เขตอิทธิพลของ [SCOPE.sCountry('victor_scope').GetNameNoFormatting] อย่างมั่นคง"
+ryukyu_rivalry.5.d_ryu: "ดุลยภาพที่เราพยายามรักษาไว้มิอาจดำรงอยู่ได้อีกต่อไป ภายใต้แรงกดดันที่ทวีความรุนแรงขึ้นจาก [SCOPE.sCountry('victor_scope').GetName] ราชสำนักของเราจำต้องยอมรับข้อตกลงทางการเมืองฉบับใหม่ บัดนี้อนาคตของ [SelectLocalization(SCOPE.sCountry('ryukyu_scope').IsValid, SCOPE.sCountry('ryukyu_scope').GetName, 'RYU')] จะดำเนินต่อไปภายใต้ความมีอำนาจเหนือกว่าของพวกเขา"
+ryukyu_rivalry.5.f_annexed: "ประกาศซึ่งประทับตราอันหมึกยังไม่ทันแห้งจาก [SCOPE.sCountry('victor_scope').GetCapital.GetNameNoFormatting] ถูกนำมาอ่านกลางลานตลาดเมืองนาฮะ ธงทิวของ [SelectLocalization(SCOPE.sCountry('ryukyu_scope').IsValid, SCOPE.sCountry('ryukyu_scope').GetAdjectiveNoFormatting, 'RYU_ADJ')] ถูกปลดลงและแทนที่ด้วยธงประจำพระองค์ของผู้ปกครอง เมื่อยามค่ำมาเยือน สำนักงานบริหารราชการก็ถูกจัดตั้งขึ้นพร้อมปิดประกาศพระราชโองการฉบับใหม่"
+ryukyu_rivalry.5.f_subject: "ประกาศซึ่งประทับตราอันหมึกยังไม่ทันแห้งจาก [SCOPE.sCountry('victor_scope').GetCapital.GetNameNoFormatting] ถูกนำมาอ่านกลางลานตลาดเมืองนาฮะ พระราชกฤษฎีกาแต่ละฉบับล้วนกำหนดสถานะใหม่ของ [SelectLocalization(SCOPE.sCountry('ryukyu_scope').IsValid, SCOPE.sCountry('ryukyu_scope').GetNameNoFormatting, 'RYU')] ภายในอาณาจักร อาณาจักรซึ่งเคยเป็นรัฐบรรณาการแก่ราชสำนักอันห่างไกลมาช้านาน บัดนี้เหล่าขุนนางตุลาการจำต้องผูกพันด้วยพันธกรณีอย่างเป็นทางการต่อมหาอำนาจที่ยิ่งใหญ่กว่า เมื่อยามค่ำมาเยือน ชะตาของอาณาจักรก็ได้ถูกกำหนดไว้แล้ว"
+ryukyu_rivalry_ryukyu_vassalise_tt: "[SelectLocalization(SCOPE.sCountry('ryukyu_scope').IsValid, SCOPE.sCountry('ryukyu_scope').GetName, 'RYU')] กลายเป็น [concept_puppet] ของ [SCOPE.sCountry('victor_scope').GetName]"
+ryukyu_rivalry_ryukyu_transfer_subject_tt: "[SelectLocalization(SCOPE.sCountry('ryukyu_scope').IsValid, SCOPE.sCountry('ryukyu_scope').GetName, 'RYU')] ถูกโอนย้ายในฐานะ [concept_subject] ให้แก่ [SCOPE.sCountry('victor_scope').GetName]"
+ryukyu_rivalry_ryukyu_annex_tt: "[SCOPE.sCountry('victor_scope').GetName] จะผนวกดินแดน [SelectLocalization(SCOPE.sCountry('ryukyu_scope').IsValid, SCOPE.sCountry('ryukyu_scope').GetName, 'RYU')]"
 ryukyu_rivalry.5.a: "เมื่อเป็นเช่นนั้น ก็ตัดสินใจตามนี้"
 
 ryukyu_rivalry.6.t: "การเผชิญหน้าใน [SCOPE.sCountry('ryukyu_scope').GetCapital.GetNameNoFormatting]"
@@ -110,5 +110,3 @@ ryukyu_rivalry.8.t: "ดินแดนที่ซ่อนเร้น"
 ryukyu_rivalry.8.d: "เมื่อ [SCOPE.sCountry('japan_scope').GetName] เปิดท่าเรือของตน ประเด็นเรื่องความภักดีของ [SCOPE.sCountry('ryukyu_scope').GetName] ที่ซบเซามานานก็ได้ฟื้นคืนกลับมา เป็นเวลาหลายชั่วอายุคนแล้วที่ราชอาณาจักรแห่งนี้ดำเนินนโยบายอย่างระมัดระวัง ภายนอกดูเป็นรัฐบรรณาการของ [SCOPE.sCountry('china_scope').GetName] ทว่าภายในกลับรักษาความภักดีต่อ [SCOPE.sCountry('japan_scope').GetNameNoFormatting] อย่างเงียบเชียบ มหาอำนาจทั้งสองบัดนี้ต้องพิจารณาว่าจะสำแดงอิทธิพลของตนอย่างไร"
 ryukyu_rivalry.8.f: "โคมไฟส่องสว่างตามแนวระเบียงของปราสาทชูริ ทอดแสงจับไปบนคานไม้สีชาดที่กษัตริย์แห่งจูซันได้สร้างขึ้นในยุคแห่งความรุ่งเรือง ภายใต้เพดานที่แต่งแต้มลวดลาย บรรดาเสมียนต่างจัดวางสิ่งของบรรณาการเคียงข้างกฤษฎีกาของซัตสึมะ ราชสำนักแห่งนี้รักษาสมดุลระหว่างการแต่งตั้งจากจักรวรรดิศูนย์กลางกับเงาของคาโกชิมะมาอย่างยาวนาน บัดนี้ความสงบยังคงดำเนินต่อไป ทว่าประเด็นเรื่องความภักดีในไม่ช้าจะเรียกร้องความสนใจอย่างเต็มที่"
 ryukyu_rivalry.8.a: "เรื่องนี้ยังคงไม่ได้รับการสะสาง"
-
-

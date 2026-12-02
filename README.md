@@ -3,7 +3,7 @@
 Thai language mod for Victoria 3, updated to game version **1.15.\***.
 
 Based on the Steam Workshop mod "แปลไทยเกม Victoria 3 [Thai Translate] by แปลไว้เล่นเอง"
-(Workshop ID 3516385894, v1.13.8.1). All translation work belongs to its original author.
+(Workshop ID 3516385894, v1.15.2). All translation work belongs to its original author.
 This repository only changes `.metadata/metadata.json` (name, version, `supported_game_version`).
 
 ## Install
@@ -15,4 +15,4 @@ This repository only changes `.metadata/metadata.json` (name, version, `supporte
 
 ## Known issues
 - `NotoSansThai-BoldItalic.ttf` is not included, so bold-italic text falls back to another font.
-- Translation text is not updated for strings added after 1.13.8.
+- Translation text is not updated for strings added after 1.15.2.

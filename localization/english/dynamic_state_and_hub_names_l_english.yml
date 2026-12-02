@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  ### Dnieper Strategic Region
 
  # Kyiv - Ukrainian by default
@@ -217,19 +217,19 @@
  ### Livonia Strategic Region
 
  # Kaunas - Lithuanian by default
- STATE_KAUNAS_russian: "คอฟโน"
- HUB_NAME_STATE_KAUNAS_city_russian: "คอฟโน"
- HUB_NAME_STATE_KAUNAS_mine_russian: "วิลโคเมียร์"
- HUB_NAME_STATE_KAUNAS_farm_russian: "ชาฟลี"
- HUB_NAME_STATE_KAUNAS_wood_russian: "วาฟคาวิชกี"
- HUB_NAME_STATE_KAUNAS_port_russian: "ปาลังเงิน"
+ STATE_LITHUANIA_russian: "ลิตวา"
+ HUB_NAME_STATE_LITHUANIA_city_russian: "คอฟโน"
+ HUB_NAME_STATE_LITHUANIA_mine_russian: "วิลโคมีร์"
+ HUB_NAME_STATE_LITHUANIA_farm_russian: "ชาวลี"
+ HUB_NAME_STATE_LITHUANIA_wood_russian: "วาวคาวึชกี"
+ HUB_NAME_STATE_LITHUANIA_port_russian: "ปาลันเกน"
 
- STATE_KAUNAS_polish: "เคานัส"
- HUB_NAME_STATE_KAUNAS_city_polish: "คอฟโน"
- HUB_NAME_STATE_KAUNAS_mine_polish: "วิวโคเมียร์ซ"
- HUB_NAME_STATE_KAUNAS_farm_polish: "ชาฟเล"
- HUB_NAME_STATE_KAUNAS_wood_polish: "วึวคอวึชกี"
- HUB_NAME_STATE_KAUNAS_port_polish: "ปอวองกา"
+ STATE_LITHUANIA_polish: "ลิตวา"
+ HUB_NAME_STATE_LITHUANIA_city_polish: "คอฟโน"
+ HUB_NAME_STATE_LITHUANIA_mine_polish: "วิลโคเมียร์ซ"
+ HUB_NAME_STATE_LITHUANIA_farm_polish: "ชาวเล"
+ HUB_NAME_STATE_LITHUANIA_wood_polish: "วิลโควึชกี"
+ HUB_NAME_STATE_LITHUANIA_port_polish: "โปวองกา"
 
  # Vilnius - Lithuanian by default
  STATE_VILNIUS_russian: "วิลนา"
@@ -342,7 +342,7 @@
 
  ## Gelre
  # Gelre - French
- STATE_GELRE_french: "อีแซล" # technically Bouches du Rhin, Meuse Inférieur, Yssel Supérieur, et Bouches de l'Yssel.
+ STATE_GELRE_french: "อีแซล"                                # technically Bouches du Rhin, Meuse Inférieur, Yssel Supérieur, et Bouches de l'Yssel.
  HUB_NAME_STATE_GELRE_city_french: "Eindhoven"              # same nameform in French
  HUB_NAME_STATE_GELRE_mine_french: "มาแอสทริชท์"
  HUB_NAME_STATE_GELRE_farm_french: "นีแม็ก"
@@ -376,7 +376,7 @@
 
  ## Alsace-Lorraine
  # Alsace-Lorraine - French
- STATE_ALSACE_LORRAINE_french: "อาลซัส-ลอแรน"  # I believe the state's default name is the French form in most translated loc, but I want to force this just in case
+ STATE_ALSACE_LORRAINE_french: "อาลซัส-ลอแรน"            # I believe the state's default name is the French form in most translated loc, but I want to force this just in case
  # Alsace-Lorraine - German
  STATE_ALSACE_LORRAINE_german: "เอลซัส-โลทริงเงิน"
  HUB_NAME_STATE_ALSACE_LORRAINE_city_german: "ชทรัสส์บวร์ค"
@@ -431,7 +431,7 @@
  ## Franconia
  # Saxony - French
  STATE_FRANCONIA_french: "ฟร็องกอนี"
- HUB_NAME_STATE_FRANCONIA_city_french: "นูเรมเบิร์ก"  # English loc already uses French form, but this will Francify it even in German loc then
+ HUB_NAME_STATE_FRANCONIA_city_french: "นูเรมเบิร์ก"          # English loc already uses French form, but this will Francify it even in German loc then
  HUB_NAME_STATE_FRANCONIA_mine_french: "Bayreuth"           # same nameform in French
  HUB_NAME_STATE_FRANCONIA_farm_french: "โกบูร์ก"
  HUB_NAME_STATE_FRANCONIA_wood_french: "เวิร์ตซบูร์ก"
@@ -447,7 +447,7 @@
  ## Bavaria
  # Bavaria - French
  STATE_BAVARIA_french: "บาวีแยร์"
- HUB_NAME_STATE_BAVARIA_city_french: "มูนิค"       # English loc already uses French form, but this will Francify it even in German loc then
+ HUB_NAME_STATE_BAVARIA_city_french: "มูนิค"               # English loc already uses French form, but this will Francify it even in German loc then
  HUB_NAME_STATE_BAVARIA_mine_french: "Rosenheim"            # same nameform in French
  HUB_NAME_STATE_BAVARIA_farm_french: "ราติสบอน"
  HUB_NAME_STATE_BAVARIA_wood_french: "โอกส์บูร์ก"
@@ -474,7 +474,7 @@
  # Rhineland - French
  STATE_RHINELAND_french: "เรนานี"
  HUB_NAME_STATE_RHINELAND_city_french: "ซาร์บรึค"
- HUB_NAME_STATE_RHINELAND_mine_french: "กาเซลูทร์" # Really? THIS is the French form of Kaiserlautern?
+ HUB_NAME_STATE_RHINELAND_mine_french: "กาเซลูทร์"         # Really? THIS is the French form of Kaiserlautern?
  HUB_NAME_STATE_RHINELAND_farm_french: "Mannheim"           # same nameform in French
  HUB_NAME_STATE_RHINELAND_wood_french: "แทรฟ"
  # Rhineland - German
@@ -482,7 +482,7 @@
 
  ## Hesse
  # Hesse - French
- STATE_HESSE_french: "แอ็ส"                    # English loc already uses French form, but this will Francify it even in German loc then
+ STATE_HESSE_french: "แอ็ส"                                # English loc already uses French form, but this will Francify it even in German loc then
  HUB_NAME_STATE_HESSE_city_french: "ฟร็องก์ฟอร์"
  HUB_NAME_STATE_HESSE_mine_french: "Giessen"                # same nameform in French
  HUB_NAME_STATE_HESSE_farm_french: "มาย็องซ์"
@@ -490,8 +490,8 @@
 
  ### Brunswick
  # Brunswick - French
- STATE_BRUNSWICK_french: "บรันสวิก"            # English loc already uses French form, but this will Francify it even in German loc then
- HUB_NAME_STATE_BRUNSWICK_city_french: "บรันสวิก"  # as above
+ STATE_BRUNSWICK_french: "บรันสวิก"                        # English loc already uses French form, but this will Francify it even in German loc then
+ HUB_NAME_STATE_BRUNSWICK_city_french: "บรันสวิก"          # as above
  HUB_NAME_STATE_BRUNSWICK_mine_french: "Hildesheim"         # same nameform in French
  HUB_NAME_STATE_BRUNSWICK_farm_french: "Wernigerode"        # same nameform in French
  HUB_NAME_STATE_BRUNSWICK_wood_french: "โวล์ฟสบูร์ก"
@@ -539,7 +539,7 @@
  ## North Rhine
  # North Rhine - French
  STATE_NORTH_RHINE_french: "เรนานีดูนอร์"
- HUB_NAME_STATE_NORTH_RHINE_city_french: "โคโลญ" # English loc already uses French form, but this will Francify it even in German loc then
+ HUB_NAME_STATE_NORTH_RHINE_city_french: "โคโลญ"          # English loc already uses French form, but this will Francify it even in German loc then
  HUB_NAME_STATE_NORTH_RHINE_mine_french: "เอ็กซ์-ลา-ชาแปล"
  HUB_NAME_STATE_NORTH_RHINE_farm_french: "Bonn"             # same nameform in French
  HUB_NAME_STATE_NORTH_RHINE_wood_french: "เนโอ"
@@ -550,7 +550,7 @@
  ## Ruhr
  # Ruhr - French
  #STATE_RUHR_french: "Ruhr"
- HUB_NAME_STATE_RUHR_city_french: "ดุสเซลดอร์ป" # Denis Diderot
+ HUB_NAME_STATE_RUHR_city_french: "ดุสเซลดอร์ป"              # Denis Diderot
  HUB_NAME_STATE_RUHR_mine_french: "Wuppertal"               # same nameform in French
  HUB_NAME_STATE_RUHR_wood_french: "Siegen"                  # same nameform in French
  HUB_NAME_STATE_RUHR_farm_french: "Hachenburg"              # same nameform in French
@@ -563,6 +563,8 @@
  #HUB_NAME_STATE_STYRIA_farm:0 "Klagenfurt"
  #HUB_NAME_STATE_STYRIA_wood:0 "Hartberg"
 
+ STATE_STYRIA_german: "ชไตเออร์มาร์ค"
+
  # Tyrol
  STATE_TYROL_french: "ตีรอล"
  #HUB_NAME_STATE_TYROL_city: "Innsbruck"
@@ -570,13 +572,22 @@
  HUB_NAME_STATE_TYROL_farm_french: "ซาลซ์บูร์ก"
  #HUB_NAME_STATE_TYROL_wood: "Feldkirch"
 
+ STATE_TYROL_german: "ทีโรล"
+
+ # South Tyrol
+ STATE_SOUTH_TYROL_german: "ซึดทีโรล"
+ HUB_NAME_STATE_SOUTH_TYROL_city_german: "เทรียนท์"
+ HUB_NAME_STATE_SOUTH_TYROL_mine_german: "เมราน"
+ HUB_NAME_STATE_SOUTH_TYROL_wood_german: "โบตเซิน"
+
  # Austria proper
  STATE_AUSTRIA_french: "โอสทริช"
  HUB_NAME_STATE_AUSTRIA_city_french: "เวียน"
- #HUB_NAME_STATE_AUSTRIA_mine:1 "Freistadt"
+ #HUB_NAME_STATE_AUSTRIA_mine: "Freistadt"
  HUB_NAME_STATE_AUSTRIA_farm_french: "ลินทซ์"
  HUB_NAME_STATE_AUSTRIA_wood_french: "แซ็งต์-อิปโปลิต"
 
+ STATE_AUSTRIA_german: "เอิสเตอร์ไรช์"
  HUB_NAME_STATE_AUSTRIA_city_german: "Wien"
 
  ### Switzerland
@@ -637,7 +648,7 @@
  HUB_NAME_STATE_MORAVIA_city_french: "แบร็น"
  #HUB_NAME_STATE_MORAVIA_mine:0 "Olomouc"
  #HUB_NAME_STATE_MORAVIA_farm:0 "Breclav"
- #HUB_NAME_STATE_MORAVIA_wood:1 "Jihlava"
+ #HUB_NAME_STATE_MORAVIA_wood: "Jihlava"
 
  # Moravia - German
  STATE_MORAVIA_german: "Mähren"
@@ -663,11 +674,11 @@
  HUB_NAME_STATE_CATALONIA_farm_spanish: "เลริดา"
  HUB_NAME_STATE_CATALONIA_wood_spanish: "เฆโรนา"
  STATE_CATALONIA_catalan: "กาตาลุญญา"
- HUB_NAME_STATE_CATALONIA_city_catalan: "Barcelona"          # same nameform in Catalan
- HUB_NAME_STATE_CATALONIA_port_catalan: "Tarragona"          # same nameform in Catalan
- HUB_NAME_STATE_CATALONIA_mine_catalan: "Vic"                # 3 confirmed
+ HUB_NAME_STATE_CATALONIA_city_catalan: "Barcelona"
+ HUB_NAME_STATE_CATALONIA_port_catalan: "Tarragona"
+ HUB_NAME_STATE_CATALONIA_mine_catalan: "Vic"
  HUB_NAME_STATE_CATALONIA_farm_catalan: "จิโรนา"
- HUB_NAME_STATE_CATALONIA_wood_catalan: "Balaguer"           # same nameform in Catalan
+ HUB_NAME_STATE_CATALONIA_wood_catalan: "Balaguer"
  STATE_CATALONIA_french: "กาตาลอญ"
  HUB_NAME_STATE_CATALONIA_city_french: "บาร์เซโลน"
  HUB_NAME_STATE_CATALONIA_port_french: "ตาร์รากอน"
@@ -1109,7 +1120,9 @@
  ### Russia
  # Ingria
  #STATE_INGRIA: "Ingria"
- HUB_NAME_STATE_INGRIA_city_russian_imp: "เปโตรกราด"
+ STATE_INGRIA_russian: "ซังคท์-เปเตียร์บูร์ก"
+ HUB_NAME_STATE_INGRIA_city_russian_imp: "ซังคท์-เปเตียร์บูร์ก"
+ HUB_NAME_STATE_INGRIA_city_russian_petrograd: "เปโตรกราด"
  HUB_NAME_STATE_INGRIA_city_russian_sov: "เลนินกราด"
 
  ## Balkans
@@ -1794,8 +1807,8 @@
  ### Sakhalin
  # Sakhalin - Russian
  STATE_SAKHALIN_russian_sakhalin_only: "ซาฮาลิน"
- STATE_SAKHALIN_russian_kuril_only: "คูริลสกีเยออสโตรวา"
- STATE_SAKHALIN_russian_sakhalin_and_kuril: "ซาฮาลินอีคูริลสกีเยออสโตรวา"
+ STATE_SAKHALIN_russian_kuril_only: "คูริลสกีเย ออสโตรวา"
+ STATE_SAKHALIN_russian_sakhalin_and_kuril: "ซาฮาลิน อี คูริลสกีเย ออสโตรวา"
  HUB_NAME_STATE_SAKHALIN_city_russian: "วลาดิมีรอฟกา"
  HUB_NAME_STATE_SAKHALIN_port_russian: "คอร์ซาคอฟ"
  HUB_NAME_STATE_SAKHALIN_mine_russian: "ติคเมเนฟสกี"
@@ -1813,7 +1826,7 @@
  HUB_NAME_STATE_SAKHALIN_wood_japanese: "โอจิชิ"
  # Sakhalin - Chinese
  STATE_SAKHALIN_chinese: "คูเย่"
- HUB_NAME_STATE_SAKHALIN_city_chinese: "$HUB_NAME_STATE_SAKHALIN_city$"
+ HUB_NAME_STATE_SAKHALIN_city_chinese: "$HUB_NAME_STATE_SAKHALIN_city$" # Could not find sensible Chinese language alternatives here
  HUB_NAME_STATE_SAKHALIN_port_chinese: "$HUB_NAME_STATE_SAKHALIN_port$"
  HUB_NAME_STATE_SAKHALIN_mine_chinese: "$HUB_NAME_STATE_SAKHALIN_mine$"
  HUB_NAME_STATE_SAKHALIN_farm_chinese: "$HUB_NAME_STATE_SAKHALIN_farm$"
@@ -1839,7 +1852,7 @@
  HUB_NAME_STATE_HOKKAIDO_farm_russian: "อาซาฮิกาวา"
  HUB_NAME_STATE_HOKKAIDO_wood_russian: "คุชิโระ"
  # Hokkaido - Japanese
- STATE_HOKKAIDO_japanese: "เอโซจิ"
+ STATE_HOKKAIDO_japanese: "เอโซจิ" # Later Hokkaidō
  STATE_HOKKAIDO_japanese_hokkaido: "ฮอกไกโด"
  STATE_HOKKAIDO_japanese_kaitodo: "ไคโตโด"
  STATE_HOKKAIDO_japanese_hitakamido: "ฮิตากามิโด"
@@ -1848,7 +1861,7 @@
  HUB_NAME_STATE_HOKKAIDO_mine_japanese: "อิวามิซาวา"
  HUB_NAME_STATE_HOKKAIDO_farm_japanese: "อาซาฮิกาวา"
  HUB_NAME_STATE_HOKKAIDO_wood_japanese: "คุชิโระ"
- 
+
  ### Tohoku
  # Tohoku - Japanese
  STATE_TOHOKU_japanese: "โทโฮกุ"
@@ -1946,7 +1959,7 @@
  HUB_NAME_STATE_RYUKYU_ISLANDS_mine_japanese: "อิชิงากิ"
  HUB_NAME_STATE_RYUKYU_ISLANDS_wood_japanese: "คาเม็ตสึ"
  # Ryukyu Islands - Chinese
- STATE_RYUKYU_ISLANDS_chinese: "หลิวฉิว"
+ STATE_RYUKYU_ISLANDS_chinese: "หลิวฉิว" # Postal romanization
  HUB_NAME_STATE_RYUKYU_ISLANDS_city_chinese: "ชูริ"
  HUB_NAME_STATE_RYUKYU_ISLANDS_port_chinese: "นาฮา"
  HUB_NAME_STATE_RYUKYU_ISLANDS_farm_chinese: "นาเซะ"
@@ -1954,7 +1967,7 @@
  HUB_NAME_STATE_RYUKYU_ISLANDS_wood_chinese: "คาเม็ตสึ"
 
  #
- HUB_NAME_STATE_KANTO_city_meiji: "โตเกียว"
+ HUB_NAME_STATE_KANTO_city_meiji: "โตเกียว" # Tōkyō
 
  ### Formosa
  # Formosa - Chinese
@@ -2132,17 +2145,25 @@
  STATE_OUTER_MANCHURIA_russian: "พรีมอร์เย"
  HUB_NAME_STATE_OUTER_MANCHURIA_city_russian: "คาบารอฟกา"
  HUB_NAME_STATE_OUTER_MANCHURIA_port_russian: "วลาดีวอสตอค"
- HUB_NAME_STATE_OUTER_MANCHURIA_mine_russian: "เตตยูเค"
- HUB_NAME_STATE_OUTER_MANCHURIA_farm_russian: "กราฟสกายา"
- HUB_NAME_STATE_OUTER_MANCHURIA_wood_russian: "อิมเปราตอร์สกายา กาวาน"
+ HUB_NAME_STATE_OUTER_MANCHURIA_mine_russian: "เตตยูเค" # Modern Dalnegorsk
+ HUB_NAME_STATE_OUTER_MANCHURIA_farm_russian: "กราฟสกายา" # Later Iman, modern Dalnerechensk
+ HUB_NAME_STATE_OUTER_MANCHURIA_wood_russian: "อิมเปราตอร์สกายา กาวาน" # Modern Sovetskaya Gavan
+
+ # Primorye - Ukrainian
+ STATE_OUTER_MANCHURIA_ukrainian: "เซเลนี คลีน"
+ HUB_NAME_STATE_OUTER_MANCHURIA_city_ukrainian: "คาบาริฟคา"
+ HUB_NAME_STATE_OUTER_MANCHURIA_port_ukrainian: "วลาดีวอสตอค"
+ HUB_NAME_STATE_OUTER_MANCHURIA_mine_ukrainian: "เตติอูเค"
+ HUB_NAME_STATE_OUTER_MANCHURIA_farm_ukrainian: "ฮราฟสกา"
+ HUB_NAME_STATE_OUTER_MANCHURIA_wood_ukrainian: "อิมเปราตอร์สกา ฮาวัน"
 
  # Primorye - Japanese (Mainly derived from the Russian names, so may feel a bit odd if there's no intermediate period of Russian ownership before Japanese takeower)
  STATE_OUTER_MANCHURIA_japanese: "เอนไกชู"
- HUB_NAME_STATE_OUTER_MANCHURIA_city_japanese: "ฮาบารอฟสุกุ"
- HUB_NAME_STATE_OUTER_MANCHURIA_port_japanese: "อุราจิโอสุโตกุ"
- HUB_NAME_STATE_OUTER_MANCHURIA_mine_japanese: "เตชูเฮ"
- HUB_NAME_STATE_OUTER_MANCHURIA_farm_japanese: "อิมัน"
- HUB_NAME_STATE_OUTER_MANCHURIA_wood_japanese: "โคเตโก"
+ HUB_NAME_STATE_OUTER_MANCHURIA_city_japanese: "ฮาบารอฟสุกุ" # Transl. of Russian name. Alternative is a Japanese reading of Haishenwai (Haishenwai?)
+ HUB_NAME_STATE_OUTER_MANCHURIA_port_japanese: "อุราจิโอสุโตกุ" # Transl. of Russian name Alternative is a Japanese reading of Boli (Bōrī?)
+ HUB_NAME_STATE_OUTER_MANCHURIA_mine_japanese: "เตชูเฮ" # From Chi. 'Yězhūhé' to Rus. 'Tetyukhe'
+ HUB_NAME_STATE_OUTER_MANCHURIA_farm_japanese: "อิมัน" # From Chi. 'Yīmàn' to Rus. 'Iman'
+ HUB_NAME_STATE_OUTER_MANCHURIA_wood_japanese: "โคเตโก" # Literal translation of Emperor's port, don't think it was ever referred to as such.
 
  ### Gyeonggi
  # Gyeonggi - Japanese
@@ -2407,19 +2428,19 @@
 
  # Southern Africa region
  ### Transvaal
- STATE_TRANSVAAL_southern_bantu: "เลกวา"
- HUB_NAME_STATE_TRANSVAAL_city_southern_bantu: "ชวานี"
+ STATE_TRANSVAAL_southern_bantu: "เลกวา" # Sotho name for the Vaal River
+ HUB_NAME_STATE_TRANSVAAL_city_southern_bantu: "ชวานี" # Tswana. Pre-Trek toponymy is a bit nebulous, but Chief Tshwane himself might owe his name to a local placename
  HUB_NAME_STATE_TRANSVAAL_port_southern_bantu: "$STATE_TRANSVAAL_southern_bantu$"
- HUB_NAME_STATE_TRANSVAAL_mine_southern_bantu: "โฟเคนก์"
- HUB_NAME_STATE_TRANSVAAL_farm_southern_bantu: "นโคมาซี"
- HUB_NAME_STATE_TRANSVAAL_wood_southern_bantu: "กาวเต็ง"
+ HUB_NAME_STATE_TRANSVAAL_mine_southern_bantu: "โฟเคนก์" # Sotho. 'Place of Dew'
+ HUB_NAME_STATE_TRANSVAAL_farm_southern_bantu: "นโคมาซี" # Swazi. 'River of Cows', in reference to the Komati River which Komatipoort gets its name from
+ HUB_NAME_STATE_TRANSVAAL_wood_southern_bantu: "กาวเต็ง" # Sotho & Twsana. 'Place of Gold'
 
- STATE_TRANSVAAL_zulu: "อิกวา"
- HUB_NAME_STATE_TRANSVAAL_city_zulu: "$HUB_NAME_STATE_TRANSVAAL_city_southern_bantu$"
+ STATE_TRANSVAAL_zulu: "อิกวา" # Zulu name for the Vaal River
+ HUB_NAME_STATE_TRANSVAAL_city_zulu: "$HUB_NAME_STATE_TRANSVAAL_city_southern_bantu$" # Same as general Bantu name. iPitoli is a Zulu name for Pretoria, but I'm pretty sure it's derived /from/ the name Pretoria
  HUB_NAME_STATE_TRANSVAAL_cuty_zulu: "$STATE_TRANSVAAL_zulu$"
- HUB_NAME_STATE_TRANSVAAL_mine_zulu: "$HUB_NAME_STATE_TRANSVAAL_mine_southern_bantu$"
- HUB_NAME_STATE_TRANSVAAL_farm_zulu: "$HUB_NAME_STATE_TRANSVAAL_farm_southern_bantu$"
- HUB_NAME_STATE_TRANSVAAL_wood_zulu: "เอโกลี"
+ HUB_NAME_STATE_TRANSVAAL_mine_zulu: "$HUB_NAME_STATE_TRANSVAAL_mine_southern_bantu$" # Same as general Bantu name.
+ HUB_NAME_STATE_TRANSVAAL_farm_zulu: "$HUB_NAME_STATE_TRANSVAAL_farm_southern_bantu$" # Same as general Bantu name.
+ HUB_NAME_STATE_TRANSVAAL_wood_zulu: "เอโกลี" # Zulu, 'Place of Gold'
 
  ### Zululand
  STATE_ZULULAND_boer: "นาทาล"
@@ -2518,6 +2539,14 @@
  HUB_NAME_STATE_HAITI_mine_spanish: "ลอสกาโยส"
  HUB_NAME_STATE_HAITI_farm_spanish: "กาโบไอเตียโน"
  HUB_NAME_STATE_HAITI_wood_spanish: "โกนาอิเบส"
+
+ ### Puerto Rico
+ # Spanish
+ STATE_PUERTO_RICO_spanish: "ปวยร์โตรีโก"
+ HUB_NAME_STATE_PUERTO_RICO_city_spanish: "ซานฮวน" 	# same as in english
+ HUB_NAME_STATE_PUERTO_RICO_port_spanish: "ปอนเซ"		# same as in english
+ HUB_NAME_STATE_PUERTO_RICO_farm_spanish: "มายาเกวซ"
+ HUB_NAME_STATE_PUERTO_RICO_wood_spanish: "กากัวส์"		# same as in english
 
  ### SANTO_DOMINGO
  # French

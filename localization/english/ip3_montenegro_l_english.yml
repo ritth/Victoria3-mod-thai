@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
 mon_build_biljarda: "สร้างบิลิยาร์ดา"
 mon_build_biljarda_desc: "สร้างพระราชวังที่คู่ควรแก่อชาติเอกราชของเรา"
@@ -129,9 +129,9 @@ disapproval_pact_action_notification_desc: "#v $RUS$#! ไม่พอใจก�
 disapproval_pact_action_propose_name: "ความไม่พอใจ"
 disapproval_pact_action_break_name: "ยุติความไม่พอใจ"
 disapproval_pact_pact_desc: "การปล้นสะดมและการล่าศีรษะของ #v มอนเตเนโกร#! เป็นเรื่องที่ #v $RUS$#! ยอมรับได้ยาก แม้ว่าชาติเล็ก ๆ นี้อาจรับใช้ผลประโยชน์ของรัสเซียในด้านอื่นก็ตาม"
-disapproval_pact_action_notification_break_name: "ยุติความไม่พอใจแล้ว"
+disapproval_pact_action_notification_break_name: "การแสดงความไม่เห็นด้วยยุติลงแล้ว"
 disapproval_pact_action_notification_break_desc: "#v $RUS$#! ยินดีที่เห็นการเคารพพรมแดนอย่างศิวิไลซ์มีผลบังคับใช้"
-treaty_name_rus_mon:1 "การคุ้มครองชาวคริสต์ออร์โธดอกซ์"
+treaty_name_rus_mon: "การคุ้มครองชาวคริสต์ออร์โธดอกซ์"
 
 
 #JE RAIDING and related
@@ -150,7 +150,7 @@ je_montenegrin_raiding_reason_rus2: "$RUS$"
 montenegrin_raiding_progress_bar: "ความกระตือรือร้นในการปล้นสะดม"
 montenegrin_raiding_progress_bar_desc: "[concept_raiding_frequency]: #v [JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)]%#!"
 #[SCOPE.GetRootScope.GetCountry.GetCustom('american_outlaw_gang')]
-montenegrin_raiding_stop_tt:1 "#b $MON$#! จะหยุด [concept_raiding]"
+montenegrin_raiding_stop_tt: "#b $MON$#! จะหยุด [concept_raiding]"
 #"The question is not whether to raid or not to raid, but rather how often we should raid, and how many heads should we bring back?"
 
 #JE raiding buttons
@@ -164,9 +164,8 @@ mon_less_raiding_tt: "เราต้องรออย่างน้อยห�
 mon_discourage_raiding_tt: "ลด [concept_raiding_frequency] 25%"
 
 #If not longer bordering notification that raiding stops
- notification_je_montenegrin_raiding_fail_name: "เรายุติการปล้นสะดม"
+ notification_je_montenegrin_raiding_fail_name: "เรายุติ[concept_raiding]"
  notification_je_montenegrin_raiding_fail_desc: "เนื่องจากไม่มีดินแดนติดกับออตโตมัน ชนเผ่าของเราจึงถูกบังคับให้หยุดการปล้นสะดม"
- notification_je_montenegrin_raiding_fail_tooltip: "#header $notification_je_montenegrin_raiding_fail_name$#!\n$TOOLTIP_DELIMITER$\n$notification_je_montenegrin_raiding_fail_desc$"
 
 
 
@@ -184,7 +183,7 @@ mon_lost_men_tt: "#v [GetPlayer.MakeScope.ScriptValue('barracks_burned')]#! [Get
 #montenegrin_raiding.2
 montenegrin_raiding.2.t: "การโต้กลับของออตโตมัน"
 montenegrin_raiding.2.d: "ทหารจาก [SelectLocalization(SCOPE.sCountry('ottoman').IsValid, SCOPE.sCountry('ottoman').GetName, 'dyn_c_ottoman_empire')] มาถึงเพื่อก่อกวนผู้คนของเราและยุติการปล้นสะดมของเรา"
-montenegrin_raiding.2.f: ""จู่โจมโดยตรง ลูกชาย ไม่ต้องกลัว ไม่หยุดยั้ง นั่นเป็นวิธีเดียวที่จะหยุดพวกมัน" \n\n"ตรงเข้าไปในปืนใหญ่ของพวกมัน? ด้วยความเคารพ ท่านเชฟ มันจะดีกว่าถ้าล่อพวกมันเข้ามาในยอดเขา แล้วเซโรวิชจะลอบผ่านช่องเขาและปล้นขบวนสัมภาระของพวกมัน" \n\n"ไม่ พวกมันจะปล้นทุกอารามและฟาร์มที่ขวางหน้า พระเจ้าอาจอภัยให้เจ้าที่ปล่อยให้เรื่องนั้นเกิดขึ้น แต่ข้าไม่" \n\n"ท่านเชฟ ท่านอยากให้แผ่นดินหรือผู้คนหลั่งเลือดมากกว่ากัน?"" #\n\n–บทสนทนาระหว่างนายพลมอนเตเนโกรสองคน"
+montenegrin_raiding.2.f: ""จู่โจมโดยตรง ลูกชาย ไม่ต้องกลัว ไม่หยุดยั้ง นั่นเป็นวิธีเดียวที่จะหยุดพวกมัน" \n\n"ตรงเข้าไปในปืนใหญ่ของพวกมัน? ด้วยความเคารพ ท่านเชฟ มันจะดีกว่าถ้าล่อพวกมันเข้ามาในยอดเขา แล้วเซโรวิชจะลอบผ่านช่องเขาและปล้นขบวนสัมภาระของพวกมัน" \n\n"ไม่ พวกมันจะปล้นทุกอารามและฟาร์มที่ขวางหน้า พระเจ้าอาจอภัยให้เจ้าที่ปล่อยให้เรื่องนั้นเกิดขึ้น แต่ข้าไม่" \n\n"ท่านเชฟ ท่านอยากให้แผ่นดินหรือผู้คนหลั่งเลือดมากกว่ากัน?"" #\n\n–Conversation between two Montenegrin Generals.
 montenegrin_raiding.2.a: "เผชิญหน้าพวกมันโดยตรง"
 montenegrin_raiding.2.b: "ใช้ผืนดินให้เป็นประโยชน์"
 montenegrin_raiding.2.c: "สิ้นหวังแล้ว! ยอมจำนนต่อราชสำนักออตโตมัน"
@@ -225,7 +224,7 @@ no_more_raids_for_a_while: "[SelectLocalization(SCOPE.sCountry('ottoman').IsVali
 mon_state_formation.2.t: "การเยือนรัสเซีย"
 mon_state_formation.2.d: "หลังจากรอวีซ่านานพอสมควร [ROOT.GetCountry.GetRuler.GetFullName] ก็ได้รับอนุญาตให้เยือนมอสโก ที่ซึ่ง [ROOT.GetCountry.GetRuler.GetSheHe] สามารถรวบรวมความเห็นใจต่ออุดมการณ์ของเราได้"
 #Russian Envoy Ozeretskovsky, report to St Petersburg. pg 202 Realm of the Black Mountain
-mon_state_formation.2.f: ""วุฒิสมาชิก, กัปตัน, Gvardija, Perjanici, ทั้งหมดรอการพยักหน้าของ [ROOT.GetCountry.GetRuler.GetHerHis] ข้าไม่เชื่อว่าจะมีประเทศอื่นใดในโลกที่คำสั่งของผู้ปกครองจะถูกปฏิบัติตามอย่างแม่นยำและรวดเร็วเช่นนี้ ตั้งแต่ระดับต่ำสุดไปจนถึงสูงสุด" \n\n–ทูตรัสเซีย Ozeretskovsky, รายงานไปยังเซนต์ปีเตอร์สเบิร์ก \n\n"ข้าได้ยินมาว่า เป็นนักบวชที่ไม่ค่อยเหมือนนักบวชเท่าไหร่" \n"ข้าชื่นชม [ROOT.GetCountry.GetRuler.GetHerHim] ไม่มีบิชอปคนไหนที่มีเพลงดาบที่ยอดเยี่ยมกว่านี้อีกแล้ว" \n"ใช่ เหล่าสตรีที่โรงเตี๊ยมก็พูดเช่นนั้น"" #\n\n\–ข่าวลือในถนนมอสโก"
+mon_state_formation.2.f: ""วุฒิสมาชิก, กัปตัน, Gvardija, Perjanici, ทั้งหมดรอการพยักหน้าของ [ROOT.GetCountry.GetRuler.GetHerHis] ข้าไม่เชื่อว่าจะมีประเทศอื่นใดในโลกที่คำสั่งของผู้ปกครองจะถูกปฏิบัติตามอย่างแม่นยำและรวดเร็วเช่นนี้ ตั้งแต่ระดับต่ำสุดไปจนถึงสูงสุด" \n\n–ทูตรัสเซีย Ozeretskovsky, รายงานไปยังเซนต์ปีเตอร์สเบิร์ก \n\n"ข้าได้ยินมาว่า เป็นนักบวชที่ไม่ค่อยเหมือนนักบวชเท่าไหร่" \n"ข้าชื่นชม [ROOT.GetCountry.GetRuler.GetHerHim] ไม่มีบิชอปคนไหนที่มีเพลงดาบที่ยอดเยี่ยมกว่านี้อีกแล้ว" \n"ใช่ เหล่าสตรีที่โรงเตี๊ยมก็พูดเช่นนั้น"" #\n\n\–Moscow street gossip
 mon_state_formation.2.a: "ภารกิจทางการทูตล้วน ๆ"
 mon_state_formation.2.b: "อย่างน้อยก็ไปเยือนเซนต์บาซิล"
 
@@ -247,7 +246,6 @@ raiding_income_greater_tt: "รายได้ของเราจาก [conce
 
  notification_je_mon_austria_alliance_fail_name: "[SelectLocalization(SCOPE.sCountry('austria').IsValid, SCOPE.sCountry('austria').GetName, 'AUS')] ถอนข้อเสนอ"
  notification_je_mon_austria_alliance_fail_desc: "หลังจากเหตุการณ์ล่าสุด [SelectLocalization(SCOPE.sCountry('austria').IsValid, SCOPE.sCountry('austria').GetNameNoFlag, 'AUS')] ไม่เต็มใจที่จะพิจารณาคืนท่าเรือของเราให้เราอีกต่อไป"
- notification_je_mon_austria_alliance_fail_tooltip: "#header $notification_je_mon_austria_alliance_fail_name$#!\n$TOOLTIP_DELIMITER$\n$notification_je_mon_austria_alliance_fail_desc$"
 
 #Austria hands back coast event
 mon_state_formation.4.t: "ชายฝั่งมอนเตเนโกร"
@@ -312,7 +310,7 @@ mon_state_formation.8.c: "แต่งงานกับดารินกา �
 
 mon_state_formation.9.t: "การสร้างบิลยาร์ดา (Biljarda)"
 mon_state_formation.9.d: "[ROOT.GetCountry.GetRuler.GetFullName] ได้สั่งให้ก่อสร้างที่พักอาศัยขนาด 25 ห้อง พร้อมด้วยหอคอยป้องกันทรงกลม เหล่าปรมาจารย์ผู้สร้างต้องการทราบว่าจะเน้นสิ่งใดในการตกแต่งพระราชวัง"
-mon_state_formation.9.f: ""บนโขดหิน เหนือคอนแวนต์ทันที มีหอคอยทรงกลม เจาะช่องยิงปืน แต่ไม่มีปืนใหญ่ บนนั้นข้านับศีรษะของชาวเติร์กได้ยี่สิบหัว ปักอยู่บนเสา รอบเชิงเทิน ถ้วยรางวัลแห่งชัยชนะของมอนเตเนโกร... ช่างเป็นภาพที่แปลกประหลาดในดินแดนคริสเตียน และในบริเวณใกล้เคียงกับคอนแวนต์และพระราชวังของบิชอป"\n\n–จอห์น การ์ดเนอร์ วิลคินสัน, ผู้มาเยือนมอนเตเนโกร"
+mon_state_formation.9.f: ""บนโขดหิน เหนือคอนแวนต์ทันที มีหอคอยทรงกลม เจาะช่องยิงปืน แต่ไม่มีปืนใหญ่ บนนั้นข้านับศีรษะของชาวเติร์กได้ยี่สิบหัว ปักอยู่บนเสา รอบเชิงเทิน ถ้วยรางวัลแห่งชัยชนะของมอนเตเนโกร... ช่างเป็นภาพที่แปลกประหลาดในดินแดนคริสเตียน และในบริเวณใกล้เคียงกับคอนแวนต์และพระราชวังของบิชอป"\n\n–จอห์น การ์ดเนอร์ วิลคินสัน, ผู้มาเยือนมอนเตเนโกร" #–John Gardner Wilkinson, visitor to Montenegro"
 mon_state_formation.9.a: "ให้ชายฉกรรจ์บางคนแบกโต๊ะบิลเลียดขึ้นมาจากทะเล"
 mon_state_formation.9.b: "อวยพรโบสถ์ด้วยชิ้นส่วนกะโหลกของนักบุญฮาราลัมโบส"
 mon_state_formation.9.c: "ทำไมถึงปักหัวไว้แค่บนหอคอย? เอาไปไว้ในทุกห้องเลย!"
@@ -354,7 +352,7 @@ mon_state_formation.13.c: "สร้างปืนจำนวนมาก"
 
 
 je_tur_raided: "ภูผาที่ไม่เชื่อฟัง"
-je_tur_raided_reason: "ชาวมอนเตเนโกรเชื่อว่าตนเองเป็นรัฐอิสระ ทั้งที่จริง ๆ แล้วพวกเขาเป็นอาณาเขตในปกครองของเราที่ได้รับเอกสิทธิ์ในการปกครองตนเองในระดับหนึ่งเพื่อที่จะได้มีเสรีภาพในการนับถือศาสนา เราอดทนกับพวกเขามานานเกินไปแล้ว พวกเขาฆ่าคนเก็บภาษีของเราและทำร้ายประชาชนของเรา \n\nหากเราจัดการพวกเขาด้วยคมดาบ มันจะเป็นการส่งสารไปยังกบฏอื่น ๆ ในดินแดนของเรา อย่างไรก็ตาม เราต้องระมัดระวัง เกรงว่ามหาอำนาจจะเข้ามาเกี่ยวข้อง และ [SelectLocalization(SCOPE.sCountry('montenegro').IsValid, SCOPE.sCountry('montenegro').GetNameNoFlag, 'MON')] เล็ก ๆ นี้จะกลายเป็นไม้ขีดไฟที่จุดชนวนดินปืนของยุโรป \n\n#v การปล้นสะดม:#! \n[Concept('concept_state', '$concept_states$')] ที่ถูกปล้นสะดมจะได้รับบทลงโทษต่อ [concept_taxes] และผลกระทบที่เลวร้ายยิ่งกว่าจาก [concept_turmoil]"
+je_tur_raided_reason: "ชาวมอนเตเนโกรหลงเชื่อว่าตนเป็นรัฐเอกราช ทั้งที่ความจริงแล้วพวกเขาเป็นรัฐในอาณัติของเราที่ได้รับอำนาจปกครองตนเองในระดับหนึ่งเพื่อประกอบศาสนกิจอย่างเสรี พวกเขาได้รับการผ่อนปรนมานานเกินไปแล้ว ทั้งสังหารเจ้าหน้าที่เก็บภาษีและทำร้ายราษฎรของเรา \n\nหากเรานำกำลังเข้าปราบปรามด้วยคมดาบ ย่อมเป็นการส่งสัญญาณเตือนไปยังกบฏกลุ่มอื่นในดินแดนของเรา ทว่าเราต้องดำเนินการด้วยความระมัดระวัง เกรงว่าบรรดามหาอำนาจจะเข้ามาแทรกแซง และ [SelectLocalization(SCOPE.sCountry('montenegro').IsValid, SCOPE.sCountry('montenegro').GetNameNoFlag, 'MON')] อันน้อยนิดอาจกลายเป็นประกายไฟที่จุดชนวนดินปืนแห่งยุโรป \n\n#v การปล้นสะดม:#! \n[Concept('concept_state', '$concept_states|q$')]ที่ถูกปล้นสะดมจะได้รับบทลงโทษต่อ[concept_taxes]และได้รับผลกระทบจาก[concept_turmoil]ที่รุนแรงยิ่งขึ้น"
 je_tur_raided_target: "[SelectLocalization(SCOPE.sCountry('montenegro').IsValid, SCOPE.sCountry('montenegro').GetNameNoFlag, 'MON')] กำลังปล้นสะดม [GetGlobalVariable('mon_raid_state').GetState.GetName]!"
 je_tur_raided_no_target: "ชาวมอนเตเนโกรหยุดการปล้นสะดมแล้ว สำหรับตอนนี้..."
 je_montenegrin_tur_raid_back: "เปิดฉากโต้กลับ"

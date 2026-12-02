@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
 #Japan Single-Fire Events
 
@@ -55,11 +55,11 @@ modifier_arson_measure_lenient_ig: "มาตรการลอบวางเ�
 je_colonize_korea: "รัฐบาลแห่งโชเซน"
 je_colonize_korea_reason: "#italic "อุตสาหกรรมและพาณิชยกรรมจะเห็นการพัฒนาที่เด่นชัดภายใต้การปกครองที่ดีและสันติภาพ เรามั่นใจอย่างยิ่งว่าสันติภาพในเอเชียตะวันออกจะมีรากฐานที่แข็งแกร่งกว่าที่เคยเป็นมาด้วยเหตุนี้"\n— บันทึกของจักรพรรดิเมจิ, เล่ม 12#!\n\nถึงเวลาแล้วที่จะจัดตั้งการแสดงตนอย่างถาวรในคาบสมุทรเกาหลี เมื่อนั้นเราจึงจะสามารถรับประกันความเจริญรุ่งเรืองและความปลอดภัยในอนาคตของ [JournalEntry.GetCountry.GetName] และทั้งหมดของ [GetGeographicRegion('geographic_region_east_asia').GetName] เพื่อควบคุมความปลอดภัยอย่างเหมาะสม เราต้องกำกับดูแลการพัฒนาของ [GetGeographicRegion('geographic_region_korea').GetName] และไม่หวั่นไหวในความทะยานอยากของเรา"
 je_colonize_korea_is_owned_by_tt: "ถูกครอบครองโดย [JournalEntry.GetCountry.GetName]"
-je_colonize_korea_culture_percent_seoul_tt: "[Concept('concept_pop','$concept_population$')|l] ชาว [GetCulture('japanese').GetName] ของ $STATE_SEOUL$ มีค่ามากกว่าหรือเท่ากับ #bold [GetPlayer.MakeScope.ScriptValue('je_colonize_korea_state_japanese_culture_min')|0%]#!"
-je_colonize_korea_culture_percent_busan_tt: "[Concept('concept_pop','$concept_population$')|l] ชาว [GetCulture('japanese').GetName] ของ $STATE_BUSAN$ มีค่ามากกว่าหรือเท่ากับ #bold [GetPlayer.MakeScope.ScriptValue('je_colonize_korea_state_japanese_culture_min')|0%]#!"
-je_colonize_korea_culture_percent_yangho_tt: "[Concept('concept_pop','$concept_population$')|l] ชาว [GetCulture('japanese').GetName] ของ $STATE_YANGHO$ มีค่ามากกว่าหรือเท่ากับ #bold [GetPlayer.MakeScope.ScriptValue('je_colonize_korea_state_japanese_culture_min')|0%]#!"
-je_colonize_korea_culture_percent_sariwon_tt: "[Concept('concept_pop','$concept_population$')|l] ชาว [GetCulture('japanese').GetName] ของ $STATE_SARIWON$ มีค่ามากกว่าหรือเท่ากับ #bold [GetPlayer.MakeScope.ScriptValue('je_colonize_korea_state_japanese_culture_min')|0%]#!"
-je_colonize_korea_culture_percent_pyongyang_tt: "[Concept('concept_pop','$concept_population$')|l] ชาว [GetCulture('japanese').GetName] ของ $STATE_PYONGYANG$ มีค่ามากกว่าหรือเท่ากับ #bold [GetPlayer.MakeScope.ScriptValue('je_colonize_korea_state_japanese_culture_min')|0%]#!"
+je_colonize_korea_culture_percent_seoul_tt: "[Concept('concept_pop','$concept_population|q$')|l] ชาว [GetCulture('japanese').GetName] ใน $STATE_SEOUL$ มีสัดส่วนมากกว่าหรือเท่ากับ #bold [GetPlayer.MakeScope.ScriptValue('je_colonize_korea_state_japanese_culture_min')|0%]#!"
+je_colonize_korea_culture_percent_busan_tt: "[Concept('concept_pop','$concept_population|q$')|l] ชาว [GetCulture('japanese').GetName] ใน $STATE_BUSAN$ มีสัดส่วนมากกว่าหรือเท่ากับ #bold [GetPlayer.MakeScope.ScriptValue('je_colonize_korea_state_japanese_culture_min')|0%]#!"
+je_colonize_korea_culture_percent_yangho_tt: "[Concept('concept_pop','$concept_population|q$')|l] ชาว [GetCulture('japanese').GetName] ใน $STATE_YANGHO$ มีสัดส่วนมากกว่าหรือเท่ากับ #bold [GetPlayer.MakeScope.ScriptValue('je_colonize_korea_state_japanese_culture_min')|0%]#!"
+je_colonize_korea_culture_percent_sariwon_tt: "[Concept('concept_pop','$concept_population|q$')|l] ชาว [GetCulture('japanese').GetName] ใน $STATE_SARIWON$ มีสัดส่วนมากกว่าหรือเท่ากับ #bold [GetPlayer.MakeScope.ScriptValue('je_colonize_korea_state_japanese_culture_min')|0%]#!"
+je_colonize_korea_culture_percent_pyongyang_tt: "[Concept('concept_pop','$concept_population|q$')|l] ชาว [GetCulture('japanese').GetName] ใน $STATE_PYONGYANG$ มีสัดส่วนมากกว่าหรือเท่ากับ #bold [GetPlayer.MakeScope.ScriptValue('je_colonize_korea_state_japanese_culture_min')|0%]#!"
 je_colonize_korea_fail_tt: "#bold [GetGeographicRegion('geographic_region_korea').GetName]#! ไม่อยู่ภายใต้การควบคุมของ [ROOT.GetCountry.GetAdjective] อีกต่อไป"
 
 korea_colinzation_2b_executive_tt: "[concept_executive] ได้รับ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],modifier_peninsula_control_loyal_prominence_tt $modifier_peninsula_control_loyal_prominence$#! เป็นเวลา #v [GetPlayer.MakeScope.ScriptValue('display_moderately_long_modifier_time')]#! ปี"
@@ -91,9 +91,10 @@ modifier_peninsula_control_prestige_loss: "การควบคุมที่�
 modifier_peninsula_control_loyal_prominence_loss: "ความเสื่อมถอยของความโดดเด่น"
 modifier_peninsula_control_approval_pol_str_loss: "อิทธิพลที่เสื่อมถอย"
 
-JE_COLONIZE_KOREA_STATES_HEADER: "[Concept('concept_state', '$concept_states$')] ที่เหลืออยู่:"
+JE_COLONIZE_KOREA_STATES_HEADER: "[Concept('concept_state', '$concept_states|q$')] ที่เหลือ:"
 JE_COLONIZE_KOREA_STATES_TT: "$JE_COLONIZE_KOREA_STATES_HEADER$\n[GetScriptedGui('je_colonize_korea_states_sgui').ExecuteTooltip(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
 JE_COLONIZE_KOREA_STATES_LIST_ENTRY_OWNED_STATE: "[THIS.GetState.GetCustom('colonize_korea_state_owned_by_japan')] $je_colonize_korea_is_owned_by_tt$"
 JE_COLONIZE_KOREA_STATES_LIST_ENTRY_INCORPORATED_STATE: "[THIS.GetState.GetCustom('colonize_korea_state_is_incorporated')] $TRIGGER_IS_INCORPORATED$"
 JE_COLONIZE_KOREA_STATES_LIST_ENTRY_TURMOIL: "[THIS.GetState.GetCustom('colonize_korea_state_turmoil')] ความไม่สงบต่ำกว่า [THIS.ScriptValue('je_colonize_korea_state_turmoil_max')|v%1] ([THIS.GetState.CalcTurmoil|v%1])"
 JE_COLONIZE_KOREA_STATES_LIST_ENTRY_CULTURE: "[THIS.GetState.GetCustom('colonize_korea_state_is_assimilated')] [THIS.ScriptValue('je_colonize_korea_state_japanese_culture_min')|v%1] [GetCulture('japanese').GetName] [concept_culture] ([THIS.ScriptValue('japanese_culture_fraction')|v%1])"
+JE_COLONIZE_KOREA_STATES_LIST_ENTRY_COMPLETE: "$checkbox_ticked$ [THIS.GetState.GetName] มีคุณสมบัติครบถ้วนตามเงื่อนไขบันทึกเหตุการณ์ทั้งหมดแล้ว"

@@ -1,18 +1,18 @@
-﻿l_english: 
+﻿l_english:
 edo_system: "ระบบชนชั้นทางสังคมแห่งเอโดะ"
 
 # Edo Social Classes
-strata_samurai_high: "ซามูไรชั้นสูง"
+strata_samurai_high: "ซามูไรชั้นสูง" # High-Class Samurai
 strata_samurai_high_desc: "กลุ่มนักรบชนชั้นนำระดับสูง เช่น ไดเมียวและข้าราชบริพารอาวุโส ชนชั้นสูงของกลุ่มซามูไรนี้ได้ผูกขาดตำแหน่งสำคัญส่วนใหญ่ในราชการ และเสวยสุขกับเกียรติยศชื่อเสียงที่สืบทอดทางสายเลือด"
-strata_samurai_low: "ซามูไรชั้นล่าง"
+strata_samurai_low: "ซามูไรชั้นล่าง" # Low-Class Samurai
 strata_samurai_low_desc: "นักรบและข้าราชบริพารระดับล่าง เช่น โกะเคนินและอาชิกะรุ ซึ่งทำหน้าที่เป็นกำลังพลด้านการบริหารและการทหารภายใต้ชนชั้นนำซามูไร"
-strata_religious: "จิชา"
+strata_religious: "จิชา" # Priests
 strata_religious_desc: "คณะนักบวชประจำศาลเจ้าและวัดวาอารามที่จัดตั้งผ่านสถาบันศาสนาและอยู่ภายใต้การควบคุมของเจ้าหน้าที่ แม้พวกเขาจะมีอิทธิพลต่อชีวิตความเป็นอยู่ของคนในท้องถิ่น การศึกษา และพิธีกรรมทางศาสนา ทว่าพวกเขาก็ดำรงอยู่ภายนอกระบบชนชั้นที่กฎหมายกำหนดไว้ในระดับหนึ่ง"
-strata_commoners_peasants: "เฮียกุโช"
+strata_commoners_peasants: "เฮียกุโช" # Peasants
 strata_commoners_peasants_desc: "กลุ่มย่อยของชนชั้นสามัญชน ชาวนาถือเป็นชนชั้นทางสังคมที่มีจำนวนมากที่สุดในญี่ปุ่น สมาชิกของชนชั้นชาวนาจะถูกลงทะเบียนไว้ตามหมู่บ้านต่าง ๆ และมีพันธกิจในท้องถิ่นรวมถึงการเสียภาษี พวกเขาถูกกำหนดขึ้นด้วยการลงทะเบียนทะเบียนราษฎร์—มิใช่โดยอาชีพ—และรวมถึงช่างฝีมือและพ่อค้าในชนบทตลอดจนเกษตรกรด้วย"
-strata_commoners_townspeople: "โจนิน"
+strata_commoners_townspeople: "โจนิน" # Townspeople
 strata_commoners_townspeople_desc: "A subdivision of the commoner class, the townspeople are the main inhabitants of Japan's urban centers. Members of the townspeople class are registered through town institutions and are traditionally associated with crafts and commerce. While they can accumulate significant wealth and influence, their social mobility is retarded by their non-warrior status."
-strata_outcastes: "เอตะ-ฮินิน"
+strata_outcastes: "เอตะ-ฮินิน" # Outcastes Eta, Hinin, etc.
 strata_outcastes_desc: "กลุ่มเอตะและฮินินคือชนชั้นต่ำสุดในสังคมญี่ปุ่น พวกเขาถูกกีดกันและเลือกปฏิบัติอย่างรุนแรง และมักถูกเชื่อมโยงกับอาชีพที่ 'ไม่สะอาดบริสุทธิ์' เช่น การสัปเหร่อขุดหลุมศพ การขอทาน และการแสดงตามท้องถนน"
 
 # Edo Social System Laws
@@ -27,8 +27,9 @@ law_lax_edo_system_desc: "ตำแหน่งและบทบาทหน้
 
 # Tenpo Crisis
 je_tenpo_crisis: "วิกฤตการณ์เทนโป"
-je_tenpo_crisis_reason: "เมื่อประกาศใช้ในปี ค.ศ. 1830 ยุคเทนโป หรือยุค 'การคุ้มครองจากสรวงสวรรค์' ในช่วงแรกนั้นดูจะสมกับชื่ออันเป็นมงคลของมัน อย่างไรก็ตาม สภาพอากาศที่ย่ำแย่บน [GetGeographicRegion('geographic_region_honshu').GetName] ในไม่ช้าก็นำไปสู่ราคาข้าวที่พุ่งสูงขึ้นและทุพภิกขภัยทั่วประเทศ ในขณะที่ความมั่งคั่งและอิทธิพลที่เพิ่มขึ้นของ [GetInterestGroupVariant('ig_petty_bourgeoisie',GetPlayer).GetName] กำลังคุกคามระเบียบเดิมของ [GetInterestGroupVariant('ig_armed_forces',GetPlayer).GetName]\n\nในขณะเดียวกัน ณ เส้นขอบฟ้า บรรดา [Concept('concept_great_power','$concept_great_powers$')] ตะวันตกกำลังฮึกเหิมมากขึ้นเรื่อย ๆ และเรือสินค้ากับเรือปืนของพวกเขาก็ขยับเข้ามาใกล้ชายฝั่งของเราทุกที\n\nเพื่อพยายามแก้ไขปัญหาเหล่านี้ บรรดาผู้มีชื่อเสียงที่มีแนวคิดปฏิรูปจึงได้ร่างวิสัยทัศน์ของตนเสนอต่อรัฐบาลบาคุฟุ\n\n#tooltippable;tooltip:tenpo_reformer_tt #b วาระของฝ่ายปฏิรูป#!#!:\n• [SCOPE.GetRootScope.GetCountry.GetCustom('tenpo_checkbox_edo_system_lax')] [ROOT.GetCountry.GetNameNoFlag] ได้ประกาศใช้ [GetLawType('law_lax_edo_system').GetName]\n• [SCOPE.GetRootScope.GetCountry.GetCustom('tenpo_checkbox_bureaucrats')] [ROOT.GetCountry.GetNameNoFlag] ต้อง #b ไม่#! ประกาศใช้ [GetLawType('law_hereditary_bureaucrats').GetName]\n• [SCOPE.GetRootScope.GetCountry.GetCustom('tenpo_checkbox_urbanization')] [ROOT.GetCountry.GetNameNoFlag] มี [Concept('concept_state', '$concept_states$')] ระดับ #v 3#! ขึ้นไป ที่มี [GetBuildingType('building_urban_center').GetName] อย่างน้อย #v 3#! แห่ง\n• [SCOPE.GetRootScope.GetCountry.GetCustom('tenpo_checkbox_clout')] [concept_clout] ของ [concept_interest_group] [GetInterestGroupVariant('ig_petty_bourgeoisie',GetPlayer).GetName] มีค่าตั้งแต่วันที่ #v 10#! ขึ้นไป\n#tooltippable;tooltip:tenpo_hardliner_tt #b วาระของฝ่ายสายแข็ง#!#!:\n• [SCOPE.GetRootScope.GetCountry.GetCustom('tenpo_checkbox_edo_system_strict')] [ROOT.GetCountry.GetNameNoFlag] ได้ประกาศใช้ [GetLawType('law_strict_edo_system').GetName]\n• [SCOPE.GetRootScope.GetCountry.GetCustom('tenpo_checkbox_social_control')] [ROOT.GetCountry.GetNameNoFlag] ได้ประกาศใช้ [GetLawType('law_shinsengumi').GetName]\n• [SCOPE.GetRootScope.GetCountry.GetCustom('tenpo_checkbox_rural')] [ROOT.GetCountry.GetNameNoFlag] มีระดับของ [GetBuildingType('building_rice_farm').GetName] รวมกันเป็นจำนวน #v 40#!\n• [SCOPE.GetRootScope.GetCountry.GetCustom('tenpo_checkbox_pb_marginalized')] [concept_interest_group] [GetInterestGroupVariant('ig_petty_bourgeoisie',GetPlayer).GetName] อยู่ในสถานะ [concept_marginalized]\n#tooltippable;tooltip:tenpo_shared_tt #b วาระร่วมกัน#!#!:\n• [SCOPE.GetRootScope.GetCountry.GetCustom('tenpo_checkbox_famine')] #b ไม่มี#! [concept_homeland] [concept_state] ของชาว [GetCulture('japanese').GetName] ที่อยู่ในครอบครองที่กำลังประสบภาวะ [concept_famine]\n• [SCOPE.GetRootScope.GetCountry.GetCustom('tenpo_checkbox_gdp')] [ROOT.GetCountry.GetNameNoFlag] มี [Concept('concept_gdp', '$concept_gdp_short$')] ตั้งแต่ @gdp!#v [Country.MakeScope.Var('tenpo_gdp_goal').GetValue|k0]#! ขึ้นไป\n• [SCOPE.GetRootScope.GetCountry.GetCustom('tenpo_checkbox_army_size')] [concept_power_projection] ของกองทัพ [ROOT.GetCountry.GetAdjectiveNoFlag] มีค่ามากกว่า #v 500#!\n• [SCOPE.GetRootScope.GetCountry.GetCustom('tenpo_checkbox_naval_size')] เรามีระดับของ [GetBuildingType('building_naval_fortification').GetName] ตั้งแต่ #v 10#! ขึ้นไปใน [Concept('concept_state', '$concept_states$')] ที่เราครอบครอง"
+je_tenpo_crisis_reason: "รัชศกเท็มโป หรือยุค 'การพิทักษ์แห่งสวรรค์' ที่ประกาศใช้ในปี ค.ศ. 1830 นั้น ในช่วงแรกก็สมดังนามอันเป็นมงคล ทว่าสภาพอากาศอันเลวร้ายบน [GetGeographicRegion('geographic_region_honshu').GetName] กลับส่งผลให้ราคาข้าวพุ่งสูงขึ้นและเกิดทุพภิกขภัยทั่วประเทศในเวลาต่อมา ขณะที่ความมั่งคั่งและอิทธิพลที่เพิ่มพูนขึ้นของ [GetInterestGroupVariant('ig_petty_bourgeoisie',GetPlayer).GetName] กำลังคุกคามระเบียบเดิมของ [GetInterestGroupVariant('ig_armed_forces',GetPlayer).GetName]\n\nในขณะเดียวกัน ณ เส้นขอบฟ้า เหล่า [Concept('concept_great_power','$concept_great_powers|q$')] ตะวันตกต่างก็เหิมเกริมขึ้นทุกขณะ ทั้งเรือสินค้าและเรือปืนของพวกเขาก็แล่นเข้ามาใกล้ชายฝั่งของเราขึ้นเรื่อยๆ\n\nด้วยเหตุนี้ เหล่าขุนนางผู้มีหัวคิดปฏิรูปจึงได้ร่างวิสัยทัศน์เพื่อแก้ไขปัญหาเหล่านี้เสนอต่อรัฐบาลบาคุฟุ\n\n#tooltippable;tooltip:tenpo_reformer_tt #b วาระของฝ่ายปฏิรูป#!#!:\n• [SCOPE.GetRootScope.GetCountry.GetCustom('tenpo_checkbox_edo_system_lax')] [ROOT.GetCountry.GetNameNoFlag] ได้บังคับใช้กฎหมาย [GetLawType('law_lax_edo_system').GetName]\n• [SCOPE.GetRootScope.GetCountry.GetCustom('tenpo_checkbox_bureaucrats')] [ROOT.GetCountry.GetNameNoFlag] #b มิได้#! บังคับใช้กฎหมาย [GetLawType('law_hereditary_bureaucrats').GetName]\n• [SCOPE.GetRootScope.GetCountry.GetCustom('tenpo_checkbox_urbanization')] [ROOT.GetCountry.GetNameNoFlag] มี [Concept('concept_state', '$concept_states|q$')] จำนวน #v 3#! แห่งที่มี [GetBuildingType('building_urban_center').GetName] ระดับ #v 3#!\n• [SCOPE.GetRootScope.GetCountry.GetCustom('tenpo_checkbox_clout')] [concept_clout] ของ [concept_interest_group] [GetInterestGroupVariant('ig_petty_bourgeoisie',GetPlayer).GetName] อยู่ที่ #v 10#! หรือสูงกว่า\n#tooltippable;tooltip:tenpo_hardliner_tt #b วาระของฝ่ายอนุรักษนิยมสายแข็ง#!#!:\n• [SCOPE.GetRootScope.GetCountry.GetCustom('tenpo_checkbox_edo_system_strict')] [ROOT.GetCountry.GetNameNoFlag] ได้บังคับใช้กฎหมาย [GetLawType('law_strict_edo_system').GetName]\n• [SCOPE.GetRootScope.GetCountry.GetCustom('tenpo_checkbox_social_control')] [ROOT.GetCountry.GetNameNoFlag] ได้บังคับใช้กฎหมาย [GetLawType('law_shinsengumi').GetName]\n• [SCOPE.GetRootScope.GetCountry.GetCustom('tenpo_checkbox_rural')] [ROOT.GetCountry.GetNameNoFlag] มี [GetBuildingType('building_rice_farm').GetName] จำนวน #v 40#! ระดับ\n• [SCOPE.GetRootScope.GetCountry.GetCustom('tenpo_checkbox_pb_marginalized')] [concept_interest_group] [GetInterestGroupVariant('ig_petty_bourgeoisie',GetPlayer).GetName] อยู่ในสถานะ [concept_marginalized]\n#tooltippable;tooltip:tenpo_shared_tt #b วาระร่วม#!#!:\n• [SCOPE.GetRootScope.GetCountry.GetCustom('tenpo_checkbox_famine')] #b ไม่มี#! [concept_state] ที่เป็น [concept_homeland] ของชาว [GetCulture('japanese').GetName] ในครอบครองใดกำลังเผชิญกับ [concept_famine]\n• [SCOPE.GetRootScope.GetCountry.GetCustom('tenpo_checkbox_gdp')] [ROOT.GetCountry.GetNameNoFlag] มี [Concept('concept_gdp', '$concept_gdp_short|q$')] อยู่ที่ @gdp!#v [Country.MakeScope.Var('tenpo_gdp_goal').GetValue|k0]#! หรือสูงกว่า\n• [SCOPE.GetRootScope.GetCountry.GetCustom('tenpo_checkbox_army_size')] [concept_power_projection] ของกองทัพบกแห่ง [ROOT.GetCountry.GetAdjectiveNoFlag] มากกว่า #v 500#!\n• [SCOPE.GetRootScope.GetCountry.GetCustom('tenpo_checkbox_naval_size')] เรามี [GetBuildingType('building_naval_fortification').GetName] จำนวน #v 10#! ระดับขึ้นไปใน [Concept('concept_state', '$concept_states|q$')] ที่ครอบครอง"
 je_tenpo_crisis_complete_header: "จะเสร็จสิ้นด้วยการปฏิรูปเทนโปที่ประสบความสำเร็จหาก:\n"
+je_tenpo_crisis_complete_conclusion_desc: "$concept_journal_entry$ สิ้นสุดลงด้วยการปฏิรูปเท็มโปที่ #b ประสบความสำเร็จ#!"
 je_tenpo_crisis_failure_header: "จะเสร็จสิ้นด้วยความล้มเหลวของการปฏิรูปเทนโปหาก:\n"
 je_tenpo_crisis_success_tt: "เราได้ทำเป้าหมายวาระสำเร็จอย่างน้อย #v 8#! ข้อ"
 je_tenpo_crisis_success_2_tt: "รางวัลจะเปลี่ยนไปตามจำนวนเป้าหมาย #tooltippable;tooltip:tenpo_shared_tt #b ร่วมกัน#!#!, #tooltippable;tooltip:tenpo_reformer_tt #b ฝ่ายปฏิรูป#!#! หรือ #tooltippable;tooltip:tenpo_hardliner_tt #b ฝ่ายสายแข็ง#!#! ที่ทำสำเร็จ"
@@ -51,10 +52,9 @@ button_je_tenpo_frugal_ordinance: "ออกกฤษฎีกาประหย
 button_je_tenpo_frugal_ordinance_desc: "ความเสื่อมทรามฟุ่มเฟือยที่เพิ่มขึ้นของ [GetInterestGroupVariant('ig_petty_bourgeoisie',GetPlayer).GetName] ในเขตเมืองกำลังสั่นคลอนความมั่นคงในอำนาจปกครองของเรา บัดนี้พวกเขาเริ่มทำตัวเกินฐานะและโอ้อวดความมั่งคั่งให้ทุกคนเห็น\n\nเราต้องเตือนสติพวกเขาถึงบทบาทหน้าที่ในสังคม โดยการกำหนดข้อจำกัดทางกฎหมายเพิ่มเติมเกี่ยวกับสินค้าฟุ่มเฟือย ความบันเทิง และวรรณกรรม"
 
 button_je_tenpo_confiscate_land: "ออกคำสั่งริบที่ดินเอโดะ-โอซาก้า"
-button_je_tenpo_confiscate_land_desc: "พื้นที่ภายในรัศมี 10 #italic #tooltippable;tooltip:glossary_ri ริ#!#! ของเอโดะและโอซาก้าแสดงถึงความสับสนอลหม่านของที่ดินที่ถือครองโดยเท็นเรียว, ไดเมียว และฮาตาโมโตะ การขาดโครงสร้างการบริหารที่เป็นเอกภาพส่งผลกระทมอย่างร้ายแรงต่อการป้องกันประเทศและความสามารถของเราในการใช้ประโยชน์จากที่ดินอย่างเต็มศักยภาพ บรรดาโรจูจึงได้เสนอให้ริบและควบรวมที่ดินดังกล่าว\n\nผู้ถือครองที่ดินที่สูญเสียที่ทำกินจะได้รับที่ดินชดเชยในพื้นที่อื่นของญี่ปุ่น"
+button_je_tenpo_confiscate_land_desc: "พื้นที่ภายในรัศมี 10 [Glossary('glossary_ri','ri')] รอบเอโดะและโอซากานั้นประกอบไปด้วยที่ดินภายใต้การถือครองของเท็นเรียว ไดเมียว และฮาตาโมโตะปะปนกันอย่างซับซ้อน เนื่องจากการขาดโครงสร้างการบริหารที่เป็นเอกภาพได้ส่งผลกระทบร้ายแรงต่อการป้องกันประเทศและความสามารถในการใช้ประโยชน์จากผืนดินอย่างเต็มศักยภาพ โรจูคนสำคัญผู้หนึ่งจึงได้เสนอให้ยึดและรวมที่ดินเหล่านี้เข้าด้วยกัน\n\nผู้ถือครองที่ดินที่ได้รับผลกระทบจะได้รับที่ดินชดเชยในพื้นที่อื่นของญี่ปุ่น"
 modifier_consolidation_payments: "เงินชดเชยการควบรวมที่ดิน"
 modifier_consolidated_state_land: "พระราชบัญญัติควบรวมที่ดินรัศมี 10 ริ"
-glossary_ri: "#b #italic ริ#!#! คือหน่วยวัดดั้งเดิมที่หยิบยืมมาจากคำว่า #italic หลี่#! ของจีน\n\nระยะความยาวที่แน่นอนของริมีการเปลี่ยนแปลงไปตามกาลเวลา ทว่าในช่วงปลายยุคเอโดะนั้น มีระยะเทียบเท่าโดยประมาณที่ 36 #italic โจ#! หรือ 3.9 กิโลเมตร"
 
 
 modifier_tenpo_crisis_ongoing: "ความจลาจลในยุคเทนโป"
@@ -64,8 +64,7 @@ tenpo_events.1.d: "ภายหลังเผชิญสภาพอากา�
 tenpo_events.1.f: "ผ้าทอของภรรยาเขาเคยขายได้ราคาดีในตลาด และในวันคืนที่ดีกว่านี้ เงินที่ได้ยังช่วยให้พวกเขาซื้อขนมกินได้เป็นครั้งคราว ทว่ายามนี้สิ่งนั้นกลับแลกข้าวสารได้เพียงสี่หรือห้าโก (gō) เท่านั้น หรืออาจไม่ถึงด้วยซ้ำ มันแทบไม่พอประทังชีวิตพวกเขาสำหรับหนึ่งวันเสียด้วยซ้ำ เขาคิด นับประสาอะไรกับหนึ่งสัปดาห์ตามที่ต้องการ—แม้จะเก็บใบไม้และวัชพืชมาประทังร่วมด้วยแล้วก็ตาม\n\nเขาเดินตามเส้นทางกลับบ้าน หยุดสบตาบ้านของเฒ่าโทระครู่หนึ่ง ไข้ทรพิษได้คร่าชีวิตลูกของเฒ่าไปแล้วสองคน—และหากข่าวลือเรื่องเสื้อกันฝนเป็นจริง ก็น่าจะคร่าชีวิตเพิ่มอีกในสัปดาห์ต่อๆ ไป เขากระชับถุงข้าวสารในมือแน่น สวดอ้อนวอนอย่างเงียบงันแล้วจากไป"
 tenpo_events.1.a: "โอ้ สวรรค์ โปรดคุ้มครองเราด้วย!"
 tenpo_events.1.tt_1: "[GetHarvestConditionType('torrential_rains').GetName]#r อันรุนแรง#! ได้พัดกระหน่ำ [GetGeographicRegion('geographic_region_honshu').GetName] ส่งผลให้ #b การเก็บเกี่ยวข้าว#! อันแสนสำคัญยิ่งของประเทศต้อง #r พังทลาย#! และทำให้ [concept_food_security] ของ [ROOT.GetCountry.GetAdjectiveNoFlag] เสื่อมถอยลงอย่างรุนแรง"
-tenpo_events.1.tt_2: "ทั่วทั้ง [GetGeographicRegion('geographic_region_honshu').GetName] บ้านเรือนของเจ้าหนี้เงินกู้และผู้ต้องสงสัยว่ากักตุนข้าวตกเป็นเป้าหมายของฝูงชนที่ก่อเหตุที่เรียกว่า #italic #tooltippable;tooltip:glossary_uchikowashi อูจิโคฮาชิ (uchikowashi)#!#! ส่งผลให้เกิด [concept_devastation] #r ทั่วทั้งประเทศ#"
-glossary_uchikowashi: "#b #italic อูจิโคฮาชิ (Uchikowashi)#!#! หมายถึง การกระทำของสาธารณชนในการทำลายทรัพย์สินของผู้ที่ถูกมองว่าไร้ศีลธรรม เช่น เจ้าหนี้เงินกู้ ผู้กักตุนข้าว และผู้ค้ากำไรเกินควร\n\nแม้การกระทำเหล่านี้มักจะเกิดขึ้นร่วมกับการปล้นสะดม แต่ในหลายกรณี ผู้ก่อเหตุอูจิโคฮาชิจะจงใจหลีกเลี่ยงการปล้นสะดม เพื่อแสดงให้เห็นถึงความชอบธรรมในการกระทำของตน"
+tenpo_events.1.tt_2: "ทั่วทั้ง [GetGeographicRegion('geographic_region_honshu').GetName] ที่พำนักของนายทุนเงินกู้และผู้ต้องสงสัยว่ากักตุนข้าวตกเป็นเป้าหมายของฝูงชนที่ก่อเหตุการณ์อันเรียกว่า [Glossary('glossary_uchikowashi','uchikowashi')] ส่งผลให้เกิด [concept_devastation] #r ทั่วทั้งประเทศ#!"
 
 tenpo_events.2.t: "การกบฏของซามูไรนักปราชญ์"
 tenpo_events.2.d: "ด้วยความเสื่อมศรัทธาต่อระเบียบการปกครองที่เป็นอยู่และความไร้ความสามารถในการจัดการกับ [concept_famine] ที่แพร่ระบาดใน [SCOPE.sState('osaka_scope').GetName] แมจิสเตรตและนักปราชญ์ [SCOPE.sCharacter('oshio_scope').GetFullName] จึงได้ก่อกบฏต่อทางการท้องถิ่น พื้นที่ส่วนใหญ่ของ [SCOPE.sState('osaka_scope').GetCityHubName] ถูกไฟลุกท่วมแล้ว เนื่องจากกลุ่มผู้สนับสนุนของ [SCOPE.sCharacter('oshio_scope').GetHerHis] ได้จุดไฟเผาที่ทำการรัฐบาลท้องถิ่น"
@@ -73,7 +72,7 @@ tenpo_events.2.f: ""แม้เราจะไม่มีเดชานุภ
 tenpo_events.2.a: "ระดมกองกำลังอาสาและตอกตะปูตรึงกางเขนกบฏผู้นี้เสีย"
 tenpo_events.2.b: "การกระทำอันสิ้นคิด ทว่าเที่ยงธรรม"
 tenpo_events.2.c: "กลุ่มกบฏบุกจู่โจมกองทหารรักษาการณ์ท้องถิ่นจนราบคาบและเข้ายึ [SCOPE.sState('osaka_scope').GetCityHubName]"
-tenpo_events.2.tt_1: "[SCOPE.sCharacter('oshio_scope').GetFullName] หลบหนีการจับกุมและกระทำการอัตวินิบาตกรรมด้วยการจุดไฟเผาตนเอง"
+tenpo_events.2.tt_1: "[SCOPE.sCharacter('oshio_scope').GetFullName] หลบหนีการจับกุมและกระทำการอัตวินิบาตกรรมด้วยการจุดไฟเผาตนเอง" 
 tenpo_events.2.tt_2: "[SCOPE.sCharacter('oshio_scope').GetFullName] ถูกทรมาน ทาเกลือ และตรึงกางเขนโดยทางการ"
 tenpo_events.2.tt_3: "กองกำลังอาสาท้องถิ่น #b ปราบปรามการกบฏ#! ก่อนที่จะแพร่ขยายวงกว้างออกไป"
 tenpo_events.2.tt_4: "[concept_agitator] [SCOPE.sCharacter('oshio_scope').GetFullName] ได้รับโทษสถานเบาในเชิงสัญลักษณ์ และได้รับอนุญาตให้ดำเนินงานของตนต่อไป"
@@ -97,7 +96,7 @@ tenpo_events.4.a: "ฉันไม่อยากเห็นหน้าคน�
 tenpo_events.4.b: "พลิกกลับทุกการตัดสินใจของเขา และทำให้แน่ใจว่าสาธารณชนรับรู้เรื่องนี้"
 tenpo_events.4.tt_1: "[SCOPE.sCharacter('roju_scope').GetFullName] ถูก #r ลดตำแหน่ง#! และเนรเทศเป็นการภายในไปยังจังหวัด #b เดวะ#!"
 modifier_tenpo_fail: "การปฏิรูปเทนโปถูกตัดตอน"
-tenpo_events_4_demotion_tt: "[concept_leader] ของ [concept_interest_group] ที่ [concept_in_government] ถูกลดตำแหน่งและเนรเทศเป็นการภายใน"
+tenpo_events_4_demotion_tt: "[concept_leader] ของ [concept_interest_group] ที่ [concept_in_government] ถูกลดตำแหน่งและเนรเทศเป็นการภายใน" # tooltip for event_outcome_failed_effect_desc in je_tenpo_crisis
 
 tenpo_events.5.t: "ผู้ถือครองที่ดินต่อต้านการรวมศูนย์อำนาจ"
 tenpo_events.5.d: "มาตรการของเราในการริบที่ดินใน [SCOPE.sState('kanto_scope').GetName] และ [SCOPE.sState('kansai_scope').GetName] ได้รับการคัดค้านอย่างกว้างขวางจากผู้ถือครองที่ดินในท้องถิ่น เสียงร้องเรียนที่ดังที่สุดมาจากผู้ที่ได้รับที่ดินเป็นรางวัลจากการรับราชการทหาร"
@@ -164,6 +163,8 @@ ainu_frenship_tt: "เราได้ส่งเสริมผลประโ�
 button_je_taming_the_north_sapporo_agricultural_college: "ก่อตั้งวิทยาลัยเกษตรกรรมซัปโปโร"
 button_je_taming_the_north_sapporo_agricultural_college_desc: "ดินแดนเหนือคือเวทีที่สมบูรณ์แบบในการทดสอบทฤษฎีล่าสุดในสาขาเกษตรกรรมและการจัดการที่ดิน เราจักก่อตั้งวิทยาลัยเกษตรกรรมที่ล้ำสมัยซึ่งมีเจ้าหน้าที่เป็นชาวต่างชาติผู้มีทักษะเพื่อทำหน้าที่เป็นแกนกลางสำหรับการเปลี่ยนผ่านทางวิทยาศาสตร์ของผืนดินนี้"
 sapporo_partner_positive_catalyst_tt: "[concept_diplomatic_catalyst] #g เชิงบวก#! จะถูกกระตุ้นกับประเทศสุ่มที่มีคุณสมบัติตามข้อกำหนด"
+sapporo_college_university_tt: "มี [GetBuildingType('building_university').GetName] ใน [GetStateRegion('STATE_HOKKAIDO').GetName] ที่มี [concept_building_level] อย่างน้อย #variable 1#! ระดับ และมีอัตรา [concept_occupancy] ของแรงงานมากกว่าหรือเท่ากับ #variable 90%#!"
+sapporo_college_great_power_relations_tt: "มีความสัมพันธ์ระดับฉันมิตรเป็นอย่างน้อยกับ [concept_great_power] ในทวีปยุโรปหรือทวีปอเมริกา"
 
 button_je_taming_the_north_agriculture_potentials: "แนะนำพืชผลชนิดใหม่"
 button_je_taming_the_north_agriculture_potentials_desc: "พื้นที่เพาะปลูกที่มีอยู่บนเกาะอาจมีความสำคัญอย่างยิ่ง ทว่าการพัฒนาเศรษฐกิจที่แท้จริงจะเกิดขึ้นก็ต่อเมื่อเราปลูกพืชผลที่ถูกต้องด้วยเช่นกัน\n\nการพัฒนาใหม่ๆ ภายในสาขาเกษตรกรรม—ซึ่งนำโดย #b วิทยาลัยเกษตรกรรมซัปโปโร#!—ช่วยให้เราสามารถนำพืชผลเข้าสู่ดินแดนชายขอบที่เหน็บหนาวแห่งนี้ ซึ่งก่อนหน้านี้คิดว่าเป็นไปไม่ได้\n\nตัวเลือกที่มีจำหน่าย:\n• #tooltippable;tooltip:[GetPlayer.GetTooltipTag],modifier_opimizing_existing_variants_tt $modifier_opimizing_existing_variants$#! (ตามสัดส่วน)\n• [GetBuildingType('building_rice_farm').GetName]\n• [GetBuildingType('building_dye_plantation').GetName]\n• [GetBuildingType('building_opium_plantation').GetName]\n• [GetBuildingType('building_vineyard').GetName]"
@@ -180,8 +181,8 @@ hokkaido_events.1.t_1: "ประตูสู่ทิศเหนือ"
 hokkaido_events.1.d: "ด้วยการรวม [SCOPE.sState('hokkaido_scope').GetName]—หรือดินแดนไอนุ—เข้าเป็นส่วนหนึ่งของญี่ปุ่นอย่างเป็นทางการ จึงต้องมีการเลือกชื่อใหม่เพื่อสะท้อนถึงสถานะใหม่ของผืนดินนี้ คณะกรรมาธิการพัฒนาที่จัดตั้งขึ้นใหม่ได้นำเสนอข้อเสนอจำนวนหนึ่งเพื่อให้ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ทบทวน"
 hokkaido_events.1.d_1: "ด้วยความมั่นคงในการควบคุมของ [ROOT.GetCountry.GetName] เหนือ [SCOPE.sState('hokkaido_scope').GetName]—หรือดินแดนไอนุ—จึงต้องมีการเลือกชื่อใหม่เพื่อสะท้อนถึงสถานะใหม่ของผืนดินนี้ คณะกรรมาธิการพัฒนาที่จัดตั้งขึ้นใหม่ได้นำเสนอข้อเสนอจำนวนหนึ่งเพื่อให้ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ทบทวน"
 hokkaido_events.1.f: ""ดินแดนของพวกคนเถื่อน นั่นแหละคือสิ่งที่มันเป็น ดินแดนแห่งหนองน้ำและโคลนตม ของชาวประมงที่ยากจนและคนกินเนื้อคน เจ้าหวังจะได้อะไรจากดินแดนที่พระเจ้าทอดทิ้งแห่งนั้นที่ [SelectLocalization(SCOPE.sCountry('japan_scope').IsValid, SCOPE.sCountry('japan_scope').GetCapital.GetCityHubName, 'HUB_NAME_STATE_KANTO_city')] มอบให้เจ้าไม่ได้งั้นรึ?"\n\n"จุดมุ่งหมายครับท่านแม่ และบางสิ่งที่จะสร้างขึ้นด้วยตัวผมเอง""
-hokkaido_events.1.a: "ชื่อของมันจักเป็น #tooltippable;tooltip:hokkaido_events.1_tt_3 #b ฮอกไกโด#!#!: วงจรทะเลเหนือ"
-hokkaido_events.1.b: "#tooltippable;tooltip:hokkaido_events.1_tt_2 #b ฮอกไกโด#!#! เพื่อเป็นเกียรติแก่ผู้อยู่อาศัยในดินแดนแห่งนี้"
+hokkaido_events.1.a: "ชื่อของมันจักเป็น #tooltippable;tooltip:hokkaido_events.1_tt_3 #b ฮอกไกโด#!#!: วงจรทะเลเหนือ" # 北加伊道
+hokkaido_events.1.b: "#tooltippable;tooltip:hokkaido_events.1_tt_2 #b ฮอกไกโด#!#! เพื่อเป็นเกียรติแก่ผู้อยู่อาศัยในดินแดนแห่งนี้" # 北海道
 hokkaido_events.1.c: "#tooltippable;tooltip:hokkaido_events.1_tt_4 #b ไคโตโด#!#! วงจรเกาะทะเล เป็นตัวเลือกที่ดีกว่าอย่างเห็นได้ชัด"
 hokkaido_events.1.e: "#tooltippable;tooltip:hokkaido_events.1_tt_5 #b ฮิตากามิโด#!#! มีกลิ่นอายทางวรรณกรรมที่ไพเราะดี"
 hokkaido_events.1.tt_1: "เมือง #b ซัปโปโร#! ถูกก่อตั้งขึ้นและกลายเป็นเมืองหลวงแห่งการบริหารแห่งใหม่ของเกาะ แทนที่ #b ฮาโกดาเตะ#!"
@@ -204,8 +205,8 @@ hokkaido_events.2.c: "จำกัดการตั้งถิ่นฐาน�
 modifier_tondenhei_settlements: "การตั้งถิ่นฐานแบบทนเดนเฮ"
 modifier_peasant_settlements: "การตั้งถิ่นฐานของชาวนา"
 modifier_restricted_settlements: "การอนุรักษ์ใจกลางดินแดนไอนุ"
-hokkaido_events.2.tt_1: "#v 1.5%#! ของ [Concept('concept_pop', '$concept_pops$')] ชาว [GetCulture('japanese').GetName] ทั้งหมดจาก [concept_capital_state] จะย้ายถิ่นฐานไปยัง [SCOPE.sState('hokkaido_state_scope').GetName]"
-hokkaido_events.2.tt_2: "#v 3%#! ของ [Concept('concept_pop', '$concept_pops$')] ชาว [GetCulture('japanese').GetName] ทั้งหมดใน [SCOPE.sState('hokkaido_migration_origin_scope').GetName] (หนึ่งใน [Concept('concept_state', '$concept_states$')] ที่มี [Concept('concept_gdp_per_capita','$concept_gdp_per_capita_short$')] ต่ำที่สุดใน [GetGeographicRegion('geographic_region_home_islands').GetName]) จะย้ายถิ่นฐานไปยัง [SCOPE.sState('hokkaido_state_scope').GetName]"
+hokkaido_events.2.tt_1: "[Concept('concept_pop', '$concept_pops|q$')] ชาว [GetCulture('japanese').GetName] จำนวน #v 1.5%#! จาก [concept_capital_state] จะย้ายถิ่นฐานไปยัง [SCOPE.sState('hokkaido_state_scope').GetName]"
+hokkaido_events.2.tt_2: "[Concept('concept_pop', '$concept_pops|q$')] ชาว [GetCulture('japanese').GetName] จำนวน #v 3%#! ใน [SCOPE.sState('hokkaido_migration_origin_scope').GetName] (หนึ่งใน [Concept('concept_state', '$concept_states|q$')] ที่มี [Concept('concept_gdp_per_capita','$concept_gdp_per_capita_short|q$')] ต่ำที่สุดใน [GetGeographicRegion('geographic_region_home_islands').GetName]) จะย้ายถิ่นฐานไปยัง [SCOPE.sState('hokkaido_state_scope').GetName]"
 modifier_old_swords_in_new_lands: "ดาบเก่าในแผ่นดินใหม่"
 modifier_go_north_young_man: "จงมุ่งสู่ทิศเหนือ ชายหนุ่มเอย"
 
@@ -221,12 +222,12 @@ button_je_taming_the_north_complete: "เราได้พัฒนาผืน
 modifier_introducing_new_crops: "การแนะนำพืชผลชนิดใหม่"
 modifier_opimizing_existing_variants: "สายพันธุ์พืชที่ปรับให้เหมาะสมกับความเย็น"
 
-hokkaido_events.4.t: "ความเจริญงอกงามของผืนดิน"
+hokkaido_events.4.t: "ความเจริญงอกงามของผืนดิน" # Markens Grøde really does sound better in Norwegian
 hokkaido_events.4.d: "คณะกรรมาธิการพัฒนา [SCOPE.sState('hokkaido_state_scope').GetName] ได้บรรลุหลักไมล์สำคัญอีกประการหนึ่ง โดยพื้นที่ชุ่มน้ำเดิมอันกว้างใหญ่ได้ถูกเปลี่ยนเป็นที่ดินเพื่อการเกษตรอันมีค่า"
 hokkaido_events.4.f: "มันน่าประทับใจจริงๆ เมื่อสิบปีก่อน เรือขนาดใหญ่ที่สุดที่สามารถแล่นผ่านแม่น้ำตรงหน้าเขาได้อย่างปลอดภัยคงเป็นเพียงเรือพายลำเล็ก ยามนี้เขากลังเฝ้าดูคนงานกลุ่มหนึ่งขนลังและกระสอบป่านออกจากเรือท้องแบนพลังไอน้ำขนาดมหึมาที่พ่นควันโขมงสู่อากาศบนภูเขาอันสดชื่นด้านบน อาจเป็นวัสดุสำหรับประตูกั้นน้ำถัดไปกระมัง? หรือสำหรับโครงการระบายน้ำที่อยู่ต้นน้ำขึ้นไป? หรือเป็นเพียงเสบียงจากหมู่บ้านแห่งใหม่ในหุบเขาเบื้องโน้น? เขาไม่อาจบอกได้ และตามจริงแล้วมันมิได้สำคัญเลย เพราะไม่ว่ามันจะบรรทุกสิ่งใดมา มันกำลังบรรทุกอนาคตมาด้วย"
 hokkaido_events.4.a: "ด้วยการเหวี่ยงจอบแต่ละครั้ง เราได้หล่อหลอมผืนดินนี้"
 hokkaido_events.4.b: "และด้วยบ้านใหม่แต่ละหลัง เราทำให้มันเจริญเติบโต"
-hokkaido_events.4.tt_1: "#v 2%#! ของ [Concept('concept_pop', '$concept_pops$')] ชาว [GetCulture('japanese').GetName] ทั้งหมดใน [SCOPE.sState('hokkaido_migration_origin_scope').GetName] (หนึ่งใน [Concept('concept_state', '$concept_states$')] ที่มี [Concept('concept_gdp_per_capita','$concept_gdp_per_capita_short$')] ต่ำที่สุดใน [GetGeographicRegion('geographic_region_home_islands').GetName]) จะย้ายถิ่นฐานไปยัง [SCOPE.sState('hokkaido_state_scope').GetName]"
+hokkaido_events.4.tt_1: "[Concept('concept_pop', '$concept_pops|q$')] ชาว [GetCulture('japanese').GetName] จำนวน #v 2%#! ใน [SCOPE.sState('hokkaido_migration_origin_scope').GetName] (หนึ่งใน [Concept('concept_state', '$concept_states|q$')] ที่มี [Concept('concept_gdp_per_capita','$concept_gdp_per_capita_short|q$')] ต่ำที่สุดใน [GetGeographicRegion('geographic_region_home_islands').GetName]) จะย้ายถิ่นฐานไปยัง [SCOPE.sState('hokkaido_state_scope').GetName]"
 modifier_immigration_burst: "ระลอกคลื่นผู้อพยพ"
 modifier_open_to_business: "เปิดกว้างเพื่อการค้า"
 

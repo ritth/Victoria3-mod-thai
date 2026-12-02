@@ -1,9 +1,15 @@
-﻿l_english: 
- notification_tooltip_footer:1 "\n\n#instruction คลิกขวาเพื่อปิด#!"
- proposal_tooltip_footer:1 "\n\n#instruction คลิกขวาเพื่อปฏิเสธ#!"
+﻿l_english:
+ notification_tooltip_footer: "\n\n#instruction คลิกขวาเพื่อปิด#!"
+ proposal_tooltip_footer: "\n\n#instruction คลิกขวาเพื่อปฏิเสธ#!"
  zoom_to_tooltip_footer:0 "\n\n#instruction คลิกขวาเพื่อซูมไปยังตำแหน่ง#!"
 
- MESSAGE_CLICK_TOOLTIP:1 "[SelectLocalization(FeedMessageItem.IsExpanded,'MESSAGE_CLICK_TO_HIDE','MESSAGE_CLICK_TO_SHOW')]\n$MESSAGE_CLICK_TO_DISMISS$\n#I Shift+คลิกขวา เพื่อปิดทั้งหมด#!"
+ NOTIFICATION_FEED_TITLE: "[SelectLocalization(FeedMessageItem.IsGrouped,'NOTIFICATION_FEED_TITLE_GROUPED','NOTIFICATION_FEED_TITLE_SINGLE')]"
+ NOTIFICATION_FEED_TITLE_SINGLE: "[PlayerMessageItem.GetName]"
+ NOTIFICATION_FEED_TITLE_GROUPED: "[FeedMessageItem.GetGroupCount]× [PlayerMessageItem.GetGroupName]"
+
+ MESSAGE_GROUP_MEMBER_CLICK_TOOLTIP: "[SelectLocalization(FeedMessageItem.IsGroupMemberExpanded,'MESSAGE_CLICK_TO_HIDE','MESSAGE_CLICK_TO_SHOW')]"
+
+ MESSAGE_CLICK_TOOLTIP: "[SelectLocalization(FeedMessageItem.IsExpanded,'MESSAGE_CLICK_TO_HIDE','MESSAGE_CLICK_TO_SHOW')]\n$MESSAGE_CLICK_TO_DISMISS$\n#I Shift+คลิกขวา เพื่อปิดทั้งหมด#!"
  MESSAGE_CLICK_TO_HIDE:0 "#I คลิกเพื่อซ่อน#!"
  MESSAGE_CLICK_TO_SHOW:0 "#I คลิกเพื่อแสดง#!"
  MESSAGE_CLICK_TO_DISMISS:0 "#I คลิกขวาเพื่อปิด#!"

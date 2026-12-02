@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
  ##### PORTUGUESE COLONIALISM #####
 
@@ -9,16 +9,16 @@
  je_the_pink_map: "แผนที่สีชมพู"
  je_the_pink_map_reason: "เมื่อจัดตั้งอาณานิคมหลายแห่งบนชายฝั่งตะวันออกและตะวันตกของแอฟริกาสำเร็จแล้ว เราสามารถใช้โอกาสนี้ในการเชื่อมโยงดินแดนเหล่านั้นด้วยระเบียงทางเดินในบริเวณใจกลางของทวีป\n\nเราได้พัฒนาข้อเสนอที่เรียกว่า #bold แผนที่สีชมพู#! ซึ่งกำหนดเป้าหมายของเราในการเข้ายึดครองพื้นที่อาณานิคม การบรรลุเป้าหมายดังกล่าวจะทำให้เราพัฒนาไปสู่มหาอำนาจที่ไร้เทียมทานในเวทีแข่งขันอาณานิคม"
 
- owned_by_root_or_a_colonial_subject_tt: "เป็นกรรมสิทธิ์ของ [ROOT.GetCountry.GetName] หรือประเทศในปกครองประเภท #v $colonial$#! หรือ #v $company$#! [Concept('concept_subject', '$concept_subjects$')] ใด ๆ ของตน"
- does_not_own_any_state_in_angola_or_mozambique_tt: "[ROOT.GetCountry.GetName] หรือประเทศในปกครองประเภท #v $colonial$#! หรือ #v $company$#! [Concept('concept_subject', '$concept_subjects$')] ของตน ทำ #b ไม่ได้#! เป็นเจ้าของ [Concept('concept_state', '$concept_states$')] ใด ๆ ใน #v $geographic_region_angola$#! หรือ #v $geographic_region_mozambique$#!"
- does_not_own_any_state_in_angola_mozambique_or_zambezi_basin_tt: "[ROOT.GetCountry.GetName] หรือประเทศในปกครองประเภท #v $colonial$#! หรือ #v $company$#! [Concept('concept_subject', '$concept_subjects$')] ของตน ทำ #b ไม่ได้#! เป็นเจ้าของ [Concept('concept_state', '$concept_states$')] ใด ๆ ใน #v $geographic_region_angola$#!, #v $geographic_region_mozambique$#! หรือ #v $geographic_region_zambezi_basin$#!"
- three_states_or_more_tt: "อย่างน้อย #v 3#! [Concept('concept_state', '$concept_states$')]:"
+ owned_by_root_or_a_colonial_subject_tt: "อยู่ภายใต้การครอบครองของ [ROOT.GetCountry.GetName] หรือ[Concept('concept_subject', '$concept_subjects|q$')]ประเภท #v $colonial$#! หรือ #v $company$#! ของตน"
+ does_not_own_any_state_in_angola_or_mozambique_tt: "[ROOT.GetCountry.GetName] หรือ[Concept('concept_subject', '$concept_subjects|q$')]ประเภท #v $colonial$#! หรือ #v $company$#! ของตน #b ไม่ได้#!ครอบครอง[Concept('concept_state', '$concept_states|q$')]ใดใน #v $geographic_region_angola$#! หรือ #v $geographic_region_mozambique$#! และ #b ไม่ได้#!ทำสงครามเพื่อแย่งชิงดินแดนเหล่านั้น"
+ does_not_own_any_state_in_angola_mozambique_or_zambezi_basin_tt: "[ROOT.GetCountry.GetName] หรือ[Concept('concept_subject', '$concept_subjects|q$')]ประเภท #v $colonial$#! หรือ #v $company$#! ของตน #b ไม่ได้#!ครอบครอง[Concept('concept_state', '$concept_states|q$')]ใดใน #v $geographic_region_angola$#!, #v $geographic_region_mozambique$#! หรือ #v $geographic_region_zambezi_basin$#! และ #b ไม่ได้#!ทำสงครามเพื่อแย่งชิงดินแดนเหล่านั้น"
+ three_states_or_more_tt: "อย่างน้อย #v 3#! [Concept('concept_state', '$concept_states|q$')]:"
 
  # Decisions
  # The Pink Map
  pink_map: "เสนอแผนที่สีชมพู"
  pink_map_desc: "ส่งคณะผู้แทนทางการทูตไปยังสหราชอาณาจักรเพื่อเจรจาเกี่ยวกับความทะเยอทะยานของเราในแผนที่สีชมพู การรณรงค์นี้ยังมีชื่อเรียกอีกอย่างว่า #bold แผนที่สีดอกกุหลาบ#! โดยมุ่งมั่นที่จะสถาปนาการเชื่อมต่อทางบกระหว่างดินแดนอาณานิคมของเราใน [GetGeographicRegion('geographic_region_angola').GetNameNoFormatting] และ [GetGeographicRegion('geographic_region_mozambique').GetNameNoFormatting]"
- pink_map_tt2:1 "หากเราตัดสินใจที่จะดำเนินตามความพยายามนี้ นักการทูตของเราจะจัดเตรียมการนำเสนอและเดินทางไปยัง #bold สหราชอาณาจักร#! เพื่อขอความเห็นชอบจากพวกเขา พวกเขาอาจจะให้การอนุมัติเฉย ๆ ขอสิ่งตอบแทนต่างตอบแทน หรือปฏิเสธข้อเสนอของเรา ทว่าเราจะยังคงรักษาทางเลือกในการดำเนินโครงการนี้ต่อไป ไม่ว่าการตอบสนองของพวกเขาจะเป็นเช่นไร"
+ pink_map_tt2: "หากเราตัดสินใจที่จะดำเนินตามความพยายามนี้ นักการทูตของเราจะจัดเตรียมการนำเสนอและเดินทางไปยัง #bold สหราชอาณาจักร#! เพื่อขอความเห็นชอบจากพวกเขา พวกเขาอาจจะให้การอนุมัติเฉย ๆ ขอสิ่งตอบแทนต่างตอบแทน หรือปฏิเสธข้อเสนอของเรา ทว่าเราจะยังคงรักษาทางเลือกในการดำเนินโครงการนี้ต่อไป ไม่ว่าการตอบสนองของพวกเขาจะเป็นเช่นไร"
 
  # Goa
  goa_decision: "ผนวกกัว"
@@ -45,7 +45,7 @@
  portuguese_colonialism.2.a: "เราต้องเพิ่มประชากรในอาณานิคมเหล่านี้อย่างรวดเร็ว"
  portuguese_colonialism.2.b: "จงให้บรรดาผู้คัดค้านได้รับรู้ว่า [SCOPE.sCountry('por_scope').GetName] ร่างเก่าได้กลับมาแล้ว"
  portuguese_colonialism.2.c: "โลกทั้งใบจะได้ประจักษ์ถึงความยิ่งใหญ่ของเรา"
- portuguese_colonialism.2.the_pink_map_tt:1 "[concept_decision] #b $pink_map$#! เปิดให้ใช้งานแล้วในปัจจุบัน"
+ portuguese_colonialism.2.the_pink_map_tt: "[concept_decision] #b $pink_map$#! เปิดให้ใช้งานแล้วในปัจจุบัน"
 
  #3 Fail
  portuguese_colonialism.3.t: "การตั้งถิ่นฐานที่ไร้ผล"
@@ -124,27 +124,22 @@
 
  notification_pink_map_britain_portugal_intractable_name: "[SCOPE.sCountry('por_scope').GetName] ผู้ดื้อรั้น"
  notification_pink_map_britain_portugal_intractable_desc: "แม้จะมีจุดยืนของเรา ทว่า [SCOPE.sCountry('por_scope').GetName] ได้ประกาศว่าพวกเขาจะดำเนินตามความทะเยอทะยานในการทำให้แผนที่สีชมพูเป็นจริง"
- notification_pink_map_britain_portugal_intractable_tooltip: "#header $notification_pink_map_britain_portugal_intractable_name$#!\n$TOOLTIP_DELIMITER$\n$notification_pink_map_britain_portugal_intractable_desc$"
 
- notification_pink_map_britain_accepts_with_gift_name: "[SCOPE.sCountry('por_scope').GetName] ส่งมอบของขวัญ"
+ notification_pink_map_britain_accepts_with_gift_name: "[SCOPE.sCountry('por_scope').GetName] ส่งของกำนัล"
  notification_pink_map_britain_accepts_with_gift_desc: "เจ้าหน้าที่ของ [SCOPE.sCountry('por_scope').GetAdjective] ได้ส่งงานศิลปะอันงดงามมาให้เราเพื่อตอบแทนการสนับสนุนแผนที่สีชมพูของเรา\n\n[concept_prestige] ของเราได้รับการเพิ่มพูนตามนั้น"
- notification_pink_map_britain_accepts_with_gift_tooltip: "#header $notification_pink_map_britain_accepts_with_gift_name$#!\n$TOOLTIP_DELIMITER$\n$notification_pink_map_britain_accepts_with_gift_desc$"
 
- notification_pink_map_britain_portugal_backs_down_name: "[SCOPE.sCountry('por_scope').GetName] ละทิ้งแผนที่สีชมพู"
+ notification_pink_map_britain_portugal_backs_down_name: "[SCOPE.sCountry('por_scope').GetName] ละทิ้งแผนการแผนที่สีชมพู"
  notification_pink_map_britain_portugal_backs_down_desc: "[SCOPE.sCountry('por_scope').GetName] ได้ตัดสินใจละทิ้งแผนที่สีชมพู พวกเขาจะต้องมองหาที่อื่นเพื่อขยายอำนาจ\n\n[concept_prestige] ของเราได้รับการเพิ่มพูนตามนั้น"
- notification_pink_map_britain_portugal_backs_down_tooltip: "#header $notification_pink_map_britain_portugal_backs_down_name$#!\n$TOOLTIP_DELIMITER$\n$notification_pink_map_britain_portugal_backs_down_desc$"
 
  notification_pink_map_britain_accepts_with_favor_name: "[SCOPE.sCountry('por_scope').GetName] มอบค่าชดเชย"
  notification_pink_map_britain_accepts_with_favor_desc: "[SCOPE.sCountry('por_scope').GetName] ได้ยอมรับคำร้องขอค่าชดเชยของเราเพื่อแลกกับการอนุมัติแผนที่สีชมพู"
- notification_pink_map_britain_accepts_with_favor_tooltip: "#header $notification_pink_map_britain_accepts_with_favor_name$#!\n$TOOLTIP_DELIMITER$\n$notification_pink_map_britain_accepts_with_favor_desc$"
 
  notification_pink_map_britain_portugal_ignores_name: "[SCOPE.sCountry('por_scope').GetName] เพิกเฉยต่อข้อเรียกร้องของเรา"
  notification_pink_map_britain_portugal_ignores_desc: "ฝ่าย [SCOPE.sCountry('por_scope').GetAdjective] ได้ปฏิเสธข้อเรียกร้องของเรา โดยระบุถึงความมุ่งมั่นของพวกเขาในการทำให้แผนที่สีชมพูเป็นจริงโดยไม่มีข้อผูกมัดผ่อนปรนใด ๆ\n\n[concept_prestige] ของเราลดลง และ [concept_relations] กับ [SCOPE.sCountry('por_scope').GetNameNoFormatting] ได้รับความเสียหาย"
- notification_pink_map_britain_portugal_ignores_tooltip: "#header $notification_pink_map_britain_portugal_ignores_name$#!\n$TOOLTIP_DELIMITER$\n$notification_pink_map_britain_portugal_ignores_desc$"
 
  #15 Goa decision
- portuguese_colonialism.15.t:1 "รัฐแห่งอินเดีย"
- portuguese_colonialism.15.d:1 "การสำมะโนประชากรครั้งล่าสุดของ [SCOPE.sState('goa_scope').GetName] แสดงให้เห็นอย่างชัดเจนว่ารัฐนี้สมควรได้รับประกาศการรับรองอย่างเป็นทางการจากรัฐบาลเพื่อผนวกเข้าเป็นรัฐของ [SCOPE.sCountry('por_scope').GetAdjective]"
+ portuguese_colonialism.15.t: "รัฐแห่งอินเดีย"
+ portuguese_colonialism.15.d: "การสำมะโนประชากรครั้งล่าสุดของ [SCOPE.sState('goa_scope').GetName] แสดงให้เห็นอย่างชัดเจนว่ารัฐนี้สมควรได้รับประกาศการรับรองอย่างเป็นทางการจากรัฐบาลเพื่อผนวกเข้าเป็นรัฐของ [SCOPE.sCountry('por_scope').GetAdjective]"
  portuguese_colonialism.15.f: "เทศกาลคาร์นิวัลของกัว ซึ่งเป็นเทศกาลที่มีชีวิตชีก่อนช่วงเทศกาลมหาพรต เป็นมรดกตกทอดจากการปกครองของเราที่นำสองวัฒนธรรมมารวมกัน\n\n#italic Entrudo#!— ผู้คนพากันสาดน้ำ ขว้างไข่ และบางครั้งก็สาดของเหลวสีต่าง ๆ ใส่กันตามท้องถนน\n\n#italic มาสเคอเรด#!—ผู้เข้าร่วมสวมเครื่องแต่งกายและหน้ากากสีสันสดใส และเต้นรำไปตามเสียงดนตรีโปรตุเกสและกัว\n\n#italic เร็กซ์ โมมัส #!—รูปจำลอง “#bold กษัตริย์โมโม#!คำราม” เป็นประธานในงานเฉลิมฉลอง ประกาศวันแห่งการรื่นเริงก่อนเทศกาลมหาพรต"
  portuguese_colonialism.15.a: "ดำเนินงานด้านการแปลงเป็นวัฒนธรรมโปรตุเกสต่อไป"
  portuguese_colonialism.15.b: "จงให้ประชาชนของเราเจริญรุ่งเรือง"

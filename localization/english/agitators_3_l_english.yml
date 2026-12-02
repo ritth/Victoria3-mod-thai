@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  # Natural Borders of France
  je_french_natural_borders: "พรมแดนธรรมชาติของฝรั่งเศส"
  je_french_natural_borders_reason: "แนวโน้มการขยายดินแดนได้เกิดขึ้นอีกครั้งในฝรั่งเศส พลเมือง หรืออย่างน้อยก็พลเมืองบางส่วนที่ส่งเสียงดังที่สุด เรียกร้องให้พรมแดนของเราขยายไปถึงริมฝั่งแม่น้ำไรน์และลาดเขาของเทือกเขาแอลป์"
@@ -21,6 +21,8 @@
  natural_borders.3.f: ""ด้วยแรงจูงใจอันทรงพลังที่สุดจากความจำเป็นทางการเมือง ความต้องการในอนาคตของอิตาลี ความรู้สึกขอบคุณต่อพันธมิตรผู้ทรงอำนาจของเรา และสุดท้ายคือสถานการณ์พิเศษของประเทศเรา ได้ตัดสินใจ แม้จะด้วยความเสียใจ ให้ [SCOPE.sCharacter('savoy_ruler').GetPrimaryRoleTitle] อันเป็นที่รักของเราแยกจังหวัดซึ่งผูกพันกับชาติของเราอย่างใกล้ชิดมานานหลายศตวรรษออกไป การต่อต้านทั้งหมดควรจะหมดพลังลงต่อหน้าผลประโยชน์ของประเทศและความรู้สึกของหน้าที่"" # Treaty of Turin
  natural_borders.3.a: "ผนวกซาวอยโดยเร็วที่สุด"
  natural_borders.3.b: "จัดการลงประชามติเพื่อปลอบประโลมประชาชน"
+ treaty_of_turin_tt: "[SCOPE.sCountry('savoy_country').GetName] จะยก [concept_state] [SCOPE.sState('savoy_state').GetName] ให้แก่ [ROOT.GetCountry.GetName]"
+ treaty_of_turin_nice_tt: "[SCOPE.sCountry('savoy_country').GetName] จะยก [Concept('concept_state', '$concept_states|q$')] [SCOPE.sState('savoy_state').GetName] และ [SCOPE.sState('nice_state').GetName] ให้แก่ [ROOT.GetCountry.GetName]"
  france_natural_borders_pursuit: "การแสวงหาพรมแดนธรรมชาติ"
  no_natural_borders: "ปฏิเสธพรมแดนธรรมชาติของฝรั่งเศส"
  natural_borders_assimilation: "การกลืนชาติเป็นฝรั่งเศส"
@@ -67,7 +69,7 @@
 
  coup.5.t: "[SCOPE.gsInterestGroup('coup_ig').GetName] ละทิ้งรัฐบาล"
  coup.5.d: "[SCOPE.gsInterestGroup('coup_ig').GetName] ได้ออกจากรัฐบาลไปโดยสิ้นเชิง การสถาปนา [SCOPE.sLaw('coup_desired_law').GetName] มีแนวโน้มที่จะเกิดขึ้นในสนามรบมากกว่าในโถงของรัฐบาล"
- coup.5.f: ""ดังนั้น เราจะเห็นได้ว่าสงครามไม่ใช่เพียงการกระทำทางการเมืองเท่านั้น แต่ยังเป็นเครื่องมือทางการเมืองที่แท้จริง เป็นการสืบเนื่องของการค้าทางการเมือง เป็นการดำเนินไปในรูปแบบเดียวกันด้วยวิธีการอื่น สิ่งอื่นใดนอกเหนือจากนี้ที่เป็นลักษณะเฉพาะของสงครามอย่างแท้จริงนั้นเกี่ยวข้องเพียงกับลักษณะเฉพาะของวิธีการที่มันใช้"" #- Carl von Clausewitz
+ coup.5.f: ""ดังนั้น เราจะเห็นได้ว่าสงครามไม่ใช่เพียงการกระทำทางการเมืองเท่านั้น แต่ยังเป็นเครื่องมือทางการเมืองที่แท้จริง เป็นการสืบเนื่องของการค้าทางการเมือง เป็นการดำเนินไปในรูปแบบเดียวกันด้วยวิธีการอื่น สิ่งอื่นใดนอกเหนือจากนี้ที่เป็นลักษณะเฉพาะของสงครามอย่างแท้จริงนั้นเกี่ยวข้องเพียงกับลักษณะเฉพาะของวิธีการที่มันใช้""
  coup.5.a: "หนูจะกระจัดกระจายไปเมื่อแสงส่องถึง"
  coup.5.b: "ขอให้ [SCOPE.sCharacter('coup_leader').GetFullName] ไม่ว่าจะพ่ายแพ้หรือไม่ก็ตาม เป็นที่รู้จักในนามผู้ทรยศตลอดไป"
  coup_supported: "สนับสนุนความพยายามรัฐประหาร"
@@ -95,11 +97,11 @@
  wedding.3.a: "จัดพระราชพิธีบรมราชาภิเษกแบบส่วนตัวสำหรับชนชั้นสูง"
  wedding.3.b: "จัดพระราชพิธีบรมราชาภิเษกอย่างยิ่งใหญ่สำหรับสาธารณชน"
  # New Pop Support Weights
- ALL_POPS: "[Concept('concept_pop', '$concept_pops$')]"
+ ALL_POPS: "[Concept('concept_pop', '$concept_pops|q$')]"
  POP_ATHEISTS: "ผู้ที่ไม่เชื่อในพระเจ้า"
  POP_MIDDLE_STRATA: "[concept_middle_strata]"
  POP_LOWER_STRATA: "[concept_lower_strata]"
- POP_UNEMPLOYED_STATE: "[Concept('concept_pop', '$concept_pops$')] ที่อาศัยอยู่ใน [Concept('concept_state', '$concept_states$')] ที่มี [Concept('concept_unemployed','$concept_unemployment$')] สูง"
+ POP_UNEMPLOYED_STATE: "[Concept('concept_pop', '$concept_pops|q$')] ที่อาศัยอยู่ใน [Concept('concept_state', '$concept_states|q$')] ซึ่งมีอัตรา [Concept('concept_unemployed','$concept_unemployment|q$')] สูง"
  # French Foreign Legion
  je_french_foreign_legion: "กองทหารต่างด้าวฝรั่งเศส"
  je_french_foreign_legion_reason: "หากเราจะปกครองในแอฟริกา เราต้องจัดตั้งกองกำลังทหารประจำการอย่างถาวรบนทวีป เราต้องเตรียมพร้อมที่จะยอมรับว่ากองกำลังเหล่านี้จะต้องได้รับคัดเลือกจากประชากรในท้องถิ่นและจากทหารผู้กล้าหาญหรือสิ้นหวังจากชาติต่างๆ"
@@ -123,18 +125,18 @@
  supporting_legitimists_tt: "ปฏิสัมพันธ์ตัวละคร 'โน้มน้าวสู่ฝ่ายเลชีตีมิสต์' จะสามารถใช้ได้"
  cannot_choose_legitimist_twice_tt: "คุณไม่สามารถเปลี่ยนไปสนับสนุนฝ่ายเลชีตีมิสต์ได้มากกว่าหนึ่งครั้ง"
  not_already_supporting_bonapartism: "ยังไม่ได้สนับสนุนฝ่ายโบนาปาร์ต"
- not_already_supporting_orleanism:1 "ยังไม่ได้สนับสนุนฝ่ายออร์เลอ็อง"
- not_already_supporting_legitimist:1 "ยังไม่ได้สนับสนุนฝ่ายเลชีตีมิสต์"
+ not_already_supporting_orleanism: "ยังไม่ได้สนับสนุนฝ่ายออร์เลอ็อง"
+ not_already_supporting_legitimist: "ยังไม่ได้สนับสนุนฝ่ายเลชีตีมิสต์"
  sway_to_legitimism: "โน้มน้าวสู่ฝ่ายเลชีตีมิสต์"
  sway_to_legitimism_desc: "ด้วยการผสมผสานที่เหมาะสมของสินบนและการโน้มน้าว อาจสามารถชักจูงนักการเมืองให้สนับสนุนผู้มีสิทธิ์ในบัลลังก์ที่ชอบธรรมได้"
  sway_to_orleanism: "โน้มน้าวสู่ฝ่ายออร์เลอ็อง"
  sway_to_orleanism_desc: "ด้วยการผสมผสานที่เหมาะสมของสินบนและการโน้มน้าว อาจสามารถชักจูงนักการเมืองให้สนับสนุนผู้มีสิทธิ์ในบัลลังก์ที่ชอบธรรมได้"
- bonapartist_button:1 "สนับสนุนฝ่ายโบนาปาร์ต"
+ bonapartist_button: "สนับสนุนฝ่ายโบนาปาร์ต"
  bonapartist_button_desc: "ฝรั่งเศสรุ่งเรืองถึงขีดสุดภายใต้จักรพรรดินโปเลียน การฟื้นฟูราชวงศ์โบนาปาร์ตเป็นสิ่งที่ถูกต้องสำหรับประเทศของเราอย่างชัดเจน"
  swayed_to_french_monarchist: "อิทธิพลของฝ่ายกษัตริย์นิยมอย่างเปิดเผย"
- orleanist_button:1 "สนับสนุนฝ่ายออร์เลอ็อง"
+ orleanist_button: "สนับสนุนฝ่ายออร์เลอ็อง"
  orleanist_button_desc: "การค้าและพาณิชยกรรมคือสิ่งที่จะหล่อเลี้ยงอนาคตของฝรั่งเศส เราต้องการกษัตริย์ที่จะรับฟังความกังวลของพลเมืองที่ร่ำรวยที่สุดของเรา"
- legitimist_button:1 "สนับสนุนฝ่ายเลชีตีมิสต์"
+ legitimist_button: "สนับสนุนฝ่ายเลชีตีมิสต์"
  legitimist_button_desc: "ฝรั่งเศสถูกทำลายโดยความเสื่อมโทรมของการปฏิวัติ เราต้องกลับไปสู่วิธีการปกครองแบบเก่าที่ผู้คนรู้จักที่ทางของตนเอง"
  french_pretenders.5.t: "ผู้อ้างสิทธิ์ในราชบัลลังก์"
  french_pretenders.5.d: "มีสามราชวงศ์ที่อ้างสิทธิ์ในราชบัลลังก์ฝรั่งเศส: สาย [SCOPE.sCharacter('orleanist_character').GetIdeology.GetName] สนับสนุนระบอบกษัตริย์เดือนกรกฎาคมตามรัฐธรรมนูญ สาย [SCOPE.sCharacter('legitimist_character').GetIdeology.GetName] สนับสนุนผู้สืบเชื้อสายของพระเจ้าชาร์ลที่ 10 ในขณะที่สาย [SCOPE.sCharacter('bonapartist_character').GetIdeology.GetName] พยายามฟื้นฟูจักรวรรดิฝรั่งเศสของนโปเลียน"
@@ -152,14 +154,14 @@
  status_dynasty_cementing_fra: "ราชวงศ์ [ROOT.GetCountry.GetRuler.GetCustom('french_dynasty_name')] ที่ปกครองอยู่กำลังเสริมสร้างการควบคุมของตน"
  # Repatriate Agitator interaction
  return_to_home_country: "ส่งผู้ปลุกปั่นกลับประเทศ"
- return_to_home_country_desc: "#lore ส่ง [Character.GetFullName] กลับไปยัง [Concept('concept_rivalry','$concept_rival$')] ของเรา"
+ return_to_home_country_desc: "#lore ส่งตัว [Character.GetFullName] กลับไปยัง [Concept('concept_rivalry','$concept_rival|q$')] ของเรา#!"
  exiles_events.100.t: "การส่งกลับประเทศ"
  exiles_events.100.d: "[SCOPE.sCharacter('repatriated_scope').GetFullName] ได้กลับมาจากการลี้ภัยใน [SCOPE.sCountry('repatriator_country_scope').GetName] ด้วยการสนับสนุนจากรัฐบาลของเจ้าบ้าน ดูเหมือนว่า [SCOPE.sCountry('repatriator_country_scope').GetNameNoFormatting] มีเหตุผลที่จะเผยแพร่อุดมการณ์ [SCOPE.sCharacter('repatriated_scope').GetIdeology.GetName] ใน [ROOT.GetCountry.GetName]"
  exiles_events.100.f: "โอกาสครั้งที่สองนั้นหาได้ยาก บ้านที่เคยปฏิเสธ [SCOPE.sCharacter('repatriated_scope').GetHerHim] บัดนี้ได้เปิดประตูต้อนรับด้วยการสนับสนุนจากชาวต่างชาติ พวกเขาเคยขับไล่ [SCOPE.sCharacter('repatriated_scope').GetHerHim] มาก่อน โดยเลือกสวรรค์จอมปลอมของคณะนักร้องประสานเสียงที่กดขี่ข่มเหงมากขึ้นเรื่อยๆ แต่โอกาสครั้งที่สองสำหรับ [SCOPE.sCharacter('repatriated_scope').GetHerHim] หมายถึงโอกาสครั้งที่สองสำหรับความฝัน สำหรับภราดรภาพที่แท้จริง บางทีผลงานอันยิ่งใหญ่ของ [SCOPE.sCharacter('repatriated_scope').GetHerHis] อาจจะเกิดผลในที่สุด"
  exiles_events.100.a: "เราเนรเทศ [SCOPE.sCharacter('repatriated_scope').GetHerHim] ด้วยเหตุผลอันสมควร"
  exiles_events.100.b: "ยินดีต้อนรับกลับบ้าน!"
  repatriated_agitator: "ผู้ปลุกปั่นที่ถูกส่งกลับประเทศ"
- exiling_dissident_radicals_factors: "จำนวน [Concept('concept_radical','$concept_radicals$')] ที่สร้างขึ้นขึ้นอยู่กับ [Concept('concept_law', '$concept_laws$')] เสรีภาพในการพูดของเรา และ [concept_popularity] ของ [concept_character]"
+ exiling_dissident_radicals_factors: "จำนวน [Concept('concept_radical','$concept_radicals|q$')] ที่เกิดขึ้นขึ้นอยู่กับ [Concept('concept_law', '$concept_laws|q$')] ว่าด้วยเสรีภาพในการแสดงออกและ [concept_popularity] ของ [concept_character]"
   # Positivist Ideology
  ideology_positivist: "ปฏิฐานนิยม"
  ideology_positivist_desc: "ตัวละครนี้เป็นนักเทคโนแครตและนักต่อต้านนักบวชอย่างกระตือรือร้น โดยดูถูกทั้งอำนาจตามอำเภอใจของกษัตริย์และอารมณ์ที่เปลี่ยนแปลงง่ายของสาธารณชน"
@@ -202,7 +204,6 @@
  natural_borders.4.b: "บางทีการประนีประนอมอาจเป็นแนวทางที่ดีที่สุด"
  notification_fra_natural_borders_notification_name: "ความทะเยอทะยานของฝรั่งเศส"
  notification_fra_natural_borders_notification_desc: "[SCOPE.sCountry('france_scope').GetName] ได้ประกาศเจตนาที่จะขยายไปยัง 'พรมแดนธรรมชาติ' ของตน ซึ่งทอดยาวจากมหาสมุทรแอตแลนติกไปยังแม่น้ำไรน์"
- notification_fra_natural_borders_notification_tooltip: "#header $notification_fra_natural_borders_notification_name$#!\n$TOOLTIP_DELIMITER$\n$notification_fra_natural_borders_notification_desc$"
  france_annex_luxembourg: "ซื้อลักเซมเบิร์ก"
  france_annex_luxembourg_desc: "ลักเซมเบิร์กตั้งอยู่ภายในพรมแดนธรรมชาติของเรา และควรเป็นส่วนหนึ่งของฝรั่งเศส บางทีข้อเสนอที่ใจกว้างอาจโน้มน้าวให้ผู้ปกครองยอมรับการขายได้"
  natural_borders.5.t: "การซื้อลักเซมเบิร์ก"

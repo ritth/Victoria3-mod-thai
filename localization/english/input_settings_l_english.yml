@@ -1,6 +1,6 @@
-﻿l_english: 
+﻿l_english:
  SETTING_INPUT_CONTEXT_COMMON:0 "ทั่วไป"
- SETTING_INPUT_CONTEXT_COMMON_TOOLTIP:1 "การผูกปุ่มสำหรับการควบคุมทั่วไป"
+ SETTING_INPUT_CONTEXT_COMMON_TOOLTIP: "การผูกปุ่มสำหรับการควบคุมทั่วไป"
 
  SETTING_INPUT_ACTION_PAUSE:0 "หยุดชั่วคราว / เล่นต่อ"
  SETTING_INPUT_ACTION_INCREASE_SPEED:0 "เพิ่มความเร็ว"
@@ -12,6 +12,7 @@
  SETTING_INPUT_ACTION_SPEED_FIVE:0 "ความเร็ว 5"
  SETTING_INPUT_ACTION_PLAY_PAUSE_MUSIC:0 "เล่น/หยุดเพลง"
  SETTING_INPUT_ACTION_NEXT_MUSIC_TRACK:0 "เพลงถัดไป"
+ SETTING_INPUT_ACTION_PREVIOUS_MUSIC_TRACK: "เพลงก่อนหน้า"
  SETTING_INPUT_ACTION_CAMERA_UP:0 "เลื่อนกล้องขึ้น"
  SETTING_INPUT_ACTION_CAMERA_LEFT:0 "เลื่อนกล้องไปทางซ้าย"
  SETTING_INPUT_ACTION_CAMERA_DOWN:0 "เลื่อนกล้องลง"

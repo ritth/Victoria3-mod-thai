@@ -1,11 +1,9 @@
-﻿l_english: 
+﻿l_english:
   je_brazilian_nation_building: "การหลอมรวมชาติบราซิล"
   je_brazilian_nation_building_reason: "บราซิลคืออาณานิคมที่ไร้ซึ่งแผ่นดินแม่ เป็นรัฐที่ไร้ซึ่งชาติ การจะหล่อหลอมอัตลักษณ์หนึ่งเดียวจากผู้คนทั้งปวงที่อาศัยอยู่ในดินแดนอันกว้างใหญ่นี้ต้องอาศัยการไตร่ตรองอย่างรอบคอบ การดำเนินภารกิจที่ยากเย็นแสนเข็ญ และมือที่มั่นคง บราซิลที่เป็นหนึ่งเดียวและเป็นปึกแผ่นนั้นเป็นไปได้จริงหรือ?"
   je_brazilian_nation_building_ragamuffin_war_south: "#bold สงครามแร็กกามัฟฟิน#! ได้สิ้นสุดลงแล้ว และความวุ่นวายทางวัฒนธรรมของ [SCOPE.sCulture('sulista_culture').GetName] ในมาตุภูมิ [SCOPE.sCulture('sulista_culture').GetNameNoFormatting] ได้ลดลงต่ำกว่า #bold 10%#!"
   je_brazilian_nation_building_ragamuffin_war_done: "#bold สงครามแร็กกามัฟฟิน#! ได้สิ้นสุดลงแล้ว และ [concept_devastation] ของทุกรัฐที่มีมาตุภูมิของ [SCOPE.sCulture('amazonic_culture').GetName] ได้ลดลงต่ำกว่า #bold 5#!"
   je_brazilian_nation_building_brazilian_national_hero_owned: "มีการประกาศ #bold [concept_brz_national_hero]#! ระดับภูมิภาคแล้ว และสามารถนำไปใช้ในการโฆษณาชวนเชื่อได้"
-  concept_brz_national_hero: "วีรบุรุษของชาติ"
-  concept_brz_national_hero_desc: "#bold วีรบุรุษของชาติ#! คือนายพลผู้ชนะการรบกับรัฐที่ไม่ใช่บราซิล และได้รับการยกย่องเป็นวีรบุรุษในเหตุการณ์ '#bold วีรบุรุษของชาติคนใหม่#!'"
   je_brazilian_nation_building_integrate_nordestino: "หลอมรวมชาวนอร์เดสติโน"
   je_brazilian_nation_building_integrate_nordestino_past_tense: "ชาวนอร์เดสติโนคือชาวบราซิล"
   je_brazilian_nation_building_integrate_nordestino_desc: "เพื่อที่จะนำผู้คนจากภาคตะวันออกเฉียงเหนือเข้ามาเป็นส่วนหนึ่งและประนีประนอมพวกเขาเข้ากับระเบียบของชาติใหม่อย่างแท้จริง เราต้องทำลายหนึ่งในต้นตอที่ใหญ่ที่สุดของความไม่สงบในภูมิภาค ซึ่งเป็นสถาบันที่กระตุ้นทั้งเสียงประณามและเสียงเรียกร้องให้คงอยู่ตลอดไป"
@@ -45,19 +43,19 @@
   culture_brazil.3.t: "การหลอมรวมชาวเปาลิสตา"
   culture_brazil.3.d: "ชาว [SCOPE.sCulture('paulista_culture').GetName] ผู้อาศัยในเซาเปาลูและชาวไคปิราสในพื้นที่ห่างไกล ได้ประนีประนอมกับรัฐบาลกลางและขบวนการแห่งชาติ [SCOPE.sCulture('brazilian_culture').GetName] ที่กำลังเติบโต"
   # from the national anthem of Brazil
-  culture_brazil.3.f: ""#italic ณ ริมฝั่งอันสงบนิ่งแห่งอิปิรังกาได้ยินเสียง,\nเสียงโห่ร้องกึกก้องของชนชาติผู้กล้า,\nและดวงตะวันแห่งเสรีภาพในลำแสงอันเจิดจ้า,\nส่องสว่างในท้องฟ้าของปิตุภูมิในชั่วพริบตานั้น#!""
+  culture_brazil.3.f: ""#italic The placid shores of the Ipiranga heard,\nthe resounding shout of a heroic folk,\nAnd the sun of Liberty in the shining beams,\nshone in the homeland's sky at that instant.#!"" #–National anthem of Brazil"
   culture_brazil.3.a: "โอ้ ปิตุภูมิที่รัก ที่เทิดทูน! ไชโย! ไชโย!"
   culture_brazil.4.t: "การหลอมรวมชาวซูลิสตา"
   culture_brazil.4.d: "ชาว [SCOPE.sCulture('sulista_culture').GetName] แห่งปารานาและอีกวาซู และเหล่าคาวบอยทางตอนใต้ ได้ประนีประนอมกับรัฐบาลกลางและขบวนการแห่งชาติ [SCOPE.sCulture('brazilian_culture').GetName] ที่กำลังเติบโต"
-  culture_brazil.4.f: ""ท้องฟ้า ดวงตะวัน ผืนดิน และสีสัน นี่คือสิ่งที่สวยงามที่สุดเกี่ยวกับประเทศของเรา และยิ่งไปกว่านั้น คือสิ่งที่ทำให้บราซิลเป็นสถานที่ที่ทุกสิ่งที่ปลูกลงไปล้วนเติบโต"\n\n"แต่ท่านพ่อ เหตุใดเราจึงไม่สามารถเก็บเงินที่หามาอย่างยากลำบากไว้กับตัวเองได้เล่า? มันยุติธรรมแล้วมิใช่หรือในเมื่อเราเป็นผู้ตรากตรำทำงาน"\n\n"แล้วเจ้าคิดว่าใครทำเครื่องมือให้เจ้า? รองเท้าของพ่อ? เสื้อผ้าของแม่เจ้า? บราซิลต้องการฝ้ายและกาแฟของเรา เช่นเดียวกับที่เราต้องการเหล็กและนมของพวกเขา เราแข็งแกร่งกว่าเมื่ออยู่ด้วยกันนะลูกชาย""
+  culture_brazil.4.f: ""ท้องฟ้า ดวงตะวัน ผืนดิน และสีสัน นี่คือสิ่งที่สวยงามที่สุดเกี่ยวกับประเทศของเรา และยิ่งไปกว่านั้น คือสิ่งที่ทำให้บราซิลเป็นสถานที่ที่ทุกสิ่งที่ปลูกลงไปล้วนเติบโต"\n\n"แต่ท่านพ่อ เหตุใดเราจึงไม่สามารถเก็บเงินที่หามาอย่างยากลำบากไว้กับตัวเองได้เล่า? มันยุติธรรมแล้วมิใช่หรือในเมื่อเราเป็นผู้ตรากตรำทำงาน"\n\n"แล้วเจ้าคิดว่าใครทำเครื่องมือให้เจ้า? รองเท้าของพ่อ? เสื้อผ้าของแม่เจ้า? บราซิลต้องการฝ้ายและกาแฟของเรา เช่นเดียวกับที่เราต้องการเหล็กและนมของพวกเขา เราแข็งแกร่งกว่าเมื่ออยู่ด้วยกันนะลูกชาย"" # Reference, but not quote, to song Céu, sol, sul, terra e cor
   culture_brazil.4.a: "โอ้ ปิตุภูมิที่รัก ที่เทิดทูน! ไชโย! ไชโย!"
   culture_brazil.5.t: "การหลอมรวมชาวแอมะซอน"
   culture_brazil.5.d: "ชาว [SCOPE.sCulture('amazonic_culture').GetName] ทางตอนเหนือและผู้ตั้งถิ่นฐานในพื้นที่ชายแดนของแอมะซอน ได้ประนีประนอมกับรัฐบาลกลางและขบวนการแห่งชาติ [SCOPE.sCulture('brazilian_culture').GetName] ที่กำลังเติบโต"
-  culture_brazil.5.f: ""รัฐทางเหนืออยู่กับเรา และติดตามเรา!"\n\nมีบางสิ่งที่มากกว่าความปิติยินดีผุดขึ้นจากผู้ชม ความโล่งใจ ดั่งพี่สาวที่กังวลถึงน้องชาย? หรืออาจเป็นการพิสูจน์ความถูกต้องของบิดา? บางทีมันอาจไม่สำคัญ เพราะทั้งสภาได้ใกล้ชิดกับความเป็นเอกภาพมากขึ้น"
+  culture_brazil.5.f: ""รัฐทางเหนืออยู่กับเรา และติดตามเรา!"\n\nมีบางสิ่งที่มากกว่าความปิติยินดีผุดขึ้นจากผู้ชม ความโล่งใจ ดั่งพี่สาวที่กังวลถึงน้องชาย? หรืออาจเป็นการพิสูจน์ความถูกต้องของบิดา? บางทีมันอาจไม่สำคัญ เพราะทั้งสภาได้ใกล้ชิดกับความเป็นเอกภาพมากขึ้น" # Motto of Belém
   culture_brazil.5.a: "โอ้ ปิตุภูมิที่รัก ที่เทิดทูน! ไชโย! ไชโย!"
   culture_brazil.6.t: "การหลอมรวมชาวนอร์เดสติโน"
   culture_brazil.6.d: "ชาว [SCOPE.sCulture('nordestino_culture').GetName] แห่งบาเยีย เปร์นัมบูกู และทั่วทั้งภาคตะวันออกเฉียงเหนือ ได้ประนีประนอมกับรัฐบาลกลางและขบวนการแห่งชาติ [SCOPE.sCulture('brazilian_culture').GetName] ที่กำลังเติบโต"
-  culture_brazil.6.f: ""ศาสนา เอกราช เอกภาพ เสรีภาพ—สิ่งเหล่านี้คือคำขวัญของบราซิล บัดนี้ ฉันแน่ใจว่าพวกเธอทุกคนคงอยากรู้ว่าบาทหลวงกับคนเก็บเมล็ดกาแฟมาทำอะไรที่นี่ ใครมีคำตอบบ้าง?"\n\n"พวกเราคือชาวบราซิล นี่คือสิ่งที่ประเทศชาติขอจากพวกเรา"\n\n"ฉันให้คะแนนครึ่งเดียว ใช่ พวกเราทุกคนคือชาวบราซิล แต่ไม่ใช่ ประเทศชาติขอให้พวกเราทะนุถนอมทุกสิ่งทุกอย่างที่เรามี เพราะพวกเราคือ #italic ทุกสิ่งทุกอย่าง#! ที่เรามี""
+  culture_brazil.6.f: ""ศาสนา เอกราช เอกภาพ เสรีภาพ—สิ่งเหล่านี้คือคำขวัญของบราซิล บัดนี้ ฉันแน่ใจว่าพวกเธอทุกคนคงอยากรู้ว่าบาทหลวงกับคนเก็บเมล็ดกาแฟมาทำอะไรที่นี่ ใครมีคำตอบบ้าง?"\n\n"พวกเราคือชาวบราซิล นี่คือสิ่งที่ประเทศชาติขอจากพวกเรา"\n\n"ฉันให้คะแนนครึ่งเดียว ใช่ พวกเราทุกคนคือชาวบราซิล แต่ไม่ใช่ ประเทศชาติขอให้พวกเราทะนุถนอมทุกสิ่งทุกอย่างที่เรามี เพราะพวกเราคือ #italic ทุกสิ่งทุกอย่าง#! ที่เรามี"" # First part is the motto of the Confederation of the Equator
   culture_brazil.6.a: "โอ้ ปิตุภูมิที่รัก ที่เทิดทูน! ไชโย! ไชโย!"
   brz_perfido: "แปร์ฟิโด"
   brz_brasil_brasileiro: "บราซิล บราซิเลโร"
@@ -65,11 +63,11 @@
   je_south_american_national_identity: "อัตลักษณ์แห่งชาติใหม่"
   je_south_american_national_identity_reason: "แม้ว่าครั้งหนึ่งเคยเป็นส่วนหนึ่งของดินแดนที่ใหญ่กว่า มีรัฐบาลอาณานิคมและผู้นำร่วมกันกับเพื่อนบ้านของเรา แต่เราก็ได้แยกตัวออกมาอย่างมากนับตั้งแต่ได้รับเอกราช ถึงเวลาแล้วที่เราจะรับเอาอัตลักษณ์ [SCOPE.sCulture('new_national_culture').GetName] ใหม่อย่างเต็มตัว"
   je_south_american_national_identity_integrate_a_state: "ส่งเสริมอัตลักษณ์แห่งชาติ"
-  je_south_american_national_identity_integrate_a_state_desc: "เริ่มการรณรงค์เพื่อผลักดันการหลอมรวมวัฒนธรรมของชาติใหม่ของเราไปทั่วประเทศ โดยมอบมาตุภูมิ [SCOPE.sCulture('new_national_culture').GetName] ใหม่ใน [Concept('concept_incorporated_state', '$concept_incorporated_states$')] [SCOPE.sCulture('old_national_culture').GetName] ของเรา"
+  je_south_american_national_identity_integrate_a_state_desc: "เริ่มต้นการรณรงค์เพื่อผลักดันการหลอมรวมวัฒนธรรมประจำชาติใหม่ของเราทั่วทั้งประเทศ โดยมอบมาตุภูมิแห่ง [SCOPE.sCulture('new_national_culture').GetName] แห่งใหม่ใน [Concept('concept_incorporated_state', '$concept_incorporated_states|q$')] ของชาว [SCOPE.sCulture('old_national_culture').GetName]"
   new_culture_has_25_percent_tt: "ประชากรของรัฐนี้อย่างน้อย #variable 25%#! เป็น [SCOPE.sCulture('new_national_culture').GetName]"
   culture_south_america.1.t: "รากฐานแห่งชาติ"
   culture_south_america.1.d: "การตื่นรู้ของชาติในประเทศของเราได้นำไปสู่การเกิดขึ้นของอัตลักษณ์ [SCOPE.sCulture('new_national_culture').GetName] ที่แตกต่างในหมู่ผู้นำชาตินิยม"
-  culture_south_america.1.f: ""เสียงร้องอันศักดิ์สิทธิ์ของเราเป็นของเราและของเราแต่เพียงผู้เดียว! จงฟังเสียงโซ่ตรวนที่แตกหัก และจงดูวิหารศักดิ์สิทธิ์ที่สร้างขึ้นเพื่อกฎหมาย สันติภาพ และสหภาพ! ท้องฟ้าช่างเป็นสีคราม ปิตุภูมิช่างรุ่งโรจน์เพียงใด!""
+  culture_south_america.1.f: ""เสียงร้องอันศักดิ์สิทธิ์ของเราเป็นของเราและของเราแต่เพียงผู้เดียว! จงฟังเสียงโซ่ตรวนที่แตกหัก และจงดูวิหารศักดิ์สิทธิ์ที่สร้างขึ้นเพื่อกฎหมาย สันติภาพ และสหภาพ! ท้องฟ้าช่างเป็นสีคราม ปิตุภูมิช่างรุ่งโรจน์เพียงใด!"" # this is, like, five national anthems slammed together
   culture_south_america.1.a: "ไม่ใช่ [SCOPE.sCulture('old_south_american_culture').GetName] อีกต่อไป—บัดนี้เราคือชาว [SCOPE.sCulture('new_national_culture').GetName]!"
   culture_south_america.1.b: "เราคือทายาทแห่งอุดมการณ์ที่ยิ่งใหญ่กว่า!"
   culture_south_america.2.t: "ค่านิยมของชาติ"
@@ -80,12 +78,13 @@
   culture_south_america.3.d: "จากทุกมุมของแผ่นดิน ผู้คนต่างพูดถึงมาตุภูมิ [SCOPE.sCulture('new_national_culture').GetName] ของพวกเขา อัตลักษณ์ [SCOPE.sCulture('old_national_culture').GetName] ไม่มีอีกต่อไปแล้ว"
   culture_south_america.3.f: "ธงโบกสะบัด ณ จัตุรัสกลาง ขณะที่ขบวนแห่เดินไปรอบ ๆ แตรเป่าดังสนั่นและกลองตีเป็นจังหวะพร้อมเพรียง "ขอให้ดวงตะวันยอมสละแสงสว่างก่อนที่เราจะทำลายคำสัตย์ปฏิญาณอันศักดิ์สิทธิ์ที่เราได้ให้ไว้กับบ้านเกิดของเรา!" ฝูงชนโห่ร้องอย่างจริงใจยิ่งกว่าครั้งใด ๆ"
   culture_south_america.3.a: "เกียรติแด่ชาว [SCOPE.sCulture('new_national_culture').GetName]!"
-  every_pop_converts_tt: "[concept_pop] [SCOPE.sCulture('old_national_culture').GetName] ทุกคนในประเทศนี้จะ [Concept('concept_assimilation','$concept_assimilate$')] เป็น [SCOPE.sCulture('new_national_culture').GetName]"
+  every_pop_converts_tt: "[concept_pop] ชาว [SCOPE.sCulture('old_national_culture').GetName] ทุกคนในประเทศนี้จะ [Concept('concept_assimilation','$concept_assimilate|q$')] เป็นชาว [SCOPE.sCulture('new_national_culture').GetName]"
+  no_old_culture_homelands_left_tt: "ไม่มี [concept_state] ใดในประเทศของเราที่เป็น [concept_homeland] ของชาว [SCOPE.sCulture('old_national_culture').GetName]"
 
   south_america_culture_convert_cooldown_tt: "ยังไม่ได้ใช้การตัดสินใจ #bold ส่งเสริมอัตลักษณ์แห่งชาติ#! ในช่วง #bold ห้าปี#! ที่ผ่านมา"
   modifier_assimilation_nnc: "อัตลักษณ์แห่งชาติที่เบ่งบาน"
 
-  75_percent_of_upper_pops_assimilate_tt: "#v 75%#! ของ [Concept('concept_pop', '$concept_pops$')] ชนชั้น [Concept('concept_upper_strata','Upper Strata')] วัฒนธรรม [SCOPE.sCulture('old_south_american_culture').GetName] ใน [ROOT.GetCountry.GetCapital.GetName] จะผสมกลมกลืนเข้าสู่ [concept_culture] [SCOPE.sCulture('new_national_culture').GetName]"
-  75_percent_of_upper_pops_assimilate_global_tt: "#v 75%#! ของ [Concept('concept_pop', '$concept_pops$')] ชนชั้น [Concept('concept_upper_strata','Upper Strata')] วัฒนธรรม [SCOPE.sCulture('old_south_american_culture').GetName] ใน [concept_state] นี้ จะผสมกลมกลืนเข้าสู่ [concept_culture] [SCOPE.sCulture('new_national_culture').GetName]"
+  75_percent_of_upper_pops_assimilate_tt: "[Concept('concept_pop', '$concept_pops|q$')] ระดับ [Concept('concept_upper_strata','Upper Strata')] ชาว [SCOPE.sCulture('old_south_american_culture').GetName] จำนวน #v 75%#! ใน [ROOT.GetCountry.GetCapital.GetName] จะถูกกลืนกลายเข้าสู่ [concept_culture] [SCOPE.sCulture('new_national_culture').GetName]"
+  75_percent_of_upper_pops_assimilate_global_tt: "[Concept('concept_pop', '$concept_pops|q$')] ระดับ [Concept('concept_upper_strata','Upper Strata')] ชาว [SCOPE.sCulture('old_south_american_culture').GetName] จำนวน #v 75%#! ใน [concept_state] นี้จะถูกกลืนกลายเข้าสู่ [concept_culture] [SCOPE.sCulture('new_national_culture').GetName]"
   is_university_gov_admin_or_urban_center_tt: "สิ่งปลูกสร้างคือ [GetBuildingType('building_urban_center').GetName], [GetBuildingType('building_university').GetName] หรือ [GetBuildingType('building_government_administration').GetName]"
   is_barracks_or_naval_administration_tt: "สิ่งปลูกสร้างคือ [GetBuildingType('building_barrack').GetName] หรือ [GetBuildingType('building_naval_administration').GetName]"

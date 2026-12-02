@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
   #Preemptively named 6 ahead of a merge-conflict with a Surprise 5.
   #For the Stall Events
 
@@ -13,7 +13,7 @@
   bluff_called: "ถูกจับได้ว่าขู่"
   expert_agreed_with_gov: "ได้รับการสนับสนุนจากผู้เชี่ยวชาญ"
   professional_agreed_with_gov: "ได้รับการสนับสนุนจากผู้ประกอบวิชาชีพ"
-  scandalous: "เรื่องอื้อฉาวที่รู้กันในที่สาธารณะ"
+  modifier_scandalous: "เรื่องอื้อฉาวที่เป็นที่รับรู้โดยทั่ว"
   whistleblower: "ใบหน้าที่ซื่อสัตย์"
   unopposed_whistleblower: "ใบหน้าที่ซื่อสัตย์เพียงหนึ่งเดียว"
   successful_law_ram:1 "แผนการที่ประสบความสำเร็จ"

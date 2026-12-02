@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
 je_spa_economic_regeneration_master_completion_tt_1: "เราได้ดำเนินการปฏิรูป #bold $je_group_spa_economic_regeneration$#! เสร็จสิ้นแล้ว #v 6#! รายการ"
 je_spa_economic_regeneration_master_completion_tt_2: "เราได้ดำเนินการปฏิรูป #bold $je_group_spa_economic_regeneration$#! เสร็จสิ้นแล้ว #v 3#! รายการ"
@@ -49,8 +49,8 @@ modifier_falling_birthrates: "อัตราการเกิดลดลง"
 
 je_spa_economic_regeneration_mining: "การฟื้นฟู: การทำเหมืองแร่"
 je_spa_economic_regeneration_mining_reason: "คาบสมุทรไอบีเรียเป็นแหล่งสะสมของแร่ธาตุบริสุทธิ์ขนาดใหญ่ที่ยังไม่ได้รับการขุดเจาะ ซึ่งพร้อมสำหรับการแสวงหาผลประโยชน์\n\nแม้ว่าในปัจจุบันภาคส่วนนี้จะยังไม่ได้รับการพัฒนา แต่นักธรณีวิทยาชั้นนำของเรายืนยันว่าใต้พื้นดินนั้นมีความมั่งคั่งมากพอที่จะขับเคลื่อนประเทศไปสู่ยุคทองแห่งการทำเหมืองแร่ครั้งใหม่—ซึ่งก้าวข้ามแม้กระทั่งในยุคของโรมันฮิสปาเนีย"
-je_spa_economic_regeneration_mining_upgrade_state_trait_tt_1: "เราจะสามารถ #g เพิ่มเป็นสองเท่า#! ของผลลัพธ์จากหนึ่งใน #tooltippable;TOOLTIP:je_spa_economic_regeneration_mining_upgrade_iberian_state_traits_tt #bold คุณลักษณะของรัฐที่เกี่ยวข้องกับการทำเหมืองแร่#!#! ใน [GetGeographicRegion('region_iberia').GetName]"
-je_spa_economic_regeneration_mining_upgrade_state_trait_tt_2: "เราจะสามารถมอบ #g ผลลัพธ์ชั่วคราวในเชิงบวก#! เพื่อเสริมหนึ่งใน #tooltippable;TOOLTIP:je_spa_economic_regeneration_mining_upgrade_iberian_state_traits_tt #bold คุณลักษณะของรัฐที่เกี่ยวข้องกับการทำเหมืองแร่#!#! ใน [GetGeographicRegion('region_iberia').GetName]"
+je_spa_economic_regeneration_mining_upgrade_state_trait_tt_1: "เราจะสามารถเพิ่มผลของหนึ่งใน #tooltippable;TOOLTIP:je_spa_economic_regeneration_mining_upgrade_iberian_state_traits_tt #bold คุณลักษณะรัฐที่เกี่ยวข้องกับการทำเหมือง#!#! ใน [GetGeographicRegion('geographic_region_iberia_old').GetName] เป็น #g สองเท่า#!"
+je_spa_economic_regeneration_mining_upgrade_state_trait_tt_2: "เราจะสามารถมอบ #b ผลชั่วคราว#! ที่เป็น #g บวก#! เพื่อเสริมหนึ่งใน #tooltippable;TOOLTIP:je_spa_economic_regeneration_mining_upgrade_iberian_state_traits_tt #bold คุณลักษณะรัฐที่เกี่ยวข้องกับการทำเหมือง#!#! ใน [GetGeographicRegion('geographic_region_iberia_old').GetName]"
 je_spa_economic_regeneration_mining_upgrade_iberian_state_traits_tt: "\n• $STATE_BASQUE_COUNTRY$: #bold $state_trait_somorrostro_valley$#!\n• $STATE_ASTURIAS$: #bold $state_trait_cuencas_mineras$#!\n• $STATE_LOWER_ANDALUSIA$: #bold $state_trait_riotinto_basin$#!\n• $STATE_MURCIA$: #bold $state_trait_sierra_minera_de_cartagena$#!"
 modifier_spa_mineral_boom: "การพิชิตใต้พิภพ"
 modifier_local_mining_boom: "การเติบโตอย่างรวดเร็วของการทำเหมืองแร่ในท้องถิ่น"
@@ -131,11 +131,11 @@ spanish_new_world_events.1.a: "จักรวรรดิเก่าได้�
 spanish_new_world_events.1.b: "พวกขี้ขลาด ไปตามตัวรัฐมนตรีฝ่ายสงครามมา การกบฏจะต้องไม่ได้รับการปูนบำเหน็จ"
 spanish_new_world_events.1.tt_1: "สิ่งนี้จะนำเราไปสู่เส้นทางแห่ง #g การปรับความสัมพันธ์สู่ระดับปกติ#! กับอดีตอาณานิคมของเรา"
 spanish_new_world_events.1.tt_2: "สิ่งนี้จะนำเราไปสู่เส้นทางอัน #b ยากลำบาก#! ของ #r การพิชิต#! อดีตอาณานิคมของเรา"
-spanish_new_world_events.1.tt_3: "[SCOPE.sCountry('britain_scope').GetName] และ [SCOPE.sCountry('usa_scope').GetName] มีแนวโน้มที่จะ #b เข้าแทรกแซงเพื่อต่อต้านเรา#! ใน [Concept('concept_diplomatic_play','$concept_diplomatic_plays$')] ที่มุ่งเป้าไปยังอดีตอาณานิคมของเรา เว้นแต่ว่าเราจะมีความสัมพันธ์ที่ดีมากกับพวกเขา"
+spanish_new_world_events.1.tt_3: "[SCOPE.sCountry('britain_scope').GetName] และ [SCOPE.sCountry('usa_scope').GetName] มีแนวโน้มที่จะ #b เข้าแทรกแซงต่อต้านเรา#! ใน[Concept('concept_diplomatic_play','$concept_diplomatic_plays|q$')]ที่มุ่งเป้าไปยังอดีตอาณานิคมของเรา เว้นแต่เราจะมีความสัมพันธ์อันดีอย่างยิ่งกับประเทศทั้งสอง"
 spanish_new_world_events.1.tt_4: "[concept_relations] ของ[ROOT.GetCountry.GetAdjective] กับ [SCOPE.sCountry('britain_scope').GetName], [SCOPE.sCountry('usa_scope').GetName] และ #b อดีตอาณานิคมของ[ROOT.GetCountry.GetAdjectiveNoFormatting]ทั้งหมด#! จะเสื่อมถอยลง #r 30#!"
 spanish_new_world_events.1.tt_5: "เราจะทำให้ตัวเองต้อง #b เสื่อมเสียเกียรติ#! ในสายตาของประชาคมระหว่างประเทศ และประเทศในอเมริกาใต้ทั้งหมดจะสูญเสีย [concept_modifier] #b $modifier_not_recognized_by_spain$#! ไป"
 modifier_spanish_infamy_reduction: "การริเริ่มทางการทูตในโลกใหม่"
-spanish_new_world_events.1.tt_3_event_insight: "#b $GBR$#! และ #b $USA$#! มีแนวโน้มที่จะ #b เข้าแทรกแซงเพื่อต่อต้านเรา#! ใน [Concept('concept_diplomatic_play','$concept_diplomatic_plays$')] ที่มุ่งเป้าไปยังอดีตอาณานิคมของเรา เว้นแต่ว่าเราจะมีความสัมพันธ์ที่ดีมากกับพวกเขา"
+spanish_new_world_events.1.tt_3_event_insight: "#b $GBR$#! และ #b $USA$#! มีแนวโน้มที่จะ #b เข้าแทรกแซงต่อต้านเรา#! ใน[Concept('concept_diplomatic_play','$concept_diplomatic_plays|q$')]ที่มุ่งเป้าไปยังอดีตอาณานิคมของเรา เว้นแต่เราจะมีความสัมพันธ์อันดีอย่างยิ่งกับประเทศทั้งสอง"
 spanish_new_world_events.1.tt_4_event_insight: "[concept_relations] ของ[ROOT.GetCountry.GetAdjective] กับ #b $GBR$#!, #b $USA$#! และ #b อดีตอาณานิคมของ[ROOT.GetCountry.GetAdjectiveNoFormatting]ทั้งหมด#! จะเสื่อมถอยลง #r 30#!"
 
 spanish_new_world_events.2.t: "จักรวรรดิอเมริกาของเรา"
@@ -167,16 +167,16 @@ spanish_new_world_events.4.c: "คงโครงสร้างการบร�
 modifier_maintained_local_rule: "คงการปกครองส่วนท้องถิ่นไว้"
 modifier_reformed_captaincy_general: "การปฏิรูปเขตผู้บัญชาการทหารสูงสุด (Captaincy General)"
 
-set_up_new_spain_default_tt: "[SCOPE.sCountry('relevant_country_scope').GetName] จะได้รับทุกๆ [concept_state] ในอเมริกาเหนือที่ครอบครองโดย [ROOT.GetCountry.GetName] หรือ [Concept('concept_subject','$concept_subjects$')] ของตน"
-set_up_new_grenada_default_tt: "[SCOPE.sCountry('relevant_country_scope').GetName] จะได้รับทุกๆ [concept_state] ใน [GetStrategicRegion('region_gran_colombia').GetName] ที่ครอบครองโดย [ROOT.GetCountry.GetName] หรือ [Concept('concept_subject','$concept_subjects$')] ของตน"
-set_up_peru_default_tt: "[SCOPE.sCountry('relevant_country_scope').GetName] จะได้รับทุกๆ [concept_state] ใน [GetStrategicRegion('region_andes').GetName] ที่ครอบครองโดย [ROOT.GetCountry.GetName] หรือ [Concept('concept_subject','$concept_subjects$')] ของตน"
-set_up_la_plata_default_tt: "[SCOPE.sCountry('relevant_country_scope').GetName] จะได้รับทุกๆ [concept_state] ใน [GetStrategicRegion('region_la_plata').GetName] ที่ครอบครองโดย [ROOT.GetCountry.GetName] หรือ [Concept('concept_subject','$concept_subjects$')] ของตน"
-set_up_caribbean_default_tt: "[SCOPE.sCountry('relevant_country_scope').GetName] จะได้รับทุกๆ [concept_state] ใน [GetStrategicRegion('region_caribbean').GetName] ที่ครอบครองโดย [ROOT.GetCountry.GetName] หรือ [Concept('concept_subject','$concept_subjects$')] ของตน"
-set_up_new_spain_pre_napoleonic_tt: "[SCOPE.sCountry('relevant_country_scope').GetName] จะได้รับทุกๆ [concept_state] ใน [GetGeographicRegion('geographic_region_colonial_new_spain').GetName] ที่ครอบครองโดย [ROOT.GetCountry.GetName] หรือ [Concept('concept_subject','$concept_subjects$')] ของตน"
-set_up_new_grenada_pre_napoleonic_tt: "[SCOPE.sCountry('relevant_country_scope').GetName] จะได้รับทุกๆ [concept_state] ใน [GetGeographicRegion('geographic_region_colonial_new_grenada').GetName] ที่ครอบครองโดย [ROOT.GetCountry.GetName] หรือ [Concept('concept_subject','$concept_subjects$')] ของตน"
-set_up_peru_pre_napoleonic_tt: "[SCOPE.sCountry('relevant_country_scope').GetName] จะได้รับทุกๆ [concept_state] ใน [GetGeographicRegion('geographic_region_colonial_peru').GetName] ที่ครอบครองโดย [ROOT.GetCountry.GetName] หรือ [Concept('concept_subject','$concept_subjects$')] ของตน"
-set_up_la_plata_pre_napoleonic_tt: "[SCOPE.sCountry('relevant_country_scope').GetName] จะได้รับทุกๆ [concept_state] ใน [GetGeographicRegion('geographic_region_colonial_la_plata').GetName] ที่ครอบครองโดย [ROOT.GetCountry.GetName] หรือ [Concept('concept_subject','$concept_subjects$')] ของตน"
-set_up_caribbean_pre_napoleonic_tt: "[SCOPE.sCountry('new_spain_scope').GetName] จะได้รับทุกๆ [concept_state] ใน [GetStrategicRegion('region_caribbean').GetName] ที่ครอบครองโดย [ROOT.GetCountry.GetName] หรือ [Concept('concept_subject','$concept_subjects$')] ของตน"
+set_up_new_spain_default_tt: "[SCOPE.sCountry('relevant_country_scope').GetName] จะได้รับทุก[concept_state]ในอเมริกาเหนือที่อยู่ภายใต้การครอบครองของ [ROOT.GetCountry.GetName] หรือ[Concept('concept_subject','$concept_subjects|q$')]ของตน"
+set_up_new_grenada_default_tt: "[SCOPE.sCountry('relevant_country_scope').GetName] จะได้รับทุก[concept_state]ใน [GetStrategicRegion('region_gran_colombia').GetName] ที่อยู่ภายใต้การครอบครองของ [ROOT.GetCountry.GetName] หรือ[Concept('concept_subject','$concept_subjects|q$')]ของตน"
+set_up_peru_default_tt: "[SCOPE.sCountry('relevant_country_scope').GetName] จะได้รับทุก[concept_state]ใน [GetStrategicRegion('region_andes').GetName] ที่อยู่ภายใต้การครอบครองของ [ROOT.GetCountry.GetName] หรือ[Concept('concept_subject','$concept_subjects|q$')]ของตน"
+set_up_la_plata_default_tt: "[SCOPE.sCountry('relevant_country_scope').GetName] จะได้รับทุก[concept_state]ใน [GetStrategicRegion('region_la_plata').GetName] ที่อยู่ภายใต้การครอบครองของ [ROOT.GetCountry.GetName] หรือ[Concept('concept_subject','$concept_subjects|q$')]ของตน"
+set_up_caribbean_default_tt: "[SCOPE.sCountry('relevant_country_scope').GetName] จะได้รับทุก[concept_state]ใน [GetStrategicRegion('region_caribbean').GetName] ที่อยู่ภายใต้การครอบครองของ [ROOT.GetCountry.GetName] หรือ[Concept('concept_subject','$concept_subjects|q$')]ของตน"
+set_up_new_spain_pre_napoleonic_tt: "[SCOPE.sCountry('relevant_country_scope').GetName] จะได้รับทุก[concept_state]ใน [GetGeographicRegion('geographic_region_colonial_new_spain').GetName] ที่อยู่ภายใต้การครอบครองของ [ROOT.GetCountry.GetName] หรือ[Concept('concept_subject','$concept_subjects|q$')]ของตน"
+set_up_new_grenada_pre_napoleonic_tt: "[SCOPE.sCountry('relevant_country_scope').GetName] จะได้รับทุก[concept_state]ใน [GetGeographicRegion('geographic_region_colonial_new_grenada').GetName] ที่อยู่ภายใต้การครอบครองของ [ROOT.GetCountry.GetName] หรือ[Concept('concept_subject','$concept_subjects|q$')]ของตน"
+set_up_peru_pre_napoleonic_tt: "[SCOPE.sCountry('relevant_country_scope').GetName] จะได้รับทุก[concept_state]ใน [GetGeographicRegion('geographic_region_colonial_peru').GetName] ที่อยู่ภายใต้การครอบครองของ [ROOT.GetCountry.GetName] หรือ[Concept('concept_subject','$concept_subjects|q$')]ของตน"
+set_up_la_plata_pre_napoleonic_tt: "[SCOPE.sCountry('relevant_country_scope').GetName] จะได้รับทุก[concept_state]ใน [GetGeographicRegion('geographic_region_colonial_la_plata').GetName] ที่อยู่ภายใต้การครอบครองของ [ROOT.GetCountry.GetName] หรือ[Concept('concept_subject','$concept_subjects|q$')]ของตน"
+set_up_caribbean_pre_napoleonic_tt: "[SCOPE.sCountry('new_spain_scope').GetName] จะได้รับทุก[concept_state]ใน [GetStrategicRegion('region_caribbean').GetName] ที่อยู่ภายใต้การครอบครองของ [ROOT.GetCountry.GetName] หรือ[Concept('concept_subject','$concept_subjects|q$')]ของตน"
 
 spanish_new_world_events.5.t: "การยอมรับเอกราช"
 spanish_new_world_events.5.d: "เมื่อสถานะทางกฎหมายของ [ROOT.GetCountry.GetName] ไม่ใช่ปัญหาที่ต้องสงสัยอีกต่อไป บทบาทของประเทศบนเวทีระหว่างประเทศก็ย่อมจะเพิ่มขึ้นตามไปด้วย"
@@ -214,12 +214,12 @@ button_reestablish_la_plata_desc: "เขตอุปราชแห่งริ
 button_reestablish_caribbean: "จัดระเบียบหมู่เกาะแคริบเบียนใหม่"
 button_reestablish_caribbean_desc: "แคริบเบียนของสเปนคือสถานที่ซึ่งสเปนได้ขึ้นฝั่งเป็นครั้งแรกเมื่อราวสี่ศตวรรษก่อน และเป็นที่ซึ่งอำนาจการปกครองของสเปนยังคงหลงเหลืออยู่หลังจากภาคพื้นทวีปหลักล่มสลายลง\n\nเมื่ออำนาจการปกครองของเราบนภาคพื้นทวีปได้รับการฟื้นฟูกลับคืนมาอีกครั้ง เราต้องตัดสินใจเกี่ยวกับชะตากรรมของคณะบริหารในแถบแคริบเบียนของเรา"
 
-button_proclaim_independence: "เพิกเฉยต่อสเปน"
+button_proclaim_independence: "เพิกเฉยต่อสเปน" # 'What's the point of being recognized by Spain' - V
 button_proclaim_independence_desc: "ดวงจันทร์ย่อมมิได้ใส่ใจต่อเสียงสุนัขเห่า หากเราแสดงให้โลกเห็นว่าแสนยานุภาพของโลกใหม่นั้นเหนือกว่าโลกเก่า การตัดสินของมาตุภูมิอันเก่าแก่และละเลยผู้นี้ก็ย่อมไม่มีความหมายใดๆ"
 modifier_a_show_of_strength: "การแสดงแสนยานุภาพ"
 
 je_hispanoamerica: "ฮิสปาโนอเมริกา"
-je_hispanoamerica_reason: "เราจะไม่สิ้นเปลืองกำลังพลและทรัพยากรไปกับความพยายามอันไร้ประโยชน์เพื่อฟื้นฟูสิ่งที่เป็นอดีตไปแล้ว ในทางกลับกัน ความจริงใจและผลประโยชน์ร่วมกันจะเป็นตัวกำหนดความสัมพันธ์ของ[ROOT.GetCountry.GetAdjective]กับอดีตอาณานิคมของตน เราจะสั่งการให้เหล่านักการทูตของเราจัดทำ [Concept('concept_treaty','$concept_treaties$')] ว่าด้วยพาณิชย์และมิตรไมตรีกับอดีตผู้ใต้ปกครองของเรา เพื่อส่งสารอันทรงพลังไปยังโลกว่าด้วยความใจกว้างของเรา\n\n#b การยอมรับเอกราชอย่างเป็นทางการ#!\nแม้อดีตอาณานิคมของ [ROOT.GetCountry.GetNameNoFormatting] ในทวีปอเมริกาจะบรรลุเอกราชในทางพฤตินัย (#italic de facto#!) หลังสิ้นสุด #b สงครามประกาศเอกราชสเปน-อเมริกา#! ในช่วงต้นศตวรรษที่ 19 แต่ก็ไม่มีการยอมรับสถานะใหม่นี้ในทางนิตินัย (#italic de jure#!) แต่อย่างใด\n\nจนกว่า [ROOT.GetCountry.GetNameNoFormatting] จะยอมรับเอกราชของอดีตอาณานิคมอย่างเป็นทางการผ่าน [concept_article] [concept_treaty] #b ยอมรับเอกราช#! ความสัมพันธ์ทางการทูตแบบทวิภาคีจะยังคงถูก #b ขัดขวางอย่างรุนแรง#!"
+je_hispanoamerica_reason: "เราจะไม่สิ้นเปลืองกำลังคนและทรัพยากรไปกับความพยายามอันไร้ผลในการฟื้นฟูสิ่งที่เคยเป็นมาในอดีต ทว่าไมตรีจิตและผลประโยชน์ร่วมกันจะกลายเป็นนิยามแห่งความสัมพันธ์ของ[ROOT.GetCountry.GetAdjective]ที่มีต่ออดีตอาณานิคมของตน เราจะสั่งการให้นักการทูตของเราจัดทำ[Concept('concept_treaty','$concept_treaties|q$')]ทางพาณิชย์และไมตรีจิตกับอดีตรัฐในอาณัติ เพื่อส่งสารอันทรงพลังไปทั่วโลกถึงความมีน้ำใจอันกว้างขวางของเรา\n\n#b การรับรองอย่างเป็นทางการ#!\nแม้ว่าอดีตอาณานิคมของ [ROOT.GetCountry.GetNameNoFormatting] ในทวีปอเมริกาจะได้รับเอกราช #italic โดยพฤตินัย#! ภายหลัง #b สงครามประกาศอิสรภาพอเมริกาของสเปน#! ในช่วงต้นคริสต์ศตวรรษที่ 19 ทว่ายังมิได้มีการรับรองสถานะใหม่นี้ #italic โดยนิตินัย#! แต่อย่างใด\n\nตราบใดที่ [ROOT.GetCountry.GetNameNoFormatting] ยังมิได้รับรองเอกราชของอดีตอาณานิคมอย่างเป็นทางการด้วย[concept_article]แห่ง[concept_treaty] #b รับรองเอกราช#! ความสัมพันธ์ทางการทูตทวิภาคีจะยังคง #b ถูกขัดขวางอย่างรุนแรง#!"
 modifier_hispanoamerica_reward: "ความสัมพันธ์อันแสนพิเศษยิ่ง"
 je_hispanoamerica_improve_relations: "[concept_relations] ของ[ROOT.GetCountry.GetAdjective] กับ #b อดีตอาณานิคมของ[ROOT.GetCountry.GetAdjectiveNoFormatting]ทั้งหมด#! จะปรับดีขึ้น #g 30#!"
 je_hispanoamerica_improve_leverage: "หากเราเป็นผู้นำของ [concept_power_bloc], [ROOT.GetCountry.GetName] จะได้รับ [concept_power_bloc_leverage] เพิ่มขึ้น #positive_value 100#! ใน #b อดีตอาณานิคมของ[ROOT.GetCountry.GetAdjectiveNoFormatting]ทั้งหมด#!"
@@ -236,7 +236,7 @@ je_spanish_american_optional_tt_2: "เนื่องจาก [concept_relatio
 ### Vernacular Content
 
 je_vernacular_policy: "สถานะของภาษาถิ่น"
-je_vernacular_policy_reason: "เป็นเวลาหลายศตวรรษที่ [Concept('concept_homeland','$concept_homelands$')] ของชาว[SCOPE.sCulture('official_culture_scope').GetName] เป็นบ้านของกลุ่ม [ROOT.GetCountry.GetCustom('getRegionalLanguagesType')] จำนวนมาก ซึ่งบางคนถือว่าเป็นวัฒนธรรมและภาษาที่แยกจากกันอย่างชัดเจนในตัวเอง ทว่าบางคนกลับมองว่าเป็นเพียงภาษาแปรผันที่เสื่อมทรามลงของภาษา[SCOPE.sCulture('official_culture_scope').GetName]ที่แท้จริง ความแพร่หลายของภาษาเหล่านี้ได้จุดชนวนให้เกิดการอภิปรายอย่างดุเดือดในเรื่อง 'ประเด็นภาษาถิ่น' ขึ้นใน [ROOT.GetCountry.GetCapital.GetCityHubName]\n\nในขณะที่บางฝ่ายโต้แย้งว่าชาติไม่อาจหวังที่จะรวมเป็นหนึ่งอย่างแท้จริงได้ก่อนที่ลัทธิภูมิภาคนิยมจะถูกกวาดล้างไป อีกฝ่ายกลับโต้แย้งว่า [ROOT.GetCountry.GetName] ไม่เคยเป็น และไม่มีวันเป็นสิ่งอื่นใดได้นอกจากการผสมผสานของภาษาถิ่นและอัตลักษณ์ประจำภูมิภาค โดยไม่มีสิ่งใดเหนือกว่าสิ่งอื่นใดตามเนื้อแท้"
+je_vernacular_policy_reason: "เป็นเวลาหลายศตวรรษที่[Concept('concept_homeland','$concept_homelands|q$')]ของชาว [SCOPE.sCulture('official_culture_scope').GetName] เป็นถิ่นฐานของ [ROOT.GetCountry.GetCustom('getRegionalLanguagesType')] จำนวนมาก ซึ่งบางฝ่ายถือว่าเป็นวัฒนธรรมและภาษาที่มีเอกลักษณ์เฉพาะตัว ในขณะที่บางฝ่ายมองว่าเป็นเพียงภาษาถิ่นที่วิบัติไปจากภาษา [SCOPE.sCulture('official_culture_scope').GetName] อันบริสุทธิ์ การแพร่หลายของภาษาเหล่านี้ได้จุดชนวนการถกเถียงอย่างดุเดือดเกี่ยวกับ 'ปัญหาภาษาพื้นถิ่น' ใน [ROOT.GetCountry.GetCapital.GetCityHubName]\n\nฝ่ายหนึ่งโต้แย้งว่าชาติไม่อาจหวังที่จะเป็นปึกแผ่นอย่างแท้จริงได้ตราบใดที่ลัทธิท้องถิ่นนิยมยังไม่ถูกขจัดให้สิ้นซาก ขณะที่อีกฝ่ายโต้กลับว่า [ROOT.GetCountry.GetName] ไม่เคยเป็น และไม่อาจเป็นสิ่งอื่นใดได้นอกจากการหลอมรวมของภาษาและอัตลักษณ์ประจำภูมิภาค โดยไม่มีสิ่งใดสูงส่งกว่าสิ่งใดโดยกำเนิด"
 
 ### Spanish Buttons
 
@@ -263,7 +263,7 @@ je_vernacular_policy_accept_wallonian_button: "ยอมรับ [GetCulture('w
 je_vernacular_policy_accept_wallonian_button_desc: "ยอมรับ [GetCulture('wallonian').GetName] อย่างเป็นทางการในฐานะภาษาถิ่นที่ใช้ในระบบราชการ การศึกษา และชีวิตสาธารณะ"
 
 vernacular_events.1.t: "ว่าด้วยสถานะของภาษาประจำภูมิภาค"
-vernacular_events.1.d: "ด้วยการโต้แย้งเพื่อสนับสนุนการทำให้ภาษา[SCOPE.sCulture('official_culture_scope').GetName]เป็นภาษาสากล เหล่านักการเมือง and ปัญญาชนผู้มีชื่อเสียงจึงได้ผลักดันมาตรการกลืนกลายทางวัฒนธรรมที่รุนแรงเพื่อมุ่งเป้าไปยังผู้พูดภาษาประจำภูมิภาคของ [ROOT.GetCountry.GetName]"
+vernacular_events.1.d: "นักการเมืองและปัญญาชนผู้มีชื่อเสียงต่างให้เหตุผลสนับสนุนการทำให้ภาษา [SCOPE.sCulture('official_culture_scope').GetName] เป็นภาษาสากลของชาติ พร้อมทั้งผลักดันมาตรการกลืนกลายอันเข้มงวดที่มุ่งเป้าไปยังผู้พูดภาษาถิ่นใน [ROOT.GetCountry.GetName]"
 vernacular_events.1.f: "แม้ว่ามันจะเป็นการปลดแอกอย่างแท้จริงหากมีภาษาเดียวในโลก แต่นั่นไม่ใช่เรื่องที่เป็นไปได้ในทางการเมือง ทว่าการมีภาษาเดียวภายในรัฐย่อมเป็นโครงการที่สามารถทำให้สำเร็จได้\n\n— อองรี เกรกัวร์, #italic รายงานว่าด้วยความจำเป็นและแนวทางในการทำลายล้างภาษาปาทัวส์ (Patois) และทำให้การใช้ภาษาฝรั่งเศสเป็นสากล#!"
 vernacular_events.1.a: "จงพูดภาษา[SCOPE.sCulture('official_culture_scope').GetName] เพื่อความหมดจด"
 vernacular_events.1.b: "ไม่ ดำเนินงานเพื่อมอบสถานะภาษาร่วมอย่างเป็นทางการให้แก่กลุ่ม [ROOT.GetCountry.GetCustom('getRegionalLanguagesType')]"
@@ -284,7 +284,7 @@ vernacular_events.2.f: ""ปู่ของข้าพเจ้าเคยเ�
 vernacular_events.2.a: "ประชาชนเป็นหนึ่ง"
 vernacular_events.2.b: "ภาษาเป็นหนึ่ง"
 modifier_assimilation_reward: "นโยบายการศึกษาแบบกลืนกลายวัฒนธรรม"
-vernacular_events.2.b_tt: "ตัวปรับเปลี่ยนต่อไปนี้จะถูกนำไปใช้กับ [Concept('concept_state','$concept_states$')] ทั้งหมดที่เป็น [concept_homeland] ของชาว[SCOPE.sCulture('official_culture_scope').GetName]:"
+vernacular_events.2.b_tt: "ตัวปรับแต่งต่อไปนี้จะถูกนำไปใช้กับ[Concept('concept_state','$concept_states|q$')]ที่เป็น[concept_homeland]ของชาว [SCOPE.sCulture('official_culture_scope').GetName] ทั้งหมด:"
 modifier_academie_francaise: "ขยายสถาบันอากาเดมีฟร็องแซซ (Académie Française)"
 modifier_increased_centralization: "การรวมศูนย์อำนาจของระบบราชการ"
 modifier_royal_spanish_academy: "ขยายสถาบันราชบัณฑิตยสภาแห่งสเปน (Real Academia Española)"
@@ -341,17 +341,15 @@ special_character_colonial_business_desc: "ตัวละครนี้เป�
 special_character_colonial_military: "ผู้ว่าการทหาร"
 special_character_colonial_military_desc: "ตัวละครนี้เป็นนายทหารผู้มีประสบการณ์และคุ้นเคยกับการปฏิบัติหน้าที่ในต่างแดนเป็นอย่างดี"
 
-notification_appointed_new_governor_notification_name: "[SCOPE.sCountry('source_country').GetName] แต่งตั้ง [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] คนใหม่"
+notification_appointed_new_governor_notification_name: "[SCOPE.sCountry('source_country').GetName] แต่งตั้ง[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]คนใหม่"
 notification_appointed_new_governor_notification_desc: "ด้วยการอ้างถึงความกังวลด้านการบริหารจัดการ [SCOPE.sCountry('source_country').GetCapital.GetCityHubName] จึงได้เปลี่ยนตัว [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ของเราด้วยผู้สมัครคนใหม่"
-notification_appointed_new_governor_notification_tooltip: "#header $notification_appointed_new_governor_notification_name$#!\n$TOOLTIP_DELIMITER$\n$notification_appointed_new_governor_notification_desc$"
 
-notification_requested_new_governor_notification_name: "[SCOPE.sCountry('source_country').GetName] ร้องขอ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] คนใหม่"
+notification_requested_new_governor_notification_name: "[SCOPE.sCountry('source_country').GetName] ร้องขอ[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]คนใหม่"
 notification_requested_new_governor_notification_desc: "คณะผู้บริหารใน [SCOPE.sCountry('source_country').GetCapital.GetCityHubName] ได้ร้องขอให้มีการแต่งตั้ง [concept_ruler] คนใหม่ ซึ่งช่วยลด [concept_liberty_desire] ของพวกเขาลง"
-notification_requested_new_governor_notification_tooltip: "#header $notification_requested_new_governor_notification_name$#!\n$TOOLTIP_DELIMITER$\n$notification_requested_new_governor_notification_desc$"
 
 
 
-spanish_events.1.t: "ลารีไนเซนซา (La Renaixensa)"
+spanish_events.1.t: "ลารีไนเซนซา (La Renaixensa)" # later spelling: Renaixença
 spanish_events.1.d: "ด้วยความพยายามที่จะแก้ไขภาวะสองภาษา (diglossia) ที่ดำเนินมาหลายศตวรรษ เหล่าปัญญาชนชาว [GetCulture('catalan').GetName] จึงได้เริ่มดำเนินการเพื่อฟื้นฟูภาษาคาตาลันให้กลับมาเป็นภาษาทางวรรณกรรมและวัฒนธรรม"
 spanish_events.1.f: ""คาตาโลเนียยังคงสามารถปรารถนาในเอกราชได้—มิใช่ในทางการเมือง เนื่องจากมันมีน้ำหนักน้อยเกินไปเมื่อเทียบกับชาติอื่นๆ ที่มีกองทัพบกและกองทัพเรืออันเกรียงไกร ทว่าคือเอกราชทางวรรณกรรม ซึ่งอยู่นอกเหนือขอบเขตของดุลยภาพทางการเมือง"\n\n— โฆอากิน รูบิโอ อี ออร์ส, 'Lo Gayter del Llobregat'"
 spanish_events.1.a: "น่าสนใจยิ่งนัก..."
@@ -426,10 +424,10 @@ modifier_cibao_unrest: "การก่อความไม่สงบใน�
 
 je_la_trinitaria: "เป็นหนึ่งเดียวและไม่อาจแบ่งแยกได้"
 je_la_trinitaria_reason: "การรวมกันของพื้นที่ส่วนตะวันตกและตะวันออกของเกาะฮิสปันโยลา อันได้แก่ [SCOPE.sState('haiti_state_scope').GetName] และ [SCOPE.sState('santo_domingo_state_scope').GetName] นั้นมิได้ดำเนินไปด้วยความผาสุก การจัดตั้งขึ้นด้วยกำลังอาวุธในปี ค.ศ. 1822 เดิมทีได้รับความสนับสนุนอย่างจำกัดจากกลุ่มชนชั้นนำบางส่วนและชาวแอฟโร-โดมินิกัน ทว่านโยบายการจัดเก็บภาษีอย่างหนัก การจัดสรรที่ดินใหม่ และการยึดทรัพย์สินขนานใหญ่ของ [ROOT.GetCountry.GetName] ประกอบกับการกระทำที่ต่อต้านนิกายคาทอลิกและการบริหารจัดการที่ผิดพลาดทั่วไป ในไม่ช้าก็ได้ทำให้ประชากรส่วนใหญ่หันมาต่อต้านการปกครองจาก [ROOT.GetCountry.GetCapital.GetCityHubName]\n\nเว้นแต่จะมีการดำเนินการอย่างเด็ดขาด ความไม่พอใจนี้มีแนวโน้มที่จะลุกลามกลายเป็นการก่อความไม่สงบด้วยอาวุธในอนาคตอันใกล้"
-dominican_movement_tt: "#v $movement_dominican_national$#! มี [Concept('concept_activism','$concept_activism_short$')] ในระดับ $RADICALISM_AGITATING$ (#v 25%#!) หรือสูงกว่า"
-dominican_movement_suppressed_tt: "ไม่มี #v $movement_dominican_national$#! ที่มี [Concept('concept_activism','$concept_activism_short$')] ในระดับ $RADICALISM_AGITATING$ (#v 25%#!) หรือสูงกว่า"
+dominican_movement_tt: "#v $movement_dominican_national$#! มี[Concept('concept_activism','$concept_activism_short|q$')]อยู่ที่ระดับ $RADICALISM_AGITATING$ (#v 25%#!) ขึ้นไป"
+dominican_movement_suppressed_tt: "ไม่มี #v $movement_dominican_national$#! ที่มี[Concept('concept_activism','$concept_activism_short|q$')]อยู่ที่ระดับ $RADICALISM_AGITATING$ (#v 25%#!) ขึ้นไป"
 modifier_a_marriage_at_gunpoint: "การรวมตัวกันภายใต้ปากกระบอกปืน"
-dominican_secession_tt: "[concept_diplomatic_play] [Concept('concept_secession', '$concept_secessionist$')] ได้เริ่มต้นขึ้นแล้วใน [GetStateRegion('STATE_SANTO_DOMINGO').GetName]"
+dominican_secession_tt: "[concept_diplomatic_play]แบบ[Concept('concept_secession', '$concept_secessionist|q$')]ได้เริ่มต้นขึ้นใน [GetStateRegion('STATE_SANTO_DOMINGO').GetName]"
 
 modifier_french_independence_payments_1_desc: "$je_haitian_debt$: $modifier_french_independence_payments_1$"
 modifier_french_independence_payments_2_desc: "$je_haitian_debt$: $modifier_french_independence_payments_2$"
@@ -437,11 +435,11 @@ modifier_french_independence_payments_3_desc: "$je_haitian_debt$: $modifier_fren
 modifier_french_independence_payments_4_desc: "$je_haitian_debt$: $modifier_french_independence_payments_4$"
 
 # SGUI LOC
-HISPANOAMERICA_RECOGNITION_COUNTRIES_HEADER: "[Concept('concept_country', '$concept_countries$')] ที่เหลืออยู่:"
+HISPANOAMERICA_RECOGNITION_COUNTRIES_HEADER: "[Concept('concept_country', '$concept_countries|q$')]ที่เหลือ:"
 HISPANOAMERICA_RECOGNITION_COUNTRIES_TT: "$HISPANOAMERICA_RECOGNITION_COUNTRIES_HEADER$\n[GetScriptedGui('je_hispanoamerica_not_recognized_countries_sgui').ExecuteTooltip(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
 HISPANOAMERICA_RECOGNITION_COUNTRIES_LIST_ENTRY: "[AddLocalizationIf(THIS.GetCountry.Exists, THIS.GetCountry.GetName)]"
 FORMER_SPANISH_COLONY_TT: "เป็นอดีต [concept_colony] ของ $SPA_ADJ$"
 
-VERNACULAR_POLICY_ASSIMILATION_STATES_HEADER: "[Concept('concept_state', '$concept_states$')] ที่เหลืออยู่:"
+VERNACULAR_POLICY_ASSIMILATION_STATES_HEADER: "[Concept('concept_state', '$concept_states|q$')]ที่เหลือ:"
 VERNACULAR_POLICY_ASSIMILATION_STATES_TT: "$VERNACULAR_POLICY_ASSIMILATION_STATES_HEADER$\n[GetScriptedGui('je_vernacular_policy_assimilation_states_sgui').ExecuteTooltip(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
 VERNACULAR_POLICY_ASSIMILATION_STATES_LIST_ENTRY: "[AddLocalizationIf(THIS.GetState.IsValid, THIS.GetState.GetName)] ([THIS.ScriptValue('official_culture_fraction')|%1])"

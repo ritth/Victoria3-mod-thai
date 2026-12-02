@@ -1,19 +1,20 @@
-﻿l_english: 
+﻿l_english:
  je_eastern_frontier: "พรมแดนตะวันออก"
- je_eastern_frontier_reason: "ดินแดนอันกว้างใหญ่ไพศาลทางตะวันออกของเรา ซึ่งครั้งหนึ่งเคยถูกครอบงำโดยเมืองที่เคยคึกคักอย่าง [SCOPE.sStateRegion('merv_scope').GetName] และ [SCOPE.sStateRegion('herat_scope').GetName] นั้น เป็นส่วนหนึ่งของโฆรอซอนของ[SCOPE.GetRootScope.GetCountry.GetAdjective] มาตั้งแต่สมัยของมานูเชห์ แม้ว่าดินแดนเหล่านี้จะถูกพรากไปจากเราด้วยกาลเวลาและการครอบงำของผู้ปกครองที่กดขี่และทรงอำนาจ แต่จะปล่อยให้เป็นเช่นนั้นอีกต่อไปไม่ได้\n\nต้องมีการดำเนินการขั้นเด็ดขาดเพื่อผนวกดินแดนที่ห่างไกลเหล่านี้กลับคืนมา เพื่อไม่ให้มหาอำนาจจากต่างแดนใด ๆ สามารถรุกรานและปราบปรามดินแดนเหล่านี้ได้อีก\n\n#bold การถูกคุมขังโดยชาวตูราน#!\nการจู่โจมของชาวเติร์กเมนเข้ามาในดินแดนของเรานานหลายชั่วอายุคนส่งผลให้มีทาสชาวเปอร์เซียจำนวนมากต้องทำงานอย่างหนักในโอเอซิส เช่น [SCOPE.sStateRegion('uzbekia_scope').GetName] และ [SCOPE.sStateRegion('khiva_scope').GetName] การยึดพื้นที่เหล่านี้จะช่วยให้เราสามารถปลดปล่อยและ #tooltippable #tooltip:je_eastern_frontier_tt_5 ตั้งถิ่นฐานใหม่#!#! ให้กับชุมชนชาวเปอร์เซียที่ถูกกดขี่เป็นทาสได้ หากเราต้องการ"
+ je_eastern_frontier_reason: "ดินแดนอันกว้างใหญ่ไพศาลทางทิศตะวันออกของเรา ซึ่งครั้งหนึ่งเคยรุ่งเรืองด้วยนครอันคึกคักอย่าง [GetStateRegion('STATE_MERZ').GetName] และ [GetStateRegion('STATE_HERAT').GetName] ล้วนเป็นส่วนหนึ่งของโคราซานแห่ง [SCOPE.GetRootScope.GetCountry.GetAdjective] มาตั้งแต่สมัยของมาโนเชอร์ แม้ดินแดนเหล่านี้จะถูกพรากไปจากเราตามกาลเวลาและจากการปกครองของผู้ปกครองที่ทรงอำนาจและกดขี่ แต่ไม่อาจปล่อยให้เป็นเช่นนั้นได้อีกต่อไป\n\nเราจำเป็นต้องดำเนินมาตรการอันเด็ดขาดเพื่อผนวกดินแดนที่พลัดพรากเหล่านี้กลับคืนมา เพื่อมิให้มหาอำนาจต่างชาติรุกรานและกดขี่ได้อีก\n\n#bold การถูกจองจำในทูราน#!\nการปล้นสะดมของชาวเติร์กเมนในดินแดนของเราตลอดหลายชั่วอายุคน ทำให้มีทาสชาวเปอร์เซียจำนวนมากต้องตรากตรำทำงานหนักในโอเอซิสอย่าง [GetStateRegion('STATE_UZBEKIA').GetName] และ [GetStateRegion('STATE_KHIVA').GetName] การยึดครองพื้นที่เหล่านี้จะเปิดโอกาสให้เราปลดปล่อยและ #tooltippable #tooltip:je_eastern_frontier_tt_5 ตั้งถิ่นฐานใหม่#!#! ให้แก่ชุมชนชาวเปอร์เซียที่ตกเป็นทาสได้ หากเราปรารถนาเช่นนั้น"
  je_eastern_frontier_tt_1: "[GetGeographicRegion('geographic_region_greater_khorasan').GetName] ครอบครองโดย [SCOPE.GetRootScope.GetCountry.GetName] หรือรัฐในปกครอง"
  je_eastern_frontier_tt_2: "[GetGeographicRegion('geographic_region_chorasmia').GetName] ครอบครองโดย [SCOPE.GetRootScope.GetCountry.GetName] หรือรัฐในปกครอง"
  je_eastern_frontier_tt_3: "[GetGeographicRegion('geographic_region_transoxiana').GetName] ครอบครองโดย [SCOPE.GetRootScope.GetCountry.GetName] หรือรัฐ in ปกครอง"
- je_eastern_frontier_tt_4: "เราได้พิชิตและ #bold ฟื้นฟู#! [SCOPE.sStateRegion('merv_scope').GetName] แล้ว"
+ je_eastern_frontier_tt_4: "เราได้พิชิตและ #bold ฟื้นฟู#! [GetStateRegion('STATE_MERZ').GetName] แล้ว"
  je_eastern_frontier_tt_5: "โดยการใช้ [concept_decree] [GetDecreeType('decree_emergency_relief').GetName] [concept_state] ใด ๆ ที่เราครอบครองอยู่สามารถถูกกำหนดให้เป็นเป้าหมายการตั้งถิ่นฐานใหม่ได้"
- 
- khorasan_tt: "[Concept('concept_state_region','$concept_state_regions$')] ที่ต้องการ:\n$STATE_HERAT$\n$STATE_KABUL$\n$STATE_KANDAHAR$\n$STATE_BALKH$\n$STATE_CENTRAL_HIGHLANDS$\n$STATE_MERZ$\n$STATE_NORTHERN_BALUCHISTAN$"
- chorasmia_tt: "[Concept('concept_state_region','$concept_state_regions$')] ที่ต้องการ:\n$STATE_KHIVA$\n$STATE_TURKMENIA$"
- transoxiana_tt: "[Concept('concept_state_region','$concept_state_regions$')] ที่ต้องการ:\n$STATE_FERGANA$\n$STATE_TAJIKISTAN$\n$STATE_UZBEKIA$"
+ je_eastern_frontier_activation_tt: "เป็น #v $PER$#!"
+
+ khorasan_tt: "[Concept('concept_state_region','$concept_state_regions|q$')] ที่จำเป็น:\n$STATE_HERAT$\n$STATE_KABUL$\n$STATE_KANDAHAR$\n$STATE_BALKH$\n$STATE_CENTRAL_HIGHLANDS$\n$STATE_MERZ$\n$STATE_NORTHERN_BALUCHISTAN$"
+ chorasmia_tt: "[Concept('concept_state_region','$concept_state_regions|q$')] ที่จำเป็น:\n$STATE_KHIVA$\n$STATE_TURKMENIA$"
+ transoxiana_tt: "[Concept('concept_state_region','$concept_state_regions|q$')] ที่จำเป็น:\n$STATE_FERGANA$\n$STATE_TAJIKISTAN$\n$STATE_UZBEKIA$"
 
  greater_khorasan_button: "อ้างสิทธิ์เหนือมหาโฆรอซอน"
- greater_khorasan_button_desc: "แม้ว่าการอ้างสิทธิ์ของ[SCOPE.GetRootScope.GetCountry.GetAdjective]เหนือมหาโฆรอซอนจะย้อนกลับไปนับพันปี แต่ในช่วงหลายศตวรรษที่ผ่านมา การควบคุมพื้นที่ของเรามีตั้งแต่หลวม ๆ ไปจนถึงในนามเท่านั้น การทัพทางตะวันออกของนาเดอร์ ชาห์ ได้ฟื้นฟูการควบคุมของเปอร์เซียในโฆรอซอนได้ชั่วครู่ แต่ความสำเร็จของพระองค์นั้นกลับเป็นเพียงช่วงสั้น ๆ และอยู่ได้ไม่นานเกินรัชสมัยของพระองค์\n\nสิ่งที่นาเดอร์ ชาห์ได้เริ่มไว้ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetFirstName] จะทรงสานต่อให้สำเร็จ ด้วยการทัพอันยิ่งใหญ่ที่จะทำให้การปกครองของเปอร์เซียในแดนตะวันออกกลับคืนมาอย่างถาวร [SCOPE.sStateRegion('herat_scope').GetName] ไข่มุกแห่งโฆรอซอนและกุญแจสู่แดนตะวันออกของเรา จะเป็นแกนหลักของภารกิจอันยิ่งใหญ่นี้"
- greater_khorasan_button_tt: "ขึ้นอยู่กับ [concept_relations] ที่มีต่อกัน [SCOPE.sCountry('britain_scope').GetName] อาจมีปฏิกิริยาในทางลบต่อการยึดครอง [SCOPE.sStateRegion('herat_scope').GetName] ของเรา"
+ greater_khorasan_button_desc: "แม้การอ้างสิทธิของ [SCOPE.GetRootScope.GetCountry.GetAdjective] เหนือมหาโคราซานจะย้อนกลับไปได้นับพันปี ทว่าในหลายศตวรรษที่ผ่านมา การควบคุมพื้นที่ดังกล่าวของเรามีตั้งแต่หละหลวมไปจนถึงเป็นเพียงในนาม การทัพทางตะวันออกของนาเดอร์ ชาห์ เคยฟื้นฟูการปกครองของเปอร์เซียเหนือโคราซานได้ชั่วครู่ แต่ความสำเร็จนั้นกลับไม่ยั่งยืนและสิ้นสุดลงพร้อมรัชสมัยของพระองค์\n\nสิ่งที่นาเดอร์ ชาห์ ได้ริเริ่มไว้ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetFirstName] จะสานต่อให้สำเร็จ ด้วยมหาสงครามที่จะฟื้นฟูการปกครองของเปอร์เซียในดินแดนตะวันออกอย่างถาวร [GetStateRegion('STATE_HERAT').GetName] ไข่มุกแห่งโคราซานและกุญแจสู่บูรพาทิศของเรา จะเป็นแกนหลักสำคัญของภารกิจอันยิ่งใหญ่นี้"
+ greater_khorasan_button_tt: "ขึ้นอยู่กับ [concept_relations] ระหว่างกัน [SCOPE.sCountry('britain_scope').GetName] อาจมีปฏิกิริยาในทางลบต่อการยึดครอง [GetStateRegion('STATE_HERAT').GetName] ของเรา"
 
  persian_baluchistan_button: "ปราบปรามชาวเติร์กเมน"
  persian_baluchistan_button_desc: "ทางตอนเหนือของเรา ชนเผ่า [SCOPE.sCountry('turkmenia_scope').GetAdjectiveNoFlag] ที่ดื้อรั้นได้ท้าทายอำนาจของเราด้วยการปล้นสะดมดินแดน ลักพาตัวราษฎรของเราหลายพันคนในแต่ละปีเพื่อนำไปขายในตลาดทาสขนาดใหญ่แห่งบูคาราและคีวา—ซ้ำร้ายยังลักลอบอาศัยอยู่บนดินแดนอันชอบธรรมของเปอร์เซีย ให้เรายิงปืนนัดเดียวได้นกสองตัว และสยบกลุ่มโจรเหล่านี้ให้ยอมสยบแทบเท้า"
@@ -33,8 +34,8 @@
  persia_british_aid_button_desc: "ขอให้รัฐบาล$GBR_ADJ$ส่งคณะผู้แทนทางทหารมาช่วยปรับปรุงกองทัพของเราให้ทันสมัย เพื่อแลกกับการให้สัมปทานทางการทูตและนอกอาณาเขตบางประการ\n\nคณะผู้แทนชุดแรกที่ส่งมาจะจัดตั้ง #bold กองปืนไรเฟิลเปอร์เซียใต้#! ให้เป็นสถาบันทางการทหารที่ #bold ถาวร#!"
  persia_british_aid_button_cooldown_tt: "ไม่ได้ใช้การตัดสินใจ $persia_british_aid_button$ ในช่วง #variable 10#! ปีที่ผ่านมา#!"
 
- persia_resettle_merv_button: "ฟื้นฟู [SCOPE.sStateRegion('merv_scope').GetName]"
- persia_resettle_merv_button_desc: "ครั้งหนึ่งเคยถูกมองว่าเป็นเมืองหลวงของโลกอิสลามตะวันออก และมีประชากรเกือบครึ่งล้านคน #bold เมิร์ฟผู้ยิ่งใหญ่#! ได้ตกอยู่ในช่วงเวลาที่ยากลำบาก หลังจากความเสื่อมโทรมมานานหลายศตวรรษ ในช่วงปลายศตวรรษที่ 18 เมิร์ฟได้ถูกทำลายจนราบคาบโดยชาห์มูรัดแห่งบูฆอรอ ผู้ซึ่งทำลายเขื่อนที่หล่อเลี้ยงโอเอซิสและย้ายถิ่นฐานผู้อยู่อาศัยชาว [SCOPE.sCulture('persian_culture').GetName] หลายหมื่นคนไปยัง [SCOPE.sStateRegion('uzbekia_scope').GetName]\n\nบัดนี้ เหลือเพียงซากปรักหักพังที่กระจัดกระจาย โดยมีชนเผ่า [SCOPE.sCulture('turkmen_culture').GetName] เลี้ยงปศุสัตว์อยู่ในซากเมืองเก่าที่ผุพัง การฟื้นฟูไม่ใช่เรื่องง่าย แต่เราจะฟื้นฟูให้ได้"
+ persia_resettle_merv_button: "ฟื้นฟู [GetStateRegion('STATE_MERZ').GetName]"
+ persia_resettle_merv_button_desc: "ครั้งหนึ่งเคยได้รับการยกย่องให้เป็นเมืองหลวงแห่งโลกอิสลามตะวันออก และมีประชากรเกือบครึ่งล้านคน ทว่า #bold เมิร์ฟผู้ยิ่งใหญ่#! กลับตกต่ำลงอย่างแสนสาหัส ภายหลังความเสื่อมโทรมนานนับศตวรรษ ในช่วงปลายคริสต์ศตวรรษที่ 18 เมิร์ฟถูกทำลายราบคาบโดยชาห์ มูราด แห่งบูคารา ผู้ทำลายเขื่อนที่หล่อเลี้ยงโอเอซิสและอพยพชาว [SCOPE.sCulture('persian_culture').GetName] นับหมื่นคนไปยัง [GetStateRegion('STATE_UZBEKIA').GetName]\n\nบัดนี้หลงเหลือเพียงซากปรักหักพังอันรกร้าง โดยมีชนเผ่า [SCOPE.sCulture('turkmen_culture').GetName] นำปศุสัตว์มาเล็มหญ้าท่ามกลางซากเมืองเก่าอันทรุดโทรม การฟื้นฟูนครแห่งนี้มิใช่เรื่องง่าย แต่เราจะฟื้นฟูมันให้จงได้"
 
  persia_events.1.t: "ดินแดนแห่งรุ่งอรุณ"
  persia_events.1.d: "เมื่อพรมแดนด้านตะวันออกของ [SCOPE.GetRootScope.GetCountry.GetName] ได้รับการฟื้นฟูอย่างสมบูรณ์ [SCOPE.GetRootScope.GetCountry.GetRuler.GetPrimaryRoleTitle] [SCOPE.GetRootScope.GetCountry.GetRuler.GetFirstName] ได้ทรงดูแลการแก้ไขความผิดพลาดครั้งใหญ่ในประวัติศาสตร์ให้เสร็จสิ้น"
@@ -49,14 +50,14 @@
 
  persia_events.2.t: "ไข่มุกแห่งโฆรอซอน"
  persia_events.2.d: "แม้จะมีการต่อต้านอย่างแข็งขันจากอัฟกานิสถานและการวางแผนของมหาอำนาจต่างชาติ เมืองใหญ่แห่ง [SCOPE.sState('herat_scope').GetName] ก็ได้ตกอยู่ใต้อำนาจของ [SCOPE.GetRootScope.GetCountry.GetAdjective] ในที่สุด"
- persia_events.2.f: "#italic "จงพิจารณาโลกนี้ว่าเป็นมหาสมุทร\nและโฆรอซอนเป็นหอยนางรมอยู่ภายใน\nและเมืองเฮราต\nคือไข่มุกที่อยู่ท่ามกลางนั้น"#! # บทกวีเปอร์เซียยุคกลาง
+ persia_events.2.f: "#italic "จงพิจารณาโลกนี้ว่าเป็นมหาสมุทร\nและโฆรอซอนเป็นหอยนางรมอยู่ภายใน\nและเมืองเฮราต\nคือไข่มุกที่อยู่ท่ามกลางนั้น"#!" # Medieval Persian epigram
  persia_events.2.a: "ประตูสู่แดนตะวันออกถูกตีแตกแล้ว บัดนี้จงรุกคืบต่อไป"
  modifier_herat_inspiration: "เจ้าแห่งโฆรอซอน"
  persia_events.2.tt: "[concept_modifier] นี้จะ #bold หายไป#! หากเราสูญเสียการควบคุม [SCOPE.sState('herat_scope').GetName]"
 
  persia_events.3.t: "หายนะแห่งตูราน"
  persia_events.3.d: "เป็นเวลานานเกินไปแล้วที่เผ่า [SCOPE.sCountry('turkmenia_scope').GetAdjectiveNoFlag] ทางเหนือของเราได้รับอนุญาตให้บุกปล้นดินแดนของเราโดยไม่ต้องกลัวการตอบโต้ เพื่อแก้ไขความอยุติธรรมนี้ [SCOPE.GetRootScope.GetCountry.GetRuler.GetPrimaryRoleTitle] [SCOPE.GetRootScope.GetCountry.GetRuler.GetFirstName] ได้ประกาศเริ่มการทัพปราบปรามทางเหนือครั้งใหญ่"
- persia_events.3.f: "ด้วยย่างก้าวเป็นจังหวะอันเจ็บปวด เหล่าผู้ถูกล่ามโซ่เดินข้ามทะเลทรายคาราคุม ความเงียบสงัดของมันถูกทำลายลงด้วยเสียงเยาะเย้ยของพวกเติร์กเมนผู้จับกุม และเสียงร้องคร่ำครวญของพวกเขาเอง \n\n#italic "พวกอาลามันได้จับเราไป\nน่าสงสาร น่าสงสารชาวกีซิลบัช!\nและพาเราไป และพาเราไป\nในเหล็กและโซ่ตรวน ในเหล็กและโซ่ตรวน\nไปยังกูร์เกนช์และบูฆอรอ"#! # เพลงคร่ำครวญของเปอร์เซีย อาลามันคือกลุ่มจู่โจม/ล่าทาสของเติร์กเมน และกีซิลบัช (หัวแดง) เป็นคำร่วมสมัยที่ใช้เรียกชาวเปอร์เซีย (และอื่น ๆ)
+ persia_events.3.f: "ด้วยย่างก้าวเป็นจังหวะอันเจ็บปวด เหล่าผู้ถูกล่ามโซ่เดินข้ามทะเลทรายคาราคุม ความเงียบสงัดของมันถูกทำลายลงด้วยเสียงเยาะเย้ยของพวกเติร์กเมนผู้จับกุม และเสียงร้องคร่ำครวญของพวกเขาเอง \n\n#italic "พวกอาลามันได้จับเราไป\nน่าสงสาร น่าสงสารชาวกีซิลบัช!\nและพาเราไป และพาเราไป\nในเหล็กและโซ่ตรวน ในเหล็กและโซ่ตรวน\nไปยังกูร์เกนช์และบูฆอรอ"#!" # Persian song of lamentation. Alaman is a Turkmen raiding/slaving party, and qizilbash (red head) is a contemporary word used for Persians (and more).
  persia_events.3.a: "ให้เราแสดงให้พวกโจรปล้นสะดมเหล่านี้เห็นถึงคมดาบแห่งเปอร์เซีย"
 
  persia_events.4.t: "เปอร์เซียขอคณะผู้แทนทางทหาร"
@@ -77,7 +78,7 @@
  persia_events.5.a: "บิสมิลลาห์ จงปลดโซ่ตรวนชาวเปอร์เซียทุกคนที่พบ"
  persia_events.5.b: "ปลดปล่อยพวกเขา และอำนวยความสะดวกในการย้ายถิ่นฐานของพวกเขา"
  persia_events.5.c: "ปล่อยพวกเขาไว้ที่เดิม พวกเขาไม่คุ้มค่ากับความยุ่งยาก"
- persia_events.5.tt: "หาก [concept_state] ใดมี [concept_decree] [GetDecreeType('decree_emergency_relief').GetName] รัฐแบบสุ่มที่มีกฤษฎีกานั้นจะถูกกำหนดให้เป็นเป้าหมายสำหรับ [Concept('concept_pop','$concept_pops$')] ที่ได้รับการปลดปล่อย หากไม่มี พวกเขาจะย้ายไปยังแคว้นที่พวกเขาถูกจับตัวมา"
+ persia_events.5.tt: "หาก [concept_state] ใดมี [concept_decree] [GetDecreeType('decree_emergency_relief').GetName] จะสุ่มเลือกหนึ่งรัฐที่มีกฤษฎีกาดังกล่าวเป็นเป้าหมายสำหรับ [Concept('concept_pop','$concept_pops|q$')] ที่ได้รับการปลดปล่อย หากไม่มี พวกเขาจะย้ายกลับไปยังจังหวัดเดิมที่เคยถูกจับตัวมา"
  modifier_slave_relocation_costs_persia: "ค่าใช้จ่ายในการตั้งถิ่นฐานใหม่"
 
  persia_events.6.t: "[SCOPE.sCountry('persia_scope').GetNameNoFormatting] ยึดครองเฮราต"
@@ -88,7 +89,7 @@
 
  persia_events.7.t: "เมิร์ฟผู้ยิ่งใหญ่"
  persia_events.7.d: "อีกครั้งหนึ่งที่ตลาดของ [SCOPE.sState('merv_scope').GetName] กลับมาคึกคักไปด้วยกิจกรรม สะท้อนถึงอดีตอันรุ่งโรจน์ของเมือง ด้วยความมั่งคั่งที่หลั่งไหลเข้ามาในโอเอซิสอีกครั้ง รัฐบาลต้องตัดสินใจว่าจะใช้ประโยชน์จากมันอย่างไรให้ดีที่สุด"
- persia_events.7.f: ""#italic ในแคว้นสุริยาอันน่ารื่นรมย์นั้น\nดินแดนเปอร์เซียแห่งแรก [SCOPE.GetRootScope.GetCountry.GetRuler.GetSheHe] ส่องแสงลงมา\nที่ซึ่งเหล่าบุตรธิดาผู้น่ารักที่สุดของ [SCOPE.GetRootScope.GetCountry.GetRuler.GetHerHis] เปล่งประกาย\nบุปผชาติและผลไม้ แดงระเรื่อทั่วทุกสายธาร\nและ งดงามที่สุดในบรรดาสายธาร คือแม่น้ำมูร์กาที่ไหลเอื่อย\nท่ามกลางพระราชวังและแมกไม้อันสดใสของเมรอน"#! # The Veiled Prophet of Khorassan โดย Thomas Moore
+ persia_events.7.f: ""#italic In that delightful Province of the Sun\nThe first of Persian lands [SCOPE.GetRootScope.GetCountry.GetRuler.GetSheHe] shines upon\nWhere all the loveliest children of [SCOPE.GetRootScope.GetCountry.GetRuler.GetHerHis] beam\nFlowerets and fruits, blush over every stream\nAnd, fairest of all streams, the Murga roves\nAmong Meron's bright palaces and groves."#!" # The Veiled Prophet of Khorassan by Thomas Moore
  persia_events.7.a: "ใช้มันเพื่อฟื้นฟูเขื่อนใหญ่บนแม่น้ำมูร์กาบ"
  persia_events.7.b: "พระราชวังและสวนของเมิร์ฟจะถูกสร้างขึ้นใหม่ ให้งดงามเป็นสองเท่า"
  modifier_soltanbent_dam: "เขื่อนโซลตาน-เบนต์ได้รับการฟื้นฟู"
@@ -106,60 +107,63 @@
  PER_appealed_to_rival_tt: "ไม่มีคำร้องขอที่อยู่ระหว่างดำเนินการหรือได้รับการยอมรับไปยัง [concept_great_power] ของยุโรป"
  PER_GBR_support_request_rejected_tt: "$GBR$ #bold ไม่ได้ปฏิเสธ#! คำร้องขอการสนับสนุนในช่วง #variable 10 ปี#!ที่ผ่านมา"
  PER_RUS_support_request_rejected_tt: "$RUS$ #bold ไม่ได้ปฏิเสธ#! คำร้องขอการสนับสนุนในช่วง #variable 10 ปี#!ที่ผ่านมา"
- 
- notification_persian_assistance_request_accepted_name: "[SCOPE.sCountry('relevant_country').GetName] ยอมรับคำร้องขอการสนับสนุน"
- notification_persian_assistance_request_accepted_desc: "[SCOPE.sCountry('relevant_country').GetName] ได้ยอมรับคำร้องขอคณะผู้แทนทางทหารของเราแล้ว"
- notification_persian_assistance_request_accepted_tooltip: "#header $notification_persian_assistance_request_accepted_name$#!\n$TOOLTIP_DELIMITER$\n$notification_persian_assistance_request_accepted_desc$"
 
- notification_persian_assistance_request_rejected_name: "[SCOPE.sCountry('relevant_country').GetName] ปฏิเสธคำร้องขอการสนับสนุน"
+ notification_persian_assistance_request_accepted_name: "[SCOPE.sCountry('relevant_country').GetName] ตอบรับคำร้องขอความช่วยเหลือ"
+ notification_persian_assistance_request_accepted_desc: "[SCOPE.sCountry('relevant_country').GetName] ได้ยอมรับคำร้องขอคณะผู้แทนทางทหารของเราแล้ว"
+
+ notification_persian_assistance_request_rejected_name: "[SCOPE.sCountry('relevant_country').GetName] ปฏิเสธคำร้องขอความช่วยเหลือ"
  notification_persian_assistance_request_rejected_desc: "[SCOPE.sCountry('relevant_country').GetName] ได้ส่งคำตอบทั่วไปมายังคำร้องขอคณะผู้แทนทางทหารของเรา โดยระบุว่าพวกเขาไม่สามารถให้ความช่วยเหลือได้ในขณะนี้"
- notification_persian_assistance_request_rejected_tooltip: "#header $notification_persian_assistance_request_rejected_name$#!\n$TOOLTIP_DELIMITER$\n$notification_persian_assistance_request_rejected_desc$"
 
  herat_war: "สงครามเฮราต"
 
  je_secure_influence_over_persia: "รักษาอิทธิพลเหนือเปอร์เซีย"
  je_secure_influence_over_persia_reason: "เปอร์เซียซึ่งมั่งคั่งด้วยทรัพย์สมบัติและทรัพยากรยังทำหน้าที่เป็นฐานทัพสำหรับกองทัพที่มุ่งหน้าไปยังใจกลางอินเดียและเอเชียกลาง มหาอำนาจใด ๆ ที่มีผลประโยชน์ในภูมิภาคเหล่านี้ควรจะรักษาดินแดนนี้ไว้เพื่อตนเอง และฉลาดกว่านั้นคือการปฏิเสธไม่ให้ดินแดนนี้ตกเป็นของศัตรู"
+ je_secure_influence_over_persia_activation_tt: "เป็น #v $GBR$#! หรือ #v $RUS$#!"
+ je_secure_influence_over_persia_activation_2_tt: "มี [Concept('concept_interest','$concept_interest|q$')] ใน [GetStrategicRegion('region_greater_persia').GetName]"
  persia_puppeted_tt: "#v $PER$#! เป็น [concept_subject] ของเรา"
 
  je_consolidate_persia: "ผนวกรวมเปอร์เซีย"
  je_consolidate_persia_reason: "การควบคุมของรัฐบาลในแคว้นต่าง ๆ ของเปอร์เซียนั้นเป็นไปอย่างเปราะบางมานาน โดยมีอาณาจักรชีคที่ปกครองตนเองและมหาอำนาจต่างชาติที่มีอิทธิพลมากกว่าผู้ว่าการที่ได้รับการแต่งตั้งในนามโดย [SCOPE.GetRootScope.GetCountry.GetCapital.GetCityHubName]\n\nหากเราต้องการปรับปรุงรัฐให้ทันสมัยอย่างมีประสิทธิภาพ จะต้องบังคับใช้อำนาจอธิปไตยของรัฐบาลกลาง"
+ je_consolidate_persia_activation_tt: "เป็น #v $PER$#!"
 
  je_achieve_sovereignty: "บรรลุอธิปไตย"
  je_achieve_sovereignty_reason: "ตราบใดที่เรายังไม่ได้รับการยอมรับว่าเท่าเทียมโดยประชาคมระหว่างประเทศที่กว้างขึ้น การแทรกแซงจากต่างชาติในกิจการภายในประเทศของเราจะยังคงมีอยู่ทั่วไป\n\nเราควรพยายามหาที่ยืนสำหรับเราในเวทีของพวกเขา เพื่อที่ประเทศชาติของเราจะได้ไม่ซ้ำรอยคอเรสเมียเก่า"
  je_achieve_sovereignty_tt: "เราเป็น [concept_subject] มาเป็นเวลา #bold 10#! ปีติดต่อกัน (ปัจจุบัน #variable [ROOT.GetCountry.MakeScope.Var('achieve_sovereignty_var').GetValue]#!)"
  je_achieve_sovereignty_tt_2: "ด้วยการรักษาเอกราชของเราเมื่อเผชิญกับการรุกรานของยุโรป เราจะก้าวไปสู่การยุติเกมอันยิ่งใหญ่ในความโปรดปรานของเรา"
  je_achieve_sovereignty_tt_3: "[ROOT.GetCountry.GetName] เป็น [concept_recognized_power]"
+ je_achieve_sovereignty_activation_tt: "เป็น #v $PER$#! หรือชาติอัฟกานิสถาน"
+ je_achieve_sovereignty_activation_2_tt: "เป็น [concept_unrecognized_power]"
 
  request_recognition: "ร้องขอสถานทูต"
  request_recognition_desc: "[concept_instant_diplomatic_action] ที่มุ่งเป้าไปยัง [concept_great_power] ซึ่งจะเพิ่มความคืบหน้าของประเทศคุณในการเป็น [concept_recognized_power]"
  request_recognition_tt: "#bold แถบความคืบหน้า#! ของ [concept_journal_entry] $je_earn_recognition$ จะเพิ่มขึ้นเป็นค่า #bold 20#!"
  request_recognition_action_name: "ร้องขอสถานทูต"
- request_recognition_proposal_accepted_name: "$request_recognition_action_name$ ได้รับการยอมรับ"
+ request_recognition_proposal_accepted_name: "$request_recognition_action_name$ ได้รับการตอบรับ"
  request_recognition_proposal_accepted_desc: "[TARGET_COUNTRY.GetName] ยอมรับคำร้องขอสถานทูตของเรา"
  request_recognition_proposal_declined_name: "$request_recognition_action_name$ ถูกปฏิเสธ"
  request_recognition_proposal_declined_desc: "[TARGET_COUNTRY.GetName] ปฏิเสธคำร้องขอสถานทูตของเรา"
  request_recognition_proposal_notification_name: "คำร้องขอส่งคณะผู้แทนทางการทูต"
  request_recognition_proposal_notification_desc: "[INITIATOR_COUNTRY.GetName] ร้องขอให้เราส่งสถานทูตไปยังพวกเขา"
- request_recognition_proposal_third_party_accepted_name: "$request_recognition_action_name$ ได้รับการยอมรับ"
+ request_recognition_proposal_third_party_accepted_name: "$request_recognition_action_name$ ได้รับการตอบรับ"
  request_recognition_proposal_third_party_accepted_desc: "[TARGET_COUNTRY.GetName] ยอมรับคำร้องขอสถานทูตโดย [INITIATOR_COUNTRY.GetName]:\n$STATES_DESC$"
  request_recognition_proposal_third_party_declined_name: "$request_recognition_action_name$ ถูกปฏิเสธ"
  request_recognition_proposal_third_party_declined_desc: "[TARGET_COUNTRY.GetName] ปฏิเสธคำร้องขอสถานทูตโดย [INITIATOR_COUNTRY.GetName]:\n$STATES_DESC$"
  request_recognition_proposal_notification_effects_desc: "หากเรายอมรับ ความคืบหน้าของพวกเขาในการเป็น [concept_recognized_power] จะเพิ่มขึ้น"
 
  je_earn_recognition: "การได้รับการยอมรับ"
- je_earn_recognition_reason: "สถานะของ #bold แถบความคืบหน้า#! จะ #tooltippable;tooltip:[Country.GetTooltipTag],je_earn_recognition_advance ก้าวหน้า#! หรือ #tooltippable;tooltip:[Country.GetTooltipTag],je_earn_recognition_deplete ถอยกลับ#! ตามเงื่อนไขบางประการ การที่ #bold แถบความคืบหน้า#! ถึง #bold 200#! จะส่งผลให้ [SCOPE.GetRootScope.GetCountry.GetName] กลายเป็น [concept_recognized_power]\n\nเป็นเวลานานเกินไปแล้วที่ [SCOPE.GetRootScope.GetCountry.GetNameNoFormatting] ถูกปฏิเสธการยอมรับทางการทูตที่เหมาะสมโดยชาติที่เรียกตนเองว่าศิวิไลซ์ของโลก ทำให้เราอ่อนแอต่อการรุกรานของพวกเขาและไม่มีความสามารถในการใช้อำนาจอธิปไตยของเราเองอย่างเหมาะสม\n\nเราควรพยายามอย่างเต็มที่เพื่อแก้ไขสถานการณ์นี้ และอ้างสิทธิ์ในที่นั่งสำหรับตัวเราเองบนโต๊ะของพวกเขาในฐานะผู้เท่าเทียมที่ได้รับความเคารพ"
+ je_earn_recognition_reason: "เมื่อ #bold แถบความคืบหน้า#! ถึง #bold 200#! จะส่งผลให้ [SCOPE.GetRootScope.GetCountry.GetName] กลายเป็น [concept_recognized_power]\n\nเป็นเวลานานเกินไปแล้วที่ [SCOPE.GetRootScope.GetCountry.GetNameNoFormatting] ถูกปฏิเสธการรับรองทางการทูตอย่างเหมาะสมจากบรรดาชาติที่เรียกตนเองว่าอารยประเทศ ทำให้เราตกอยู่ในภาวะเปราะบางต่อการรุกคืบของพวกเขา และไม่อาจใช้อำนาจอธิปไตยของตนเองได้อย่างเต็มที่\n\nเราพึงทุ่มเทอย่างสุดกำลังเพื่อแก้ไขสถานการณ์นี้ และทวงคืนที่นั่งอันเสมอภาคและมีเกียรติในเวทีของพวกเขา"
  je_earn_recognition_complete_tt: "#bold แถบความคืบหน้า#! ได้ถึง #bold 200#! แล้ว ซึ่งหมายความว่าสถานะระหว่างประเทศของเราได้ดีขึ้นในสายตาของชาวโลก"
  is_subject_of_great_power_tt: "เป็น [concept_subject] สายตรงหรือทางอ้อมของ #b [concept_great_power]#!"
 
- je_earn_recognition_advance: "• การบังคับใช้ [concept_war_goal] กับ [concept_major_power] หรือสูงกว่า\n• มี [concept_gdp] อยู่ใน 10 อันดับแรก\n• มี [Concept('concept_gdp_per_capita','$concept_gdp_per_capita_short$')] อยู่ใน 20 อันดับแรก\n• มี [concept_sol] อยู่ใน 20 อันดับแรก\n• มีอัตรา [concept_literacy] สูงกว่า 40%\n• มี [Concept('concept_votes','$concept_voting_rights$')]\n• [concept_article] #bold $offer_embassy$#! มีผลอยู่"
+ je_earn_recognition_advance: "• บังคับใช้ [concept_war_goal] ต่อ [concept_major_power] ขึ้นไป\n• มี [concept_gdp] อยู่ใน 10 อันดับแรก\n• มี [Concept('concept_gdp_per_capita','$concept_gdp_per_capita_short|q$')] อยู่ใน 20 อันดับแรก\n• มี [concept_sol] อยู่ใน 20 อันดับแรก\n• มีอัตรา [concept_literacy] สูงกว่า 40%\n• มี [Concept('concept_votes','$concept_voting_rights|q$')]\n• มี [concept_article] #bold $offer_embassy$#! ที่มีผลบังคับใช้" ##bold Request Embassy#! [concept_diplomatic_action] is active
  je_earn_recognition_deplete: "• ถูกบังคับใช้ [concept_war_goal]\n• มี [concept_gdp] ต่ำกว่า 30 อันดับแรก\n• มีอัตรา [concept_literacy] ต่ำกว่า 20%\n• #bold ไม่#!ได้เลิก [concept_slavery].\n• มี [GetLawType('law_serfdom').GetName]\n• มี [GetLawType('law_traditionalism').GetName]\n• มี [GetLawType('law_isolationism').GetName]\n• มี [GetLawType('law_outlawed_dissent').GetName]"
 
  earning_recognition_progress_bar: "การได้รับการยอมรับ"
  earning_recognition_progress_bar_desc: "ความคืบหน้า: #v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%]#! ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|1]/200)"
 
  earning_recognition_progress_gdp_tt: "[concept_gdp] อยู่ใน 10 อันดับแรก"
- earning_recognition_progress_gdpc_tt: "[Concept('concept_gdp_per_capita','$concept_gdp_per_capita_short$')] ติด 20 อันดับแรก"
- earning_recognition_progress_voting_tt: "มี [Concept('concept_votes','$concept_voting_rights$')]"
+ earning_recognition_progress_gdpc_tt: "[Concept('concept_gdp_per_capita','$concept_gdp_per_capita_short|q$')] อยู่ใน 20 อันดับแรก"
+ earning_recognition_progress_voting_tt: "มี [Concept('concept_votes','$concept_voting_rights|q$')]"
  earning_recognition_literacy_tt: "อัตรา [concept_literacy] สูง"
  earning_recognition_slavery_tt: "#bold ไม่#! ยกเลิก [concept_slavery]"
  earning_recognition_serfdom_tt: "มี [GetLawType('law_serfdom').GetName]"
@@ -167,7 +171,7 @@
  earning_recognition_isolationism_tt: "มี [GetLawType('law_isolationism').GetName]"
  earning_recognition_outlawed_dissent_tt: "มี [GetLawType('law_outlawed_dissent').GetName]"
  earning_recognition_low_literacy_tt: "อัตรา [concept_literacy] ต่ำ"
- earning_recognition_low_gdpc_tt: "[Concept('concept_gdp_per_capita','$concept_gdp_per_capita_short$')] ต่ำกว่า 50 อันดับแรก"
+ earning_recognition_low_gdpc_tt: "[Concept('concept_gdp_per_capita','$concept_gdp_per_capita_short|q$')] ต่ำกว่า 50 อันดับแรก"
  earning_recognition_low_gdp_tt: "[concept_gdp] ต่ำกว่า 30 อันดับแรก"
  earning_recognition_low_sol_tt: "[concept_sol] ต่ำกว่า 50 อันดับแรก"
 
@@ -203,7 +207,7 @@
  je_earn_recognition_tt: "เราจะลงนามใน #bold [SCOPE.GetRootScope.GetCountry.GetCustom('treaty_names_custom_loc')]#! กับ [concept_great_power] ที่เกี่ยวข้อง ซึ่งจะทำให้เราได้รับการยอมรับในสายตาชาวโลก"
 
  earn_recognition_events.1.t: "[SCOPE.GetRootScope.GetCountry.GetCustom('treaty_names_custom_loc')] [SCOPE.GetRootScope.GetCountry.GetAdjectiveNoFormatting]-[SCOPE.sCountry('treaty_partner_country_scope').GetAdjectiveNoFormatting]"
- earn_recognition_events.1.d: "สนธิสัญญาฉบับประวัติศาสตร์นี้ ซึ่งลงนามเมื่อช่วงบ่ายวันนี้ที่ [SCOPE.sCountry('treaty_partner_country_scope').GetCapital.GetCityHubName] ได้ยกเลิกสนธิสัญญาที่ไม่เท่าเทียมก่อนหน้านี้ระหว่าง [SCOPE.sCountry('treaty_partner_country_scope').GetName] และ [SCOPE.GetRootScope.GetCountry.GetName] อย่างเป็นทางการ เพื่อสนับสนุนสนธิสัญญาฉบับใหม่ที่เจรจาระหว่างประเทศที่เท่าเทียมกัน"
+ earn_recognition_events.1.d: "สนธิสัญญาครั้งประวัติศาสตร์ฉบับนี้ ซึ่งลงนามเมื่อช่วงบ่ายวันนี้ ณ [SCOPE.sCountry('treaty_partner_country_scope').GetCapital.GetCityHubName] ได้ยกเลิกสนธิสัญญาที่ไม่เป็นธรรมฉบับก่อนหน้าทั้งหมดระหว่าง [SCOPE.sCountry('treaty_partner_country_scope').GetName] และ [SCOPE.GetRootScope.GetCountry.GetName] อย่างเป็นทางการ เพื่อเปิดทางสู่สนธิสัญญาฉบับใหม่ที่เจรจากันอย่างเท่าเทียม"
  earn_recognition_events.1.f: ""[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] แห่ง [ROOT.GetCountry.GetNameNoFormatting] และ [SCOPE.sCountry('treaty_partner_country_scope').GetRuler.GetPrimaryRoleTitle] แห่ง [SCOPE.sCountry('treaty_partner_country_scope').GetNameNoFormatting] มีความปรารถนาเท่าเทียมกันที่จะรักษาสัมพันธภาพแห่งความเข้าใจอันดีที่มีอยู่ระหว่างกันอย่างมีความสุข โดยการขยายและเพิ่มการติดต่อระหว่างรัฐของตน และด้วยความเชื่อมั่นว่าวัตถุประสงค์นี้จะสำเร็จได้ไม่ดีไปกว่าการทบทวนสนธิสัญญาที่มีอยู่ระหว่างสองประเทศ จึงได้ตกลงที่จะดำเนินการทบทวนดังกล่าวโดยยึดหลักความเสมอภาคและผลประโยชน์ร่วมกัน""
  earn_recognition_events.1.a: "รุ่งอรุณใหม่สำหรับ [SCOPE.GetRootScope.GetCountry.GetNameNoFlag] ให้สัตยาบันสนธิสัญญา"
 
@@ -277,9 +281,9 @@
  lobby_events.30.b: "บรรเทาความโกรธของพวกเขาด้วยการดำเนินการทางการทูต"
  lodged_diplomatic_complaint_modifier: "ยื่นเรื่องร้องเรียนทางการทูต"
 
- custom_loc_young: " หนุ่มสาว"
- custom_loc_normal_age: ""
- custom_loc_ageing: " สูงวัย"
+ custom_loc_young: " หนุ่มสาว" # starting space on purpose to allow for empty loc
+ custom_loc_normal_age: "" # Empty on Purpose
+ custom_loc_ageing: " สูงวัย" # starting space on purpose to allow for empty loc
 
  not_leader_of_power_bloc_tt: "เรา #bold ไม่ได้#! เป็นผู้นำของ [concept_power_bloc] เป็นเวลา #bold 60#! เดือนติดต่อกัน (ปัจจุบัน #variable [ROOT.GetCountry.MakeScope.Var('great_game_no_longer_power_bloc_leader_var').GetValue]#!)"
  je_secure_influence_over_persia_goal: "สร้างและรักษาสัมพันธภาพ [concept_subject] กับ #v $PER$#! เป็นเวลา #variable 10 ปี#!"
@@ -287,7 +291,7 @@
  modifier_has_annexed_another_subject: "[concept_overlord] ของเราได้ผนวก [concept_subject] อีกแห่งแล้ว"
 
  puppeted_for_too_long_tt: "เราเป็น [concept_subject] มาเป็นเวลา #bold 60#! เดือนติดต่อกัน (ปัจจุบัน #variable [ROOT.GetCountry.MakeScope.Var('great_game_subjected_var').GetValue]#!)"
- not_in_european_power_bloc_tt: "อยู่ #b ไม่#! ได้อยู่ใน [concept_power_bloc] กับ [Concept('concept_power_bloc_leader','$concept_power_bloc_leader_extra_short$')] ของยุโรป"
+ not_in_european_power_bloc_tt: "#b ไม่ได้#! อยู่ใน [concept_power_bloc] ที่มี [Concept('concept_power_bloc_leader','$concept_power_bloc_leader_extra_short|q$')] เป็นชาติยุโรป"
  europeans_forced_to_end_great_game_tt: "มหาอำนาจยุโรปทั้งหมดจะสูญเสีย [concept_journal_entry] #bold เกมอันยิ่งใหญ่#!"
 
   # Dracula Events
@@ -301,7 +305,7 @@
  umbral_coup_modifier: "การรัฐประหารแห่งเงา"
  dracula_leaves_tt: "เคานต์ขึ้นรถม้าของเขาไปโดยไม่พูดอะไร"
  dracula_passive_tt: "แดร็กคิวลารักษาอุดมการณ์ปัจจุบันของเขาไว้"
- 
+
  spooky_halloween_events.2.t: "แขกยามวิกาล"
  spooky_halloween_events.2.d: "หลังจากมาถึงที่พักของ [SCOPE.sCharacter('fair_maiden_scope').GetFullName] อย่างเงียบ ๆ [SCOPE.sCharacter('dracula_scope').GetFullName] ก็เดินผ่านยามที่เกียจคร้าน เข้าไปในโถงทางเดินที่ยาวและมืดมิดซึ่งนำไปสู่ห้องทำงานของเธอ ที่ซึ่งแสงไฟดวงเดียวยังส่องสว่างอยู่เหนือกองจดหมาย"
  spooky_halloween_events.2.f: "[SCOPE.sCharacter('fair_maiden_scope').GetFullNameNoFormatting] ไม่รู้จักชายที่ยืนอยู่หน้าประตูของเธอ และไม่รู้จักคำพูดที่ออกมาจากปากของเขา แม้ว่าจะพูดภาษาของเธออย่างชัดเจน ภาพงานเลี้ยงอาหารค่ำและงานเต้นรำที่เป็นทางการปรากฏขึ้นในใจเธอชั่วครู่ จนกระทั่งจิตใจและสายตาของเธอถูกจับจ้องโดยดวงตาของคนแปลกหน้า\n\nมันลุกโชนด้วยแสงอันน่าสะพรึงกลัวจนเธอทนมองไม่ได้ แต่ก็ไม่สามารถละสายตาได้เช่นกัน ขณะที่คนแปลกหน้าก้าวไปข้างหน้าหนึ่งก้าว ค่อย ๆ แยกเขี้ยวของเขา เธอพยายามครั้งสุดท้ายที่จะเบือนสายตา พยายามบังคับให้คำพูดใด ๆ หลุดออกจากปากของเธอ"
@@ -323,23 +327,23 @@
  spooky_halloween_events.3.e: "ของเก่าต้องหลีกทางให้ของใหม่"
 
  # Old modifiers from the modifiers file
- modifier_conscientious_objection_denied:1 "ไม่เห็นด้วยกับการไม่มีผู้คัดค้านโดยอ้างมโนธรรม"
+ modifier_conscientious_objection_denied: "ไม่เห็นด้วยกับการไม่มีผู้คัดค้านโดยอ้างมโนธรรม"
  modifier_conscientious_objection_rejected:0 "ไม่เห็นด้วยกับผู้คัดค้านโดยอ้างมโนธรรม"
- modifier_conscientious_objection_approved:1 "เห็นด้วยกับการไม่มีผู้คัดค้านโดยอ้างมโนธรรม"
+ modifier_conscientious_objection_approved: "เห็นด้วยกับการไม่มีผู้คัดค้านโดยอ้างมโนธรรม"
  modifier_conscientious_objection_rejected_good:0 "เห็นด้วยกับผู้คัดค้านโดยอ้างมโนธรรม"
- modifier_conscription_rate_lowered:1 "ผู้คัดค้านโดยอ้างมโนธรรม"
+ modifier_conscription_rate_lowered: "ผู้คัดค้านโดยอ้างมโนธรรม"
  modifier_objectors_conscription_law:0 "อนุญาตให้มีผู้คัดค้านโดยอ้างมโนธรรม"
  modifier_objectors_conscription_bad_law:0 "ปฏิเสธผู้คัดค้านโดยอ้างมโนธรรม"
- modifier_police_ignored:1 "ไม่เห็นด้วยกับการเพิกเฉยต่อตำรวจ"
+ modifier_police_ignored: "ไม่เห็นด้วยกับการเพิกเฉยต่อตำรวจ"
  modifier_secret_police_supported:0 "ดำเนินการตามคำขอของตำรวจลับ"
  modifier_mine_regulations_enforced:0 "ไม่เห็นด้วยกับกฎระเบียบเหมืองแร่ที่บังคับใช้"
  modifier_mine_regulations_not_enforced:0 "เห็นด้วยกับกฎระเบียบเหมืองแร่ที่ไม่บังคับใช้"
  modifier_mine_regulations_not_enforced_state:0 "กฎระเบียบเหมืองแร่ที่ไม่บังคับใช้"
- modifier_ignored_intelligentsia_request:1 "เพิกเฉยต่อคำขอโรงเรียนที่ไม่ใช่ของรัฐ"
+ modifier_ignored_intelligentsia_request: "เพิกเฉยต่อคำขอโรงเรียนที่ไม่ใช่ของรัฐ"
 
  modifier_small_expedition_cost:0 "งบประมาณคณะสำรวจขนาดเล็ก"
  modifier_medium_expedition_cost:0 "งบประมาณคณะสำรวจขนาดกลาง"
- modifier_large_expedition_cost:1 "งบประมาณคณะสำรวจ"
+ modifier_large_expedition_cost: "งบประมาณคณะสำรวจ"
 
  modifier_expedition_film:0 "ภาพยนตร์ของคณะสำรวจ"
  modifier_niger_river_expedition_complete:0 "สำรวจแม่น้ำไนเจอร์"
@@ -368,7 +372,7 @@
 
  # London Conference
  je_conference_of_london: "การประชุมลอนดอน"
- je_conference_of_london_reason: "เหล่ามหาอำนาจได้ส่งคณะผู้แทนไปยังลอนดอนเพื่อตัดสินใจหาทางออกให้กับปัญหารพรมแดนที่ยังไม่ได้รับการแก้ไขระหว่างเนเธอร์แลนด์และเบลเยียม \n\n[Concept('concept_great_power', '$concept_great_powers$')] จำนวน #variable [GetGlobalVariable( 'je_conference_of_london_participants_var' ).GetValue]#! ประเทศกำลังเข้าร่วมการประชุม\n#bold #tooltippable #tooltip:favour_belgium_button_desc $favour_belgium_button$#!#!#! ได้รับการสนับสนุนจาก [concept_prestige] ทั้งหมด #variable [GetGlobalVariable( 'je_conference_of_london_proposal_1' ).GetValue]#! \n#bold #tooltippable #tooltip:favour_netherlands_button_desc $favour_netherlands_button$#!#!#! ได้รับการสนับสนุนจาก [concept_prestige] ทั้งหมด #variable [GetGlobalVariable( 'je_conference_of_london_proposal_2' ).GetValue]#! \n#bold #tooltippable #tooltip:partition_compromise_button_desc $partition_compromise_button$#!#!#! ได้รับการสนับสนุนจาก [concept_prestige] ทั้งหมด #variable [GetGlobalVariable( 'je_conference_of_london_proposal_3' ).GetValue]#! \n#bold #tooltippable #tooltip:luxembourg_compromise_button_desc $luxembourg_compromise_button$#!#!#! ได้รับการสนับสนุนจาก [concept_prestige] ทั้งหมด #variable [GetGlobalVariable( 'je_conference_of_london_proposal_4' ).GetValue]#! \n\nการประชุมจะสิ้นสุดในอีก #variable [GetGlobalVariable('je_conference_of_london_timer').GetValue]#! เดือน ข้อเสนอที่ได้รับการสนับสนุนจาก #tooltippable #tooltip:london_treaty_voting_rules #!#! มากที่สุดจะถูกเลือกให้เป็นทางออกอย่างเป็นทางการของการประชุม\n\n#Bold ผลลัพธ์#!\nการประชุมได้ [ROOT.GetCountry.GetCustom('treaty_of_london_coutcome')][ROOT.GetCountry.GetCustom('treaty_of_london_acceptance_timer')]"
+ je_conference_of_london_reason: "บรรดามหาอำนาจได้ส่งคณะผู้แทนไปยังกรุงลอนดอนเพื่อหาข้อยุติสำหรับปัญหาพรมแดนที่ยังค้างคาระหว่างเนเธอร์แลนด์และเบลเยียม\n\nมี [Concept('concept_great_power', '$concept_great_powers|q$')] เข้าร่วมการประชุม #variable [JournalEntry.MakeScope.Var('je_conference_of_london_participants_var').GetValue]#! ประเทศ\n#bold #tooltippable #tooltip:favour_belgium_button_desc $favour_belgium_button$#!#!#! ได้รับการสนับสนุนด้วย [concept_prestige] รวม #variable [JournalEntry.MakeScope.Var('je_conference_of_london_proposal_1').GetValue]#!\n#bold #tooltippable #tooltip:favour_netherlands_button_desc $favour_netherlands_button$#!#!#! ได้รับการสนับสนุนด้วย [concept_prestige] รวม #variable [JournalEntry.MakeScope.Var('je_conference_of_london_proposal_2').GetValue]#!\n#bold #tooltippable #tooltip:partition_compromise_button_desc $partition_compromise_button$#!#!#! ได้รับการสนับสนุนด้วย [concept_prestige] รวม #variable [JournalEntry.MakeScope.Var('je_conference_of_london_proposal_3').GetValue]#!\n#bold #tooltippable #tooltip:luxembourg_compromise_button_desc $luxembourg_compromise_button$#!#!#! ได้รับการสนับสนุนด้วย [concept_prestige] รวม #variable [JournalEntry.MakeScope.Var('je_conference_of_london_proposal_4').GetValue]#!\n\nการประชุมจะสิ้นสุดลงในอีก #variable [JournalEntry.MakeScope.Var('je_conference_of_london_timer').GetValue]#! เดือน จากนั้นข้อเสนอที่มีเกียรติภูมิ #tooltippable #tooltip:london_treaty_voting_rules สนับสนุน#!#! มากที่สุดจะได้รับเลือกให้เป็นมติอย่างเป็นทางการของการประชุม\n\n#Bold ผลลัพธ์#!\nการประชุมได้ [SCOPE.sCountry('belgium_scope').GetCustom('treaty_of_london_coutcome')][SCOPE.sCountry('belgium_scope').GetCustom('treaty_of_london_acceptance_timer')]"
  je_conference_of_london_tt_1: "การประชุมได้ตัดสินใจว่าจะจัดการกับปัญหาเบลเยียมอย่างไร"
  je_conference_of_london_tt_2: "#v $BEL$#! ได้ยอมรับผลของการประชุม"
  je_conference_of_london_tt_4: "#v $NET$#! ได้ยอมรับผลของการประชุม"
@@ -376,16 +380,16 @@
  je_conference_of_london_tt_5: "การสู้รบได้ปะทุขึ้นระหว่าง #v $BEL$#! และ #v $NET$#!"
  london_conference_made_choice_tt: "เรา #bold ยังไม่ได้#! สนับสนุนข้อเสนอใด"
  london_treaty_voting_rules: "ในกรณีที่ข้อเสนอชั้นนำสองข้อได้รับการสนับสนุนจาก [concept_prestige] เท่ากัน ข้อเสนอที่ได้รับการสนับสนุนโดย [concept_great_power] ที่มี [concept_rank] สูงสุดจะถูกเลือก\n\nหากท่านไม่ได้ให้การสนับสนุนทางออกใดอย่างเป็นทางการภายในเวลาที่การประชุมสิ้นสุดลง ผู้แทนของท่านจะดำเนินการอย่างอิสระและเลือกทางออกให้ท่านเอง"
- favour_belgium_button: "สนับสนุนการอ้างสิทธิ์ของเบลเยียม"
- favour_belgium_button_desc: "#v $BEL$#! จะได้รับแคว้นลิมบวร์คและลักเซมเบิร์กอย่างเต็มที่\n\nเพื่อชดเชยให้ #v $NET$#! สำหรับการสูญเสียทั้งสองแคว้น #v $BEL$#! จะต้องรับผิดชอบ [Concept('concept_credit','$concept_credit_debt$')] สาธารณะทั้งหมดของอดีต #tooltippable #tooltip:london_treaty_public_debt_info #bold สหราชอาณาจักรเนเธอร์แลนด์#!#!#!"
- favour_netherlands_button: "สนับสนุนการอ้างสิทธิ์ของเนเธอร์แลนด์"
- favour_netherlands_button_desc: "#v $NET$#! จะได้รับแคว้นลิมบวร์คและลักเซมเบิร์กอย่างเต็มที่\n\nเพื่อชดเชยให้ #v $BEL$#! สำหรับการสูญเสียทั้งสองแคว้น #v $NET$#! จะต้องรับผิดชอบ [Concept('concept_credit','$concept_credit_debt$')] สาธารณะทั้งหมดของอดีต #tooltippable #tooltip:london_treaty_public_debt_info #bold สหราชอาณาจักรเนเธอร์แลนด์#!#!#!"
+ favour_belgium_button: "สนับสนุนข้อเรียกร้องของเบลเยียม"
+ favour_belgium_button_desc: "#v $BEL$#! จะได้รับจังหวัดลิมบูร์กและลักเซมเบิร์กไปครอบครองอย่างสมบูรณ์\n\nเพื่อชดเชยให้แก่ #v $NET$#! จากการสูญเสียจังหวัดทั้งสอง #v $BEL$#! จะต้องรับภาระ [Concept('concept_credit','$concept_credit_debt|q$')] สาธารณะทั้งหมดของอดีต #tooltippable #tooltip:london_treaty_public_debt_info #bold สหราชอาณาจักรเนเธอร์แลนด์#!#!#!"
+ favour_netherlands_button: "สนับสนุนข้อเรียกร้องของเนเธอร์แลนด์"
+ favour_netherlands_button_desc: "#v $NET$#! จะได้รับมณฑลลิมเบิร์กและลักเซมเบิร์กไปครอบครองโดยสมบูรณ์\n\nเพื่อเป็นการชดเชยให้แก่ #v $BEL$#! สำหรับการสูญเสียมณฑลทั้งสอง #v $NET$#! จะต้องรับภาระ [Concept('concept_credit','$concept_credit_debt|q$')] สาธารณะทั้งหมดของอดีต #tooltippable #tooltip:london_treaty_public_debt_info #bold สหราชอาณาจักรเนเธอร์แลนด์#!#!#!"
  partition_compromise_button: "สนับสนุนข้อตกลงยี่สิบสี่ข้อ"
  partition_compromise_button_desc: "แคว้นลิมบวร์คและลักเซมเบิร์กจะถูกแบ่งแยกระหว่าง #v $BEL$#! และ #v $NET$#! \n\nเพื่อชดเชยให้สมาพันธรัฐเยอรมันสำหรับการสูญเสียลักเซมเบิร์กตะวันตก $LIM$ จะถูกจัดตั้งขึ้นเป็น [concept_subject] ของ$NET_ADJ$ และเป็นสมาชิกในนามของสมาพันธรัฐเยอรมัน"
- luxembourg_compromise_button: "สนับสนุนการแบ่งแยกทางเลือก"
- luxembourg_compromise_button_desc:1 "#v $BEL$#! จะคงไว้ซึ่งแคว้นลิมบวร์คทั้งหมด เพื่อแลกกับการที่ #v $NET$#! ได้รับลักเซมเบิร์กทั้งหมด"
+ luxembourg_compromise_button: "สนับสนุนการแบ่งเขตทางเลือก"
+ luxembourg_compromise_button_desc: "#v $BEL$#! จะคงไว้ซึ่งแคว้นลิมบวร์คทั้งหมด เพื่อแลกกับการที่ #v $NET$#! ได้รับลักเซมเบิร์กทั้งหมด"
  we_chose_this_london_treaty_tt: "[ROOT.GetCountry.GetName] จะสนับสนุนข้อเสนอนี้อย่างเป็นทางการ"
- london_treaty_public_debt_info: "นับตั้งแต่การแยกตัวของ #bold เบลเยียม#! ในปี 1830 จาก #bold ราชอาณาจักรเนเธอร์แลนด์#! ทั้งสองฝ่ายต้องเผชิญกับความท้าทายอย่างต่อเนื่องในการตัดสินใจว่าจะแบ่ง [Concept('concept_credit','$concept_credit_debt$')] ของชาติที่ครั้งหนึ่งเคยเป็นสหราชอาณาจักรเดียวกันอย่างไร"
+ london_treaty_public_debt_info: "นับตั้งแต่การแยกตัวของ #bold เบลเยียม#! ออกจาก #bold ราชอาณาจักรเนเธอร์แลนด์#! ในปี ค.ศ. 1830 ทั้งสองฝ่ายต่างเผชิญกับความท้าทายอย่างต่อเนื่องในการกำหนดวิธีแบ่งสรร [Concept('concept_credit','$concept_credit_debt|q$')] แห่งชาติของอาณาจักรที่เคยรวมเป็นหนึ่งเดียวมาก่อน"
  london_conference_approve_button: "ให้สัตยาบันสนธิสัญญาลอนดอน"
  london_conference_approve_button_desc: "ข้อเสนอที่ตกลงกันเป็นที่ยอมรับได้ สั่งให้คนของเราในลอนดอนลงนามในเอกสาร"
  london_conference_approve_button_tt: "[ROOT.GetCountry.GetName] ให้สัตยาบันสนธิสัญญา หากทั้ง $NET$ และ $BEL$ ตกลง สนธิสัญญาจะมีผลบังคับใช้"
@@ -394,14 +398,14 @@
  london_conference_disapprove_button_tt: "การเจรจาระหว่าง $BEL$ และ $NET$ จะล้มเหลว"
  london_conference_has_concluded_loc: "การประชุมลอนดอนได้สิ้นสุดลงแล้ว"
  improve_relations_with_german_confederation_tt: "สิ่งต่อไปนี้จะเป็นจริงสำหรับทุก [concept_country] ที่มีวัฒนธรรมเยอรมันในยุโรป:"
- je_conference_of_london_acceptance_timer_tt: "\n\nเราจะยอมรับผลของการประชุมโดยอัตโนมัติในอีก #variable [GetGlobalVariable('je_conference_of_london_acceptance_timer').GetValue]#! เดือน"
+ je_conference_of_london_acceptance_timer_tt: "\n\n#v $BEL$#! และ #v $NET$#! จะยอมรับผลลัพธ์ของการประชุมโดยอัตโนมัติในอีก #variable [GetGlobalVariable('je_conference_of_london_acceptance_timer').GetValue]#! เดือน"
 
  treaty_of_london_events.1.t: "ปัญหาเบลเยียม"
  treaty_of_london_events.1.d: "นับตั้งแต่การแยกตัวของ [SCOPE.sCountry('belgium_scope').GetName] ในปี 1830 ความพยายามของ [ROOT.GetCountry.GetAdjective] ในการรวมประเทศอีกครั้งล้วนประสบความล้มเหลว ด้วยความเบื่อหน่ายต่อผลกระทบของการพักรบที่ไม่มั่นคงในปัจจุบัน หลายคนกำลังเรียกร้องให้ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ยอมรับข้อตกลงที่เจรจาขั้นสุดท้าย"
  treaty_of_london_events.1.f: ""การปฏิวัติปี 1830 เป็นและจะยังคงเป็นความผิดพลาดทางการเมืองที่ยิ่งใหญ่ที่สุดของศตวรรษนี้ แต่ความพยายามของเราในการทวงคืนดินแดนเหล่านี้ด้วยกำลังล้มเหลวและโอกาสของเราดูมืดมนลงทุกวัน\n\nขณะนี้เรามีโอกาสได้รับประโยชน์จากการไกล่เกลี่ยมากกว่าการใช้กำลังอาวุธ ท่านครับ ข้าพเจ้าขอร้องให้ท่านส่งคณะผู้แทนไปยังบรัสเซลส์โดยเร็วที่สุดเท่าที่จะเป็นไปได้""
  treaty_of_london_events.1.a: "ตกลง เรียกประชุมเพื่อยุติปัญหานี้เสียที"
  treaty_of_london_events.1.b: "เราไม่เจรจากับกบฏ"
- treaty_of_london_explanation_tt: "[Concept('concept_great_power', '$concept_great_powers$')] ที่เข้าร่วมจะลงคะแนนเสียงเพื่อหาทางออกที่จะให้ $BEL$ และ $NET$ ให้สัตยาบัน"
+ treaty_of_london_explanation_tt: "[Concept('concept_great_power', '$concept_great_powers|q$')] ที่เข้าร่วมจะลงมติเลือกทางออกเพื่อให้ $BEL$ และ $NET$ ให้สัตยาบัน"
 
  treaty_of_london_events.2.t: "กรุงเฮกเรียกร้องให้มีการประชุม"
  treaty_of_london_events.2.d: "ด้วยความเบื่อหน่ายกับการพักรบที่ไม่มั่นคงระหว่างสองประเทศของเรา รัฐบาล [SCOPE.sCountry('netherlands_scope').GetAdjective] ได้เข้ามาหาเราพร้อมข้อเสนอให้มีการประชุมเพื่อแก้ไขข้อพิพาททางดินแดนและกฎหมายในปัจจุบันของเรา"

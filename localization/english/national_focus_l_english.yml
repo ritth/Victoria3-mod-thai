@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  decree_road_maintenance:0 "การบำรุงรักษาถนน"
  decree_road_maintenance_desc:0 "ขยายและบำรุงรักษาโครงข่ายถนน"
  decree_greener_grass_campaign:0 "โครงการส่งเสริมการย้ายถิ่นฐาน"
@@ -15,8 +15,8 @@
  decree_encourage_agricultural_industry_desc:0 "เพิ่มปริมาณผลผลิตของภาคการเกษตรและสวนเพาะปลูก"
  decree_encourage_resource_industry:0 "ส่งเสริมอุตสาหกรรมทรัพยากร"
  decree_encourage_resource_industry_desc:0 "เพิ่มปริมาณผลผลิตของภาคทรัพยากร"
- decree_enlistment_efforts:1 "ส่งเสริมการสมัครเป็นทหาร"
- decree_enlistment_efforts_desc:1 "สร้างแรงจูงใจในการสรรหาและฝึกฝนกองกำลังท้องถิ่นผ่านแรงจูงใจทางการเงินและการให้สิทธิพิเศษ"
+ decree_enlistment_efforts: "ส่งเสริมการสมัครเป็นทหาร"
+ decree_enlistment_efforts_desc: "สร้างแรงจูงใจในการสรรหาและฝึกฝนกองกำลังท้องถิ่นผ่านแรงจูงใจทางการเงินและการให้สิทธิพิเศษ"
  decree_violent_suppression:0 "การปราบปรามอย่างรุนแรง"
  decree_violent_suppression_desc:0 "ใช้กองกำลังพิทักษ์ชาติเพื่อควบคุมฝูงชนที่โกรธแค้น"
 
@@ -27,7 +27,7 @@
  move_market_capital_lens_option_tooltip:0 "#header $move_market_capital_lens_option$#!\n$TOOLTIP_DELIMITER$\n#concept คุณสามารถเปลี่ยน [concept_market_capital] ของ [concept_market] แห่งชาติของคุณได้#!"
 
  reset_production_methods_lens_option:0 "รีเซ็ตวิธีการผลิต"
- reset_production_methods_lens_option_tooltip:0 "#header $reset_production_methods_lens_option$#!\n$TOOLTIP_DELIMITER$\n#concept รีเซ็ต [Concept('concept_production_method','$concept_production_methods$')] ของ [Concept('concept_building','$concept_buildings$')] ใน [concept_state] เพื่อให้ตรงกับมาตรฐานส่วนใหญ่ของประเทศ#!"
+ reset_production_methods_lens_option_tooltip:0 "#header $reset_production_methods_lens_option$#!\n$TOOLTIP_DELIMITER$\n#concept รีเซ็ต [Concept('concept_production_method','$concept_production_methods|q$')] ของ [Concept('concept_building','$concept_buildings|q$')] ใน [concept_state] ให้ตรงตามมาตรฐานแห่งชาติที่ใช้บ่อยที่สุดของคุณ#!"
 
  decree_establish_missions: "จัดตั้งคณะผู้แทนเผยแผ่ศาสนา"
  decree_establish_missions_desc: "เปลี่ยนศาสนาของประชากรในท้องถิ่น"

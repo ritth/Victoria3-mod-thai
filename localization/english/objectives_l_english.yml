@@ -1,62 +1,252 @@
-﻿l_english: 
- objective_tutorial:0 "เรียนรู้เกม"
- objective_tutorial_desc:0 "เล่นแคมเปญที่นำทางด้วยความท้าทายซึ่งจะช่วยให้คุณได้เรียนรู้ทั้งกลไกและวิธีเล่นเกม"
- objective_tutorial_idle_header:0 "สำรวจและเล่นเกม!"
- objective_tutorial_idle_hint:0 "ความท้าทายเพิ่มเติมจะปรากฏขึ้นในภายหลัง"
- 
- objective_tutorial_name_SWE:0 "#v $SWE$#!"
- objective_tutorial_desc_SWE:0 "#lore $SWE_FLAVOR_TEXT$#!"
- objective_tutorial_name_BEL:0 "#v $BEL$#!"
- objective_tutorial_desc_BEL:0 "#lore $BEL_FLAVOR_TEXT$#!"
- objective_tutorial_name_CHL:0 "#v $CHL$#!"
- objective_tutorial_desc_CHL:0 "#lore $CHL_FLAVOR_TEXT$#!"
- objective_tutorial_name_DAI:0 "#v $DAI$#!"
- objective_tutorial_desc_DAI:0 "#lore $DAI_FLAVOR_TEXT$#!"
- objective_tutorial_name_CLM:0 "#v $CLM$#!"
- objective_tutorial_desc_CLM:0 "#lore $CLM_FLAVOR_TEXT$#!"
- 
- objective_economic_dominance:0 "การครอบงำทางเศรษฐกิจ"
- objective_economic_dominance_desc:1 "มุ่งขยายการผลิต การเข้าถึงตลาด และอิทธิพลทางการค้าของคุณจนกว่าเศรษฐกิจโลกจะอยู่ภายใต้การควบคุมอย่างมั่นคง เป้าหมายสูงสุดของคุณคือการควบคุมส่วนแบ่งที่ใหญ่ที่สุดของ GDP โลก"
- objective_economic_dominance_idle_header:1 "ดำเนินต่อไปในเส้นทางของคุณ"
- objective_economic_dominance_idle_hint:0 "ความท้าทายเพิ่มเติมจะปรากฏขึ้นในภายหลัง"
- 
- objective_economic_dominance_name_USA:0 "#v สหรัฐอเมริกา#!"
- objective_economic_dominance_desc_USA:0 "#lore $USA_FLAVOR_TEXT$#!"
- objective_economic_dominance_name_GBR:0 "#v $GBR$#!"
- objective_economic_dominance_desc_GBR:0 "#lore $GBR_FLAVOR_TEXT$#!"
- objective_economic_dominance_name_BRZ:0 "#v $BRZ$#!"
- objective_economic_dominance_desc_BRZ:0 "#lore $BRZ_FLAVOR_TEXT$#!"
- objective_economic_dominance_name_TUR:0 "#v $dyn_c_ottoman_empire$#!"
- objective_economic_dominance_desc_TUR:0 "#lore $TUR_FLAVOR_TEXT$#!"
- 
- objective_hegemon:1 "ความเป็นเจ้า"
- objective_hegemon_desc:1 "ไม่มีสิ่งใดจะทำให้คุณพึงพอใจได้นอกจากการครอบงำประชากรโลกโดยสมบูรณ์ ปราบปราม, พิชิต, หรือเพียงแค่เพิ่มประชากรของคุณเองจนกว่าคนส่วนใหญ่ของโลกจะอาศัยอยู่ภายในพรมแดนของคุณ"
- objective_hegemon_idle_header:2 "ดำเนินต่อไปในเส้นทางของคุณ"
- objective_hegemon_idle_hint:0 "ความท้าทายเพิ่มเติมจะปรากฏขึ้นในภายหลัง"
+﻿l_english:
+ objective_tutorial: "เรียนรู้เกม"
+ objective_tutorial_desc: "เล่นแคมเปญที่นำทางด้วยความท้าทายซึ่งจะช่วยให้คุณได้เรียนรู้ทั้งกลไกและวิธีเล่นเกม"
+ objective_tutorial_idle_header: "สำรวจและเล่นเกม!"
+ objective_tutorial_idle_hint: "ความท้าทายเพิ่มเติมจะปรากฏขึ้นในภายหลัง"
 
- objective_hegemon_name_PRU:0 "#v $PRU$#!"
- objective_hegemon_desc_PRU:0 "#lore $PRU_FLAVOR_TEXT$#!"
- objective_hegemon_name_EGY:0 "#v $EGY$#!"
- objective_hegemon_desc_EGY:0 "#lore $EGY_FLAVOR_TEXT$#!"
- objective_hegemon_name_SPA:0 "#v $SPA$#!"
- objective_hegemon_desc_SPA:0 "#lore $SPA_FLAVOR_TEXT$#!"
- objective_hegemon_name_JAP:0 "#v $dyn_c_japan_shogunate$#!"
- objective_hegemon_desc_JAP:0 "#lore $JAP_FLAVOR_TEXT$#!"
- 
- objective_egalitarian_society:0 "สังคมแห่งความเสมอภาค"
- objective_egalitarian_society_desc:1 "อำนาจสู่ปวงชน! จงเป็นดั่งประทีปนำทางแห่งเสรีภาพและความเสมอภาคเพื่อให้ทั่วโลกได้ยึดถือเป็นแบบอย่าง โดยการประกันโอกาสและยกระดับมาตรฐานการครองชีพทั่วทั้งชาติของคุณ"
- objective_egalitarian_society_idle_header:1 "ดำเนินต่อไปในเส้นทางของคุณ"
- objective_egalitarian_society_idle_hint:0 "ความท้าทายเพิ่มเติมจะปรากฏขึ้นในภายหลัง"
+ objective_tutorial_name_SWE: "#v $SWE$#!"
+ objective_tutorial_desc_SWE: "#lore $SWE_FLAVOR_TEXT$#!"
+ objective_tutorial_name_BEL: "#v $BEL$#!"
+ objective_tutorial_desc_BEL: "#lore $BEL_FLAVOR_TEXT$#!"
+ objective_tutorial_name_CHL: "#v $CHL$#!"
+ objective_tutorial_desc_CHL: "#lore $CHL_FLAVOR_TEXT$#!"
+ objective_tutorial_name_DAI: "#v $DAI$#!"
+ objective_tutorial_desc_DAI: "#lore $DAI_FLAVOR_TEXT$#!"
+ objective_tutorial_name_CLM: "#v $CLM$#!"
+ objective_tutorial_desc_CLM: "#lore $CLM_FLAVOR_TEXT$#!"
 
- objective_egalitarian_society_name_RUS:0 "#v $RUS$#!"
- objective_egalitarian_society_desc_RUS:0 "#lore $RUS_FLAVOR_TEXT$#!"
- objective_egalitarian_society_name_FRA:0 "#v $FRA$#!"
- objective_egalitarian_society_desc_FRA:0 "#lore $FRA_FLAVOR_TEXT$#!"
- objective_egalitarian_society_name_CHI:0 "#v $dyn_c_great_qing$#!"
- objective_egalitarian_society_desc_CHI:0 "#lore $CHI_FLAVOR_TEXT$#!"
- objective_egalitarian_society_name_MEX:0 "#v $MEX$#!"
- objective_egalitarian_society_desc_MEX:0 "#lore $MEX_FLAVOR_TEXT$#!"
- 
- OBJECTIVE_TYPE_RECOMMENDED_GAME_RULE_DESC:0 "ขอแนะนำให้ใช้กฎของเกมต่อไปนี้:"
- OBJECTIVE_TYPE_RECOMMENDED_GAME_RULE_ITEM_TEXT:0 "- [GameRuleSetting.GetGameRule.GetName]: #variable [GameRuleSetting.GetName]#!"
- SELECTED_OBJECTIVE_RECOMMENDED_GAME_RULE_DESC:0 "[GameRuleSetting.GetDescription] วัตถุประสงค์ "$NAME$" แนะนำให้ใช้การตั้งค่าต่อไปนี้: #variable $RULE$#!."
+ objective_economic_dominance: "การครอบงำทางเศรษฐกิจ"
+ objective_economic_dominance_desc: "มุ่งขยายการผลิต การเข้าถึงตลาด และอิทธิพลทางการค้าของคุณจนกว่าเศรษฐกิจโลกจะอยู่ภายใต้การควบคุมอย่างมั่นคง เป้าหมายสูงสุดของคุณคือการควบคุมส่วนแบ่งที่ใหญ่ที่สุดของ GDP โลก"
+ objective_economic_dominance_idle_header: "ดำเนินต่อไปในเส้นทางของคุณ"
+ objective_economic_dominance_idle_hint: "ความท้าทายเพิ่มเติมจะปรากฏขึ้นในภายหลัง"
+
+ objective_economic_dominance_name_USA: "#v สหรัฐอเมริกา#!"
+ objective_economic_dominance_desc_USA: "#lore $USA_FLAVOR_TEXT$#!"
+ objective_economic_dominance_name_GBR: "#v $GBR$#!"
+ objective_economic_dominance_desc_GBR: "#lore $GBR_FLAVOR_TEXT$#!"
+ objective_economic_dominance_name_BRZ: "#v $BRZ$#!"
+ objective_economic_dominance_desc_BRZ: "#lore $BRZ_FLAVOR_TEXT$#!"
+ objective_economic_dominance_name_TUR: "#v $dyn_c_ottoman_empire$#!"
+ objective_economic_dominance_desc_TUR: "#lore $TUR_FLAVOR_TEXT$#!"
+
+ objective_hegemon: "ความเป็นเจ้า"
+ objective_hegemon_desc: "ไม่มีสิ่งใดจะทำให้คุณพึงพอใจได้นอกจากการครอบงำประชากรโลกโดยสมบูรณ์ ปราบปราม, พิชิต, หรือเพียงแค่เพิ่มประชากรของคุณเองจนกว่าคนส่วนใหญ่ของโลกจะอาศัยอยู่ภายในพรมแดนของคุณ"
+ objective_hegemon_idle_header: "ดำเนินต่อไปในเส้นทางของคุณ"
+ objective_hegemon_idle_hint: "ความท้าทายเพิ่มเติมจะปรากฏขึ้นในภายหลัง"
+
+ objective_hegemon_name_PRU: "#v $PRU$#!"
+ objective_hegemon_desc_PRU: "#lore $PRU_FLAVOR_TEXT$#!"
+ objective_hegemon_name_EGY: "#v $EGY$#!"
+ objective_hegemon_desc_EGY: "#lore $EGY_FLAVOR_TEXT$#!"
+ objective_hegemon_name_SPA: "#v $SPA$#!"
+ objective_hegemon_desc_SPA: "#lore $SPA_FLAVOR_TEXT$#!"
+ objective_hegemon_name_JAP: "#v $dyn_c_japan_shogunate$#!"
+ objective_hegemon_desc_JAP: "#lore $JAP_FLAVOR_TEXT$#!"
+
+ objective_egalitarian_society: "สังคมแห่งความเสมอภาค"
+ objective_egalitarian_society_desc: "อำนาจสู่ปวงชน! จงเป็นดั่งประทีปนำทางแห่งเสรีภาพและความเสมอภาคเพื่อให้ทั่วโลกได้ยึดถือเป็นแบบอย่าง โดยการประกันโอกาสและยกระดับมาตรฐานการครองชีพทั่วทั้งชาติของคุณ"
+ objective_egalitarian_society_idle_header: "ดำเนินต่อไปในเส้นทางของคุณ"
+ objective_egalitarian_society_idle_hint: "ความท้าทายเพิ่มเติมจะปรากฏขึ้นในภายหลัง"
+
+ objective_egalitarian_society_name_RUS: "#v $RUS$#!"
+ objective_egalitarian_society_desc_RUS: "#lore $RUS_FLAVOR_TEXT$#!"
+ objective_egalitarian_society_name_FRA: "#v $FRA$#!"
+ objective_egalitarian_society_desc_FRA: "#lore $FRA_FLAVOR_TEXT$#!"
+ objective_egalitarian_society_name_CHI: "#v $dyn_c_great_qing$#!"
+ objective_egalitarian_society_desc_CHI: "#lore $CHI_FLAVOR_TEXT$#!"
+ objective_egalitarian_society_name_MEX: "#v $MEX$#!"
+ objective_egalitarian_society_desc_MEX: "#lore $MEX_FLAVOR_TEXT$#!"
+
+ OBJECTIVE_TYPE_RECOMMENDED_GAME_RULE_DESC: "ขอแนะนำให้ใช้กฎของเกมต่อไปนี้:"
+ OBJECTIVE_TYPE_RECOMMENDED_GAME_RULE_ITEM_TEXT: "- [GameRuleSetting.GetGameRule.GetName]: #variable [GameRuleSetting.GetName]#!"
+ SELECTED_OBJECTIVE_RECOMMENDED_GAME_RULE_DESC: "[GameRuleSetting.GetDescription] วัตถุประสงค์ "$NAME$" แนะนำให้ใช้การตั้งค่าต่อไปนี้: #variable $RULE$#!."
+
+
+ # Objective related strings
+
+ # Economic Dominance
+
+ economic_dominance_welcome: "การครอบงำทางเศรษฐกิจ"
+ economic_dominance_welcome_desc: "ตลอดเส้นทางของเป้าหมายนี้ ท่านจะได้รับชุด[Concept('journal_entry','$Journal Entries|q$')]ให้ดำเนินการให้สำเร็จลุล่วง ส่วนวิธีการที่จะใช้เพื่อบรรลุภารกิจเหล่านี้ขึ้นอยู่กับการตัดสินใจของท่านผู้เล่นเอง\n\nหมายเหตุ: ท่านจำเป็นต้องมีเหมืองเหล็กหรือเหมืองถ่านหินในประเทศของท่านก่อนจึงจะได้รับบันทึกเหตุการณ์แรก"
+ economic_dominance_lesson_button_skip: "ไปต่อ!"
+
+ je_objective_expand_goods_production: "ขยายอุตสาหกรรมเหมืองแร่ของเรา"
+ je_objective_expand_goods_production_status: "ขยาย [JournalEntry.GetTarget.GetBuilding.GetName] ใน [JournalEntry.GetTarget.GetBuilding.GetState.GetName]"
+ je_objective_expand_goods_production_reason: "เราควรจะเริ่มก้าวแรกในการเพิ่มผลผลิตในประเทศ เราควรขยาย [JournalEntry.GetTarget.GetBuilding.GetName] ใน [JournalEntry.GetTarget.GetBuilding.GetState.GetName] สิ่งนี้จะทำให้เราอยู่ในตำแหน่งที่แข็งแกร่งในการขยายอุตสาหกรรมต่อไปในอนาคต"
+ je_objective_expand_goods_production_goal: "เพิ่ม [JournalEntry.GetTarget.GetBuilding.GetName] ใน [JournalEntry.GetTarget.GetBuilding.GetState.GetName] ขึ้นหนึ่งระดับ"
+ je_objective_expand_goods_production_activation_tt: "[GetPlayer.GetName] มี [GetBuildingType('building_iron_mine').GetName] หรือ [GetBuildingType('building_coal_mine').GetName]"
+
+ expand_goods_production_complete_1: "การผลิตเพิ่มขึ้น!"
+ expand_goods_production_complete_1_desc: "ทำได้ดีมาก! ท่านได้บรรลุส่วนแรกของเป้าหมายความยิ่งใหญ่ทางเศรษฐกิจแล้ว จงดำเนินการ [Concept('journal_entry','$Journal Entries|q$')] ให้สำเร็จต่อไปเพื่อปลดล็อกภารกิจเพิ่มเติม"
+
+ je_refining_goods: "ปรับปรุงการผลิตของเรา"
+ je_refining_goods_status: "มี [GetBuildingType('building_steel_mills').GetName] ระดับ 4 ในรัฐ"
+ je_refining_goods_reason: "เมื่อเราได้เพิ่มการผลิต [Concept('concept_good','$concept_goods|q$')] ขั้นต้นแล้ว บัดนี้เราควรมุ่งเน้นการแปรรูป $concept_goods$ เหล่านี้เพื่อเพิ่มศักยภาพในการทำกำไรทั่วทั้งประเทศ เหตุใดจึงต้องนำเข้าจากผู้อื่น ในเมื่อเราสามารถผลิตได้ด้วยตนเอง?"
+ je_refining_goods_activation_tt: "[concept_journal_entry] #v $je_objective_expand_goods_production$#! ได้สิ้นสุดลงแล้ว"
+
+ je_specialized_goods: "การผลิตสินค้าเฉพาะทาง"
+ je_specialized_goods_status: "มี [GetBuildingType('building_motor_industry').GetName] ระดับ 2 ในรัฐ"
+ je_specialized_goods_reason: "เราควรพิจารณาที่จะกระจายการผลิตสินค้าของเราให้หลากหลายยิ่งขึ้น เราได้เริ่มผลิตสินค้าหนึ่งชนิดแล้ว แต่ถ้าเราเริ่มผลิตสินค้าที่แพงกว่านี้ เราก็จะสามารถส่งออกไปทั่วทุกมุมโลกได้"
+ je_specialized_goods_activation_tt: "[concept_journal_entry] #v $je_refining_goods$#! ได้สิ้นสุดลงแล้ว"
+
+ je_expanding_the_market: "ขยายตลาดของเรา"
+ je_expanding_the_market_status: "มี 8 ประเทศที่เป็นส่วนหนึ่งของ [concept_customs_union] ของคุณ"
+ je_expanding_the_market_reason: "เราควรพิจารณาที่จะขยาย $concept_customs_union$ ของเรากับประเทศอื่นๆ เพิ่มเติม ซึ่งจะช่วยให้การค้ากับประเทศอื่นๆ เป็นไปอย่างเสรีและโดยตรงมากขึ้น โดยไม่จำเป็นต้อง [concept_trade] กับ [concept_world_market]"
+ je_expanding_the_market_activation_tt: "[concept_journal_entry] #v $je_specialized_goods$#! ได้สิ้นสุดลงแล้ว"
+
+ je_strong_market: "ตลาดที่แข็งแกร่ง"
+ je_strong_market_reason: "ถึงเวลาแล้วที่เราจะสถาปนาตนเองเป็นตลาดที่ใหญ่และทรงอิทธิพลที่สุดในโลก"
+ je_strong_market_activation_tt: "[concept_journal_entry] #v $je_expanding_the_market$#! ได้สิ้นสุดลงแล้ว"
+ je_strong_market_activation_2_tt: "[concept_journal_entry] #v $je_lower_production_costs$#! ได้สิ้นสุดลงแล้ว"
+ je_strong_market_activation_3_tt: "[concept_journal_entry] #v $je_raise_exports_value$#! หรือ #v $je_utilizing_our_strength$#! อย่างใดอย่างหนึ่งได้สิ้นสุดลงแล้ว"
+
+ economic_dominance_complete_1: "การครอบงำทางเศรษฐกิจเสร็จสมบูรณ์"
+ economic_dominance_complete_desc: "ทำได้ดีมาก! คุณได้ทำวัตถุประสงค์การครอบงำทางเศรษฐกิจสำเร็จแล้ว เชิญเล่นเกมต่อไปหรือลองวัตถุประสงค์อื่น"
+
+ je_objective_expand_goods_production_invalid_tooltip: "[JournalEntry.GetTarget.GetBuilding.GetName] ใน [JournalEntry.GetTarget.GetBuilding.GetState.GetName] ไม่ได้เป็นของ [GetPlayer.GetName] อีกต่อไป"
+
+ je_specialized_inputs: "การปรับปรุงการผลิต"
+ je_specialized_inputs_reason: "ด้วยการผลิตสินค้าอุตสาหกรรมของเราที่กำลังดำเนินไปด้วยดี เราควรพิจารณาที่จะนำสินค้าเหล่านี้กลับมาลงทุนในอาคารอื่นๆ ของเรา จากนั้นเราจะสามารถปลดปล่อยคนงานคนอื่นๆ ไปทำงานที่อื่นได้\n\nหมายเหตุ: การทำบันทึกสมุดรายวันนี้ให้สมบูรณ์จะทำให้บันทึกสมุดรายวันการส่งออกกำไรของเราเป็นโมฆะ"
+ je_specialized_inputs_activation_tt: "[concept_journal_entry] #v $je_specialized_goods$#! ได้สิ้นสุดลงแล้ว"
+
+ je_utilizing_our_strength: "การใช้ประโยชน์จากความแข็งแกร่งของเรา"
+ je_utilizing_our_strength_reason: "เนื่องจากเราได้ตัดสินใจที่จะมุ่งเน้นไปที่การใช้สินค้าอุตสาหกรรมของเราเพื่อตัวเราเอง จึงเป็นการดีที่สุดที่จะรักษาราคาสินค้าเหล่านี้ให้ต่ำที่สุดเท่าที่จะเป็นไปได้เพื่อไม่ให้ต้นทุนของอาคารอื่นๆ ที่ต้องพึ่งพาสินค้าเหล่านี้อย่างมากในการทำกำไรเพิ่มขึ้น"
+ je_utilizing_our_strength_activation_tt: "[concept_journal_entry] #v $je_specialized_inputs$#! ได้เสร็จสมบูรณ์แล้ว"
+
+ je_exporting_profits: "การส่งออกผลกำไรของเรา"
+ je_exporting_profits_reason: "ตอนนี้เรามีสต็อกสินค้าจำนวนมากแล้ว เราสามารถเริ่มส่งออกสินค้าเหล่านี้เพื่อเพิ่มผลกำไรของอาคารผลิตของพวกเขาได้\n\nหมายเหตุ: การทำบันทึกสมุดรายวันนี้ให้สมบูรณ์จะทำให้บันทึกสมุดรายวันการปรับปรุงการผลิตเป็นโมฆะ"
+ je_exporting_profits_activation_tt: "[concept_journal_entry] #v $je_specialized_goods$#! ได้สิ้นสุดลงแล้ว"
+
+ je_raise_exports_value: "การเพิ่มมูลค่าการส่งออก"
+ je_raise_exports_value_reason: "ด้วยการมุ่งเน้นไปที่การส่งออกสินค้าที่มีค่าของเราในขณะนี้ แนวทางที่ดีที่สุดคือการเพิ่มมูลค่าของสินค้าเหล่านี้เพื่อเพิ่มผลกำไรที่อาคารได้รับให้สูงสุด"
+ je_raise_exports_value_activation_tt: "[concept_journal_entry] #v $je_exporting_profits$#! ได้เสร็จสมบูรณ์แล้ว"
+
+ je_lower_production_costs: "การลดต้นทุนการบริโภค"
+ je_lower_production_costs_reason: "ด้วยอุตสาหกรรมที่กำลังเติบโตของเรา ไม่เพียงแต่เราต้องรักษากระแสสินค้าที่สม่ำเสมอเข้าสู่โรงงานของเราเท่านั้น เรายังต้องตรวจสอบด้วยว่าสินค้าขาเข้าเหล่านี้ไม่แพงเกินไปและส่งผลเสียต่อการผลิตสินค้าที่มีค่าเพิ่มเติม"
+ je_lower_production_costs_activation_tt: "[concept_journal_entry] #v $je_refining_goods$#! ได้สิ้นสุดลงแล้ว"
+
+ tt_lower_production_costs_sub_obj: "มี [GetGoods('iron').GetName], [GetGoods('coal').GetName], และ [GetGoods('steel').GetName] ใน [AccessPlayer.AccessFirstMarket.GetName] ถูกกว่า [concept_base_price] ของพวกเขา 20%"
+ tt_raise_exports_value_sub_obj: "มี [GetGoods('engines').GetName] ใน [AccessPlayer.AccessFirstMarket.GetName] แพงกว่า [concept_base_price] ของพวกเขา 50%"
+ tt_utilizing_our_strength_sub_obj: "มี [GetGoods('engines').GetName] ใน [AccessPlayer.AccessFirstMarket.GetName] ถูกกว่า [concept_base_price] ของพวกเขา 20%"
+
+ je_african_colonies_own_a_colony: "เป็น [concept_colony] ในทวีปแอฟริกา"
+ je_african_colonies_own_whole_state_region: "ครอบคลุมทั้ง [concept_state_region]"
+
+
+ # Egalitarian Society
+
+ je_objective_encourage_liberal_ideas: "ส่งเสริมแนวคิดเสรีนิยม"
+ je_objective_encourage_liberal_ideas_reason: "ก้าวแรกในการสร้างสังคมที่มีความเสมอภาคในรูปแบบใดก็ตามควรจะเป็นการได้คนที่เหมาะสมมาอยู่ในรัฐบาล เมื่อพวกเขาอยู่ในตำแหน่งที่จะสร้างการเปลี่ยนแปลง เราสามารถก้าวแรกไปสู่สังคมที่เท่าเทียมกันมากขึ้นได้"
+ je_objective_encourage_liberal_ideas_activation_tt: "เป้าหมาย [AccessPlayer.GetObjective.GetObjectiveType.GetName] กำลังดำเนินอยู่"
+
+ je_pass_laws: "การผ่านกฎหมาย"
+ je_pass_laws_reason: "ตอนนี้เรามีองค์ประกอบเสรีนิยมที่ทรงพลังมากขึ้นในรัฐบาลของเราแล้ว เราควรพิจารณาที่จะใช้อิทธิพลของพวกเขาในการผ่านกฎหมายที่มีความเสมอภาคมากขึ้น\n\nหมายเหตุ: การถอยกฎหมายใดๆ เหล่านี้หลังจากทำบันทึกสมุดรายวันนี้เสร็จสิ้น จะส่งผลให้บันทึกสมุดรายวันนี้ถูกซ่อนไว้จนกว่ากฎหมายจะถูกบังคับใช้อีกครั้ง" #update number
+ je_pass_laws_activation_tt: "[concept_journal_entry] #v $je_objective_encourage_liberal_ideas$#! หรือ #v $je_liberate_the_slaves$#! อย่างใดอย่างหนึ่งได้สิ้นสุดลงแล้ว"
+
+ je_public_services: "บริการสาธารณะ"
+ je_public_services_reason: "เมื่อกฎหมายของเราเข้าที่เข้าทางแล้ว เราควรมุ่งขยาย [Concept('concept_institution','$concept_institutions|q$')] ของเรา เพื่อให้พร้อมให้บริการและเข้าถึงได้ง่ายยิ่งขึ้นสำหรับประชากรของเรา$egalitarian_objective_note_loc$"
+ je_public_services_activation_tt: "[concept_journal_entry] #v $je_pass_laws$#! ได้สิ้นสุดลงแล้ว"
+ je_public_services_activation_2_tt: "[GetPlayer.GetName] ได้ตรา [GetLawType('law_multicultural').GetName], [GetLawType('law_public_schools').GetName] และ [GetLawType('law_protected_speech').GetName]"
+ je_public_services_activation_3_tt: "[GetPlayer.GetName] ไม่มีศาสนาประจำชาติ"
+
+ je_liberate_the_slaves: "ปลดปล่อยทาส"
+ je_liberate_the_slaves_reason: "เราจะเรียกตัวเองว่าเป็นสังคมที่เท่าเทียมได้อย่างไรในเมื่อเรายังคงมีการใช้แรงงานทาสในประเทศของเรา? เป็นสิ่งสำคัญที่ก้าวแรกของเราควรจะเป็นการหยุดยั้งการปฏิบัติที่ล้าสมัยและผิดศีลธรรมนี้"
+ je_liberate_the_slaves_activation_tt: "เป้าหมาย [AccessPlayer.GetObjective.GetObjectiveType.GetName] กำลังดำเนินอยู่"
+
+ je_women_and_children: "สตรีและเด็ก"
+ je_women_and_children_reason: "เราได้ดำเนินการหลายขั้นตอนในการสร้างสังคมที่เท่าเทียมของเรา แต่เรายังต้องแน่ใจว่าสิทธิเหล่านี้มีให้สำหรับทุกคน เราควรพิจารณาที่จะยุติการปฏิบัติที่ไม่เป็นธรรมต่อสตรีและเด็ก$egalitarian_objective_note_loc$"
+ je_women_and_children_activation_tt: "[concept_journal_entry] #v $je_public_services$#! ได้สิ้นสุดลงแล้ว"
+ je_women_and_children_activation_2_tt: "[GetPlayer.GetName] ยังคงยึดถือ [GetLawType('law_multicultural').GetName], [GetLawType('law_public_schools').GetName] และ [GetLawType('law_protected_speech').GetName]"
+ je_women_and_children_activation_3_tt: "[GetPlayer.GetName] ไม่มีศาสนาประจำชาติ"
+
+ je_egalitarian_society: "สังคมที่เท่าเทียม"
+ je_egalitarian_society_reason: "ตอนนี้เรามีกฎหมายและสถาบันทั้งหมดแล้ว เราควรพิจารณาที่จะทำให้แน่ใจว่าเรามีสังคมที่เท่าเทียมกันซึ่งเปิดโอกาสที่เท่าเทียมกันสำหรับพลเมืองของเราทุกคน ประเทศของเราควรถูกมองว่าเป็นประภาคารที่ส่องสว่างซึ่งจะนำโลกไปสู่เส้นทางแห่งความเท่าเทียม$egalitarian_objective_note_loc$"
+ je_egalitarian_society_activation_tt: "[concept_journal_entry] #v $je_women_and_children$#! ได้สิ้นสุดลงแล้ว"
+ je_egalitarian_society_activation_2_tt: "[concept_journal_entry] #v $je_liberate_the_slaves$#! ได้สิ้นสุดลงแล้ว"
+ je_egalitarian_society_activation_3_tt: "[GetPlayer.GetName] ยังคงยึดถือ [GetLawType('law_multicultural').GetName], [GetLawType('law_public_schools').GetName] และ [GetLawType('law_protected_speech').GetName]"
+ je_egalitarian_society_activation_4_tt: "[GetPlayer.GetName] ได้ตรา [GetLawType('law_compulsory_primary_school').GetName] และ [GetLawType('law_womens_suffrage').GetName]"
+ je_egalitarian_society_activation_5_tt: "[GetPlayer.GetName] ไม่มีศาสนาประจำชาติ"
+
+ liberalizing_the_government_complete: "แนวคิดเสรีนิยม"
+ liberalizing_the_government_complete_desc: "ตอนนี้คุณได้ทำบันทึกสมุดรายวันแรกของคุณเสร็จแล้ว คุณกำลังอยู่ในเส้นทางที่ดีในการทำส่วนที่เหลือของวัตถุประสงค์นี้ให้สำเร็จและสร้างสังคมที่เท่าเทียมของคุณ"
+
+ egalitarian_society_welcome: "สังคมที่เท่าเทียม"
+ egalitarian_society_welcome_desc: "ยินดีต้อนรับสู่เป้าหมายผู้เล่น: สังคมเสมอภาค ในเป้าหมายนี้ ท่านจะได้รับชุด [Concept('concept_journal_entry', '$concept_journal_entries|q$')] ให้ดำเนินการให้สำเร็จ เพื่อนำทางท่านไปสู่เส้นทางแห่งสังคมเสมอภาค"
+
+ liberalizing_the_government_complete_1: "การคิดแบบเสรีนิยม"
+ liberalizing_the_government_complete_1_desc: "ทำได้ดีมาก! คุณเพิ่งทำวัตถุประสงค์แรกของคุณเสร็จสิ้น และตอนนี้คุณกำลังอยู่ในเส้นทางที่ดีในการสร้างสังคมที่เท่าเทียมของคุณ"
+
+ egalitarian_society_complete: "สังคมที่เท่าเทียมเสร็จสมบูรณ์"
+ egalitarian_society_complete_desc: "ทำได้ดีมาก! คุณได้ทำวัตถุประสงค์สังคมที่เท่าเทียมสำเร็จแล้ว เชิญเล่นเกมต่อไปหรือลองวัตถุประสงค์อื่น"
+
+ je_liberate_the_slaves_invalid_tooltip: "หาก [JournalEntry.GetTarget.GetCountry.GetName] มิได้ดำรงอยู่ต่อไปแล้ว"
+
+ egalitarian_objective_note_loc: "\n\nหมายเหตุ: การถอยกฎหมายใดๆ ที่ผ่านในบันทึกสมุดรายวันก่อนหน้านี้จะส่งผลให้บันทึกนี้ถูกซ่อน และคุณจะไม่สามารถดำเนินการต่อไปในวัตถุประสงค์นี้ได้จนกว่ากฎหมายจะถูกบังคับใช้อีกครั้ง"
+
+
+ # Hegemony Player Objective
+
+ je_colonization_laws: "มหาอำนาจอาณานิคม"
+ je_colonization_laws_reason: "ก้าวแรกในการสถาปนาอำนาจนำของเราควรจะเป็นการขยายพรมแดนของเราไปต่างแดน เราควรแก้ไขกฎหมายของเราเพื่อให้สามารถตั้งอาณานิคมได้ เพื่อบรรลุเป้าหมายของเราต่อไป"
+ je_colonization_laws_activation_tt: "เป้าหมาย [AccessPlayer.GetObjective.GetObjectiveType.GetName] กำลังดำเนินอยู่"
+
+ je_african_colonies: "อาณานิคมในแอฟริกา"
+ je_african_colonies_reason: "ตอนนี้กฎหมายของเราอนุญาตให้เราจัดตั้งอาณานิคมของเราเองได้แล้ว เราควรพิจารณาที่จะได้ดินแดนใหม่ในทวีปแอฟริกาเป็นก้าวแรกในการขยายอำนาจนำของเรา"
+ je_african_colonies_activation_tt: "[concept_journal_entry] #v $je_colonization_laws$#! ได้สิ้นสุดลงแล้ว"
+
+ je_expand_navy_and_army: "เสริมสร้างกองทัพ"
+ je_expand_navy_and_army_reason: "เมื่ออาณานิคมแห่งแรกของเราได้รับการจัดตั้งขึ้นแล้ว เราควรเตรียมพร้อมสำหรับสถานการณ์ที่เลวร้ายที่สุด กองทัพของเราไม่จำเป็นต้องแข็งแกร่งที่สุดในโลก แต่เราควรตั้งเป้าที่จะขัดขวางไม่ให้ผู้อื่นพยายามทำ [concept_diplomatic_play] ต่อเรา"
+ je_expand_navy_and_army_activation_tt: "[concept_journal_entry] #v $je_african_colonies$#! ได้สิ้นสุดลงแล้ว"
+
+ je_form_alliance: "สร้างพันธมิตร"
+ je_form_alliance_reason: "การรักษากองทัพที่ทรงพลังเป็นสิ่งสำคัญ แต่มันไม่ใช่วิธีเดียวที่เราจะสามารถรักษาความปลอดภัยของเราได้ เราควรสร้างพันธมิตรกับมหาอำนาจอื่นๆ ทั่วโลกที่สามารถมาช่วยเหลือเราได้ในกรณีที่ประเทศอื่นต้องการที่จะพยายามยึดสิ่งที่เป็นของเราโดยชอบธรรม"
+ je_form_alliance_activation_tt: "[concept_journal_entry] #v $je_colonization_laws$#! ได้สิ้นสุดลงแล้ว"
+
+ je_take_subject: "รักษาเมืองขึ้น"
+ je_take_subject_reason: "เมื่ออำนาจของเรามั่นคงแล้ว เราควรขยายขอบเขตอิทธิพลของเราไปยังประเทศอื่นๆ การปราบปรามประเทศไม่กี่ประเทศจะช่วยเพิ่มอิทธิพลของเราบนเวทีระหว่างประเทศได้อย่างมาก"
+ je_take_subject_activation_tt: "[concept_journal_entry] #v $je_colonization_laws$#! ได้สิ้นสุดลงแล้ว"
+
+ je_increase_technology: "สร้างความแข็งแกร่งให้กับความได้เปรียบทางเทคโนโลยีของเรา"
+ je_increase_technology_reason: "จำนวนเป็นสิ่งที่ดี แต่เราไม่ควรต้องพึ่งพาการมีทหารจำนวนมากเกินไปหากสามารถช่วยได้ เราควรพิจารณาที่จะให้ทหารของเรามีเครื่องมือที่เหมาะสมสำหรับงานที่เหมาะสม"
+ je_increase_technology_activation_tt: "[concept_journal_entry] #v $je_expand_navy_and_army$#! ได้สิ้นสุดลงแล้ว"
+
+ je_greatest_power: "มหาอำนาจที่ยิ่งใหญ่ที่สุด"
+ je_greatest_power_reason: "เราอาจได้รับการยอมรับบนเวทีโลกว่าเป็นมหาอำนาจ แต่เราควรแสดงให้โลกเห็นว่าเราคือมหาอำนาจที่ยิ่งใหญ่ที่สุด ไม่มีใครควรจะทัดเทียมเรา"
+ je_greatest_power_activation_tt: "[concept_journal_entry] #v $je_colonization_laws$#! ได้สิ้นสุดลงแล้ว"
+ je_greatest_power_activation_2_tt: "[GetPlayer.GetName] เริ่มต้นเกมในฐานะ [Concept('concept_great_power','$concept_great_power|q$')]"
+
+ je_greater_power: "มหาอำนาจ"
+ je_greater_power_reason: "เราเคยเป็นมหาอำนาจระดับภูมิภาค แต่ตอนนี้เราควรพิจารณาที่จะสร้างความมั่นคงให้กับสถานะของเราในโลกและเข้าร่วมกับมหาอำนาจอื่นๆ เพื่อแสดงพลังของเรา"
+ je_greater_power_activation_tt: "[concept_journal_entry] #v $je_colonization_laws$#! ได้สิ้นสุดลงแล้ว"
+ je_greater_power_activation_2_tt: "[GetPlayer.GetName] เริ่มต้นเกมในฐานะ [Concept('concept_major_power','$concept_major_power|q$')]"
+
+ je_great_power: "มหาอำนาจหลัก"
+ je_great_power_reason: "เราไม่เคยแข็งแกร่งที่สุด แต่นั่นเปลี่ยนไปแล้ว! เราจะแสดงให้โลกเห็นว่าเราไม่ใช่แค่จุดเล็กๆ ในระยะไกลที่เสียงเล็กๆ ของมันควรถูกเพิกเฉย"
+ je_great_power_activation_tt: "[concept_journal_entry] #v $je_colonization_laws$#! ได้สิ้นสุดลงแล้ว"
+ je_great_power_activation_2_tt: "[GetPlayer.GetName] เริ่มต้นเกมในฐานะ [Concept('concept_minor_power','$concept_minor_power|q$')] หรือต่ำกว่า"
+
+ je_unrecognized_power: "อำนาจที่ได้รับการยอมรับ"
+ je_unrecognized_power_reason: "ถูกมหาอำนาจที่เรียกว่า "อารยะ" เหยียดหยาม ผ่านความยากลำบากและความพยายาม เราจะพิสูจน์คุณค่าของเราให้พวกเขาเห็น และสร้างสถานที่ที่น่าเคารพสำหรับตัวเราเองในหมู่ประชาคมโลก "
+ je_unrecognized_power_activation_tt: "[concept_journal_entry] #v $je_colonization_laws$#! ได้สิ้นสุดลงแล้ว"
+ je_unrecognized_power_activation_2_tt: "[GetPlayer.GetName] เริ่มต้นเกมในฐานะ [Concept('concept_unrecognized_power','$concept_unrecognized_major_power|q$')]"
+
+ je_the_hegemon: "ผู้ครองอำนาจนำ"
+ je_the_hegemon_reason: "เราได้แสดงให้โลกเห็นแล้วว่าเรามีความสามารถอะไร เราได้ก้าวหน้าไปมาก อย่างไรก็ตาม ตอนนี้เราควรทำให้แน่ใจว่าเรามีประชากรที่จะสนับสนุนสถานะระดับโลกของเรา"
+ je_the_hegemon_activation_tt: "[GetPlayer.GetCustom('hegemon_rank_objective_je')] ได้สิ้นสุดลงแล้ว"
+ hegemon_rank_objective_je_greatest: "[concept_journal_entry] #v $je_greatest_power$#!"
+ hegemon_rank_objective_je_greater: "[concept_journal_entry] #v $je_greater_power$#!"
+ hegemon_rank_objective_je_great: "[concept_journal_entry] #v $je_great_power$#!"
+ hegemon_rank_objective_je_unrecognized: "[concept_journal_entry] #v $je_unrecognized_power$#!"
+ hegemon_rank_objective_je_fallback: "เป้าหมายการเลื่อนอันดับ"
+
+ colonization_law_passed_complete_1: "มหาอำนาจอาณานิคม"
+ colonization_law_passed_complete_1_desc: "ทำได้ดีมาก! คุณเพิ่งทำวัตถุประสงค์แรกของคุณเสร็จสิ้น และตอนนี้คุณกำลังอยู่ในเส้นทางที่ดีในการสร้างอำนาจนำของคุณเอง"
+
+ hegemon_welcome: "อำนาจนำ"
+ hegemon_welcome_desc: "ยินดีต้อนรับสู่เป้าหมายผู้เล่น: ความเป็นเจ้าโลก ในเป้าหมายนี้ ท่านจะได้รับชุด [Concept('concept_journal_entry', '$concept_journal_entries|q$')] ให้ดำเนินการให้สำเร็จ เพื่อนำทางท่านไปสู่เส้นทางแห่งการสถาปนาความเป็นเจ้าโลกของตนเอง"
+
+ hegemon_complete: "อำนาจนำเสร็จสมบูรณ์"
+ hegemon_complete_desc: "ทำได้ดีมาก! คุณได้ทำวัตถุประสงค์อำนาจนำสำเร็จแล้ว เชิญเล่นเกมต่อไปหรือลองวัตถุประสงค์อื่น"
+
+ modifier_industrial_barriers_nat_supremacy: "ปฏิกิริยาเหยียดเชื้อชาติ"
+ modifier_industrial_barriers_against_nat_supremacy: "การต่อต้านการเลือกปฏิบัติ"

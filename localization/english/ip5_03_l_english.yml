@@ -1,0 +1,247 @@
+﻿l_english:
+
+# Russification Content
+je_russification: "พรมแดนตะวันตก"
+je_russification_reason: "การชิงดีชิงเด่นทางการเมืองและสงครามตลอดหลายปีที่ผ่านมาได้หล่อหลอมเขตแดนของดินแดนชายขอบตะวันตกของเรา ภายหลัง [Glossary('glossary_annexation_of_finland','annexation of $FIN|q$ in 1809')] และ [Glossary('glossary_establishment_of_congress_poland','$dyn_c_congress_poland|q$ in 1815')] ได้มีการประนีประนอมเพื่อรักษาการสนับสนุนจากชนชั้นสูง ส่วนในพื้นที่อื่นของ [Glossary('glossary_annexation_baltic_governorates','Baltic borderlands')] ซึ่งขุนนางยังคงรักษาเอกสิทธิ์ท้องถิ่นไว้ได้นั้น การจัดระเบียบสังคมและเศรษฐกิจยังคงแยกขาดจากศูนย์กลางการบริหารของ [ROOT.GetCountry.GetAdjectiveNoFormatting] อำนาจของเราที่แผ่ขยายออกไปพ้นจาก [ROOT.GetCountry.GetCapital.GetCityHubName] ทางตะวันตกจะได้รับการปกป้องได้ก็ต่อเมื่อมีการบูรณาการทางการบริหารในภูมิภาคนี้เท่านั้น"
+
+je_russification_map_owned_tt: "[THIS.GetState.GetCustom('je_russification_state_owned_by_russia')] $je_russification_is_owned_by_tt$"
+je_russification_map_incorporated_tt: "[THIS.GetState.GetCustom('je_russification_state_is_incorporated')] $TRIGGER_IS_INCORPORATED$"
+je_russification_map_turmoil_tt: "[THIS.GetState.GetCustom('je_russification_state_turmoil')] [concept_turmoil] น้อยกว่า [THIS.ScriptValue('je_russification_state_turmoil_max')|v%1] ([THIS.GetState.CalcTurmoil|v%1])"
+je_russification_map_culture_tt: "[THIS.GetState.GetCustom('je_russification_state_is_assimilated')] [THIS.ScriptValue('je_russification_state_russian_culture_min')|v%1] [concept_culture] [GetCulture('russian').GetName] ([THIS.ScriptValue('russian_culture_fraction')|v%1])"
+
+je_russification_is_owned_by_tt: "อยู่ภายใต้การครอบครองของ [SelectLocalization(ROOT.GetCountry.IsValid, ROOT.GetCountry.GetName, 'RUS')]"
+
+russification.1.t: "พ้นจาก [ROOT.GetCountry.GetCapital.GetCityHubName]"
+russification.1.d1: "เหล่าผู้นำเกรงว่าอิทธิพลจากต่างชาติจะเป็นภัยคุกคามต่อเสถียรภาพและบูรณภาพในระยะยาวของดินแดนชายขอบตะวันตกของเรา เราต้องแสดงอำนาจของเราออกไปให้พ้นจาก [ROOT.GetCountry.GetCapital.GetCityHubName]"
+russification.1.d2: "การผลักดันการรวมชาติเยอรมนีของ $PRU$ เป็นภัยคุกคามต่อเสถียรภาพของดินแดนชายขอบตะวันตกของเรา เราต้องแสดงอำนาจของเราออกไปให้พ้นจาก [ROOT.GetCountry.GetCapital.GetCityHubName]"
+russification.1.d3: "เหล่าผู้นำใน [ROOT.GetCountry.GetCapital.GetCityHubName] ต่างวิตกกังวลมากขึ้นว่าการรวมชาติของ $GER$ ที่ประสบความสำเร็จจะทำให้เสถียรภาพของดินแดนชายขอบตะวันตกของเราตกอยู่ในความเสี่ยง เราต้องแสดงอำนาจในภูมิภาคนี้เพื่อปกป้องผลประโยชน์ของเรา"
+russification.1.f: ""...พวกเขาเหล่านั้น แม้จะมิใช่ชาวรัสเซียโดยกำเนิด แต่ก็ควรค่อยๆ ซึมซับหลักการแห่งรัฐอันดีงามซึ่งเป็นรากฐานแห่งความรุ่งเรืองของรัฐรัสเซียอันเกรียงไกรอย่างมีสติ..."\n\n–เอส. พี. ซูโคดอลสกี, #italic รายงานผู้ว่าการคอฟโน ค.ศ. 1896#!" # translated by Theodore R. Weeks
+russification.1.a: "มุ่งเน้นความพยายามของเราใน [GetGeographicRegion('geographic_region_finland_old').GetName]"
+russification.1.b: "หันความสนใจของเราไปยัง [GetGeographicRegion('geographic_region_baltic_states_old').GetName]"
+russification.1.c: "เราต้องมุ่งความสนใจไปที่ [GetGeographicRegion('geographic_region_poland_old').GetName]"
+russification.1.d: "การลงทุนภายนอก [ROOT.GetCountry.GetCapital.GetCityHubName] ในเวลานี้เกินกำลังของเรา"
+
+modifier_regional_russification_payments: "ค่าใช้จ่ายในการบริหาร"
+modifier_regional_russification_efforts: "ความพยายามระดับภูมิภาค"
+
+russification.2.t: "[ROOT.GetCountry.GetAdjectiveNoFormatting] โดยประกาศิต"
+russification.2.d: "ด้วยการบูรณาการดินแดนชายขอบตะวันตกจนประสบความสำเร็จ เราจึงสามารถรักษาความมั่นคงแห่งอนาคตของ [ROOT.GetCountry.GetNameNoFormatting] ในฝั่งตะวันตกไว้ได้"
+russification.2.f: "ดินแดนชายขอบตะวันตกซึ่งครั้งหนึ่งเคยแยกขาดจากศูนย์กลางการบริหารของ [ROOT.GetCountry.GetAdjectiveNoFormatting] บัดนี้ได้รับการบูรณาการเข้าด้วยกันแล้ว เหล่าผู้นำใน [ROOT.GetCountry.GetCapital.GetCityHubName] ต่างพึงพอใจในผลลัพธ์เป็นอย่างยิ่ง พวกเขาต่างสรรเสริญความสำเร็จของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ในวาระอันทะเยอทะยานนี้\n\nเจ้าหน้าที่ชาว [ROOT.GetCountry.GetAdjectiveNoFormatting] ผู้หนึ่งเขียนจดหมายถึง [SCOPE.sCharacter('relevant_character').GetFullNameNoFormatting] ความว่า "อนาคตของ [ROOT.GetCountry.GetNameNoFormatting] ในฝั่งตะวันตกนั้นช่างสดใส อิทธิพลของท่านย่อมโน้มน้าวให้ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ทรงตัดสินพระทัยดำเนินการอย่างเด็ดขาดในภารกิจอันยิ่งใหญ่นี้เป็นแน่แท้""
+russification.2.a: "อำนาจของเราในฝั่งตะวันตกจะไม่ถูกตั้งข้อกังขาอีกต่อไป"
+russification.2.b: "การปกครองของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ยังคงแข็งแกร่งดังเช่นเคย"
+modifier_je_russification_secured_ext: "พรมแดนตะวันตกมั่นคง"
+modifier_je_russification_secured_int: "ความทะเยอทะยานที่ฟื้นคืน"
+modifier_je_russification_ig_str: "ผลลัพธ์จากฝั่งตะวันตก"
+modifier_je_russification_loyal_prominence_gain: "อนาคตอันรุ่งโรจน์"
+russification_2b_character_modifier_tt: "[concept_character] ที่เป็น [concept_favorite] หรือ [concept_leader] จะได้รับ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],modifier_je_russification_loyal_prominence_gain_tt $modifier_je_russification_loyal_prominence_gain$#! เป็นเวลา #v [GetPlayer.MakeScope.ScriptValue('display_long_modifier_time')]#! ปี" # update russification_2b_character_modifier_tt if there are changes to modifier_je_russification_loyal_prominence_gain
+modifier_je_russification_loyal_prominence_gain_tt: "[GetStaticModifier('modifier_je_russification_loyal_prominence_gain').GetName|v]\n[GetStaticModifier('modifier_je_russification_loyal_prominence_gain').GetDesc]"
+
+russification.3.t: "พรมแดนที่แตกสลาย"
+russification.3.d: "ดินแดนตะวันตกเดิมทั้งหมดของ [ROOT.GetCountry.GetAdjectiveNoFormatting] ได้หลุดพ้นจากการควบคุมของเราไปแล้ว วาระของเราในการบูรณาการดินแดนชายขอบตะวันตกประสบความล้มเหลวอย่างสิ้นเชิง"
+russification.3.f: "ในฐานะบุคคลสำคัญ [SCOPE.sCharacter('relevant_character').GetFullNameNoFormatting] ได้รับเอกสิทธิ์มากมายจากตำแหน่งแห่งอำนาจของ [SCOPE.sCharacter('relevant_character').GetHerHis] มีเพียงไม่กี่คนที่กล้าตั้งคำถามต่ออำนาจของ [SCOPE.sCharacter('relevant_character').GetHerHis] ใน [ROOT.GetCountry.GetCapital.GetCityHubName] ทว่านับตั้งแต่การสูญเสียดินแดนตะวันตกของ [ROOT.GetCountry.GetAdjectiveNoFormatting] เมื่อไม่นานมานี้ ก็เริ่มมีเสียงซุบซิบว่า #italic [SCOPE.sCharacter('relevant_character').GetSheHe]#! คือผู้ต้องรับผิดชอบต่อผลลัพธ์อันเลวร้ายนี้ แม้ [SCOPE.sCharacter('relevant_character').GetLastNameNoFormatting] จะตระหนักดีว่าการสูญเสียครั้งนี้มีเบื้องลึกเบื้องหลังมากกว่าที่เห็น แต่การจะโน้มน้าวกระแสสังคมให้เข้าข้าง [SCOPE.sCharacter('relevant_character').GetHerHis] นั้นเป็นเรื่องยากยิ่ง ผลกระทบจากความล้มเหลวครั้งนี้จะบั่นทอนอนาคตทางการเมืองของ [SCOPE.sCharacter('relevant_character').GetHerHis] ไปอีกหลายปี"
+russification.3.a: "เราต้องรักษาบูรณภาพแห่งพรมแดนของเราให้มั่นคงในอนาคต"
+modifier_je_russification_loyal_prominence_loss: "ผู้หมดความโปรดปรานอย่างน่าเสียดาย"
+modifier_je_russification_approval_loss: "ความถดถอยอันไม่พึงประสงค์"
+modifier_je_russification_decline_approval_loss: "การแผลงเป็นรัสเซียถูกชะลอ"
+russification_3a_character_modifier_tt: "[concept_character] ที่เป็น [concept_favorite] หรือ [concept_leader] จะได้รับ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],modifier_je_russification_loyal_prominence_loss_tt $modifier_je_russification_loyal_prominence_loss$#! เป็นเวลา #v [GetPlayer.MakeScope.ScriptValue('display_long_modifier_time')]#! ปี" # update russification_3a_character_modifier_tt if there are changes to modifier_je_russification_loyal_prominence_loss
+modifier_je_russification_loyal_prominence_loss_tt: "[GetStaticModifier('modifier_je_russification_loyal_prominence_loss').GetName|v]\n[GetStaticModifier('modifier_je_russification_loyal_prominence_loss').GetDesc]"
+
+russification.4.t: "การจู่โจม"
+russification.4.d: "ภาพวาดที่สนับสนุนเอกราชของ [SCOPE.sCountry('finland_scope').GetName] ถูกนำไปจัดแสดงอย่างลับๆ ใน [SCOPE.sCountry('finland_scope').GetCapital.GetCityHubName] และพบภาพจำลองของภาพวาดนี้แพร่กระจายอยู่หลายพันแผ่นทั่วดินแดนชายขอบตะวันตกของ [ROOT.GetCountry.GetNameNoFormatting]"
+russification.4.f: "ณ วิลล่าส่วนตัวแห่งหนึ่งใน [SCOPE.sCountry('finland_scope').GetCapital.GetCityHubName] ชายหนุ่มผู้หนึ่งฉวยโอกาสเข้าชมผลงานศิลปะชิ้นนี้ เช่นเดียวกับจิตรกรและนางแบบในภาพวาด เขาเองก็ถือกำเนิดในภูมิภาคเหนือสุดของ [SCOPE.sCountry('finland_scope').GetNameNoFormatting] เขาชื่นชมที่ภาพวาดนี้ถ่ายทอดภาพหญิงสาวผู้ปกป้องคัมภีร์กฎหมายของ [SCOPE.sCountry('finland_scope').GetAdjectiveNoFormatting] อย่างหวงแหนจากนกอินทรีสองหัวที่หมายจะฉกชิงไปจากมือของนางได้อย่างสมบูรณ์แบบ ชายหนุ่มผู้นั้นจึงเกิดแรงบันดาลใจที่จะสร้างไปรษณียบัตรดัดแปลงจากภาพวาดอันกล้าหาญนี้"
+russification.4.a: "สั่งห้ามการจัดแสดงภาพวาดนี้โดยเด็ดขาดไม่ว่าจะต้องแลกด้วยสิ่งใด"
+russification.4.b: "สำเนาของผลงานชิ้นนี้มิได้เป็นพิษเป็นภัยอันใด"
+
+russification.5.t: "ความพยายามแบบมุ่งเป้า"
+russification.5.d: "[SCOPE.sCharacter('relevant_character').GetFullName] ได้รับเลือกให้เป็นผู้นำในการผลักดันความพยายามของเราเพื่อผนวกรวม [SCOPE.sState('relevant_state').GetName] ซึ่งเป็นส่วนหนึ่งของวาระการบูรณาการดินแดนชายขอบตะวันตก"
+russification.5.f: "[SCOPE.sCharacter('relevant_character').GetFullNameNoFormatting] ตระหนักดีถึงความคืบหน้าอันล่าช้าของ [ROOT.GetCountry.GetNameNoFormatting] ในการเข้าควบคุมดินแดนชายขอบตะวันตกอย่างเต็มรูปแบบ ขณะที่ [SCOPE.sCharacter('relevant_character').GetSheHe] อ่านสาส์นที่ขอให้ [SCOPE.sCharacter('relevant_character').GetHerHim] เข้ามากำกับดูแลการพัฒนา [SCOPE.sState('relevant_state').GetNameNoFormatting] นั้น [SCOPE.sCharacter('relevant_character').GetSheHe] ก็ครุ่นคิดถึงภาระหน้าที่อันอาจตามมา รวมถึงการถูกเพ่งเล็งที่ [SCOPE.sCharacter('relevant_character').GetSheHe] อาจต้องเผชิญหากภารกิจนี้ล้มเหลว\n\n[SCOPE.sCharacter('relevant_character').GetFullNameNoFormatting] หยิบปากกาของ [SCOPE.sCharacter('relevant_character').GetHerHis] ขึ้นมาแล้วเขียนว่า "หากข้าพเจ้าถูกเรียกตัวให้ปกป้องผลประโยชน์ของเราในฝั่งตะวันตก ข้าพเจ้าจะขอยืนหยัดรับความท้าทายนี้""
+russification.5.a: "[SCOPE.sCharacter('relevant_character').GetFullNameNoFormatting] มีความสามารถเหมาะสมกับภารกิจนี้"
+russification.5.b: "[SCOPE.sCharacter('relevant_character').GetFullNameNoFormatting] มีภาระหน้าที่มากเกินไปแล้ว ให้ฝ่ายบริหารท้องถิ่นจัดการเรื่องนี้เถิด"
+modifier_candidate_reject_approval_loss: "ผู้สมัครที่ถูกปฏิเสธ"
+modifier_local_administration_autonomy: "ความเป็นผู้นำระดับท้องถิ่น"
+
+russification.6.t: "[SCOPE.sState('relevant_state').GetNameNoFormatting] ได้รับการผนวกรวมอย่างสมบูรณ์"
+russification.6.d: "[SCOPE.sCharacter('relevant_character').GetFullName] ได้เป็นผู้นำในการริเริ่มผนวกรวม [SCOPE.sState('relevant_state').GetName] จนประสบความสำเร็จ [ROOT.GetCountry.GetNameNoFormatting] ก้าวเข้าใกล้การควบคุมดินแดนตะวันตกอย่างมั่นคงขึ้นอีกขั้นหนึ่งแล้ว"
+russification.6.f: "ณ ใจกลางเมือง [SCOPE.sState('relevant_state').GetCityHubName] [SCOPE.sCharacter('relevant_character').GetFullNameNoFormatting] ต่างยินดีกับความสำเร็จในการบริหารดูแลของ [SCOPE.sCharacter('relevant_character').GetHerHis] และต่อหน้ากลุ่มสหายร่วมวงการของ [SCOPE.sCharacter('relevant_character').GetHerHis] [SCOPE.sCharacter('relevant_character').GetSheHe] กล่าวโอ้อวดว่า "[SCOPE.sState('relevant_state').GetCityHubName] คือตัวอย่างอันยอดเยี่ยมแห่งโอกาสและคำมั่นสัญญาของการขยายอำนาจของเรา เมื่อ [SCOPE.sState('relevant_state').GetNameNoFormatting] กลายเป็นส่วนสำคัญของ [ROOT.GetCountry.GetNameNoFormatting] มากยิ่งขึ้น ดินแดนตะวันตกส่วนที่เหลือย่อมดำเนินรอยตามเราอย่างไม่ต้องสงสัย""
+russification.6.a: "[SCOPE.gsInterestGroup('relevant_ig').GetName] จะได้รับประโยชน์จากความพยายามอันประสบความสำเร็จของ [SCOPE.sCharacter('relevant_character').GetFullNameNoFormatting]"
+russification.6.b: "[SCOPE.sState('relevant_state').GetName] จะเจริญรุ่งเรืองภายใต้การปกครองของเราอย่างไม่ต้องสงสัย"
+modifier_russify_state_success: "ผลงานอันเป็นที่ประจักษ์"
+modifier_western_territory_incorporated: "การตั้งถิ่นฐานในฝั่งตะวันตก"
+
+# Single-Fire Russia Events
+russia_events.31.t: "ทบหรือไม่ทบ"
+russia_events.31.d: "มีเอกสารสิ่งพิมพ์แพร่หลายในต่างประเทศเกี่ยวกับแกรนด์ดยุกชาว [ROOT.GetCountry.GetAdjectiveNoFormatting] ผู้หนึ่งซึ่งได้นำระบบการทบแต้มมาใช้ในการละเล่นแบ็คแกมมอน มีรายงานว่าแนวปฏิบัติดังกล่าวกำลังเฟื่องฟูในแวดวงสังคมแห่งนิวยอร์ก"
+russia_events.31.f: ""ต้องยอมรับว่าการทบแต้มนั้นมิได้ถือกำเนิดขึ้นด้วยจุดประสงค์อันสูงส่งอย่างการพัฒนาทักษะในการเล่นแต่อย่างใด หากแต่ถูกคิดค้นขึ้นเพื่อหวังให้เกิด "ความตื่นเต้นเร้าใจ" สูงสุดในเวลาอันสั้นที่สุดเท่านั้น — และในแง่นี้ บิดาผู้ริเริ่มตามคำเล่าลืออย่างแกรนด์ดยุกดมิตรี ก็ประสบความสำเร็จอย่างงดงาม เป็นไปได้สูงว่าพระองค์อาจไม่ทรงตระหนัก... ว่าการวิเคราะห์ตำแหน่งเชิงเปรียบเทียบอย่างเชี่ยวชาญได้กลายเป็นหัวใจสำคัญของการเล่นให้ชนะไปโดยพลัน ทว่า... ดูเหมือนเป็นที่แน่ชัดแล้วว่ารูปแบบสมัยใหม่นี้จะสถาปนาตนเองขึ้นเป็นแบ็คแกมมอนแห่งอนาคตอย่างมั่นคง"\n\n–จอห์น ลองเอเคอร์, #italic “ทบหรือไม่ทบ”#!" # July 1931
+russia_events.31.a: "ช่างแปลกใหม่เสียจริง!"
+russia_events.31.b: "ช่างเป็นความคิดอันชาญฉลาดเป็นทวีคูณ!"
+modifier_doubling_origin: "จุดเริ่มต้นของการทวีคูณ"
+modifier_early_doubler: "ผู้ทวีคูณยุคแรก"
+
+russia_events.32.t: "การกบฏของกลุ่มสัจนิยม"
+russia_events.32.d: "[GetBuildingType('building_art_academy').GetName] ใน [SCOPE.sState('relevant_state').GetName] ปฏิเสธที่จะให้ศิลปินเลือกหัวข้องานศิลปะได้อย่างอิสระในการแข่งขันระดับชาติที่กำลังจะมาถึง กลุ่มศิลปินที่ถูกขับไล่ซึ่งเสื่อมศรัทธาในแนวทางอันคร่ำครึของราชบัณฑิตยสถานจึงได้รวมตัวกันจัดตั้งสมาคมศิลปะอิสระขึ้นเพื่อเป็นการประท้วง"
+russia_events.32.f: "ในวันที่การแข่งขันศิลปะระดับชาติเริ่มต้นขึ้น ศิลปินผู้หนึ่งเดินวนไปมาในห้องประชุมของราชบัณฑิตยสถานเพื่อรอการประกาศหัวข้อการแข่งขัน เขารู้สึกขุ่นเคืองใจที่จดหมายร้องเรียนร่วมถึงสภาวิชาการอีกฉบับหนึ่งยังคงไม่ได้รับคำตอบ เขาครุ่นคิดว่า #italic 'เหตุใดเราจึงไม่มีอิสระในการเลือกหัวข้อ?'#!\n\nด้วยไม่อาจเก็บงำความไม่พอใจที่ทวีขึ้นได้อีกต่อไป ศิลปินผู้นั้นจึงกล่าวสุนทรพจน์ปลุกใจผู้เข้าร่วมคนอื่น ๆ และประกาศว่า "หากราชบัณฑิตยสถานปฏิเสธที่จะสนองคำขอของเรา เช่นนั้นก็จงอย่าเข้าร่วมการแข่งขันนี้ และจงนำผลงานของเราออกจำหน่ายโดยเป็นอิสระจากสถาบันแห่งนี้เสีย!""
+russia_events.32.a: "บังอาจนัก! สั่งให้ตำรวจจับตาดูศิลปินเหล่านี้อย่างใกล้ชิด"
+russia_events.32.b: "น่าเสียดายนักที่ราชบัณฑิตยสถานต้องสูญเสียผู้มีพรสวรรค์ระดับแนวหน้าไป"
+modifier_surveilled_artists: "ศิลปินที่ถูกจับตามอง"
+modifier_ig_surveilled_artists_approval: "การควบคุมการสร้างสรรค์"
+modifier_artel_of_artists: "สมาคมศิลปินอาร์เทล"
+
+russia_events.33.t: "สมาคมนิทรรศการศิลปะสัญจร"
+russia_events.33.d: "[Glossary('glossary_peredvizhniki_artists','group of realist artists')] ซึ่งได้จัดตั้งสมาคมศิลปะอิสระขึ้น ได้จัดการแสดงนิทรรศการศิลปะเคลื่อนที่ตระเวนไปตามเมืองต่าง ๆ ใน [ROOT.GetCountry.GetNameNoFormatting] เพื่อนำศิลปะไปสู่ประชาชน ผลงานของพวกเขาซึ่งได้รับการยอมรับในต่างแดนด้วยนั้น อาจมีคุณค่าเหนือกว่าผลงานที่ได้รับการรับรองจากราชบัณฑิตยสถานศิลปะในไม่ช้า"
+russia_events.33.f: ""หากข้าพเจ้ากล่าวถึงเลวิตาน จิตรกรวาดภาพทิวทัศน์ชาวรัสเซีย ว่าเขาได้ถ่ายทอด \"จิตวิญญาณ\" แห่งรัสเซียออกมาผ่านสีสันอย่างที่ไม่มีชาวรัสเซียคนใดเคยทำได้มาก่อน นั่นคือการตั้งทฤษฎีหรือการนำเสนอข้อเท็จจริงกันเล่า? ...ภาพวาดทิวทัศน์รัสเซียของเขาได้แสดงออกถึงจิตวิญญาณแห่งรัสเซียอย่างที่ไม่เคยมีมาก่อน ด้วยความสละสลวย ความลึกซึ้งกินใจ และพลังอันน่าอัศจรรย์แห่งการปลุกเร้าอารมณ์..."\n\n–ฟรานซิส ฮาฟฟ์คีน สโนว์, #italic “อิซาค เลวิตาน — จิตรกรแห่งจิตวิญญาณรัสเซีย”#!" # October 1917
+russia_events.33.a: "ปฏิรูปราชบัณฑิตยสถานศิลปะเพื่อผนวกรวมกลุ่มศิลปินเปเรดวิจนีกีเข้ามา"
+russia_events.33.b: "ปราบปรามผลงานที่ไม่ได้รับการรับรอง"
+modifier_peredvizhniki_art: "สมาคมเปเรดวิจนีกี"
+modifier_peredvizhniki_political_movement: "นิทรรศการอันทรงอิทธิพล"
+modifier_ig_approves_peredvizhniki_rejection: "การปฏิเสธกลุ่มสัจนิยม"
+
+russia_events.34.t: "คำเชิญร่วมมหกรรมนิทรรศการ ณ [SCOPE.sState('relevant_state').GetCityHubName]"
+russia_events.34.d: "[SCOPE.sCountry('relevant_country').GetName] จะเป็นเจ้าภาพจัดมหกรรมนิทรรศการขึ้นที่ [SCOPE.sState('relevant_state').GetCityHubName] เหล่ารัฐมนตรีของเราต่างสนับสนุนให้ [SCOPE.sCountry('russia_scope').GetName] เข้าร่วมเพื่อเสริมสร้างภาพลักษณ์ในเวทีระหว่างประเทศ"
+russia_events.34.f: "เมื่อคำเชิญจาก [SCOPE.sCountry('relevant_country').GetNameNoFormatting] มาถึง [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] จึงทรงเรียกตัวรัฐมนตรีว่าการกระทรวงการต่างประเทศเข้าเฝ้าเพื่อถวายคำปรึกษาว่า [ROOT.GetCountry.GetNameNoFormatting] จะได้รับประโยชน์อันใดจากการเข้าร่วมมหกรรมนิทรรศการ ณ [SCOPE.sState('relevant_state').GetCityHubName]\n\nรัฐมนตรีผู้เปี่ยมด้วยความยินดีต่อโอกาสในการเป็นตัวแทนของ [ROOT.GetCountry.GetNameNoFormatting] บนเวทีโลก กราบทูลว่าโอกาสดังกล่าวมีคุณค่ายิ่งนัก: "การเข้าร่วมของเราจะสร้างความประทับใจอันมิรู้ลืมแก่ยุโรปถึงความก้าวหน้าในการพัฒนาอุตสาหกรรมของเรา""
+russia_events.34.a: "ส่งผู้จัดแสดงเพื่อส่งเสริมผลผลิตทางการเกษตรของเรา"
+russia_events.34.b: "จัดการเข้าร่วมเพื่อจัดแสดงยุทโธปกรณ์ของเรา"
+russia_events.34.c: "เรื่องไร้สาระเช่นนี้ไม่คู่ควรแก่ทรัพยากรของเรา"
+russia_did_attend_worlds_fair_tt: "สิ่งจัดแสดงของ [SCOPE.sCountry('russia_scope').GetAdjective] #bold #g จะ#!#! ถูกส่งไปยัง [SCOPE.sState('relevant_state').GetCityHubName]"
+russia_did_not_attend_worlds_fair_tt: "สิ่งจัดแสดงของ [SCOPE.sCountry('russia_scope').GetAdjective] #bold #r จะไม่#!#! ถูกส่งไปยัง [SCOPE.sState('relevant_state').GetCityHubName]"
+modifier_russia_participation_cost: "ค่าใช้จ่ายมหกรรมนิทรรศการ"
+modifier_russia_participation_prestige: "เกียรติภูมิจากมหกรรมนิทรรศการ"
+modifier_russia_agricultural_showcase: "ความก้าวหน้าทางการเกษตร"
+modifier_russia_armaments_showcase: "ยุทโธปกรณ์อันโดดเด่น"
+
+notification_russia_world_fair_participant_message_name: "[SCOPE.sCountry('russia_scope').GetName] เข้าร่วมมหกรรมนิทรรศการ"
+notification_russia_world_fair_participant_message_desc: "[SCOPE.sCountry('russia_scope').GetName] จะเข้าร่วมการแลกเปลี่ยนทางวัฒนธรรมและเศรษฐกิจครั้งยิ่งใหญ่ของเรา ณ มหกรรมนิทรรศการ [SCOPE.sState('relevant_state').GetCityHubName]"
+
+russia_events.35.t: "ศาลาจัดแสดงแห่ง [SCOPE.sCountry('russia_scope').GetAdjectiveNoFormatting]"
+russia_events.35.d: "การเข้าร่วมมหกรรมนิทรรศการของเราโดย [SCOPE.sCountry('russia_scope').GetName] ได้รับความสนใจอย่างล้นหลาม สิ่งจัดแสดง ณ ศาลา [SCOPE.sCountry('russia_scope').GetAdjective] ได้เน้นย้ำถึงความก้าวหน้าทางอุตสาหกรรมของ [SCOPE.sCountry('russia_scope').GetNameNoFormatting]"
+russia_events.35.f: ""ไม่มีประเทศใดที่มีความแตกต่างหลากหลายมากไปกว่านี้ ไม่มีประเทศใดที่ยากจะสรุปความในสายตาของผู้มาเยือนงานนิทรรศการได้เท่านี้ กระนั้น ผู้จัดงานในส่วนของรัสเซียก็ประสบความสำเร็จในการนำเสนอภาพรวมอันครอบคลุมและแจ่มชัดของจักรวรรดิอันไพศาลนั้นแก่เรา ผู้ที่รู้จักรัสเซียอยู่แล้วจะได้พบเห็นมัน ส่วนผู้ที่ไม่รู้จักก็จะได้ค้นพบมัน"\n\n–มอริส นอร์มองด์, #italic “La Russie à l’Exposition”#!" # May 1900
+russia_events.35.a: "ช่างเป็นการจัดแสดงที่น่าตื่นตาตื่นใจยิ่งนัก"
+modifier_russia_expo_research_speed: "นิทรรศการอันน่าตื่นตา"
+
+notification_russia_world_fair_showcase_message_name: "การจัดแสดงประสบความสำเร็จใน [SCOPE.sCountry('relevant_country').GetName]"
+notification_russia_world_fair_showcase_message_desc: "การเข้าร่วมมหกรรมนิทรรศการของ [SCOPE.sCountry('relevant_country').GetName] โดย [SCOPE.sCountry('russia_scope').GetName] ได้นำมาซึ่งการแลกเปลี่ยนทางวัฒนธรรมที่ประสบความสำเร็จ"
+
+chartering_the_stanitsas.1.t: "แนวหมู่บ้านสตานิตซาแห่งใหม่"
+chartering_the_stanitsas.1.d: "เมื่อ [SCOPE.sState('cossack_frontier_state').GetName] อยู่ใต้อาณัติของเราแล้ว เหล่าผู้อาวุโสแห่งกองทัพคอสแซค ณ [SCOPE.sState('cossack_host_state').GetName] จึงได้ส่งคณะผู้แทนมาทูลขอที่ดินพ้นจากแนวป้อมยามสุดท้ายออกไป"
+chartering_the_stanitsas.1.f: ""ชาวคอสแซคคือผู้รับใช้แห่งปิตุภูมิ และเป็นผู้พิทักษ์มาตุภูมิจากอริราชศัตรูทั้งภายนอกและภายใน"\n\n—ทำเนียบรัฐบาลกลางแห่งกองทัพซาโปริชเชีย, #italic ทะเบียนกองทัพซาโปริชเชีย ค.ศ. 1649#!"
+chartering_the_stanitsas.1.a: "ให้พวกเขารักษาแนวพรมแดนไว้"
+chartering_the_stanitsas.1.b: "พรมแดนจะต้องดูแลตัวเองโดยปราศจากพวกเขา"
+modifier_chartering_the_stanitsas_expense: "กฎบัตรสตานิตซา"
+modifier_chartering_the_stanitsas_host_approval: "ที่ดินพระราชทานแก่กองทัพคอสแซค"
+modifier_chartering_the_stanitsas_settlement: "หมู่บ้านสตานิตซาคอสแซค"
+modifier_chartering_the_stanitsas_open_frontier: "พรมแดนที่ยังมิได้ตั้งถิ่นฐาน"
+modifier_chartering_the_stanitsas_native_approval: "ความเห็นชอบจากชนพื้นเมือง"
+
+# Rasputin Content
+rasputin.1.t: "ผู้เยียวยาแห่ง [SCOPE.sCharacter('alexei_scope').GetFullNameNoFormatting]"
+rasputin1t_tt: "ผู้เยียวยาแห่งอะเลคเซย์ โรมานอฟ" # for rasputin1_active_tt
+rasputin.1.d: "[SCOPE.sCharacter('rasputin_scope').GetFullName] ผู้เยียวยาจาก [GetStateRegion('STATE_TOBOLSK').GetName] ได้ปรากฏตัวขึ้นในยามที่ [SCOPE.sCharacter('alexei_scope').GetFullName] กำลังอยู่ในวาระสุดท้ายของ [SCOPE.sCharacter('alexei_scope').GetHerHis] [ROOT.GetCountry.GetCustom('get_rus_consort_title')] ทรงเลื่อมใสในปาฏิหาริย์ของ [SCOPE.sCharacter('rasputin_scope').GetHerHis] จึงทรงปรารถนาที่จะแต่งตั้ง [SCOPE.sCharacter('rasputin_scope').GetHerHim] ให้เป็น [concept_favorite]"
+rasputin.1.f: "[ROOT.GetCountry.GetCustom('get_rus_consort_title')] มิทรงยอมห่างจากข้างพระแท่นบรรทมของ [SCOPE.sCharacter('alexei_scope').GetFullNameNoFormatting] ในขณะที่ [SCOPE.sCharacter('alexei_scope').GetSheHe] กำลังทุกข์ทรมานจากอาการตกเลือดอันตรายถึงชีวิต พระนางทรงสวดภาวนาอย่างแรงกล้าและทรงพระกันแสงทุกคราที่ [SCOPE.sCharacter('alexei_scope').GetFirstNameNoFormatting] ร้องครวญด้วยความเจ็บปวด เมื่อคณะแพทย์กราบทูลว่าคาดว่า [SCOPE.sCharacter('alexei_scope').GetFirstNameNoFormatting] คงมิอาจรอดพ้นคืนนี้ไปได้ [ROOT.GetCountry.GetCustom('get_rus_consort_title')] จึงทรงมีรับสั่งให้เรียกตัวผู้เยียวยาทางจิตวิญญาณจาก $STATE_TOBOLSK$ เข้าเฝ้าโดยด่วน\n\nผู้เยียวยาผู้นั้นมาถึงอย่างรวดเร็วและก้าวเดินเข้ามาด้วยความมั่นใจ เมื่อยืนอยู่ ณ ปลายพระแท่นของ [SCOPE.sCharacter('alexei_scope').GetFirstNameNoFormatting] แล้ว [SCOPE.sCharacter('rasputin_scope').GetFullNameNoFormatting] ก็เริ่มสวดอธิษฐาน ไม่นานนักพระอาการไข้ก็ทุเลาลง อาการตกเลือดหยุดลง และดวงเนตรของ [SCOPE.sCharacter('alexei_scope').GetFirstNameNoFormatting] ก็กลับมาแจ่มใสเป็นประกาย อันตรายได้ผ่านพ้นไปแล้ว"
+rasputin.1.a: "แต่งตั้ง [SCOPE.sCharacter('rasputin_scope').GetFullNameNoFormatting] เป็น [concept_favorite]"
+rasputin.1.b: "นี่มิใช่ปาฏิหาริย์ เป็นเพียงโชคช่วยเท่านั้น"
+
+modifier_faith_healing: "การเยียวยาด้วยศรัทธา"
+modifier_faith_healing_tt: "[GetStaticModifier('modifier_faith_healing').GetName|v]\n[GetStaticModifier('modifier_faith_healing').GetDesc]"
+
+revoke_current_favorite_effect_tt: "[SCOPE.sCharacter('current_favorite_scope').GetFullName] จะไม่เป็น [concept_favorite] ของ [ROOT.GetCountry.GetRuler.GetFullNameWithTitle] อีกต่อไป"
+appoint_rasputin_favorite_effect_tt: "[SCOPE.sCharacter('rasputin_scope').GetFullName] กลายเป็น [concept_favorite] ของ [ROOT.GetCountry.GetRuler.GetFullNameWithTitle]"
+alexei_health_deteriorates_tt: "\n@warning! ในขณะที่ [SCOPE.sCharacter('rasputin_scope').GetFullName] #b มิได้#! เป็น [concept_favorite] ของ [ROOT.GetCountry.GetRuler.GetFullNameWithTitle] นั้น [SCOPE.sCharacter('alexei_scope').GetFullName] มีแนวโน้มที่จะสิ้นพระชนม์จาก [GetCharacterTrait('hemophilia').GetName]"
+alexei_health_improves_tt: "\n@information! ในขณะที่ [SCOPE.sCharacter('rasputin_scope').GetFullName] เป็น [concept_favorite] ของ [ROOT.GetCountry.GetRuler.GetFullNameWithTitle] นั้น [SCOPE.sCharacter('alexei_scope').GetFullName] มีโอกาสน้อยลงที่จะสิ้นพระชนม์จาก [GetCharacterTrait('hemophilia').GetName] ด้วยพรแห่ง #tooltippable;tooltip:[GetPlayer.GetTooltipTag],modifier_faith_healing_tt $modifier_faith_healing$#! ของ [SCOPE.sCharacter('rasputin_scope').GetLastNameNoFormatting]"
+
+rasputin.2.t: "ปีศาจผู้ศักดิ์สิทธิ์"
+rasputin.2.d: "รายงานเกี่ยวกับพฤติกรรมอันแปลกประหลาดของ [SCOPE.sCharacter('rasputin_scope').GetFullName] และอิทธิพลที่เพิ่มพูนขึ้นเหนือ [ROOT.GetCountry.GetRuler.GetFullNameWithTitle] ได้สร้างความวิตกกังวลอย่างยิ่งแก่ [SCOPE.gsInterestGroup('relevant_ig').GetName] โดย [SCOPE.sCharacter('relevant_leader_scope').GetFullName] เรียกร้องให้ปลด [SCOPE.sCharacter('rasputin_scope').GetLastNameNoFormatting] ออกจากตำแหน่งโดยทันที"
+rasputin.2.f: "พระพี่เลี้ยงผู้เพิ่งถูกปลดออกจากตำแหน่ง ซึ่งได้ถวายการดูแลพระราชโอรสและพระราชธิดาของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ด้วยความอุตสาหะมาหลายปี มิได้ลังเลที่จะเปิดเผยเรื่องราวการเผชิญหน้าอันน่ารังเกียจกับผู้เยียวยาทางจิตวิญญาณผู้สามหาวผู้นั้น ความถือวิสาสะที่เขากระทำนั้นเกินเลยและไม่เหมาะสมอย่างยิ่ง บุคคลผู้หมิ่นศาสนาเช่นนี้ย่อมจะทำลายมิใช่เพียงพระเกียรติยศของราชวงศ์ หากแต่เป็นของ [ROOT.GetCountry.GetNameNoFormatting] ทั้งมวล\n\nอดีตพระพี่เลี้ยงจึงใช้สายสัมพันธ์ทางสังคมทั้งหมดที่มีเพื่อขอเข้าเฝ้าแกรนด์ดัชเชส โดยวิงวอนให้พระองค์ทรงช่วยเตือนสติพระขนิษฐาผู้เป็น [ROOT.GetCountry.GetCustom('get_rus_consort_title')] ว่า: "ตลอดชีวิตของข้าพเจ้า ไม่เคยพบเห็นไพร่ผู้ไร้กิริยามารยาทเดินเพ่นพ่านในพระราชวังอย่างอิสระเช่นนี้มาก่อน ไม่ต้องเอ่ยถึงในห้องพระบรรทมของเหล่าพระหน่อเลย!""
+rasputin.2.a: "ให้ [SCOPE.sCharacter('rasputin_scope').GetLastNameNoFormatting] อยู่ต่อไป"
+rasputin.2.b: "ขับไล่ [SCOPE.sCharacter('rasputin_scope').GetLastNameNoFormatting] ออกไปเสีย"
+
+modifier_rasputin_not_dismissed: "ปีศาจผู้ศักดิ์สิทธิ์ยังคงอยู่"
+
+revoke_rasputin_favorite_effect_tt: "[SCOPE.sCharacter('rasputin_scope').GetFullName] จะไม่เป็น [concept_favorite] ของ [ROOT.GetCountry.GetRuler.GetFullNameWithTitle] อีกต่อไป"
+
+rasputin.3.t: "เหตุลอบแทง [SCOPE.sCharacter('rasputin_scope').GetFullNameNoFormatting]"
+rasputin.3.d: "เกิดเหตุลอบปลงชีพ [SCOPE.sCharacter('rasputin_scope').GetFullName] ที่บริเวณด้านนอกบ้านพักของ [SCOPE.sCharacter('rasputin_scope').GetHerHis] ในช่วงเช้ามืด [SCOPE.sCharacter('rasputin_scope').GetSheHe|U] ได้รับบาดเจ็บสาหัสและจำเป็นต้องได้รับการรักษาพยาบาล"
+rasputin.3.f: "ราชวงศ์ทรงได้รับข่าวการลอบปลงชีพ [SCOPE.sCharacter('rasputin_scope').GetFullNameNoFormatting] ขณะกำลังเสด็จประพาสทางเรือ โทรเลขแจ้งว่า [SCOPE.sCharacter('rasputin_scope').GetSheHe] กำลังอยู่ในภาวะเฉียดตายและต้องต่อสู้เพื่อเอาชีวิตของ [SCOPE.sCharacter('rasputin_scope').GetHerHis] ให้รอดภายหลังเข้ารับการผ่าตัด ในขณะที่ชะตากรรมของผู้เยียวยาทางจิตวิญญาณยังคงไม่แน่นอน [ROOT.GetCountry.GetCustom('get_rus_consort_title')] ทรงกระวนกระวายพระทัยยิ่งนักบนเรือพระที่นั่ง พระนางทรงสวดภาวนาทุกวันด้วยความหวังว่าผู้ช่วยชีวิตพระโอรสจะรอดพ้นความตาย\n\n"จิตวิญญาณของข้าพเจ้าช่างทุกข์ระทมนัก" [ROOT.GetCountry.GetCustom('get_rus_consort_title')] ทรงรำพัน "ผู้ไถ่บาปอันประเสริฐของข้าพเจ้าจะลาลับจากโลกนี้ไปในไม่ช้ากระนั้นหรือ?""
+rasputin.3.a: "จัดหาการรักษาที่ดีที่สุดให้แก่ [SCOPE.sCharacter('rasputin_scope').GetLastNameNoFormatting]"
+rasputin.3.b: "ปล่อยให้การฟื้นตัวของ [SCOPE.sCharacter('rasputin_scope').GetLastNameNoFormatting] เป็นไปตามยถากรรม"
+
+rasputin_dies_tt: "[SCOPE.sCharacter('rasputin_scope').GetFullNameNoFormatting] เสียชีวิตจากอาการบาดเจ็บของ [SCOPE.sCharacter('rasputin_scope').GetHerHis]"
+rasputin_lives_tt: "#b [SCOPE.sCharacter('rasputin_scope').GetFullNameNoFormatting] รอดชีวิตมาได้อย่างหวุดหวิด#!"
+
+modifier_survived_assassination: "รอดพ้นการลอบสังหาร"
+modifier_rasputin_legit_instability: "ปีศาจผู้ศักดิ์สิทธิ์รอดชีวิต"
+modifier_tsar_saved_rasputin: "ปกป้องคนโปรดผู้ไม่เป็นที่นิยม"
+
+rasputin.4.t: "ความพยายามลอบสังหาร [SCOPE.sCharacter('rasputin_scope').GetFullNameNoFormatting]"
+rasputin.4.d2: "ด้วยถูกล่อลวงด้วยคำสัญญาว่าจะได้พบกับเจ้าหญิงอิรีนาในงานเลี้ยงขึ้นบ้านใหม่ [SCOPE.sCharacter('rasputin_scope').GetFullName] ถูกพบในสภาพใกล้สิ้นใจภายหลังการทำร้ายอันโหดเหี้ยมในห้องใต้ดินของพระราชวังยูซูปอฟ คณะผู้สอบสวนได้ระบุตัว [SCOPE.sCharacter('conspirator_scope').GetFullName] ว่าเป็นผู้บงการแผนการนี้"
+rasputin.4.d: "เกิดความพยายามลอบสังหาร[concept_favorite]ของ [ROOT.GetCountry.GetRuler.GetFullNameWithTitle] ขึ้นอีกครั้ง [SCOPE.sCharacter('rasputin_scope').GetFullName] ถูกพบในสภาพปางตาย จากการ[SCOPE.GetRootScope.GetCountry.GetCustom('rasputin_death_reason')]ด้วยน้ำมือของ[SCOPE.GetRootScope.GetCountry.GetCustom('rasputin_death_perpetrator')]"
+rasputin.4.f: "ผู้ช่วยชีวิตของ [SCOPE.sCharacter('alexei_scope').GetFullNameNoFormatting] ได้กลายเป็นที่รู้จักไปทั่วราชสำนักในฐานะศัตรูของ [ROOT.GetCountry.GetNameNoFormatting] แม้จะมีแผนการสมคบคิดมากมายเพื่อกำจัดอิทธิพลของ[SCOPE.sCharacter('rasputin_scope').GetHerHis]ออกจากราชวงศ์อิมพีเรียล แต่ [SCOPE.sCharacter('rasputin_scope').GetLastNameNoFormatting] ก็ยังคงยื้อชีวิตไว้ได้แม้จะอยู่บนปากเหวแห่งความตาย ทว่าโชคชะตาของหมอรักษาโรคด้วยศรัทธาผู้นี้ได้หมดลงแล้วหรือยัง\n\nผู้คนทั่วทั้ง [ROOT.GetCountry.GetCapital.GetCityHubName] ต่างเฝ้ารอคอยด้วยใจระทึกเพื่อที่จะทราบชะตากรรมของ #italic สตาเรตส์#! คนโปรดแห่งราชวงศ์อิมพีเรียล"
+rasputin.4.a: "เพื่อเห็นแก่ [SCOPE.sCharacter('alexei_scope').GetFullName] แล้ว [SCOPE.sCharacter('rasputin_scope').GetLastNameNoFormatting] จะต้องรอดชีวิต"
+rasputin.4.b: "ชะตากรรมของ [SCOPE.sCharacter('rasputin_scope').GetLastNameNoFormatting] อยู่ในพระหัตถ์ของพระผู้เป็นเจ้าแล้ว"
+rasputin_ig_instability_tt: "มอบ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],modifier_rasputin_ig_instability_tt $modifier_rasputin_ig_instability$#! ให้แก่ [concept_interest_group] [concept_in_government] #b ทุกกลุ่ม#!ที่ยังไม่มีผลกระทบนี้ เป็นเวลา #v [GetPlayer.MakeScope.ScriptValue('display_normal_modifier_time')]#! ปี"
+modifier_rasputin_ig_instability_tt: "[GetStaticModifier('modifier_rasputin_ig_instability').GetName|v]\n[GetStaticModifier('modifier_rasputin_ig_instability').GetDesc]"
+
+modifier_rasputin_ig_instability: "ความเดือดดาลทางการเมือง"
+
+# rasputin_death_reason
+rasputin_death_stab: "ถูกแทงทะลุร่างด้วยมีด"
+rasputin_death_poison_cakes: "ตกเป็นเหยื่อของขนมเค้กอาบยาพิษ"
+rasputin_death_shot: "ถูกยิงเข้าที่หน้าอก"
+rasputin_death_dumbbell: "ถูกทุบตีด้วยดัมเบล"
+rasputin_death_drowned: "ถูกจับถ่วงน้ำใต้สะพาน"
+rasputin_death_bludgeoned: "ถูกทุบตีด้วยไม้กางเขนไม้ขนาดใหญ่"
+
+# rasputin_death_perpetrator
+rasputin_death_noble: "ขุนนางผู้ไม่พอใจ"
+rasputin_death_lover: "อดีตคนรัก"
+rasputin_death_monk: "นักบวชวิกลจริต"
+rasputin_death_conspirators: "กลุ่มผู้สมรู้ร่วมคิด"
+rasputin_death_governess: "พี่เลี้ยงสตรีผู้ตื่นตระหนกต่อเรื่องอื้อฉาว"
+rasputin_death_bishop: "บิชอปผู้เดือดดาล"
+
+rasputin.5.t: "ความกังวลของเจ้าชาย"
+rasputin.5.d: "มีการค้นพบจดหมายมัดตัวที่เขียนโดย [SCOPE.sCharacter('felix_scope').GetFullName] ขุนนางผู้มีชื่อเสียงซึ่งสมรสกับพระนัดดาหญิงของ[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] โดย [SCOPE.sCharacter('felix_scope').GetLastNameNoFormatting] มิได้ปิดบังเลยว่า [SCOPE.sCharacter('felix_scope').GetSheHe] คัดค้านอิทธิพลของ [SCOPE.sCharacter('rasputin_scope').GetLastName] ในราชสำนักอย่างรุนแรง และได้หันไปขอแรงสนับสนุนจาก [SCOPE.sCharacter('relevant_character_scope').GetFullName] เพื่อขับไล่ #italic สตาเรตส์#! ผู้นี้ออกไป"
+rasputin.5.f: ""มิใช่เรื่องน่าประหลาดใจเลยที่บุรุษและสตรีจำนวนมากต่างถูกล่อลวงด้วยคำมั่นสัญญาจากวิธีการของสตาเรตส์ผู้นี้ แรงดึงดูดจากพลังสะกดจิตและสายตาอันคมกริบของ [SCOPE.sCharacter('rasputin_scope').GetLastNameNoFormatting] นั้นไม่อาจปฏิเสธได้" [SCOPE.sCharacter('felix_scope').GetFullNameNoFormatting] เขียนไว้ "การที่ [SCOPE.sCharacter('rasputin_scope').GetHerHis|U] ยังคงอยู่ในราชสำนักต่อไปนั้นเป็นสิ่งที่ไม่อาจทนได้ และบัดนี้ข้าพเจ้าเกรงว่า [SCOPE.sCharacter('rasputin_scope').GetSheHe] จะเป็นภัยคุกคามต่ออนาคตของ [ROOT.GetCountry.GetNameNoFormatting] [SCOPE.sCharacter('rasputin_scope').GetLastNameNoFormatting] จะต้องออกไป [SCOPE.sCharacter('relevant_character_scope').GetLastNameNoFormatting] ข้าพเจ้าจะได้รับการสนับสนุนจากท่านในภารกิจนี้หรือไม่ ข้าพเจ้าขอวิงวอนให้ท่านพิจารณาจุดยืนของท่านในเรื่องนี้""
+rasputin.5.a: "ตระกูล [SCOPE.sCharacter('felix_scope').GetLastNameNoFormatting] จะยังคงภักดีต่อผลประโยชน์ของ[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]เสมอไป"
+rasputin.5.b: "เจ้าชายพึงระมัดระวังถ้อยคำเมื่อกล่าวถึง [SCOPE.sCharacter('rasputin_scope').GetLastNameNoFormatting]"
+modifier_felix_ig_upset: "เพิกเฉยต่อความกังวลของเจ้าชาย"
+
+# Favorite Content
+favorites.1.t: "ผู้สนับสนุนการวิ่งเต้นตัวยง"
+favorites.1.d: "[SCOPE.sCharacter('current_favorite_scope').GetFullName] ผู้ได้รับแต่งตั้งเป็น$concept_favorite$ของ [ROOT.GetCountry.GetRuler.GetFullNameWithTitle] ได้ผลักดันผลประโยชน์ของ[SCOPE.sPoliticalLobby('current_favorite_lobby_scope').GetName]อย่างแข็งขัน เพื่อเป็นการตอบโต้ [SCOPE.gsInterestGroup('opposition_ig_scope').GetLeader.GetFullName] จึงได้เข้าเฝ้าวิงวอนต่อ[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]เป็นการส่วนตัวให้ช่วยควบคุมอิทธิพลที่กำลังเติบโตของ [SCOPE.sCharacter('current_favorite_scope').GetLastNameNoFormatting]"
+favorites.1.f: "[SCOPE.gsInterestGroup('opposition_ig_scope').GetLeader.GetFullNameNoFormatting] ต้องใช้เวลาถึงสองสัปดาห์กว่าจะได้เข้าเฝ้า [ROOT.GetCountry.GetRuler.GetFullNameWithTitleNoFormatting] เป็นการส่วนพระองค์ เมื่ออยู่ตามลำพังแล้ว [SCOPE.gsInterestGroup('opposition_ig_scope').GetLeader.GetLastNameNoFormatting] ก็มิได้รอช้าและเริ่มกล่าวโจมตีอย่างรุนแรงถึงอันตรายจากความเคลื่อนไหวทางการเมืองล่าสุดของ [SCOPE.sCharacter('current_favorite_scope').GetFullNameNoFormatting]\n\n"การก้าวก่ายเกินขอบเขตของ [SCOPE.sCharacter('current_favorite_scope').GetLastNameNoFormatting] นั้นช่างน่าขบขันสิ้นดี" [SCOPE.gsInterestGroup('opposition_ig_scope').GetLeader.GetLastNameNoFormatting] กราบทูล[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] "แน่นอนว่า [SCOPE.sCharacter('current_favorite_scope').GetSheHe] ไม่จำเป็นต้องเข้ามายุ่งเกี่ยวกับกิจการต่างประเทศเลย""
+favorites.1.a: "[SCOPE.gsInterestGroup('opposition_ig_scope').GetLeader.GetLastNameNoFormatting] ควรใส่ใจแต่ในเรื่องที่เกี่ยวข้องกับ[SCOPE.gsInterestGroup('opposition_ig_scope').GetName]จะดีกว่า"
+favorites.1.b: "ความเห็นของ [SCOPE.sCharacter('current_favorite_scope').GetLastNameNoFormatting] นั้นมีค่ายิ่งนัก"
+favorites.1.c: "บางที [SCOPE.sCharacter('current_favorite_scope').GetLastNameNoFormatting] ควรถอยห่างจากกิจการสาธารณะเสียบ้าง"
+modifier_favored_interests_ig_approval: "ผลประโยชน์ที่ได้รับการเอื้อเฟื้อ"
+
+favorites.2.t: "เรื่องจริงหรือเรื่องแต่ง?"
+favorites.2.d: "หนังสือพิมพ์ [ROOT.GetCountry.GetCapital.GetCityHubName] กาแซตต์ ได้รายงานข่าวอื้อฉาวที่เกี่ยวข้องกับ$concept_favorite$ที่[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]ทรงแต่งตั้ง นั่นคือ [SCOPE.sCharacter('current_favorite_scope').GetFullName] แม้บทความดังกล่าวจะก่อให้เกิดเสียงวิพากษ์วิจารณ์จากสาธารณชน แต่ [SCOPE.sCharacter('current_favorite_scope').GetLastNameNoFormatting] ยืนกรานว่าเป็นเรื่องเข้าใจผิด"
+favorites.2.f: "#bold [ROOT.GetCountry.GetCapital.GetCityHubName], [TimeKeeper.GetCurrentDate.GetString]—#! [SCOPE.sCharacter('current_favorite_scope').GetFullNameNoFormatting] พบว่า[SCOPE.sCharacter('current_favorite_scope').GetHerselfHimself]ตกอยู่ท่ามกลางกระแสข่าวอื้อฉาว [SCOPE.sCharacter('current_favorite_scope').GetLastNameNoFormatting] คนสนิทผู้ได้รับความไว้วางใจจาก[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ถูกกล่าวหาว่า[SCOPE.GetRootScope.GetCountry.GetCustom('favorite_scandal_reason')] เมื่อตอบโต้คำวิจารณ์ที่มีต่อ[SCOPE.sCharacter('current_favorite_scope').GetHerHis] [SCOPE.sCharacter('current_favorite_scope').GetSheHe] กล่าวว่า "นี่คือการทำลายชื่อเสียงของข้าพเจ้า ข้อกล่าวหาเหล่านี้เป็นการปรุงแต่งเกินจริง เราควรมุ่งเน้นไปที่ข้อเท็จจริง มิใช่เรื่องแต่ง!"\n\nแม้[SCOPE.sCharacter('current_favorite_scope').GetHerHis]จะปฏิเสธการกระทำผิด แต่พยานหลายคนได้ออกมาให้การอย่างมีน้ำหนักเพื่อยืนยันถึงความประพฤติอันน่าอื้อฉาวของ[SCOPE.sCharacter('current_favorite_scope').GetHerHis] วันเวลาแห่งอิทธิพลของ [SCOPE.sCharacter('current_favorite_scope').GetLastNameNoFormatting] ใน [ROOT.GetCountry.GetCapital.GetCityHubName] กำลังจะสิ้นสุดลงแล้วหรือไม่?\n\n#italic —หนังสือพิมพ์ [ROOT.GetCountry.GetCapital.GetCityHubName] กาแซตต์#!"
+favorites.2.a: "ปกปิดความผิดของ [SCOPE.sCharacter('current_favorite_scope').GetLastNameNoFormatting]"
+favorites.2.b: "[SCOPE.sCharacter('current_favorite_scope').GetLastNameNoFormatting] ต้องพ้นจากตำแหน่ง — ข่าวอื้อฉาวนี้ได้ทำลายชื่อเสียงของ[SCOPE.sCharacter('current_favorite_scope').GetHerHis]จนป่นปี้แล้ว"
+modifier_favorite_embarrassment: "ความอัปยศต่อสาธารณชน"
+
+# favorite_scandal_reason
+favorite_scandal_bribing_politicians: "ติดสินบนนักการเมือง"
+favorite_scandal_forging_securities: "ปลอมแปลงหลักทรัพย์ของบริษัทรถไฟ"
+favorite_scandal_carousing: "จัดงานเลี้ยงและเสพสุราอึกทึกในสวนสาธารณะ"
+favorite_scandal_selling_counterfeits: "จำหน่ายงานศิลปะปลอม"
+favorite_scandal_affair: "ลักลอบคบชู้กับนักแสดงที่มีคู่สมรสแล้ว"
+favorite_scandal_secret_society: "แอบพบปะกับสมาคมลับหัวรุนแรง"
+favorite_scandal_contraband: "ลักลอบนำเข้าอาวุธปืนเถื่อน"
+favorite_scandal_blackmailing: "ขู่กรรโชกเจ้าหน้าที่รัฐ"
+favorite_scandal_drunken_misconduct: "ประพฤติตนมึนเมาไม่เหมาะสมในโรงละคร"
+
+favorites.3.t: "สุนทรพจน์อันเปี่ยมด้วยความมุ่งมั่น"
+favorites.3.d: "[SCOPE.sCharacter('current_favorite_scope').GetFullName] ซึ่งกำลังได้รับความนิยมอย่างสูงในฐานะ$concept_favorite$ที่[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]ทรงแต่งตั้ง ได้กลายเป็นผู้สนับสนุนหลักของ[SCOPE.sLaw('current_law_scope').GetName] — ถึงขั้นขึ้นกล่าวสุนทรพจน์ใน [ROOT.GetCountry.GetCapital.GetCityHubName] เพื่อสนับสนุนการบังคับใช้กฎหมายดังกล่าว"
+favorites.3.f: "#bold [ROOT.GetCountry.GetCapital.GetCityHubName], [TimeKeeper.GetCurrentDate.GetString]—#! เหล่าข้าราชการได้มารวมตัวกันที่ [ROOT.GetCountry.GetCapital.GetCityHubName] เพื่ออภิปรายถึงข้อดีของ[SCOPE.sLaw('current_law_scope').GetNameNoFormatting] บุคคลสำคัญที่เข้าร่วมด้วยคือ [SCOPE.sCharacter('current_favorite_scope').GetFullNameNoFormatting] ผู้ซึ่งได้กล่าวสุนทรพจน์อันเปี่ยมด้วยความมุ่งมั่นเพื่อสนับสนุนนโยบายนี้\n\nข้าราชการผู้หนึ่งซึ่งเดิมทีเคยเคลือบแคลงในข้อเสนอดังกล่าว ได้แสดงความเห็นชอบภายหลังสุนทรพจน์ของ [SCOPE.sCharacter('current_favorite_scope').GetLastNameNoFormatting] ว่า "บุคลิกอัน[SCOPE.sCharacter('current_favorite_scope').GetCustom('favorite_law_speech')]ของ [SCOPE.sCharacter('current_favorite_scope').GetLastNameNoFormatting] ได้มอบความเชื่อมั่นอย่างเต็มเปี่ยมใน[SCOPE.sLaw('current_law_scope').GetNameNoFormatting]ให้แก่ข้าพเจ้า [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]ทรงตัดสินพระทัยถูกต้องแล้วที่ทรงมอบความไว้วางใจให้แก่[SCOPE.sCharacter('current_favorite_scope').GetHerHim]"\n\n#italic —หนังสือพิมพ์ [ROOT.GetCountry.GetCapital.GetCityHubName] [SCOPE.GetRootScope.GetCountry.GetCustom('generic_newspaper_type')]#!"
+favorites.3.a: "ความพยายามของ [SCOPE.sCharacter('current_favorite_scope').GetLastNameNoFormatting] จะไม่สูญเปล่า"
+favorites.3.b: "นี่คือเหตุผลที่[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]ทรงแต่งตั้ง[SCOPE.sCharacter('current_favorite_scope').GetHerHim]เป็น$concept_favorite$"
+
+modifier_rousing_speech: "สุนทรพจน์ปลุกใจ"
+modifier_crowd_charisma: "บารมีต่อฝูงชน"
+modifier_favored_outcome: "ผลลัพธ์ที่พึงประสงค์"
+
+# favorite_law_speech
+favorite_law_speech_persuasive: "น่าเลื่อมใสและโน้มน้าวใจ"
+favorite_law_speech_determined: "ตรงไปตรงมาและแน่วแน่"
+favorite_law_speech_intimidating: "น่าเกรงขามและทรงอำนาจ"

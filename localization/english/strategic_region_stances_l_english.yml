@@ -1,19 +1,56 @@
-﻿l_english: 
+﻿l_english:
 # Stances
  stance_none: "ไม่มี"
  stance_conquer_region: "พิชิตภูมิภาค"
  stance_protect_region: "ปกป้องภูมิภาค"
  stance_colonize_region: "ตั้งอาณานิคมในภูมิภาค"
 
+ stance_none_desc: "[concept_country] ที่ยึดถือ $concept_strategic_region_stance_short$ นี้ไม่มีความทะเยอทะยานเป็นพิเศษใน [Concept('concept_strategic_region', '$concept_strategic_region_short|q$')] นี้ แต่อาจยังคงดำเนินการตามโอกาสที่อำนวย"
+ stance_conquer_region_desc: "[concept_country] ที่ยึดถือ $concept_strategic_region_stance_short$ นี้มุ่งหวังที่จะขยายความทะเยอทะยานด้านอาณาเขตและเขตอิทธิพลมายัง [Concept('concept_strategic_region', '$concept_strategic_region_short|q$')] นี้"
+ stance_protect_region_desc: "[concept_country] ที่ยึดถือ $concept_strategic_region_stance_short$ นี้ได้ตัดสินใจที่จะรักษาสถานภาพเดิมใน [Concept('concept_strategic_region', '$concept_strategic_region_short|q$')] และจะปกป้อง [Concept('concept_local_country', '$concept_local_countries|q$')] จาก [Concept('concept_rivalry','$concept_rivals|q$')]"
+ stance_colonize_region_desc: "[concept_country] ที่ยึดถือ $concept_strategic_region_stance_short$ นี้ปรารถนาที่จะขยายความทะเยอทะยานด้านอาณานิคมใน [Concept('concept_strategic_region', '$concept_strategic_region_short|q$')] นี้ โดยไม่คำนึงถึง [Concept('concept_local_country', '$concept_local_countries|q$')] ที่ตั้งอยู่ ณ ที่นั้นอยู่ก่อนแล้ว"
+
+# Conduct
+ stance_none_behavior: "$EFFECT_LIST_BULLET$ไม่แสดงความสนใจเป็นพิเศษใน [STRATEGIC_REGION.GetName]"
+ stance_conquer_region_behavior: "$EFFECT_LIST_BULLET$ผลักดันความทะเยอทะยานต่อ [Concept('concept_local_country', '$concept_local_countries|q$')] ใน [STRATEGIC_REGION.GetName]\n$EFFECT_LIST_BULLET$มี [concept_attitude] ที่เป็นปรปักษ์มากขึ้นต่อ [Concept('concept_local_country', '$concept_local_countries|q$')]"
+ stance_protect_region_behavior: "$EFFECT_LIST_BULLET$ยืนหยัดเคียงข้าง [Concept('concept_local_country', '$concept_local_countries|q$')] ที่เป็นมิตรใน [STRATEGIC_REGION.GetName]\n$EFFECT_LIST_BULLET$มี [concept_attitude] ที่อบอุ่นขึ้นต่อ [Concept('concept_local_country', '$concept_local_countries|q$')]\n$EFFECT_LIST_BULLET$ต่อต้าน [Concept('concept_rivalry','$concept_rivals|q$')] ที่พยายามเข้าพิชิตดินแดนในภูมิภาคนั้น"
+ stance_colonize_region_behavior: "$EFFECT_LIST_BULLET$ตั้งถิ่นฐานในดินแดนที่ไร้ผู้อ้างสิทธิ์ใน [STRATEGIC_REGION.GetName]\n$EFFECT_LIST_BULLET$ผลักดันความทะเยอทะยานต่อ [Concept('concept_local_country', '$concept_local_countries|q$')] ที่เป็น [Concept('concept_unrecognized_power', '$concept_unrecognized_power_short|q$')] ณ ที่นั้น"
+
 # AI Values
  AI_REGION_STANCE_BASE_VALUE: "#b ค่าพื้นฐาน#!"
- AI_REGION_STANCE_NUMBER_OF_CLAIMS: "จำนวนของ [Concept('concept_claim', '$concept_claims$')]"
- AI_REGION_STANCE_CAPITAL_REGION: "[Concept('concept_capital_state', '$concept_capital_state_short$')] [Concept('concept_strategic_region', '$concept_strategic_region_short$')]"
+ AI_REGION_STANCE_NUMBER_OF_CLAIMS: "จำนวน [Concept('concept_claim', '$concept_claims|q$')]"
+ AI_REGION_STANCE_CAPITAL_REGION: "[Concept('concept_strategic_region', '$concept_strategic_region_short|q$')] ของ [Concept('concept_capital_state', '$concept_capital_state_short|q$')]"
  AI_REGION_STANCE_WANTS_TO_OPEN_UP_JAPAN: "ต้องการเปิดประเทศ #b $JAP$#!"
  AI_REGION_STANCE_IS_LOYAL_SUBJECT: "เป็น [concept_subject] ที่ #b ภักดี#!"
- AI_REGION_STANCE_FREE_REAL_ESTATE: "[Concept('concept_state', '$concept_states$')] ที่ถือครองโดย [Concept('concept_decentralized_nation', '$concept_decentralized_nations$')] และ [Concept('concept_unrecognized_power', '$concept_unrecognized_powers$')]"
+ AI_REGION_STANCE_FREE_REAL_ESTATE: "[Concept('concept_state', '$concept_states|q$')] ที่ถือครองโดย $concept_decentralized_nations$ และ [Concept('concept_unrecognized_power', '$concept_unrecognized_powers|q$')]"
  AI_REGION_STANCE_CIVILIZING_MISSION_RESEARCHED: "วิจัย [GetTechnology('civilizing_mission').GetName] แล้ว"
  AI_REGION_STANCE_QUININE_RESEARCHED: "วิจัย [GetTechnology('quinine').GetName] แล้ว"
  AI_REGION_STANCE_EXISTING_REGION_STANCES: "$concept_strategic_region_stances_short$ ที่มีอยู่"
- AI_REGION_STANCE_SMALL_COUNTRY: "#v [Country.GetNameNoFormatting]#! เป็น [concept_country] ขนาดเล็ก"
- AI_REGION_STANCE_COLONIAL_COUNTRY: "#v [Country.GetNameNoFormatting]#! เป็น [concept_colony]"
+ AI_REGION_STANCE_SMALL_COUNTRY: "[Country.GetName] เป็น $concept_country$ ขนาดเล็ก"
+ AI_REGION_STANCE_COLONIAL_COUNTRY: "[Country.GetName] เป็น $concept_colony$"
+
+# Tooltip
+ STRATEGIC_REGION_AI_STANCE_BEHAVIOR_TITLE: "#title [Country.GetName] จะ:#!"
+ STRATEGIC_REGION_AI_STANCE_TT_HEADER: "#title #v [Country.GetAIStrategicRegionStanceScoreIn(StrategicRegion.Self)|0]#! สนับสนุน [Concept('concept_strategic_region_stance', '$concept_strategic_region_stance_short|q$')] นี้ใน [StrategicRegion.GetName] เนื่องจาก:#!"
+ STRATEGIC_REGION_AI_STANCE_BREAKDOWN: "[Country.GetAIStrategicRegionStanceDescIn(StrategicRegion.Self)]"
+ STRATEGIC_REGION_AI_STANCE_ATTENTION_ELSEWHERE_TITLE: "#title [Country.GetName] ให้ความสำคัญกับ $concept_strategic_regions_short$ เหล่านี้แทน:#!"
+ STRATEGIC_REGION_AI_STANCE_ATTENTION_ELSEWHERE_ENTRY: "[StrategicRegion.GetName]"
+
+# Regional objectives
+ REGIONAL_OBJECTIVE_TYPE: "[Concept('concept_regional_objective', '$concept_regional_objective|q$')]"
+ REGIONAL_OBJECTIVE_STANCE_TITLE: "#title ดำเนินการภายใต้ [Concept('concept_strategic_region_stance', '$concept_strategic_region_stance_short|q$')] นี้:#!"
+ REGIONAL_OBJECTIVE_STANCE_ENTRY: "[AIRegionalObjective.GetStance.GetNameNoFormatting] ใน [AIRegionalObjective.GetRegion.GetName]"
+ REGIONAL_OBJECTIVE_STARTED: "เริ่มต้นเมื่อ #v [AIRegionalObjective.GetStartDate]#!"
+ REGIONAL_OBJECTIVE_COMPLETED: "สำเร็จเมื่อ #v [AIRegionalObjective.GetConclusionDate]#!"
+ REGIONAL_OBJECTIVE_FAILED: "ล้มเหลวเมื่อ #v [AIRegionalObjective.GetConclusionDate]#!"
+ REGIONAL_OBJECTIVE_CONCLUDED: "ในที่สุด อาจมีการกำหนด [concept_regional_objective] ใหม่ขึ้นแทนที่ใน [AIRegionalObjective.GetRegion.GetName]"
+ REGIONAL_OBJECTIVE_TARGETS_TITLE: "#title เป้าหมาย:#!"
+ REGIONAL_OBJECTIVE_TARGET_COUNTRY: "[Country.GetName]"
+ REGIONAL_OBJECTIVE_TARGET_STATE: "[State.GetName]"
+ REGIONAL_OBJECTIVE_ADDITIONAL_TARGET_COUNTRIES: "และอีก [GetDataModelSize(DataModelSkipFirst(AIRegionalObjective.GetTargetCountries, GetDefine('NGUI', 'REGIONAL_OBJECTIVE_MAX_TARGETS_SHOWN')))] ประเทศ..."
+ REGIONAL_OBJECTIVE_ADDITIONAL_TARGET_STATES: "และอีก [GetDataModelSize(DataModelSkipFirst(AIRegionalObjective.GetTargetStates, GetDefine('NGUI', 'REGIONAL_OBJECTIVE_MAX_TARGETS_SHOWN')))] รัฐ..."
+ STRATEGIC_REGION_AI_STANCE_OBJECTIVE_TITLE: "#title [Country.GetName] กำลังดำเนินการ:#!"
+ STRATEGIC_REGION_AI_STANCE_OBJECTIVE_COMPLETED_TITLE: "#title [Country.GetName] #b สำเร็จ#! เมื่อ #v [Country.GetRegionalObjectiveIn(StrategicRegion.Self).GetConclusionDate]#!:#!"
+ STRATEGIC_REGION_AI_STANCE_OBJECTIVE_FAILED_TITLE: "#title [Country.GetName] #b ล้มเหลว#! เมื่อ #v [Country.GetRegionalObjectiveIn(StrategicRegion.Self).GetConclusionDate]#!:#!"
+ STRATEGIC_REGION_AI_STANCE_OBJECTIVE_ENTRY: "[Country.GetRegionalObjectiveIn(StrategicRegion.Self).GetName]"
+ STRATEGIC_REGION_AI_STANCE_OBJECTIVE_CONCLUDED: "ในที่สุด [Country.GetName] อาจมองหา [concept_regional_objective] ใหม่เพื่อดำเนินการใน [StrategicRegion.GetName]"

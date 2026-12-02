@@ -1,15 +1,15 @@
-﻿l_english: 
+﻿l_english:
 
 custom_orleanist: "ฝ่ายออร์เลอ็อง"
 custom_legitimist: "ฝ่ายบูร์บง"
 custom_bonapartist: "ฝ่ายโบนาปาร์ต"
 
 french_pretenders.1.t: "การฟื้นฟูของ[SCOPE.GetRootScope.GetCountry.GetCustom('dynamic_french_pretender')]"
-french_pretenders.1.d_1:1 "ด้วยความล้มเหลวของระบอบการปกครองก่อนหน้าในการสร้างความชอบธรรมให้แก่ตนเอง การรัฐประหารอย่างรวดเร็วจึงได้ยก [ROOT.GetCountry.GetRuler.GetFullName] ขึ้นสู่อำนาจ โดยทรงเลือกพระราชพิธีบรมราชาภิเษกที่สงวนท่าทีและทันสมัยกว่าเมื่อเทียบกับบรรพกษัตริย์บางพระองค์ของ[ROOT.GetCountry.GetRuler.GetHerHis] [ROOT.GetCountry.GetRuler.GetSheHe] จึงได้รับการสวมมงกุฎเป็น [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] แห่ง [ROOT.GetCountry.GetName] ณ มหาวิหารแร็งส์"
+french_pretenders.1.d_1: "ด้วยความล้มเหลวของระบอบการปกครองก่อนหน้าในการสร้างความชอบธรรมให้แก่ตนเอง การรัฐประหารอย่างรวดเร็วจึงได้ยก [ROOT.GetCountry.GetRuler.GetFullName] ขึ้นสู่อำนาจ โดยทรงเลือกพระราชพิธีบรมราชาภิเษกที่สงวนท่าทีและทันสมัยกว่าเมื่อเทียบกับบรรพกษัตริย์บางพระองค์ของ[ROOT.GetCountry.GetRuler.GetHerHis] [ROOT.GetCountry.GetRuler.GetSheHe] จึงได้รับการสวมมงกุฎเป็น [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] แห่ง [ROOT.GetCountry.GetName] ณ มหาวิหารแร็งส์"
 french_pretenders.1.f_1: ""เพื่อนร่วมชาติทั้งหลาย! ต่อหน้าพระผู้เป็นเจ้า ข้าพเจ้าขอปฏิญาณว่าจะปฏิบัติหน้าที่ที่อาณาจักรคาดหวังจากข้าพเจ้าอย่างซื่อสัตย์ จะปกครองโดยกฎหมายและตามกฎหมายเท่านั้น จะอำนวยความยุติธรรมที่เที่ยงธรรมและเท่าเทียมแก่ทุกคนตามสิทธิของเขา และจะกระทำการทุกสิ่งโดยไม่คำนึงถึงสิ่งอื่นใดนอกจากผลประโยชน์ ความสุข และความรุ่งโรจน์ของประชาชนชาวฝรั่งเศส""
-french_pretenders.1.d_2:1 "ด้วยความล้มเหลวของระบอบการปกครองก่อนหน้าในการสร้างความชอบธรรมให้แก่ตนเอง การรัฐประหารอย่างรวดเร็วจึงได้ยก [ROOT.GetCountry.GetRuler.GetFullName] ขึ้นสู่อำนาจ ในมหกรรมสี่วันที่เต็มไปด้วยประเพณีและความโอ่อ่าหรูหราอย่างที่ไม่เคยมีมานับตั้งแต่ยุคทองของระบอบเก่า [ROOT.GetCountry.GetRuler.GetSheHe|U] ได้รับการเจิมและสวมมงกุฎเป็น [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] แห่ง [ROOT.GetCountry.GetName] ณ มหาวิหารแร็งส์"
+french_pretenders.1.d_2: "ด้วยความล้มเหลวของระบอบการปกครองก่อนหน้าในการสร้างความชอบธรรมให้แก่ตนเอง การรัฐประหารอย่างรวดเร็วจึงได้ยก [ROOT.GetCountry.GetRuler.GetFullName] ขึ้นสู่อำนาจ ในมหกรรมสี่วันที่เต็มไปด้วยประเพณีและความโอ่อ่าหรูหราอย่างที่ไม่เคยมีมานับตั้งแต่ยุคทองของระบอบเก่า [ROOT.GetCountry.GetRuler.GetSheHe|U] ได้รับการเจิมและสวมมงกุฎเป็น [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] แห่ง [ROOT.GetCountry.GetName] ณ มหาวิหารแร็งส์"
 french_pretenders.1.f_2: ""พระประสงค์ของพระเจ้าที่ได้นำเรากลับมาสู่สถานที่ศักดิ์สิทธิ์แห่งนี้ ได้มอบภาระอันใหญ่หลวงแก่เรา ในฐานะกษัตริย์แห่งฝรั่งเศส เราขอปฏิญาณตนว่าจะซื่อสัตย์ต่อธรรมนูญแห่งแผ่นดิน โดยสงวนสิทธิ์ที่จะรักษามันไว้ด้วยความศักดิ์สิทธิ์ครั้งใหม่ ต่อหน้าแท่นบูชาของพระองค์ผู้ทรงชั่งน้ำหนักกษัตริย์และประชาชาติด้วยตราชูเดียวกัน""
-french_pretenders.1.d_3:1 "ด้วยความล้มเหลวของระบอบการปกครองก่อนหน้าในการสร้างความชอบธรรมให้แก่ตนเอง การรัฐประหารอย่างรวดเร็วจึงได้ยก [ROOT.GetCountry.GetRuler.GetFullName] ขึ้นสู่อำนาจ ด้วยการทรงฉลองพระองค์และเครื่องราชกกุธภัณฑ์ของบรรพบุรุษของ[ROOT.GetCountry.GetRuler.GetHerHis] นโปเลียนมหาราช เขาได้สวมมงกุฎให้[ROOT.GetCountry.GetRuler.GetHerselfHimself] เป็น [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] แห่ง [ROOT.GetCountry.GetName] ในพิธีอันยิ่งใหญ่ ณ มหาวิหารน็อทร์-ดาม"
+french_pretenders.1.d_3: "ด้วยความล้มเหลวของระบอบการปกครองก่อนหน้าในการสร้างความชอบธรรมให้แก่ตนเอง การรัฐประหารอย่างรวดเร็วจึงได้ยก [ROOT.GetCountry.GetRuler.GetFullName] ขึ้นสู่อำนาจ ด้วยการทรงฉลองพระองค์และเครื่องราชกกุธภัณฑ์ของบรรพบุรุษของ[ROOT.GetCountry.GetRuler.GetHerHis] นโปเลียนมหาราช เขาได้สวมมงกุฎให้[ROOT.GetCountry.GetRuler.GetHerselfHimself] เป็น [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] แห่ง [ROOT.GetCountry.GetName] ในพิธีอันยิ่งใหญ่ ณ มหาวิหารน็อทร์-ดาม"
 french_pretenders.1.f_3: ""ในการปรึกษาหารือกับฝรั่งเศส ข้าพเจ้ายอมรับเกียรติยศที่ประชาชาติผู้กตัญญูได้มอบให้แก่ข้าพเจ้าอย่างสง่างาม ข้าพเจ้าขอปฏิญาณต่อประชาชนว่าจักรวรรดินี้จะเป็นจักรวรรดิแห่งสันติภาพ จะมีการพิชิต ใช่—แต่จะเป็นการพิชิตแห่งการประนีประนอม ศาสนา และศีลธรรม! นี่คือจักรวรรดิของเรา หากจะมีจักรวรรดิใดเกิดขึ้น""
 french_pretenders.1.a: "[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetFirstName] ทรงพระเจริญ!"
 french_pretenders.1.b: "ราชวงศ์ออร์เลอ็องจงเจริญ!"
@@ -85,9 +85,9 @@ je_conquest_of_algeria_tt: "เหตุการณ์เกี่ยวกั�
 
 je_the_algerian_departements: "จังหวัดของแอลจีเรีย"
 je_the_algerian_departements_reason: "การเปลี่ยนแปลงแอลจีเรียจากดินแดนชายขอบอาณานิคมที่ปกครองด้วยดาบ ไปสู่การเป็นส่วนหนึ่งที่สมบูรณ์ของมหานคร [ROOT.GetCountry.GetNameNoFormatting] ได้เริ่มต้นขึ้นแล้ว\n\nอย่างไรก็ตาม ดังที่ผู้บริหารของเราได้ค้นพบในระหว่างการพิชิต ความภักดีของคนพื้นเมืองนั้นได้มาอย่างยากเย็นและแปรปรวน เพื่อที่จะใช้ประโยชน์จากทรัพยากรมากมายของแอลจีเรียอย่างเหมาะสม เราต้องนำฐานประชากรที่ภักดีกว่าเข้ามา หรือไม่ก็ต้องใช้มาตรการที่เด็ดขาดเพื่อรับประกันความภักดีของประชากรที่มีอยู่แล้ว"
-je_the_algerian_departements_tt_1: "ภูมิภาคมลรัฐ [SCOPE.sState('je_algiers_state_scope').GetStateRegion.GetName], [SCOPE.sState('je_oran_state_scope').GetStateRegion.GetName] และ [SCOPE.sState('je_constantine_state_scope').GetStateRegion.GetName] จะต้องถูกครอบครองโดยสมบูรณ์และ [Concept('concept_incorporated_state','$concept_incorporated$')|l] โดยมี [concept_turmoil|l] ต่ำกว่า #bold 10%#!."
+je_the_algerian_departements_tt_1: "ภูมิภาครัฐของ [SCOPE.sState('je_algiers_state_scope').GetStateRegion.GetName], [SCOPE.sState('je_oran_state_scope').GetStateRegion.GetName] และ [SCOPE.sState('je_constantine_state_scope').GetStateRegion.GetName] ต้องอยู่ภายใต้การครอบครองโดยสมบูรณ์และเป็น [Concept('concept_incorporated_state','$concept_incorporated|q$')|l] โดยมี [concept_turmoil|l] ต่ำกว่า #bold 10%#!"
 #je_the_algerian_departements_tt_2 was removed since it was using old gameconcept 'concept_accepted_culture', and not used in the JE anymore
-je_the_algerian_departements_tt_3: "[Concept('concept_pop','$concept_population$')|l] ชาว [SCOPE.sCulture('french_culture_scope').GetName] ของ [SCOPE.sState('je_algiers_state_scope').GetStateRegion.GetName], [SCOPE.sState('je_oran_state_scope').GetStateRegion.GetName] และ [SCOPE.sState('je_constantine_state_scope').GetStateRegion.GetName] มีจำนวนมากกว่าหรือเท่ากับ #bold 20%#!."
+je_the_algerian_departements_tt_3: "[Concept('concept_pop','$concept_population|q$')|l] วัฒนธรรม [SCOPE.sCulture('french_culture_scope').GetName] ใน [SCOPE.sState('je_algiers_state_scope').GetStateRegion.GetName], [SCOPE.sState('je_oran_state_scope').GetStateRegion.GetName] และ [SCOPE.sState('je_constantine_state_scope').GetStateRegion.GetName] มีสัดส่วนมากกว่าหรือเท่ากับ #bold 20%#!"
 
 je_reconquest_of_algeria: "สงครามต่อต้านของแอลจีเรีย"
 je_reconquest_of_algeria_reason: "ในปี 1830 #bold อาณาจักรเดย์แห่งแอลเจียร์ส#! ตกเป็นของพวกฝรั่งเศสที่น่าสาปแช่ง อย่างไรก็ตาม ชัยชนะของพวกเขายังไม่สมบูรณ์ และดินแดนตอนในของแอลจีเรียยังคงไม่แตกพ่าย ด้วยความช่วยเหลือของพระเจ้า เราจะผลักดันผู้รุกรานกลับลงสู่ทะเล และรวบรวม #bold เบย์ลิก#! ทั้งสามให้อยู่ภายใต้การปกครองอันเปี่ยมเมตตาของเรา"
@@ -104,7 +104,7 @@ vanquished_barbary: "บาร์บารีผู้พ่ายแพ้"
 
 algeria_events.2.t: "กฤษฎีกา[SCOPE.sCharacter('cremieux_decree_leader_scope').GetLastNameNoFormatting]"
 algeria_events.2.d: "ด้วยความเห็นใจในชะตากรรมของพวกเขา [SCOPE.sCharacter('cremieux_decree_leader_scope').GetFullName] ผู้นำของ[SCOPE.sCharacter('cremieux_decree_leader_scope').GetInterestGroup.GetName] ได้เสนอให้มอบสัญชาติ[ROOT.GetCountry.GetAdjectiveNoFormatting]แก่ประชากรชาว[SCOPE.sPop('cremieux_decree_pop_scope').GetReligion.GetName]พื้นเมืองของแอลจีเรีย"
-algeria_events.2.f: "ฉบับที่ 136. - ประกาศให้ชาวยิวพื้นเมืองของแอลจีเรียเป็นพลเมือง[ROOT.GetCountry.GetAdjectiveNoFormatting]\n\nชาวยิวพื้นเมืองในจังหวัดต่าง ๆ ของแอลจีเรียได้รับการประกาศให้เป็นพลเมือง[ROOT.GetCountry.GetAdjectiveNoFormatting] ดังนั้น สถานะที่แท้จริงและสถานะส่วนบุคคลของพวกเขา หลังจากประกาศใช้กฤษฎีกานี้ จะถูกกำหนดโดยกฎหมาย[ROOT.GetCountry.GetAdjectiveNoFormatting] โดยสิทธิใด ๆ ที่ได้มาจนถึงปัจจุบันจะยังคงไม่ถูกละเมิด\nบทบัญญัติทางกฎหมาย กฤษฎีกา ข้อบังคับ หรือคำสั่งใด ๆ ที่ขัดแย้งกับสิ่งนี้ถือเป็นอันยกเลิก\n\nจัดทำ ณ [SCOPE.sState('cremieux_decree_sign_state_scope').GetCityHubName]\nลงนามโดย [SCOPE.sCharacter('cremieux_decree_leader_scope').GetFullNameNoFormatting]"
+algeria_events.2.f: "ฉบับที่ 136. - ประกาศให้ชาวยิวพื้นเมืองของแอลจีเรียเป็นพลเมือง[ROOT.GetCountry.GetAdjectiveNoFormatting]\n\nชาวยิวพื้นเมืองในจังหวัดต่าง ๆ ของแอลจีเรียได้รับการประกาศให้เป็นพลเมือง[ROOT.GetCountry.GetAdjectiveNoFormatting] ดังนั้น สถานะที่แท้จริงและสถานะส่วนบุคคลของพวกเขา หลังจากประกาศใช้กฤษฎีกานี้ จะถูกกำหนดโดยกฎหมาย[ROOT.GetCountry.GetAdjectiveNoFormatting] โดยสิทธิใด ๆ ที่ได้มาจนถึงปัจจุบันจะยังคงไม่ถูกละเมิด\nบทบัญญัติทางกฎหมาย กฤษฎีกา ข้อบังคับ หรือคำสั่งใด ๆ ที่ขัดแย้งกับสิ่งนี้ถือเป็นอันยกเลิก\n\nจัดทำ ณ [SCOPE.sState('cremieux_decree_sign_state_scope').GetCityHubName]\nลงนามโดย [SCOPE.sCharacter('cremieux_decree_leader_scope').GetFullNameNoFormatting]" # Approximate wording of Crémieux Decree
 algeria_events.2.a: "อนุมัติ พระเจ้ารู้ดีว่าเราต้องการความปรารถนาดีในภูมิภาคนี้"
 algeria_events.2.b: "ปฏิเสธ นี่จะสร้างความวุ่นวายมากเกินไป"
 
@@ -117,7 +117,7 @@ widespread_condemnation_modifier: "การประณามอย่างก
 
 algeria_events.4.t: "แอลจีเรียของฝรั่งเศส"
 algeria_events.4.d: "การทำงานหนักมานานหลายทศวรรษได้บังเกิดผล ในที่ที่ชาวนาและทาสเคยตรากตรำอยู่ใต้รองเท้าบู๊ตของเหล่าเผด็จการตะวันออก คบเพลิงแห่งอารยธรรม[ROOT.GetCountry.GetAdjectiveNoFormatting]อันรุ่งโรจน์ได้เปิดเผยดินแดนแห่งใหม่: ดินแดนของเรา"
-algeria_events.4.f: "โอ้ อาลัยแด่แอลเจียร์สและร้านรวงของมัน\nร่องรอยของมันไม่มีอยู่อีกต่อไป!\nความชั่วร้ายเช่นนี้กระทำโดยเหล่าผู้ถูกสาปแช่ง!\nอัล-ไกซาริยา ถูกตั้งชื่อว่าพลาซ่า\nและคิดดูสิว่าคัมภีร์ศักดิ์สิทธิ์เคยถูกขายและเข้าเล่มที่นั่น\nพวกมันรื้อค้นสุสานบรรพบุรุษของเรา\nและพวกมันก็ได้กระจัดกระจายกระดูกของพวกเขา\nเพื่อให้เกวียนของพวกมันวิ่งทับไปได้"
+algeria_events.4.f: "โอ้ อาลัยแด่แอลเจียร์สและร้านรวงของมัน\nร่องรอยของมันไม่มีอยู่อีกต่อไป!\nความชั่วร้ายเช่นนี้กระทำโดยเหล่าผู้ถูกสาปแช่ง!\nอัล-ไกซาริยา ถูกตั้งชื่อว่าพลาซ่า\nและคิดดูสิว่าคัมภีร์ศักดิ์สิทธิ์เคยถูกขายและเข้าเล่มที่นั่น\nพวกมันรื้อค้นสุสานบรรพบุรุษของเรา\nและพวกมันก็ได้กระจัดกระจายกระดูกของพวกเขา\nเพื่อให้เกวียนของพวกมันวิ่งทับไปได้" # Traditional Algerian song/poem
 algeria_events.4.a: "อารยธรรมได้มาถึงชายฝั่งบาร์บารีแล้ว"
 algeria_events.4.b: "แอลจีเรียจะกลายเป็นฝรั่งเศสเช่นเดียวกับแชมเปญ"
 algeria_events.4.c: "สิ่งที่ [ROOT.GetCountry.GetNameNoFormatting] เรียกร้อง แอลจีเรียจะจัดหาให้"
@@ -135,9 +135,8 @@ algeria_events.5.tt: "[SCOPE.sCharacter('algerian_raid_general_scope').GetFullNa
 devastating_raids_modifier: "ความสงสัยในแอลจีเรีย"
 costly_raids_modifier: "การปล้นสะดมที่สร้างความเสียหาย"
 algerian_state_raided: "การปล้นสะดมที่ร้ายแรง"
-notification_algerian_raid_name: "กองกำลังของเราบุกปล้น [SCOPE.sState('algerian_raided_state_scope').GetStateRegion.GetName] ของ [SCOPE.sCountry('algerian_raided_scope').GetAdjective]"
+notification_algerian_raid_name: "กองทหารของเราเข้าโจมตี [SCOPE.sState('algerian_raided_state_scope').GetStateRegion.GetName] ของ [SCOPE.sCountry('algerian_raided_scope').GetAdjective]"
 notification_algerian_raid_desc: "กองกำลังที่ชูธงของเราได้ดำเนินการบุกโจมตีขนาดใหญ่เข้าไปในดินแดนที่ [SCOPE.sCountry('algerian_raided_scope').GetAdjectiveNoFormatting] ยึดครอง"
-notification_algerian_raid_tooltip: "#header $notification_algerian_raid_name$#!\n$TOOLTIP_DELIMITER$\n$notification_algerian_raid_desc$"
 
 algeria_events.6.t: "สำนักอาหรับ"
 algeria_events.6.d: "จากประสบการณ์ที่ได้รับระหว่างการสร้างสันติภาพในแอลเจียร์ส [SCOPE.sCharacter('arab_bureaux_general_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('arab_bureaux_general_scope').GetLastName] ได้ร้องขอให้จัดตั้งสำนักที่ประกอบด้วยนักชาติพันธุ์วรรณนา นักบูรพคดีศึกษา และเจ้าหน้าที่ข่าวกรอง เพื่อช่วยเหลือเจ้าหน้าที่อาณานิคมในการปฏิสัมพันธ์กับประชากรพื้นเมือง"
@@ -209,7 +208,7 @@ anti_semitic_demonstrations: "การประท้วงต่อต้า�
 
 
 dreyfus.2.t: "การพิจารณาคดี [SCOPE.sCharacter('ferdinand_esterhazy_scope').GetLastNameNoFormatting]"
-dreyfus.2.d:1 "ด้วยการยืนกรานว่า [SCOPE.sCharacter('alfred_dreyfus_scope').GetFullName] ถูกปรักปรำโดยมิชอบ บรรดาผู้สนับสนุนของเขาจึงได้ระบุตัว [SCOPE.sCharacter('ferdinand_esterhazy_scope').GetFullName] ว่าน่าจะเป็นคนร้ายตัวจริง อย่างไรก็ตาม บัดนี้ [SCOPE.sCharacter('ferdinand_esterhazy_scope').GetLastNameNoFormatting] กลับได้รับการตัดสินให้พ้นผิดโดย [SCOPE.gsInterestGroup('dreyfus_armed_forces_scope').GetName] ในการพิจารณาคดีแบบปิดลับ—และหลังจากนั้นเขาก็โกนหนวดเคราแล้วหลบหนีออกนอกประเทศไป"
+dreyfus.2.d: "ด้วยการยืนกรานว่า [SCOPE.sCharacter('alfred_dreyfus_scope').GetFullName] ถูกปรักปรำโดยมิชอบ บรรดาผู้สนับสนุนของเขาจึงได้ระบุตัว [SCOPE.sCharacter('ferdinand_esterhazy_scope').GetFullName] ว่าน่าจะเป็นคนร้ายตัวจริง อย่างไรก็ตาม บัดนี้ [SCOPE.sCharacter('ferdinand_esterhazy_scope').GetLastNameNoFormatting] กลับได้รับการตัดสินให้พ้นผิดโดย [SCOPE.gsInterestGroup('dreyfus_armed_forces_scope').GetName] ในการพิจารณาคดีแบบปิดลับ—และหลังจากนั้นเขาก็โกนหนวดเคราแล้วหลบหนีออกนอกประเทศไป"
 dreyfus.2.f: ""โดยสรุป: ไม่เพียงแต่เราสกัดกั้นจดหมายจากทูตทหารที่ส่งตรงถึงเอสแตร์ฮาซี ไม่เพียงแต่ลายมือของเขาจะเข้ากับเอกสารนั้นได้ดีกว่าของ[SCOPE.sCharacter('alfred_dreyfus_scope').GetLastNameNoFormatting]มาก และไม่เพียงแต่เขาจะเป็นหนี้ท่วมหัว แต่ชายผู้นี้ยังยอมรับว่าตนดูหมิ่นฝรั่งเศสและกองทัพในงานเขียน! ท่านนายพลผู้ทรงเกียรติ ท่านไม่เห็นในสิ่งที่ข้าพเจ้าเห็นจริง ๆ หรือ?"\n\n"ม. ร้อยเอก เราเห็นเพียงชายผู้หนึ่งที่ก้าวก่ายหน้าที่ของตน\nผู้กระทำผิดตัวจริงถูกจับได้แล้ว ธรรมชาติที่ทรยศของ[SCOPE.sCharacter('alfred_dreyfus_scope').GetHerHis]ถูกเปิดเผยให้ทุกคนได้เห็น ถือว่าเรื่องนี้จบสิ้นแล้ว""
 dreyfus.2.a: "น่าสงสัยอย่างยิ่ง"
 dreyfus.2.b: "แน่นอนว่า[SCOPE.gsInterestGroup('dreyfus_armed_forces_scope').GetName]ย่อมรู้ว่าพวกเขากำลังทำอะไรอยู่"
@@ -217,7 +216,7 @@ dreyfus_wavering_army: "การสนับสนุนกองทัพท�
 
 dreyfus.3.t: "ข้าพเจ้าขอประณาม...!"
 dreyfus.3.d: "บทความคิดเห็นอันเผ็ดร้อนในหนังสือพิมพ์ได้ถูกตีพิมพ์ในหนังสือพิมพ์ L'Aurore โดย [SCOPE.sCharacter('emile_zola_scope').GetFullName] กล่าวหารัฐบาลฝรั่งเศสและ[SCOPE.gsInterestGroup('dreyfus_armed_forces_scope').GetName]ว่ามีอคติต่อชาวยิวและตัดสินลงโทษ [SCOPE.sCharacter('alfred_dreyfus_scope').GetFullName] อย่างไม่เป็นธรรม"
-dreyfus.3.f: ""#bold ข้าพเจ้าขอประณาม#! ผู้เชี่ยวชาญด้านลายมือทั้งสามว่าได้ทำรายงานที่เป็นเท็จและฉ้อฉล เว้นแต่การตรวจทางการแพทย์จะประกาศว่าพวกเขาทนทุกข์ทรมานจากโรคทางการมองเห็นและวิจารณญาณ\n\n#bold ข้าพเจ้าขอประณาม#! สำนักงานสงครามที่ได้ดำเนินการรณรงค์ที่น่ารังเกียจในสื่อสิ่งพิมพ์ เพื่อชี้นำความคิดเห็นของประชาชนและปกปิดความผิดของตน\n\nท้ายที่สุด #bold ข้าพเจ้าขอประณาม#! ศาลทหารชุดแรกที่ได้ละเมิดกฎหมาย โดยการตัดสินผู้ถูกกล่าวหาด้วยหลักฐานที่ไม่ได้เปิดเผย\n\nและ #bold ข้าพเจ้าขอประณาม#! ศาลทหารชุดที่สองที่ได้ปกปิดความผิดกฎหมายนี้ตามคำสั่ง โดยการก่ออาชญากรรมทางกฎหมายด้วยการปล่อยผู้กระทำผิดให้พ้นผิดโดยเจตนา""
+dreyfus.3.f: ""#bold I accuse#! the three handwriting experts of having made false and fraudulent reports, unless a medical examination declares them suffering from vision and judgment disease.\n\n#bold I accuse#! the war offices of having carried out in the press an abominable campaign, to mislead public opinion and cover up their fault.\n\nFinally, #bold I accuse#! the first council of war of having violated the law, by condemning an accused with unrevealed evidence,\n\nand #bold I accuse#! the second council of war of having covered this illegality, by order, by committing in turn the legal crime of knowingly acquitting a culprit.""
 dreyfus.3.a: "จุดประกายไฟแล้ว บัดนี้เปลวเพลิงจะตามมา"
 dreyfus.3.b: "ความจริงกำลังเดินหน้า และไม่มีสิ่งใดจะหยุดยั้งได้"
 dreyfus.3.tt_1: "เนื่องจากรัฐบาลได้ดำเนินการสอบสวนเบื้องต้น ความหนักแน่นของคดีของ [SCOPE.sCharacter('alfred_dreyfus_scope').GetLastName] จึงเพิ่มขึ้นอีก #bold 1#!."
@@ -277,8 +276,8 @@ dreyfus.8.c: "ดูเหมือนว่าภูตผีเดรฟุส
 dreyfus.8.e: "จุดจบที่ไม่น่าพอใจ สำหรับเรื่องราวที่ไม่น่าพอใจ"
 dreyfus.8.g: "ดูเหมือนว่าการเดินขบวนของ "ความจริง" จะต้องหยุดชะงักลง"
 dreyfus.8.h: "ชัยชนะสำหรับพลังแห่งจารีตประเพณี"
-dreyfus.8.tt_1: "[Concept('concept_interest_group', '$concept_interest_groups$')] ทั้งหมดจะมีโอกาสสูงขึ้นที่จะเกิด [Concept('concept_leader', '$concept_leaders$')] ที่เป็นฝ่ายอนุรักษนิยมและปฏิกิริยา"
-dreyfus.8.tt_2: "[Concept('concept_interest_group', '$concept_interest_groups$')] ทั้งหมดจะมีโอกาสสูงขึ้นที่จะเกิด [Concept('concept_leader', '$concept_leaders$')] ที่เป็นฝ่ายเสรีนิยมและหัวรุนแรง"
+dreyfus.8.tt_1: "[Concept('concept_interest_group', '$concept_interest_groups|q$')] ทั้งหมดจะมีโอกาสสูงขึ้นในการถือกำเนิด [Concept('concept_leader', '$concept_leaders|q$')] แนวคิดอนุรักษนิยมและปฏิกิริยา"
+dreyfus.8.tt_2: "[Concept('concept_interest_group', '$concept_interest_groups|q$')] ทั้งหมดจะมีโอกาสสูงขึ้นในการถือกำเนิด [Concept('concept_leader', '$concept_leaders|q$')] แนวคิดเสรีนิยมและหัวรุนแรง"
 dreyfus_army_triumphant: "กองทัพผู้มีชัย"
 dreyfus_army_sanization: "การชำระล้างหน่วยบัญชาการระดับสูง"
 dreyfus_pen_triumphant: "ชัยชนะแห่งปากกา"
@@ -290,7 +289,7 @@ dreyfus_legacy_disc_modifier: "เรื่องราวที่ยังไ�
 
 dreyfus.9.t: "[SCOPE.sCharacter('ferdinand_esterhazy_scope').GetLastNameNoFormatting] ยอมรับผิดในการสัมภาษณ์"
 dreyfus.9.d: "ในการให้สัมภาษณ์กับนักข่าวท้องถิ่น [SCOPE.sCharacter('ferdinand_esterhazy_scope').GetFullName] ซึ่งตอนนี้ลี้ภัยอยู่ใน [SCOPE.sCountry('ferdinand_esterhazy_country_scope').GetNameNoFlag] และถูกหลายคนสงสัยว่าเป็นผู้กระทำผิดตัวจริงในคดี [SCOPE.sCharacter('alfred_dreyfus_scope').GetLastName] ดูเหมือนว่าจะยอมรับความผิดของ [SCOPE.sCharacter('ferdinand_esterhazy_scope').GetHerHis] โดยสารภาพว่าเป็นผู้เขียนบันทึกฉบับนั้นที่แท้จริง"
-dreyfus.9.f: ""ข้าพเจ้าเขียนเอกสารนั้นตามคำขอของพันเอกซองแอร์ ผู้ซึ่งเสียชีวิตในวันนี้ เป็นเรื่องน่าเสียดายที่พันเอกซองแอร์เสียชีวิตไป เพราะเขารู้ความจริง แต่ถึงกระนั้น ข้าพเจ้าก็สามารถพิสูจน์ได้ว่าเป็นข้าพเจ้าเองที่เขียนเอกสารนั้น แม้ว่าพยานคนนี้จะหายไปแล้วก็ตาม\n\nเอกสารนั้นจะถูกใช้เพื่อพิสูจน์ความผิดของ [SCOPE.sCharacter('alfred_dreyfus_scope').GetLastNameNoFormatting] ในทางวัตถุ เนื่องจากหน่วยข่าวกรองสามารถรวบรวมหลักฐานทางศีลธรรมเพื่อเอาผิด [SCOPE.sCharacter('alfred_dreyfus_scope').GetLastNameNoFormatting] ได้เท่านั้น อย่างไรก็ตาม เป็นที่ทราบกันดีผ่านทางหน่วยสืบราชการลับของฝรั่งเศสว่า เสนาธิการทหารของ[SCOPE.sCountry('dreyfus_rival_country_scope').GetAdjectiveNoFormatting]ครอบครองเอกสารที่ [SCOPE.sCharacter('alfred_dreyfus_scope').GetLastNameNoFormatting] เท่านั้นที่สามารถส่งมอบให้ได้""
+dreyfus.9.f: ""ข้าพเจ้าเขียนเอกสารนั้นตามคำขอของพันเอกซองแอร์ ผู้ซึ่งเสียชีวิตในวันนี้ เป็นเรื่องน่าเสียดายที่พันเอกซองแอร์เสียชีวิตไป เพราะเขารู้ความจริง แต่ถึงกระนั้น ข้าพเจ้าก็สามารถพิสูจน์ได้ว่าเป็นข้าพเจ้าเองที่เขียนเอกสารนั้น แม้ว่าพยานคนนี้จะหายไปแล้วก็ตาม\n\nเอกสารนั้นจะถูกใช้เพื่อพิสูจน์ความผิดของ [SCOPE.sCharacter('alfred_dreyfus_scope').GetLastNameNoFormatting] ในทางวัตถุ เนื่องจากหน่วยข่าวกรองสามารถรวบรวมหลักฐานทางศีลธรรมเพื่อเอาผิด [SCOPE.sCharacter('alfred_dreyfus_scope').GetLastNameNoFormatting] ได้เท่านั้น อย่างไรก็ตาม เป็นที่ทราบกันดีผ่านทางหน่วยสืบราชการลับของฝรั่งเศสว่า เสนาธิการทหารของ[SCOPE.sCountry('dreyfus_rival_country_scope').GetAdjectiveNoFormatting]ครอบครองเอกสารที่ [SCOPE.sCharacter('alfred_dreyfus_scope').GetLastNameNoFormatting] เท่านั้นที่สามารถส่งมอบให้ได้"" # Approx. quote from interview with Esterhazy
 dreyfus.9.a: "แสงสว่างส่องมายังคดี [SCOPE.sCharacter('alfred_dreyfus_scope').GetLastNameNoFormatting] อย่างแท้จริง"
 dreyfus.9.b: "ไม่มีอะไรนอกจากคำโกหกของชาว[SCOPE.sCountry('ferdinand_esterhazy_country_scope').GetAdjectiveNoFormatting] เพื่อหว่านเมล็ดพันธุ์แห่งความแตกแยก"
 dreyfus.9.c: "เรื่องนี้ใหญ่กว่า "ความจริง" แล้ว อย่าใส่ใจคำสารภาพนี้"
@@ -337,7 +336,7 @@ transnational_bloody_suppression: "การปราบปรามอย่า
 
 revolution_pulse2_events.4.t: "เศษสคริปต์ทำลายล้าง [SCOPE.sState('company_store_strike_state').GetNameNoFormatting]"
 revolution_pulse2_events.4.d: "เพื่อประท้วงการจ่ายค่าจ้างในรูปแบบของตั๋วเงินแทนเงินสด—ซึ่งเป็นสินเชื่อที่สามารถแลกเปลี่ยนได้เฉพาะที่ร้านค้าของบริษัทเท่านั้น—คนงานของ [SCOPE.sBuilding('company_store_strike_building').GetName] แห่งใหญ่ใน [SCOPE.sState('company_store_strike_state').GetName] จึงได้เปิดฉากก่อจลาจล จุดไฟเผาร้านค้าที่เป็นประเด็นฉาวโฉ่ และเดินขบวนไปยังสำนักงานใหญ่ของบริษัท เพื่อเรียกร้องให้มีการจัดตั้งระบบค่าจ้างเป็นเงินสด"
-revolution_pulse2_events.4.f: ""เจ้าขนถ่าน 16 ตัน เจ้าได้อะไร?\nแก่ลงอีกวัน และเป็นหนี้ลึกกว่าเดิม\nนักบุญปีเตอร์ อย่าเรียกข้าไปเลยเพราะข้าไปไม่ได้\nข้าติดหนี้วิญญาณไว้กับร้านค้าบริษัท""
+revolution_pulse2_events.4.f: ""เจ้าขนถ่าน 16 ตัน เจ้าได้อะไร?\nแก่ลงอีกวัน และเป็นหนี้ลึกกว่าเดิม\nนักบุญปีเตอร์ อย่าเรียกข้าไปเลยเพราะข้าไปไม่ได้\nข้าติดหนี้วิญญาณไว้กับร้านค้าบริษัท"" # Lyrics of Sixteen Tons by Merle Travis
 revolution_pulse2_events.4.a: "ลักษณะการจ่ายเงินเป็นเรื่องของบริษัท สลายการจลาจล"
 revolution_pulse2_events.4.b: "อย่าให้เรื่องบานปลาย ข้อเรียกร้องของคนงานมีเหตุผล"
 revolution_pulse2_events.4.tt: "ประกาศใช้กฎหมายห้ามการทดแทนค่าจ้างเงินสดด้วยเครดิตของบริษัท"
@@ -499,7 +498,7 @@ garibaldi_popularity_modifier_tier_5: "วีรบุรุษแห่งส�
 
 garibaldi_events.1.t: "การิบัลดีเสนอตัวรับใช้"
 garibaldi_events.1.d: "เมื่อเห็นว่าการต่อสู้ของเรากับ [SCOPE.sCountry('garibaldi_spawn_foe_scope').GetName] นั้นเป็นธรรม [SCOPE.sCharacter('garibaldi_scope').GetFullName] นักปฏิวัติและนักชาตินิยมชาวอิตาลี จึงตัดสินใจเข้าร่วมกับเรา โดยเสนอตัวเข้ามารับใช้ในฐานะนายพล"
-garibaldi_events.1.f: ""ข้าพเจ้าไม่เสนอค่าจ้าง ที่พัก หรืออาหาร\nข้าพเจ้าเสนอเพียงความหิวโหย ความกระหาย การเดินทัพอย่างเร่งรีบ การสู้รบ และความตาย\nให้ผู้ที่รักประเทศชาติด้วยหัวใจ มิใช่เพียงแค่ริมฝีปาก ตามข้าพเจ้ามา""
+garibaldi_events.1.f: ""ข้าพเจ้าไม่เสนอค่าจ้าง ที่พัก หรืออาหาร\nข้าพเจ้าเสนอเพียงความหิวโหย ความกระหาย การเดินทัพอย่างเร่งรีบ การสู้รบ และความตาย\nให้ผู้ที่รักประเทศชาติด้วยหัวใจ มิใช่เพียงแค่ริมฝีปาก ตามข้าพเจ้ามา"" # Garibaldi
 garibaldi_events.1.a: "ให้ [SCOPE.sCharacter('garibaldi_scope').GetFullName] นำทัพของเรา"
 garibaldi_events.1.b: "เราไม่ต้องการตัวป่วนที่ปลุกระดมฝูงชนคนนี้"
 rejected_garibaldi_modifier: "ปฏิเสธความช่วยเหลือของการิบัลดี"
@@ -507,12 +506,12 @@ rejected_garibaldi_modifier: "ปฏิเสธความช่วยเห�
 garibaldi_events.2.t: "การิบัลดีกล่าวอำลา"
 garibaldi_events.2.d_1: "ด้วยการปะทุของสงครามระหว่าง [SCOPE.sCountry('garibaldi_italian_nation_scope').GetName] และ [SCOPE.sCountry('garibaldi_foreign_nation_scope').GetName] [SCOPE.sCharacter('garibaldi_scope').GetFullName] ได้ตัดสินใจที่จะออกจาก [SCOPE.GetRootScope.GetCountry.GetNameNoFlag] เพื่อจับอาวุธต่อสู้กับศัตรูของอิตาลี"
 garibaldi_events.2.d_2: "เมื่อ [SCOPE.GetRootScope.GetCountry.GetNameNoFlag] อยู่ในยามสงบ และการต่อสู้กับทรราชสิ้นสุดลง อย่างน้อยก็ในตอนนี้ [SCOPE.sCharacter('garibaldi_scope').GetFullName] ได้ตัดสินใจที่จะออกจากประเทศเพื่อแสวงหาอุดมการณ์อันทรงคุณค่าอื่น"
-garibaldi_events.2.f: ""ที่ใดมีพี่น้องที่ต่อสู้เพื่ออิสรภาพของอิตาลี ที่นั่นเราต้องรีบไป""
+garibaldi_events.2.f: ""ที่ใดมีพี่น้องที่ต่อสู้เพื่ออิสรภาพของอิตาลี ที่นั่นเราต้องรีบไป"" # Garibaldi
 garibaldi_events.2.a: "ขอให้โชคดี ท่านนายพล [SCOPE.sCharacter('garibaldi_scope').GetLastName]"
 
 garibaldi_events.3.t: "กองทหารอาสาสมัครอิตาลี"
 garibaldi_events.3.d: "จากประชากรอิตาลีใน[SCOPE.sState('italian_legion_state_scope').GetName] นายพล [SCOPE.sCharacter('garibaldi_scope').GetFullName] ได้จัดตั้งกองทหารของเพื่อนร่วมชาติที่มีความคิดเดียวกันเพื่อเข้าร่วมการต่อสู้ของ[SCOPE.GetRootScope.GetCountry.GetAdjectiveNoFlag]กับเผด็จการ[SCOPE.sCountry('italian_legion_foe_scope').GetAdjective]"
-garibaldi_events.3.f: ""คนของข้า!\nเรามีน้อย ศัตรูมีมาก\nชัยชนะจะยิ่งรุ่งโรจน์มากขึ้น\nจงมั่นคง สงวนการยิงของเจ้าไว้จนกว่าพวกมันจะเข้ามาใกล้\nแล้วจงยิง\nและจู่โจมพวกมันด้วยดาบปลายปืน!""
+garibaldi_events.3.f: ""คนของข้า!\nเรามีน้อย ศัตรูมีมาก\nชัยชนะจะยิ่งรุ่งโรจน์มากขึ้น\nจงมั่นคง สงวนการยิงของเจ้าไว้จนกว่าพวกมันจะเข้ามาใกล้\nแล้วจงยิง\nและจู่โจมพวกมันด้วยดาบปลายปืน!"" # Garibaldi
 garibaldi_events.3.a: "ทักษะและความกระตือรือร้นของพวกเขาเป็นที่ต้องการอย่างยิ่งในสมรภูมิ"
 garibaldi_events.3.b: "ใช้ความเชี่ยวชาญของพวกเขาในการฝึกและเกณฑ์คนเพิ่มสำหรับกองทัพ"
 italian_legion_barracks_modifier: "ค่ายทหารกองทหารอิตาลี"
@@ -520,7 +519,7 @@ italian_legionaries_modifier: "อาสาสมัครกองทหาร�
 
 garibaldi_events.4.t: "การิบัลดีปลุกระดมชาวนา"
 garibaldi_events.4.d: "แม้ว่าความสามารถของ [SCOPE.sCharacter('garibaldi_scope').GetFullName] ในการขับเคลื่อนจิตใจของสามัญชนจะพิสูจน์แล้วว่ามีประโยชน์ในการต่อสู้กับชาว [SCOPE.sCountry('garibaldi_peasants_foe_scope').GetAdjective] แต่คำเทศนาอันดุเดือดของเขาก็กำลังเริ่มทำให้ [GetPopType('farmers').GetName] บางส่วนใน [SCOPE.sState('garibaldi_peasants_state_scope').GetName] หันมาต่อต้านการปกครองของเราเองเช่นกัน—ซึ่งรัฐมนตรีหลายคนในรัฐบาลต่างเรียกร้องให้ปิดปากเขาเสียในเวลานี้"
-garibaldi_events.4.f: ""วันที่ชาวนาได้รับการศึกษาในความจริง ทรราชและทาสจะเป็นไปไม่ได้บนโลก""
+garibaldi_events.4.f: ""วันที่ชาวนาได้รับการศึกษาในความจริง ทรราชและทาสจะเป็นไปไม่ได้บนโลก"" # Garibaldi
 garibaldi_events.4.a: "เขาสำคัญเกินไปสำหรับอุดมการณ์นี้ ให้เราหลีกเลี่ยงการสร้างศัตรู"
 garibaldi_events.4.b: "สั่งให้เขาลดระดับภาษาของเขาลง"
 emboldened_peasantry_modifier: "ชาวนาที่ฮึกเหิม"
@@ -529,7 +528,7 @@ emboldened_peasantry_modifier: "ชาวนาที่ฮึกเหิม"
 
 luddite_law_events.1.t: "ดาร์วินในหมู่เครื่องจักร"
 luddite_law_events.1.d: "บทความที่ตีพิมพ์ใน [SCOPE.GetRootScope.GetCountry.GetCapital.GetCityHubName] [SCOPE.GetRootScope.GetCountry.GetCustom('generic_newspaper_type')] ได้สร้างความฮือฮาในแวดวงวรรณกรรมของประเทศ ทำให้การถกเถียงเกี่ยวกับ[SCOPE.sLaw('current_law_scope').GetName]ที่กำลังดำเนินอยู่ลุกเป็นไฟ ด้วยการอ้างว่าเครื่องจักรเป็นสิ่งมีชีวิตเชิงกลชนิดหนึ่งที่กำลังวิวัฒนาการอย่างต่อเนื่อง บทความเตือนว่าหากมนุษยชาติไม่กระทำการอย่างรอบคอบ เครื่องจักรอาจเข้ามาแทนที่มนุษย์ในฐานะสายพันธุ์ที่โดดเด่นในวันหนึ่ง"
-luddite_law_events.1.f: ""เราหมายถึงคำถามที่ว่า: สิ่งมีชีวิตชนิดใดที่จะเป็นผู้สืบทอดอำนาจสูงสุดบนโลกต่อจากมนุษย์ เราเคยได้ยินการถกเถียงเรื่องนี้บ่อยครั้ง แต่ดูเหมือนว่าเรากำลังสร้างผู้สืบทอดของเราเอง\n\nวันแล้ววันเล่าที่เครื่องจักรกำลังคืบคลานเข้ามาใกล้เรา วันแล้ววันเล่าที่เรากำลังยอมจำนนต่อพวกมันมากขึ้น ผู้คนมากขึ้นทุกวันถูกผูกมัดเป็นทาสเพื่อดูแลพวกมัน ผู้คนมากขึ้นทุกวันอุทิศพลังงานทั้งชีวิตให้กับการพัฒนาชีวิตเชิงกล\n\nผลลัพธ์เป็นเพียงเรื่องของเวลา""
+luddite_law_events.1.f: ""เราหมายถึงคำถามที่ว่า: สิ่งมีชีวิตชนิดใดที่จะเป็นผู้สืบทอดอำนาจสูงสุดบนโลกต่อจากมนุษย์ เราเคยได้ยินการถกเถียงเรื่องนี้บ่อยครั้ง แต่ดูเหมือนว่าเรากำลังสร้างผู้สืบทอดของเราเอง\n\nวันแล้ววันเล่าที่เครื่องจักรกำลังคืบคลานเข้ามาใกล้เรา วันแล้ววันเล่าที่เรากำลังยอมจำนนต่อพวกมันมากขึ้น ผู้คนมากขึ้นทุกวันถูกผูกมัดเป็นทาสเพื่อดูแลพวกมัน ผู้คนมากขึ้นทุกวันอุทิศพลังงานทั้งชีวิตให้กับการพัฒนาชีวิตเชิงกล\n\nผลลัพธ์เป็นเพียงเรื่องของเวลา"" # Darwin among the Machines by Samuel Butler
 luddite_law_events.1.a: "เครื่องจักรจะมาแทนที่เราไม่ได้"
 luddite_law_events.1.b: "ฟังดูเหมือนมีคนนั่งอยู่ในห้องทำงานที่อับชื้นของเขานานเกินไปหน่อย"
 luddite_law_events.1.c: "แนวคิดที่น่าทึ่ง น่าทึ่งจริง ๆ"
@@ -538,7 +537,7 @@ time_to_go_outside_modifier: "ได้เวลาออกไปข้าง�
 
 luddite_law_events.2.t: "ชีวิตที่เรียบง่าย"
 luddite_law_events.2.d: "[SCOPE.sCharacter('simple_living_leader_scope').GetFullName] ผู้นำที่ต่อต้านความทันสมัยอย่างเด็ดเดี่ยวของ[SCOPE.gsInterestGroup('simple_living_ig_scope').GetName] ได้ยกย่องข้อเสนอ[SCOPE.sLaw('current_law_scope').GetName] โดยอ้างว่ามันจะนำพาชาว[SCOPE.sCulture('simple_living_primary_culture_scope').GetName]ให้ออกห่างจากการเดินขบวนอันเสื่อมทรามของความทันสมัย และกลับสู่อ้อมอกอันอ่อนโยนของ[SCOPE.GetRootScope.GetCountry.GetCustom('GetDivinity')]"
-luddite_law_events.2.f: ""คนในยุคปัจจุบันอวดอ้างถึงขอบเขตที่เพิ่มขึ้นเรื่อย ๆ ของการเปลี่ยนแปลงที่พวกเขากระทำต่อโลก และผลที่ตามมาคือทุกสิ่งทุกอย่างถูกทำให้เป็นของเทียมมากขึ้นเรื่อย ๆ""
+luddite_law_events.2.f: ""คนในยุคปัจจุบันอวดอ้างถึงขอบเขตที่เพิ่มขึ้นเรื่อย ๆ ของการเปลี่ยนแปลงที่พวกเขากระทำต่อโลก และผลที่ตามมาคือทุกสิ่งทุกอย่างถูกทำให้เป็นของเทียมมากขึ้นเรื่อย ๆ"" # René Guénon
 luddite_law_events.2.a: "คำพูดของ[SCOPE.sCharacter('simple_living_leader_scope').GetHerHis|U]มีเหตุผล และเป้าหมายของเราสอดคล้องกัน"
 luddite_law_events.2.b: "อย่าไปให้ความสำคัญกับพวกคลั่งศาสนา"
 a_zealot_scorned_modifier: "ผู้คลั่งศาสนาที่ถูกดูหมิ่น"
@@ -548,7 +547,7 @@ widespread_dogmatic_intolerance: "การไม่อดทนต่อคว�
 
 luddite_law_events.3.t: "ความคลั่งกลัวเทคโนโลยี"
 luddite_law_events.3.d: "สิ่งที่เริ่มต้นจากการประท้วงต่อต้านการใช้ระบบอัตโนมัติในงานบางอย่างใน[SCOPE.sBuilding('technophobic_fury_building_scope').GetName]ที่[SCOPE.sState('technophobic_fury_state_scope').GetName]ได้บานปลายกลายเป็นการจลาจลอย่างรวดเร็ว เมื่อหัวหน้าคนงานหัวรุนแรงที่ถือค้อนได้ปลดล็อกประตูโรงงาน เรื่องราวของเครื่องจักรที่พังทลายและกระดูกที่แตกหักกำลังแพร่กระจายไปทั่ว[SCOPE.GetRootScope.GetCountry.GetNameNoFlag] ทำให้การถกเถียงเรื่อง[SCOPE.sLaw('current_law_scope').GetName]เสื่อมเสีย"
-luddite_law_events.3.f: ""เมื่อใยที่เราถักทอเสร็จสมบูรณ์\nและกระสวยถูกแลกเปลี่ยนเป็นดาบ\nเราจะโยนผ้าห่อศพ\nไปทั่วทรราชที่อยู่แทบเท้าเรา\nและย้อมมันให้เข้มด้วยเลือดที่เขาหลั่งออกมา""
+luddite_law_events.3.f: ""เมื่อใยที่เราถักทอเสร็จสมบูรณ์\nและกระสวยถูกแลกเปลี่ยนเป็นดาบ\nเราจะโยนผ้าห่อศพ\nไปทั่วทรราชที่อยู่แทบเท้าเรา\nและย้อมมันให้เข้มด้วยเลือดที่เขาหลั่งออกมา"" # Song for the Luddites, Lord Byron
 luddite_law_events.3.a: "เป็นเหตุการณ์ที่โชคร้าย ในเวลาที่ไม่เหมาะสม"
 luddite_law_events.3.b: "จับกุมทั้งฝูงชนและหัวโจก พวกเขาไม่ได้เป็นตัวแทนของเรา"
 rage_against_the_machine_modifier: "ความเดือดดาลต่อต้านเครื่องจักร"
@@ -638,7 +637,7 @@ accusations_of_hysterical_mania_modifier: "ข้อกล่าวหาเร�
 
 paris_commune_pulse_events.5.t: "พลรบของข้าศึก"
 paris_commune_pulse_events.5.d: "รัฐบาลในแวร์ซายได้อนุญาตให้[SCOPE.gsInterestGroup('armed_forces_scope').GetName]พิจารณาคดีและตัดสินลงโทษชาวคอมมูนที่ถูกจับได้ภายใน 24 ชั่วโมง เพื่อเป็นการตอบโต้ คณะกรรมการกลางในปารีสได้ออกกฤษฎีกาว่าจะประหารชีวิตชายสามคนสำหรับทุกการเสียชีวิตโดยศาลทหาร"
-paris_commune_pulse_events.5.f: ""ดังนั้นพวกเราพลเมืองปารีสจึงตกอยู่ระหว่างกฎหมายที่น่าสะพรึงกลัวสองฉบับ; กฎหมายผู้ต้องสงสัยที่คอมมูนนำกลับมาใช้ และกฎหมายการประหารชีวิตอย่างรวดเร็วซึ่งสมัชชาจะอนุมัติอย่างแน่นอน\n\nพวกเขาไม่ได้ต่อสู้กันด้วยปืนใหญ่ พวกเขากำลังสังหารกันด้วยกฤษฎีกา""
+paris_commune_pulse_events.5.f: ""ดังนั้นพวกเราพลเมืองปารีสจึงตกอยู่ระหว่างกฎหมายที่น่าสะพรึงกลัวสองฉบับ; กฎหมายผู้ต้องสงสัยที่คอมมูนนำกลับมาใช้ และกฎหมายการประหารชีวิตอย่างรวดเร็วซึ่งสมัชชาจะอนุมัติอย่างแน่นอน\n\nพวกเขาไม่ได้ต่อสู้กันด้วยปืนใหญ่ พวกเขากำลังสังหารกันด้วยกฤษฎีกา"" # Emile Zola
 paris_commune_pulse_events.5.a: "ยิงเพื่อสังหาร พวกเขาคือพลรบของข้าศึก"
 paris_commune_pulse_events.5.b: "พวกเขาคือคนทรยศ ประหารชีวิตทุกคนที่ต้องสงสัย"
 paris_commune_pulse_events.5.c: "นี่แทบจะไม่ใช่การปลุกระดมด้วยซ้ำ จำคุกผู้ต้องสงสัยที่ไม่มีอาวุธ"
@@ -783,13 +782,11 @@ modifier_haitian_independence_payments_3: "การชำระค่าเอ�
 modifier_french_independence_payments_4: "การชำระค่าเอกราชให้ฝรั่งเศสจำนวนมหาศาล"
 modifier_haitian_independence_payments_4: "การชำระค่าเอกราชของเฮติจำนวนมหาศาล"
 
-notification_haiti_stops_paying_france_name: "เฮติหยุดชำระค่าปฏิกรรมสงคราม"
+notification_haiti_stops_paying_france_name: "เฮติยุติการชำระค่าปฏิกรรมสงคราม"
 notification_haiti_stops_paying_france_desc: "เฮติได้ปฏิเสธที่จะชำระเงินใด ๆ เพิ่มเติมให้กับประเทศของเรา โดยยกเลิกหนี้สินทั้งหมดที่ค้างชำระแก่เราฝ่ายเดียว\n\nข้อเรียกร้องให้มีการส่งกองทัพไปลงโทษมีอยู่ทั่วไป และตอนนี้เรามี[concept_claim|l]ในอาณานิคมเก่าของเรา"
-notification_haiti_stops_paying_france_tooltip: "#header $notification_haiti_stops_paying_france_name$#!\n$TOOLTIP_DELIMITER$\n$notification_haiti_stops_paying_france_desc$"
 
 notification_haiti_pays_off_debt_name: "เฮติชำระค่าปฏิกรรมสงครามบางส่วน"
 notification_haiti_pays_off_debt_desc: "เฮติได้ชำระค่าปฏิกรรมสงครามบางส่วนที่ค้างชำระแก่เรา โดย#italic Caisse des dépôts et consignations#! ในปารีสได้รับเงินงวดเมื่อเช้านี้"
-notification_haiti_pays_off_debt_tooltip: "#header $notification_haiti_pays_off_debt_name$#!\n$TOOLTIP_DELIMITER$\n$notification_haiti_pays_off_debt_desc$"
 
 hispaniola_events.1.t: "ปลดแอกคลังสมบัติ"
 hispaniola_events.1.d: "ฟรังก์สุดท้ายที่ค้างชำระแก่ [SCOPE.sCountry('france_scope').GetName] สำหรับการปลดปล่อยของเราได้ถูกชำระแล้ว การเฉลิมฉลองครอบคลุมไปทั่วท้องถนน"

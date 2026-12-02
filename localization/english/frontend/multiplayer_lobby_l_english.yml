@@ -1,6 +1,6 @@
-﻿l_english: 
+﻿l_english:
  MULTIPLAYER_LOBBY_CHOOSE_RANDOM_CHARACTER:0 "สุ่มประเทศ"
- MULTIPLAYER_LOBBY_PLAY_OBSERVER:1 "เล่นเป็น [Concept('concept_observer_mode','$concept_observer$')]"
+ MULTIPLAYER_LOBBY_PLAY_OBSERVER: "เล่นเป็น [Concept('concept_observer_mode','$concept_observer|q$')]"
  MULTIPLAYER_LOBBY_PLAY_RANDOM_COUNTRY:0 "เล่นเป็น [concept_country] แบบสุ่ม"
  MULTIPLAYER_LOBBY_NOT_READY:0 "#N ยังไม่ได้เลือกประเทศ#!"
  NO_COUNTRY_SELECTED:0 "ยังไม่ได้เลือก $concept_country$"

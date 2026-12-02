@@ -1,8 +1,8 @@
-﻿l_english: 
+﻿l_english:
  institution_colonial_affairs:0 "กิจการอาณานิคม"
  institution_colonial_affairs_desc:0 "หน่วยงานที่รับผิดชอบการบริหารจัดการดินแดนอาณานิคมในต่างประเทศ"
  institution_schools:0 "การศึกษา"
- institution_schools_desc:1 "ระบบโรงเรียนของชาติ ซึ่งส่งเสริมการเพิ่มพูนความรู้หนังสือของประชากร"
+ institution_schools_desc: "ระบบโรงเรียนของชาติ ซึ่งส่งเสริมการเพิ่มพูนความรู้หนังสือของประชากร"
  institution_social_security:0 "ประกันสังคม"
  institution_social_security_desc:0 "เป็นหลักประกันสำหรับผู้สูงอายุหรือผู้ทุพพลภาพ"
  institution_workplace_safety:0 "สำนักงานความปลอดภัยในสถานที่ทำงาน"

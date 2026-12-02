@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 party_pcb: "พรรคคอมมิวนิสต์แห่งบราซิล"
 
 royal_navy_loc: "ราชนาวี"
@@ -61,7 +61,7 @@ brazilian_slavery.6_tt: "เรือของเราจะไม่ถูก�
 
 golden_law_button: "ประกาศใช้กฎหมายทองคำ"
 golden_law_button_desc: "ด้วยอิทธิพลจากกระแสนิยมในระดับนานาชาติที่กว้างขึ้น สมาชิกสังคมชั้นสูงของบราซิลจำนวนมากได้โน้มเอียงไปสู่ลัทธิเลิกทาสในช่วงไม่กี่ปีที่ผ่านมา\n\nหากบราซิลพบว่าตนเองมีตัวละคร #bold นักเลิกทาส#! หรือ #bold นักมนุษยธรรม#! อยู่ใกล้กับอำนาจ หรือหาก [GetInterestGroupVariant('ig_landowners',GetPlayer).GetNameWithCountryVariant] อยู่ภายใต้การควบคุมที่เพียงพอ การยกเลิก [concept_slavery] ก็สามารถเร่งรัดได้อย่างมาก แม้จะต้องแลกมาด้วยต้นทุนก็ตาม"
-golden_law_button_tt: "ผ่านกฎหมาย [GetLawType('law_slavery_banned').GetName] ทันที โดยต้องแลกกับการทำให้ [Concept('concept_interest_group', '$concept_interest_groups$')] ที่สนับสนุนการค้าทาสโกรธเคือง"
+golden_law_button_tt: "ผ่านกฎหมาย [GetLawType('law_slavery_banned').GetName] ในทันที โดยแลกกับการสร้างความโกรธแค้นให้แก่ [Concept('concept_interest_group', '$concept_interest_groups|q$')] ฝ่ายสนับสนุนทาสทั้งหมด"
 golden_law_button_tt_2: "[concept_enactment_phase] มากกว่าหรือเท่ากับ #bold 1#!"
 outraged_over_golden_law_modifier: "โกรธเคืองเรื่องกฎหมายทองคำ"
 
@@ -113,7 +113,7 @@ brazilian_slavery.13.a: "อีกครั้งหนึ่งที่จุ�
 brazil_slaving_pariah_modifier: "วัฏจักรแอฟริกาที่ฟื้นคืน"
 
 je_matter_of_slavery: "ประเด็นเรื่องทาส"
-je_matter_of_slavery_reason:1 "สถานะของแถบ #bold ความคืบหน้า#! จะถูกกำหนดโดยเงื่อนไขต่าง ๆ ที่ส่งผล #tooltippable;tooltip:[Country.GetTooltipTag],je_brazilian_slavery_tooltip_advance ในทางบวก#! หรือ #tooltippable;tooltip:[Country.GetTooltipTag],je_brazilian_slavery_tooltip_deplete ในทางลบ#! การที่แถบ #bold ความคืบหน้า#! ไปถึง #bold 0#! จะนำไปสู่การยกเลิกการห้ามการค้าทาสอย่างเป็นทางการ ซึ่งจะ #bold ตอกย้ำ#! สถาบันนี้ในชีวิตวัฒนธรรมและการเมืองของบราซิลให้แน่นแฟ้นยิ่งขึ้น\n\n[concept_slavery] ซึ่งถูกประณามว่าเป็นมะเร็งที่คุกคามรากฐานของ [SCOPE.GetRootScope.GetCountry.GetNameNoFlag] โดยฝ่ายตรงข้าม และได้รับการยกย่องว่าเป็นสถาบันที่เป็นธรรมชาติ จำเป็น และชอบธรรมโดยผู้สนับสนุน ได้กำหนดภูมิทัศน์ทางการเมืองของ [SCOPE.GetRootScope.GetCountry.GetNameNoFormatting] มานานหลายศตวรรษ\n\n#bold การค้าทาสในแอตแลนติกใต้#!\nในขณะที่บราซิลให้คำมั่นอย่างเป็นทางการที่จะยุติ [GetLawType('law_slave_trade').GetName] ใน #bold สนธิสัญญาอังกฤษ-บราซิล ปี 1826#! แต่หลังจากนั้นก็มีมาตรการเพียงเล็กน้อยที่จะบังคับใช้การห้ามนี้ และการค้ายังคงดำเนินต่อไปอย่างมีประสิทธิภาพ\n\nตราบใดที่บราซิลยังคงรักษา [concept_law] [GetLawType('law_slave_trade').GetName] ไว้ [SCOPE.sCountry('britain_scope').GetName] อาจรู้สึกว่ามีเหตุผลอันสมควรในการขัดขวางเรือบราซิลที่บรรทุกทาสในทะเลหลวง"
+je_matter_of_slavery_reason: "หาก #bold แถบความคืบหน้า#! ลดลงถึง #bold 0#! จะนำไปสู่การยกเลิกคำสั่งห้ามค้าทาสอย่างเป็นทางการ ซึ่งจะยิ่ง #bold ฝังรากลึก#! สถาบันทาสลงในวิถีชีวิตทางวัฒนธรรมและการเมืองของบราซิล\n\n[concept_slavery] ได้กำหนดภูมิทัศน์ทางการเมืองของ [SCOPE.GetRootScope.GetCountry.GetNameNoFormatting] มาหลายศตวรรษ โดยถูกฝ่ายต่อต้านประณามว่าเป็นมะเร็งร้ายที่คุกคามรากฐานของ [SCOPE.GetRootScope.GetCountry.GetNameNoFlag] ในขณะที่ฝ่ายสนับสนุนยกย่องว่าเป็นสถาบันอันชอบธรรม จำเป็น และเป็นไปตามธรรมชาติ\n\n#bold การค้าทาสในมหาสมุทรแอตแลนติกใต้#!\nแม้บราซิลจะให้คำมั่นอย่างเป็นทางการว่าจะยุติ [GetLawType('law_slave_trade').GetName] ใน #bold สนธิสัญญาอังกฤษ-บราซิล ค.ศ. 1826#! ทว่านับแต่นั้นมาก็แทบไม่มีการดำเนินการใด ๆ เพื่อบังคับใช้คำสั่งห้ามดังกล่าวอย่างจริงจัง และการค้าทาสยังคงดำเนินต่อไปในทางปฏิบัติ\n\nตราบใดที่บราซิลยังคงรักษา [concept_law] [GetLawType('law_slave_trade').GetName] ไว้ [SCOPE.sCountry('britain_scope').GetName] ย่อมเห็นว่าตนมีความชอบธรรมในการเข้าสกัดกั้นเรือบราซิลที่บรรทุกทาสในน่านน้ำสากล"
 
 matter_of_slavery_progress_bar: "ประเด็นเรื่องทาส"
 matter_of_slavery_progress_bar_desc: "ความคืบหน้า: #v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%]#! ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|1]/360)"
@@ -122,14 +122,14 @@ slavery_progress_from_landowners_in_gov_tt: "[GetInterestGroupVariant('ig_landow
 slavery_progress_from_landowners_powerful_tt: "[concept_powerful] [GetInterestGroupVariant('ig_landowners',GetPlayer).GetNameWithCountryVariant]"
 slavery_progress_from_regency_tt: "ช่วงเวลา #bold ผู้สำเร็จราชการ#!"
 slavery_progress_from_slaver_ruler_tt: "[concept_ruler] ของ [GetInterestGroupVariant('ig_landowners',GetPlayer).GetNameWithCountryVariant] หรือ [GetIdeology('ideology_slaver').GetName]"
-slavery_progress_from_slavers_tt: "ส่วนใหญ่ของ [Concept('concept_commander','$concept_commanders$')] เป็น [GetInterestGroupVariant('ig_landowners',GetPlayer).GetNameWithCountryVariant] หรือมี [concept_ideology] [GetIdeology('ideology_slaver').GetName]"
+slavery_progress_from_slavers_tt: "[Concept('concept_commander','$concept_commanders|q$')] ส่วนใหญ่สังกัด [GetInterestGroupVariant('ig_landowners',GetPlayer).GetNameWithCountryVariant] หรือมี [concept_ideology] [GetIdeology('ideology_slaver').GetName]"
 slavery_progress_from_suppression_tt: "กำลังปราบปรามการค้าทาสอย่างแข็งขัน"
 slavery_progress_from_marginal_landowners_tt: "[concept_marginalized] [GetInterestGroupVariant('ig_landowners',GetPlayer).GetNameWithCountryVariant]"
 slavery_progress_from_intelligentsia_tt: "[GetInterestGroupVariant('ig_intelligentsia',GetPlayer).GetNameWithCountryVariant] อยู่ [concept_in_government]"
-slavery_progress_from_pro_slavery_movement_tt: "[Concept('concept_political_movement_support', '$concept_political_movement_support_short$')] ของ #b $movement_pro_slavery$#!"
+slavery_progress_from_pro_slavery_movement_tt: "[Concept('concept_political_movement_support', '$concept_political_movement_support_short|q$')] ของ #b $movement_pro_slavery$#!"
 slavery_progress_from_abolished_slave_trade_tt: "ยกเลิก [concept_law] [GetLawType('law_slave_trade').GetName]"
 slavery_progress_from_ended_regency_tt: "ช่วงเวลา #bold ผู้สำเร็จราชการ#! สิ้นสุดลง"
-slavery_progress_from_abolitionist_movement_tt: "[Concept('concept_political_movement_support', '$concept_political_movement_support_short$')] ของ #b $movement_anti_slavery$#!"
+slavery_progress_from_abolitionist_movement_tt: "[Concept('concept_political_movement_support', '$concept_political_movement_support_short|q$')] ของ #b $movement_anti_slavery$#!"
 slavery_progress_from_isabel_tt: "เจ้าหญิงอิซาเบลได้รับการยืนยันให้เป็น [concept_heir] แห่งราชบัลลังก์"
 
 je_slave_trade_suppression_button: "บังคับใช้การห้ามอย่างคัดเลือก"
@@ -155,10 +155,10 @@ je_brazilian_slavery_banned_trade: "การห้ามค้าทาสถ�
 je_slave_trade_suppression_button_tt: "แถบ #bold ความคืบหน้า#! จะ #bold เพิ่มขึ้น#! #variable 1#! ต่อเดือน"
 je_slave_trade_end_suppression_button_tt: "แถบ #bold ความคืบหน้า#! จะ #bold ลดลง#! #variable 1#! ต่อเดือน"
 
-je_brazilian_slavery_tooltip_advance: "เงื่อนไขต่อไปนี้จะทำให้แถบ #bold ความคืบหน้า#! #bold ก้าวหน้าขึ้น#! #variable 1#! ทุกเดือน:\n• [GetInterestGroupVariant('ig_landowners',GetPlayer).GetNameWithCountryVariant] อยู่ในสถานะ [concept_marginalized]\n• [GetInterestGroupVariant('ig_intelligentsia',GetPlayer).GetNameWithCountryVariant] อยู่ [concept_in_government]\n• บราซิล #bold ไม่มี#! [concept_law] [GetLawType('law_slave_trade').GetName]\n• บราซิลกำลังปราบปรามการค้าทาสอย่างแข็งขัน\n• เปดรูที่ 2 ได้รับการสวมมงกุฎเป็นจักรพรรดิ สิ้นสุดช่วงเวลาผู้สำเร็จราชการ\n• เจ้าหญิงอิซาเบลได้รับการยืนยันให้เป็น [concept_heir] แห่งราชบัลลังก์"
-
-
-je_brazilian_slavery_tooltip_deplete: "เงื่อนไขต่อไปนี้จะทำให้แถบ #bold ความคืบหน้า#! #bold ลดลง#! #variable 1#! ทุกเดือน:\n• [GetInterestGroupVariant('ig_landowners',GetPlayer).GetNameWithCountryVariant] อยู่ใน [concept_government]\n• [GetInterestGroupVariant('ig_landowners',GetPlayer).GetNameWithCountryVariant] อยู่ในสถานะ [concept_powerful]\n• ช่วงเวลาผู้สำเร็จราชการกำลังดำเนินอยู่\n• [concept_leader] ของบราซิลสังกัด [GetInterestGroupVariant('ig_landowners',GetPlayer).GetNameWithCountryVariant] หรือเป็น [GetIdeology('ideology_slaver').GetName]\n• [Concept('concept_commander','$concept_commanders$')] ส่วนใหญ่ของบราซิลสังกัด [GetInterestGroupVariant('ig_landowners',GetPlayer).GetNameWithCountryVariant] หรือมี [concept_ideology] [GetIdeology('ideology_slaver').GetName]"
+je_matter_of_slavery_advance_header: "เงื่อนไขต่อไปนี้จะทำให้ #bold แถบความคืบหน้า#! #bold ก้าวหน้า#! ขึ้น #variable 1#! หน่วยในทุกเดือน:"
+je_matter_of_slavery_deplete_header: "เงื่อนไขต่อไปนี้จะทำให้ #bold แถบความคืบหน้า#! #bold ลดลง#! #variable 1#! หน่วยในทุกเดือน:"
+je_matter_of_slavery_advance: "• [GetInterestGroupVariant('ig_landowners',GetPlayer).GetNameWithCountryVariant] อยู่ในสถานะ [concept_marginalized]\n• [GetInterestGroupVariant('ig_intelligentsia',GetPlayer).GetNameWithCountryVariant] อยู่ใน [concept_in_government]\n• บราซิล #bold มิได้#! ใช้ [concept_law] [GetLawType('law_slave_trade').GetName]\n• บราซิลกำลังปราบปรามการค้าทาสอย่างจริงจัง\n• จักรพรรดิเปดรูที่ 2 ทรงขึ้นครองราชย์เป็นการสิ้นสุดยุคผู้สำเร็จราชการแผ่นดิน\n• เจ้าหญิงอิซาเบลทรงได้รับการยืนยันเป็น [concept_heir] แห่งราชบัลลังก์"
+je_matter_of_slavery_deplete: "• [GetInterestGroupVariant('ig_landowners',GetPlayer).GetNameWithCountryVariant] อยู่ใน [concept_government]\n• [GetInterestGroupVariant('ig_landowners',GetPlayer).GetNameWithCountryVariant] มีสถานะ [concept_powerful]\n• ยุคผู้สำเร็จราชการแผ่นดินยังคงดำเนินอยู่\n• [concept_leader] ของบราซิลสังกัด [GetInterestGroupVariant('ig_landowners',GetPlayer).GetNameWithCountryVariant] หรือมีแนวคิดแบบ [GetIdeology('ideology_slaver').GetName]\n• [Concept('concept_commander','$concept_commanders|q$')] ส่วนใหญ่ของบราซิลสังกัด [GetInterestGroupVariant('ig_landowners',GetPlayer).GetNameWithCountryVariant] หรือมี [concept_ideology] แบบ [GetIdeology('ideology_slaver').GetName]"
 
 je_matter_of_slavery_tt_1: "ตัวปรับแต่งนี้จะถูกลบออกหาก [SCOPE.GetRootScope.GetCountry.GetNameNoFlag] ไม่มี [concept_law] [GetLawType('law_slave_trade').GetName] อีกต่อไป"
 je_matter_of_slavery_tt_2: "ทุก [concept_great_power] ที่มี [concept_law] [GetLawType('law_slavery_banned').GetName] จะแสดงระดับความก้าวร้าวที่สูงขึ้นต่อ [SCOPE.GetRootScope.GetCountry.GetNameNoFlag] ตราบใดที่เรายังคงรักษา [concept_law] [GetLawType('law_slave_trade').GetName] ไว้"
@@ -234,13 +234,13 @@ amazon_border_treaty_button_2_desc: "พรมแดนแอมะซอนท�
 
 je_amazonas: "การแสวงหาประโยชน์จากแอมะซอน"
 je_amazonas_reason: "ในขณะที่เราทราบถึง [SCOPE.sGoods('rubber_scope').GetName] และคุณสมบัติของมันมานานแล้ว แต่โดยปกติแล้วการใช้งานของมันมีจำกัด และด้วยเหตุนี้ความต้องการทางการค้าจึงต่ำ อย่างไรก็ตาม ด้วย #bold การปฏิวัติอุตสาหกรรม#! ที่กำลังดำเนินไปอย่างเต็มรูปแบบและการค้นพบการใช้งานใหม่ๆ สำหรับ [SCOPE.sGoods('rubber_scope').GetNameNoFormatting] ทุกสัปดาห์ การเรียกร้องให้เพิ่มการผลิตจึงพุ่งสูงขึ้น\n\nต้องมีการดำเนินการเพื่อเปลี่ยนแปลงแอมะซอนจากป่าดงดิบที่ไม่เอื้ออำนวยให้กลายเป็นดินแดนที่ได้รับการพัฒนาอย่างเข้มข้นซึ่งสามารถตอบสนองความต้องการทางการค้าได้"
-je_amazonas_tt: "[Concept('concept_state','$concept_states$')] ในแอมะซอนที่ผลิตยางพาราทั้งหมดต้องมี #bold คุณลักษณะของรัฐ#! ที่อัปเกรดเป็น #bold ป่าฝนแอมะซอนที่ถูกแสวงหาประโยชน์#!"
+je_amazonas_tt: "[Concept('concept_state','$concept_states|q$')] ในเขตแอมะซอนที่ผลิตยางพาราทั้งหมดต้องได้รับการยกระดับ #bold ลักษณะประจำรัฐ#! เป็น #bold ป่าฝนแอมะซอนที่ถูกบุกเบิก#!"
 amazon_development_cooldown_modifier: "การปราบแอมะซอน"
 
 amazonas.1.t: "การปราบแอมะซอน"
 amazonas.1.d: "ในปัจจุบัน เรามีที่ดินผืนใหญ่ในแอมะซอนอันอุดมสมบูรณ์และยังไม่ได้รับการพัฒนาอยู่ในครอบครอง ในขณะที่บางคนยกย่องความงดงามตามธรรมชาติของมัน แต่คนอื่น ๆ กลับไม่เห็นสิ่งใดนอกจากดินแดนชายขอบที่ป่าเถื่อนซึ่งเต็มไปด้วย [SCOPE.sGoods('rubber_scope').GetName]—ซึ่งกำลังเฝ้ารอการย่างกรายอันอ่อนโยนของความก้าวหน้าและเงินทุน"
 amazonas.1.f: ""จดไว้นะ: เรากำลังยืนอยู่บนขอบของสิ่งที่อาจเป็นปอดของโลกใบนี้ สิ่งมหัศจรรย์อันน่าสะพรึงกลัวที่อาจอยู่ภายในนั้นเป็นของเราที่จะได้เห็น พิชิต และปราบปราม เช่นเดียวกับที่แอฟริกามืดมิดได้ยอมจำนนต่อ-"\n\n"เอ่อ ท่านครับ ผมคิดว่าผมลืมปากกา บางทีผมอาจจะบอกให้ท่านจดเมื่อเรากลับไปที่ค่าย?"\n\n"เจ้าโง่เอ๊ย บ้าจริง ใช้ของข้าไปก่อนสิ เอาล่ะ เริ่มใหม่ตั้งแต่ต้น และอย่าขัดจังหวะ!""
-amazonas.1.a: "โชคลาภยิ้มให้ผู้กล้า..."
+amazonas.1.a: "โชคลาภยิ้มให้ผู้กล้า..." # ... and spits on the coward.
 amazonas.1.tt: "...และถ่มน้ำลายใส่คนขี้ขลาด"
 
 
@@ -248,6 +248,9 @@ amazonas.2.t: "สนธิสัญญาอายากูโช"
 amazonas.2.d: "หลังจากการพิจารณาอย่างเข้มข้น ข้อตกลงได้บรรลุผลระหว่างคณะผู้แทน [SCOPE.GetRootScope.GetCountry.GetAdjectiveNoFlag] และ [SCOPE.sCountry('bolivia_border_treaty_country_scope').GetAdjective] โดยมีการกำหนดเส้นแบ่งเขตแดนระหว่างสองชาติของเราใน [SCOPE.sState('amazonas_state_scope').GetName] และส่งผลให้ที่ดินผืนใหญ่ถูกยกให้แก่ [SCOPE.GetRootScope.GetCountry.GetNameNoFlag]"
 amazonas.2.f: "และด้วยการตวัดปากกาครั้งสุดท้าย สนธิสัญญาก็มีผลผูกพันและแน่วแน่ แผนที่ใหม่ถูกสั่งทำเร็วเท่าที่รัฐบาล [SCOPE.GetRootScope.GetCountry.GetAdjectiveNoFormatting] และ [SCOPE.sCountry('bolivia_border_treaty_country_scope').GetAdjectiveNoFormatting] จะสามารถตะโกนสั่งได้ พรมแดนใหม่ถูกสร้างขึ้นตามแนวลุ่มน้ำแอมะซอน\n\nแน่นอนว่า ในขณะที่พวกเขาเห็นด้วยในทางทฤษฎี แต่ไม่มีใครรู้แน่ชัดว่า #italic ที่ไหน#! คือจุดเริ่มต้นของลุ่มน้ำแอมะซอน นั่นเป็นเรื่องที่เทศบาลต้องตัดสินใจ แน่นอนว่าสามัญสำนึกจะมีชัยในข้อพิพาทของพวกเขา"
 amazonas.2.a: "ในนามของพระตรีเอกภาพ ลงนาม"
+treaty_of_ayacucho_tt: "[SCOPE.sCountry('bolivia_border_treaty_country_scope').GetName] จะยก [concept_state] [SCOPE.sState('ceded_amazonas_scope').GetName] ให้แก่ [ROOT.GetCountry.GetName]"
+treaty_of_ayacucho_mato_grosso_tt: "[SCOPE.sCountry('bolivia_border_treaty_country_scope').GetName] จะยก [Concept('concept_state', '$concept_states|q$')] [SCOPE.sState('ceded_amazonas_scope').GetName] และ [SCOPE.sState('ceded_mato_grosso_scope').GetName] ให้แก่ [ROOT.GetCountry.GetName]"
+treaty_of_ayacucho_indemnity_tt: "[ROOT.GetCountry.GetName] จะชำระค่าชดเชย @money!#v 1,000#! ต่อสัปดาห์เป็นเวลา #v 5 ปี#! ให้แก่ [SCOPE.sCountry('bolivia_border_treaty_country_scope').GetName]"
 amazonic_indemnities_brazil_1: "การชำระค่าปฏิกรรมสงครามตามสนธิสัญญาอายากูโช"
 amazonic_indemnities_recipient_1: "การชำระค่าปฏิกรรมสงครามตามสนธิสัญญาอายากูโช"
 
@@ -255,6 +258,8 @@ amazonas.3.t: "สนธิสัญญาโบโกตา"
 amazonas.3.d: "หลังจากการพิจารณาอย่างเข้มข้น ข้อตกลงได้บรรลุผลระหว่างคณะผู้แทน [SCOPE.GetRootScope.GetCountry.GetAdjectiveNoFlag] และ [SCOPE.sCountry('colombia_border_treaty_country_scope').GetAdjective] โดยมีการกำหนดเส้นแบ่งเขตแดนระหว่างสองชาติของเราใน [SCOPE.sState('amazonas_state_scope').GetName] และส่งผลให้ที่ดินผืนใหญ่ถูกยกให้แก่ [SCOPE.GetRootScope.GetCountry.GetNameNoFlag]"
 amazonas.3.f: ""ทางใต้ของตาบาติงกาและข้ามแม่น้ำจาวารี ทางเหนือของที่นั่นคือจุดบรรจบของแม่น้ำอาปาโปริสและจาปูรา ท่านจะพบว่ามันเป็นข้อตกลงที่ยุติธรรม ท่านทูต"\n\n"แล้วเมืองที่อยู่ติดชายแดนล่ะ? แน่นอนว่าท่านไม่ได้อ้างว่าจะพูดแทนสองประเทศตอนนี้ใช่ไหม? เป็นหายนะที่ไม่มีใครต้องการเลยนะ ข้าว่า"\n\n"แน่นอน! ข้าไม่เคยฝันที่จะพูดแทนผู้อื่น แต่บางทีนั่นอาจเป็นก้าวต่อไปที่ฉลาดที่สุดของท่าน ไม่ใช่หรือ?""
 amazonas.3.a: "ในนามของพระตรีเอกภาพ ลงนาม"
+treaty_of_bogota_tt: "[SCOPE.sCountry('colombia_border_treaty_country_scope').GetName] จะยก [concept_state] [SCOPE.sState('ceded_amazonas_scope').GetName] ให้แก่ [ROOT.GetCountry.GetName]"
+treaty_of_bogota_indemnity_tt: "[ROOT.GetCountry.GetName] จะชำระค่าชดเชย @money!#v 1,000#! ต่อสัปดาห์เป็นเวลา #v 5 ปี#! ให้แก่ [SCOPE.sCountry('colombia_border_treaty_country_scope').GetName]"
 amazonic_indemnities_brazil_2: "การชำระค่าปฏิกรรมสงครามตามสนธิสัญญาโบโกตา"
 amazonic_indemnities_recipient_2: "การชำระค่าปฏิกรรมสงครามตามสนธิสัญญาโบโกตา"
 
@@ -270,7 +275,7 @@ rubber_baron_palaces_modifier: "วังของเจ้าพ่อยาง
 amazonas.5.t: "มาเนาส์ ปารีสแห่งเขตร้อน"
 amazonas.5.d: "เมือง [SCOPE.sState('amazonas_state_scope').GetCityHubName] ซึ่งเต็มไปด้วยเจ้าพ่อยางพาราที่ร่ำรวยอย่างมหาศาล ในใจกลางป่าดงดิบที่เคยไม่เอื้ออำนวย ได้กลายเป็นเมืองที่ยิ่งใหญ่และหรูหราไม่แพ้เมืองใดในยุโรป ผลงานอันทรงเกียรติใหม่ๆ เกิดขึ้นทุกสัปดาห์"
 amazonas.5.f: "ใน [SCOPE.sState('amazonas_state_scope').GetCityHubName] มีความหรูหราทุกอย่าง เจ้าพ่อยางพาราเป็นพวกชอบแข่งขัน และแฟชั่นหรือความนิยมใหม่ๆ ใดๆ ก็ตามจะกลายเป็นการแข่งขันความฟุ่มเฟือย เมื่อเดินตามท้องถนน เราแทบจะจินตนาการได้ว่าอยู่ในปารีส ยกเว้นความร้อน"
-amazonas.5.a: ""ฉันมีความฝันอยู่อย่างหนึ่ง: โรงละครโอเปร่า โอเปร่าผู้ยิ่งใหญ่ในป่าดงดิบ!"" # Kinski เจ้าเก่า
+amazonas.5.a: ""ฉันมีความฝันอยู่อย่างหนึ่ง: โรงละครโอเปร่า โอเปร่าผู้ยิ่งใหญ่ในป่าดงดิบ!"" # Good old Kinski
 amazonas.5.b: "ปารีสเขตร้อนจะเป็นอย่างไรหากไม่มีแสงไฟ?"
 amazonic_city_of_lights_modifier: "เมืองแห่งแสงไฟเขตร้อน"
 
@@ -335,7 +340,7 @@ good_health_prg_button_desc: "เป็นเวลาหลายศตวร�
 army_git_good_button: "ปฏิรูปกองทัพปารากวัย"
 army_git_good_button_desc: "เราพบว่าตนเองถูกล้อมรอบทุกด้านด้วยศัตรูที่อาจเกิดขึ้น ซึ่งมีประชากรทั้งหมดมากกว่าเราหลายเท่า หากปารากวัยจะปกป้องเอกราชและผลประโยชน์ของตน จะต้องใช้มาตรการที่รุนแรงเพื่อขยายและปรับปรุงกองทัพให้ทันสมัย"
 
-je_expanding_paraguay: "หากปรารถนาสันติภาพ จงเตรียมทำสงคราม"
+je_expanding_paraguay: "หากปรารถนาสันติภาพ จงเตรียมทำสงคราม" 
 je_expanding_paraguay_reason: ""หากท่านต้องการสันติภาพ จงทำสงคราม"\n\nอาจเป็นความขัดแย้งสำหรับบางคน แต่สำหรับ [SCOPE.GetRootScope.GetCountry.GetRuler.GetPrimaryRoleTitle] [SCOPE.GetRootScope.GetCountry.GetRuler.GetLastName] มันคือข้อเท็จจริง รอบตัวเรา เพื่อนบ้านของเรากำลังวางแผนและวางอุบาย วางแผนที่จะแย่งชิงการควบคุมดินแดนอันศักดิ์สิทธิ์ของเราไปจากเรา\nดังนั้น เราควรรออย่างนอบน้อมให้ศัตรูเริ่มเคลื่อนไหวก่อนหรือ? หรือสวดอ้อนวอนต่อผู้ทรงอำนาจสูงสุดว่าพวกเขาจะไม่ทำเช่นนั้น?\n\nไม่ เหมือนกับบรรพบุรุษของเราก่อนหน้านี้ เราต้องสร้างโชคชะตาของเราเอง หากสงครามต้องมาถึง [SCOPE.GetRootScope.GetCountry.GetNameNoFlag] ก็ขอให้มันมาตามเงื่อนไขของเรา"
 
 choose_one_of_tt: "เลือก #bold หนึ่ง#! ในรางวัลต่อไปนี้:"
@@ -346,7 +351,7 @@ paraguay.1.f: ""แค่นั้นเหรอ? ไอ้ซากประ�
 paraguay.1.a: "กองทหารรักษาการณ์ [SCOPE.GetRootScope.GetCountry.GetCapital.GetCityHubName] รักษาเมืองไว้เพื่อ [SCOPE.sCharacter('carlos_antonio_lopez_scope').GetFullName]"
 paraguay.1.b: "ซีญอร์ [SCOPE.sCharacter('go_policarp_go_scope').GetLastName] เลขานุการที่ไม่เป็นที่รักของฟรันเซีย ยึดอำนาจไว้"
 paraguay.1.tt_1: "โดยการเข้าข้างฝ่ายปฏิรูป [concept_ideology] [SCOPE.sCharacter('go_policarp_go_scope').GetIdeology.GetName] จะจางหายไปจากการเมือง [SCOPE.GetRootScope.GetCountry.GetAdjectiveNoFormatting] ตลอดไป"
-paraguay.1.tt_2: "โดยการสืบทอดมรดกของ ดร. ฟรันเซีย คุณจะถูกตัดออกจาก [Concept('concept_journal_entry','$concept_journal_entries$')] #bold การปฏิรูป#! และ #bold การขยาย#! ที่ทรงพลังของ [SCOPE.GetRootScope.GetCountry.GetNameNoFormatting]"
+paraguay.1.tt_2: "การสืบสานมรดกของ ดร. ฟรานเซีย จะทำให้ท่านไม่สามารถเข้าถึง [Concept('concept_journal_entry','$concept_journal_entries|q$')] ด้าน #bold การพัฒนาสู่ความทันสมัย#! และ #bold การขยายดินแดน#! อันทรงพลังของ [SCOPE.GetRootScope.GetCountry.GetNameNoFormatting] ได้"
 
 paraguay.2.t: "นโปเลียนแห่งอเมริกา"
 paraguay.2.d_1: "[SCOPE.sCharacter('francisco_solano_lopez_scope').GetFullName] บุตรชายของ [SCOPE.sCharacter('carlos_antonio_lopez_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('carlos_antonio_lopez_scope').GetLastName] ได้ไต่เต้าอย่างรวดเร็วในกองทัพ [SCOPE.GetRootScope.GetCountry.GetAdjectiveNoFlag] ซึ่งส่วนใหญ่ต้องขอบคุณอิทธิพลของบิดาของเขา นายพลหนุ่มผู้ทะเยอทะยานจนเกินเหตุ จะไม่หยุดยั้งที่จะผลักดันอุดมการณ์ของปารากวัย ไม่ว่าจะต้องแลกมาด้วยราคาเท่าใดก็ตาม"
@@ -371,7 +376,7 @@ ybycui_steelworks: "โรงงานเหล็กกล้าเอลโร
 
 paraguay.4.t: "เซวัสโตปอลแห่งอเมริกาใต้"
 paraguay.4.d: "ป้อมปราการอันน่าเกรงขามแห่งอูไมต้าซึ่งตั้งอยู่ ณ โค้งหักศอกในแม่น้ำปารากวัย ได้รับการสถาปนาให้เป็นกุญแจสำคัญที่ได้รับการป้องกันอย่างดีสู่ [SCOPE.GetRootScope.GetCountry.GetCapital.GetCityHubName] และแม่น้ำตอนบน"
-paraguay.4.f: ""ช่องเปิดที่น่ากลัวสิบหกช่องชี้ความมืดมนของมัน และสิ่งอื่นๆ ที่อาจมีอยู่มายังเรา และเหมือนกับดวงตาของรูปปั้นในภาพ ดูเหมือนจะตามการเคลื่อนไหวของเรือ ... ช่องเปิดเหล่านี้คือช่องของป้อมปืนใหญ่ที่สร้างด้วยอิฐ แต่ลึกมาก และได้รับการป้องกันโดยป้อมปืนใหญ่ที่น่าเกรงขามอย่างยิ่งซึ่งมีปืนใหญ่ขนาดแปดนิ้วสิบหกกระบอก"" # สมาชิกลูกเรือของ USS Fulton, 1859
+paraguay.4.f: ""ช่องเปิดที่น่ากลัวสิบหกช่องชี้ความมืดมนของมัน และสิ่งอื่นๆ ที่อาจมีอยู่มายังเรา และเหมือนกับดวงตาของรูปปั้นในภาพ ดูเหมือนจะตามการเคลื่อนไหวของเรือ ... ช่องเปิดเหล่านี้คือช่องของป้อมปืนใหญ่ที่สร้างด้วยอิฐ แต่ลึกมาก และได้รับการป้องกันโดยป้อมปืนใหญ่ที่น่าเกรงขามอย่างยิ่งซึ่งมีปืนใหญ่ขนาดแปดนิ้วสิบหกกระบอก"" # Crewmember of USS Fulton, 1859
 paraguay.4.a: "¡No pasarán!"
 
 paraguay.5.t: "สิ่งที่แพทย์สั่ง"
@@ -433,9 +438,9 @@ paraguay.12.a: "¡Adelante!"
 war_fervor_modifier: "ความคลั่งไคล้สงคราม"
 
 gov_francocracia: "เผด็จการตลอดชีพ"
-gov_francocracia_desc: "นี่คือ [concept_government_type] ที่ปกครองโดย [Concept('concept_ruler','$RULER_TITLE_PERPETUAL_DICTATOR$')]\n\n$TRANSFER_OF_POWER_NAME_DESC$"
+gov_francocracia_desc: "นี่คือ [concept_government_type] ที่ปกครองโดย [Concept('concept_ruler','$RULER_TITLE_PERPETUAL_DICTATOR|q$')]\n\n$TRANSFER_OF_POWER_NAME_DESC$"
 gov_francocracia_presidential: "เผด็จการตลอดชีพ"
-gov_francocracia_presidential_desc: "นี่คือ [concept_government_type] ที่ปกครองโดย [Concept('concept_ruler','$RULER_TITLE_PERPETUAL_DICTATOR$')]\n\n$TRANSFER_OF_POWER_NAME_DESC$"
+gov_francocracia_presidential_desc: "นี่คือ [concept_government_type] ที่ปกครองโดย [Concept('concept_ruler','$RULER_TITLE_PERPETUAL_DICTATOR|q$')]\n\n$TRANSFER_OF_POWER_NAME_DESC$"
 RULER_TITLE_PERPETUAL_DICTATOR: "เผด็จการตลอดชีพ"
 
 RULER_TITLE_SECRETARY: "เลขานุการ-ผู้ช่วยส่วนตัว"

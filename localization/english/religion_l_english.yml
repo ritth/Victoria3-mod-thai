@@ -1,8 +1,8 @@
-﻿l_english: 
+﻿l_english:
  catholic:0 "คาทอลิก"
  protestant:0 "โปรเตสแตนต์"
  orthodox:0 "ออร์โธดอกซ์"
- oriental_orthodox:1 "ออเรียนทัลออร์โธดอกซ์"
+ oriental_orthodox: "ออเรียนทัลออร์โธดอกซ์"
  sunni:0 "สุหนี่"
  shiite:0 "ชีอะฮ์"
  jewish:0 "ยิว"

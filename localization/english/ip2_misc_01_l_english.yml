@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
   british_dictates.1.t: "คำสั่งของ[SCOPE.sCountry('overlord_scope').GetAdjectiveNoFormatting]"
   british_dictates.1.d: "[SCOPE.GetRootScope.GetCountry.GetCustom('india_governing_body')] ใน [SCOPE.sCountry('overlord_scope').GetCapital.GetCityHubName] ได้ออกคำสั่งให้เราเพิ่มจำนวน [SCOPE.GetRootScope.GetCountry.GetCustom('eic_plantation_type')] ใน [ROOT.GetCountry.GetName]"
   british_dictates.1.f: "สำหรับสายตาของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetLastNameNoFormatting] โดยเฉพาะ,\n\nข้าพเจ้าได้รับเกียรติให้เรียนท่านเพื่อทราบ สำหรับข้อมูลของท่านผู้ทรงเกียรติ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ว่า ภายหลังจากการหารือกับ [SCOPE.GetRootScope.GetCountry.GetCustom('india_oversight_board')] ทาง [SCOPE.GetRootScope.GetCountry.GetCustom('india_governing_body')] ได้ออกประมวลคำสั่งดังต่อไปนี้เพื่อชี้แจงลำดับความสำคัญในปัจจุบันของตนในอินเดียให้ชัดเจน โปรดศึกษาคำสั่งที่แนบมาด้วยสำหรับข้อมูลเพิ่มเติมในเรื่องนี้\n\nลงนาม,\n[SCOPE.sCharacter('board_of_control_character').GetFullNameNoFormatting]\n[SCOPE.GetRootScope.GetCountry.GetCustom('india_oversight_board')]"
@@ -24,17 +24,21 @@
   # Uses option text from british_dictates.1
 
   je_british_dictate_plantations: "คำสั่งของ[SCOPE.sCountry('overlord_scope').GetAdjectiveNoFormatting]: การผลิตทางการเกษตร"
+  je_british_dictate_plantations_concluded: "คำสั่งจากผู้ปกครอง: การผลิตทางการเกษตร"
   je_british_dictate_plantations_reason: "#b [SCOPE.GetRootScope.GetCountry.GetCustom('india_governing_body')]#! ใน [SCOPE.sCountry('overlord_scope').GetCapital.GetCityHubName] ออกคำสั่งเกี่ยวกับทิศทางการดำเนินงานของเราในอินเดียเป็นประจำ เพื่อปฏิบัติตามคำสั่งปัจจุบันของพวกเขา เราต้องมุ่งเน้นความพยายามของเราไปที่การก่อสร้าง [SCOPE.GetRootScope.GetCountry.GetCustom('eic_plantation_type')] เพิ่มเติม"
   je_british_dictate_plantations_goal: "เพิ่มจำนวน [SCOPE.GetRootScope.GetCountry.GetCustom('eic_plantation_type')] ใน [ROOT.GetCountry.GetName] ขึ้น [Country.MakeScope.Var('count_relevant_plantations_increase_percent').GetValue|1V%]"
 
   je_british_dictate_military: "คำสั่งของ[SCOPE.sCountry('overlord_scope').GetAdjectiveNoFormatting]: การขยายกองทัพ"
+  je_british_dictate_military_concluded: "คำสั่งจากผู้ปกครอง: การขยายแสนยานุภาพทางทหาร"
   je_british_dictate_military_reason: "#b [SCOPE.GetRootScope.GetCountry.GetCustom('india_governing_body')]#! ใน [SCOPE.sCountry('overlord_scope').GetCapital.GetCityHubName] ออกคำสั่งเกี่ยวกับทิศทางการดำเนินงานของเราในอินเดียเป็นประจำ เพื่อปฏิบัติตามคำสั่งปัจจุบันของพวกเขา เราต้องมุ่งเน้นความพยายามของเราไปที่การปรับปรุงขนาดและคุณภาพของกองทัพของเรา"
   je_british_dictate_military_goal: "เพิ่ม [concept_power_projection] ของกองทัพขึ้น #v 25%#! โดยการปรับปรุงหน่วยรบปัจจุบันหรือสร้างหน่วยใหม่"
 
   je_british_dictate_law: "คำสั่งของ[SCOPE.sCountry('overlord_scope').GetAdjectiveNoFormatting]: การประกาศใช้กฎหมาย"
+  je_british_dictate_law_concluded: "คำสั่งจากผู้ปกครอง: การตรากฎหมาย"
   je_british_dictate_law_reason: "#b [SCOPE.GetRootScope.GetCountry.GetCustom('india_governing_body')]#! ใน [SCOPE.sCountry('overlord_scope').GetCapital.GetCityHubName] ออกคำสั่งเกี่ยวกับทิศทางการดำเนินงานของเราในอินเดียเป็นประจำ เพื่อปฏิบัติตามคำสั่งปัจจุบันของพวกเขา เราต้องมุ่งเน้นความพยายามของเราไปที่การประกาศใช้ [SCOPE.sLaw('foreign_imposition_law').GetName]"
 
   je_british_dictate_universities: "คำสั่งของ[SCOPE.sCountry('overlord_scope').GetAdjectiveNoFormatting]: อุดมศึกษา"
+  je_british_dictate_universities_concluded: "คำสั่งจากผู้ปกครอง: การอุดมศึกษา"
   je_british_dictate_universities_reason: "#b [SCOPE.GetRootScope.GetCountry.GetCustom('india_governing_body')]#! ใน [SCOPE.sCountry('overlord_scope').GetCapital.GetCityHubName] ออกคำสั่งเกี่ยวกับทิศทางการดำเนินงานของเราในอินเดียเป็นประจำ เพื่อปฏิบัติตามคำสั่งปัจจุบันของพวกเขา เราต้องมุ่งเน้นความพยายามของเราไปที่การขยายระบบ [GetBuildingType('building_university').GetName] ในแต่ละเมืองเขตปกครองของเรา"
 
   no_overlord_dictate_tt: "ไม่มี #v คำสั่งของเจ้าเหนือหัว#! ที่ใช้งานอยู่ [concept_journal_entry]"
@@ -93,10 +97,10 @@
   upset_every_princely_state_tt: "[concept_liberty_desire] ของทุก [concept_princely_state] จะเพิ่มขึ้น #r [SCOPE.ScriptValue('annex_subject_intermediate_desire_change')]#! และ [concept_relations] จะเสื่อมลง #r [SCOPE.ScriptValue('basic_princely_state_relations_change')]#!"
   upset_every_princely_state_relations_tt: "[concept_relations] กับทุก [concept_princely_state] จะเสื่อมลง #negative_value [SCOPE.ScriptValue('basic_princely_state_relations_change')]#!"
   upset_every_princely_state_variable_liberty_desire_tt: "[concept_liberty_desire] ของทุก [concept_princely_state] จะเพิ่มขึ้น #negative_value [SCOPE.ScriptValue('variable_princely_state_liberty_desire_change')]#! เนื่องจาก:#indent_newline:3 \n[SCOPE.GetScriptValueDesc('variable_princely_state_liberty_desire_change')]#!"
-  DOCTRINE_OF_LAPSE_PRESTIGE: "[concept_prestige] ของ [SCOPE.sC('target_country').GetName]"
+  DOCTRINE_OF_LAPSE_PRESTIGE: "[concept_prestige] ของ [SCOPE.sC('target_country').GetName] เมื่อเทียบกับ [SCOPE.sC('annexing_overlord').GetName]"
   DOCTRINE_OF_LAPSE_NO_MALE_RULER: "[SCOPE.sC('target_country').GetName] ไม่มี [concept_ruler] ชาย"
   DOCTRINE_OF_LAPSE_OLD_WITH_NO_MALE_HEIR: "[SCOPE.sC('target_country').GetRuler.GetFullName] อายุมากกว่า #v [GetDefine('NCharacters','OLD_AGE')]#! ปี และไม่มี [concept_heir] ชาย"
-  DOCTRINE_OF_LAPSE_RADICALS: "[SCOPE.sC('target_country').GetName] มี [Concept('concept_radical','$concept_radicals$')] #negative_value [Nbsp][SCOPE.sC('target_country').GetNumRadicals|D]#! คน"
+  DOCTRINE_OF_LAPSE_RADICALS: "[SCOPE.sC('target_country').GetName] มี [Concept('concept_radical','$concept_radicals|q$')] #negative_value [Nbsp][SCOPE.sC('target_country').GetNumRadicals|D]#!"
 
   # Misc. Events
   modifier_empress_of_india: "จักรพรรดินีแห่งอินเดีย"
@@ -116,7 +120,7 @@
   modifier_phool_walon_ki_sair: "เทศกาล Phool Walon Ki Sair"
   modifier_consolidated_indian_armies: "ยุบเลิกกองทัพเขตปกครอง"
   modifier_encouraged_indian_military_participation: "ส่งเสริมการมีส่วนร่วมทางทหารของชาวอินเดีย"
-  modifier_childrens_protest_marches: "การเดินขบวนประท้วงของเด็ก"
+  modifier_childrens_protest_marches: "การเดินขบวนประท้วงของเด็ก" 
   modifier_london_theosophical_society: "สมาคมเทวปรัชญาแห่งลอนดอน"
   modifier_bic_missionary_works: "งานเผยแผ่ศาสนา"
   modifier_indian_independence_request: "คำขอร้องอันนอบน้อมหนึ่งประการ"
@@ -200,7 +204,7 @@
 
   india_events.10.t: "กลุ่มมิตรโดห์นาวูร์"
   india_events.10.d: "[SCOPE.sCharacter('carmichael_scope').GetFullName] มิชชันนารีคริสเตียนที่ทำงานใน [SCOPE.sState('dohnavur_state').GetName] ได้กลายเป็นที่รู้จักกันดีในภูมิภาคจากการให้ที่พักพิงแก่เด็กที่ถูกบังคับให้ค้าประเวณี เธอได้ก่อตั้งคณะศาสนกิจเพื่อสานต่องานของเธอ"
-  india_events.10.f: ""เรามักถูกขอให้เล่าเรื่องราวของผู้เปลี่ยนศาสนา และแน่นอนว่าเรื่องราวเหล่านั้นน่าตื่นเต้น เพราะบางครั้งหนทางรอดที่พระเจ้าทรงเปิดนั้น ก็เหมือนกับการหนีออกจากคุกของเปโตร เป็นเรื่องมหัศจรรย์ และความจริงก็แปลกกว่านิยาย และน่าสนใจกว่ามาก แต่พวกเราที่ทำงานในถ้ำของพญามาร และรู้ว่ามันต่อสู้เพื่อเอาเหยื่อของมันกลับคืนมาอย่างไร แม้หลังจากที่เหยื่อหนีรอดไปแล้ว เราก็กลัวที่จะเล่าเรื่องราวเหล่านี้มากเกินไป และรู้สึกว่าความเงียบนั้นปลอดภัยที่สุด และแปลกที่บางคนอาจจะมองว่า ในปัจจุบันนั้นเป็นการถวายเกียรติแด่พระเจ้ามากที่สุด"" #- เอมี่ คาร์ไมเคิล, สิ่งที่เป็นอยู่
+  india_events.10.f: ""เรามักถูกขอให้เล่าเรื่องราวของผู้เปลี่ยนศาสนา และแน่นอนว่าเรื่องราวเหล่านั้นน่าตื่นเต้น เพราะบางครั้งหนทางรอดที่พระเจ้าทรงเปิดนั้น ก็เหมือนกับการหนีออกจากคุกของเปโตร เป็นเรื่องมหัศจรรย์ และความจริงก็แปลกกว่านิยาย และน่าสนใจกว่ามาก แต่พวกเราที่ทำงานในถ้ำของพญามาร และรู้ว่ามันต่อสู้เพื่อเอาเหยื่อของมันกลับคืนมาอย่างไร แม้หลังจากที่เหยื่อหนีรอดไปแล้ว เราก็กลัวที่จะเล่าเรื่องราวเหล่านี้มากเกินไป และรู้สึกว่าความเงียบนั้นปลอดภัยที่สุด และแปลกที่บางคนอาจจะมองว่า ในปัจจุบันนั้นเป็นการถวายเกียรติแด่พระเจ้ามากที่สุด"" #- Amy Carmichael, Things As They Are
   india_events.10.a: "เจตนารมณ์ของเธอสมควรได้รับการบริจาคอย่างเป็นทางการ"
   india_events.10.b: "เราไม่สามารถถูกมองว่าสนับสนุนมิชชันนารีได้"
 
@@ -212,7 +216,7 @@
 
   india_events.12.t: "ผ่านพายุสู่ความสงบ"
   india_events.12.d: "[SCOPE.sCharacter('besant_scope').GetFullName] อดีตนักเคลื่อนไหวสังคมนิยมที่ผันตัวมาเป็นนักเทวปรัชญา ได้ประกาศความตั้งใจที่จะเดินทางออกจาก [ROOT.GetCountry.GetCapital.GetCityHubName] ไปยังอินเดีย ในไม่ช้าเธอจะเข้าร่วมกับเพื่อนร่วมงานนักเทวปรัชญาที่สำนักงานใหญ่ของพวกเขาใน [SCOPE.sState('madras_state').GetName]"
-  india_events.12.f: ""ความจำเป็นอันยิ่งยวดบังคับให้ข้าพเจ้าต้องพูดความจริงตามที่ข้าพเจ้าเห็น ไม่ว่าคำพูดนั้นจะน่าพอใจหรือไม่พอใจก็ตาม ไม่ว่าจะนำมาซึ่งคำสรรเสริญหรือคำตำหนิก็ตาม ความภักดีต่อสัจธรรมนั้น ข้าพเจ้าต้องรักษาไว้ให้ปราศจากมลทิน ไม่ว่ามิตรภาพใดจะล้มเหลวหรือความผูกพันของมนุษย์จะแตกสลาย เธออาจนำข้าพเจ้าไปสู่ถิ่นทุรกันดาร แต่ข้าพเจ้าก็ต้องตามเธอไป เธออาจพรากความรักทั้งหมดไปจากข้าพเจ้า แต่ข้าพเจ้าก็ต้องไล่ตามเธอ แม้เธอจะสังหารข้าพเจ้า แต่ข้าพเจ้าก็จะวางใจในเธอ และข้าพเจ้าไม่ขอคำจารึกใดบนหลุมศพของข้าพเจ้านอกเสียจาก:\n\n'เธอพยายามที่จะทำตามสัจธรรม'"" #- อัตชีวประวัติของแอนนี เบซานต์
+  india_events.12.f: ""ความจำเป็นอันยิ่งยวดบังคับให้ข้าพเจ้าต้องพูดความจริงตามที่ข้าพเจ้าเห็น ไม่ว่าคำพูดนั้นจะน่าพอใจหรือไม่พอใจก็ตาม ไม่ว่าจะนำมาซึ่งคำสรรเสริญหรือคำตำหนิก็ตาม ความภักดีต่อสัจธรรมนั้น ข้าพเจ้าต้องรักษาไว้ให้ปราศจากมลทิน ไม่ว่ามิตรภาพใดจะล้มเหลวหรือความผูกพันของมนุษย์จะแตกสลาย เธออาจนำข้าพเจ้าไปสู่ถิ่นทุรกันดาร แต่ข้าพเจ้าก็ต้องตามเธอไป เธออาจพรากความรักทั้งหมดไปจากข้าพเจ้า แต่ข้าพเจ้าก็ต้องไล่ตามเธอ แม้เธอจะสังหารข้าพเจ้า แต่ข้าพเจ้าก็จะวางใจในเธอ และข้าพเจ้าไม่ขอคำจารึกใดบนหลุมศพของข้าพเจ้านอกเสียจาก:\n\n'เธอพยายามที่จะทำตามสัจธรรม'"" #- Annie Besant's Autobiography
   india_events.12.a: "ขอให้เธอเดินทางโดยสวัสดิภาพ"
   india_events.12.b: "สมาคมต้องการเธอที่ [ROOT.GetCountry.GetCapital.GetCityHubName]"
 
@@ -227,19 +231,19 @@
 
   india_events.14.t: "คณะดาราแห่งบูรพาทิศ"
   india_events.14.d: "สมาคมเทวปรัชญาได้ก่อตั้งองค์กรที่อุทิศตนเพื่อเตรียมโลกให้พร้อมสำหรับการมาถึงของพระศรีอาริยเมตไตรย [SCOPE.sCharacter('krishnamurti_scope').GetFullName] ซึ่งเชื่อกันว่าเป็นร่างทรงในอนาคตของสิ่งมีชีวิตนี้ ได้รับการแต่งตั้งให้เป็นหัวหน้าองค์กร"
-  india_events.14.f: "#bold คำประกาศหลักการ#!\n\n1. เราเชื่อว่าพระบรมศาสดาผู้ยิ่งใหญ่จะปรากฏขึ้นในโลกในไม่ช้า และเราปรารถนาที่จะดำเนินชีวิตในบัดนี้เพื่อที่เราจะคู่ควรที่จะรู้จักพระองค์เมื่อพระองค์เสด็จมา\n\n2. ดังนั้น เราจะพยายามระลึกถึงพระองค์อยู่เสมอ และกระทำในพระนามของพระองค์ และด้วยเหตุนี้จึงจะทำงานทั้งหมดที่มาถึงเราในอาชีพประจำวันของเราให้ดีที่สุด\n\n3. เท่าที่หน้าที่ปกติของเราจะเอื้ออำนวย เราจะพยายามอุทิศเวลาส่วนหนึ่งในแต่ละวันให้กับงานที่แน่นอนซึ่งอาจช่วยเตรียมการสำหรับการเสด็จมาของพระองค์" #- หลักการของคณะดาราแห่งบูรพาทิศ
+  india_events.14.f: "#bold คำประกาศหลักการ#!\n\n1. เราเชื่อว่าพระบรมศาสดาผู้ยิ่งใหญ่จะปรากฏขึ้นในโลกในไม่ช้า และเราปรารถนาที่จะดำเนินชีวิตในบัดนี้เพื่อที่เราจะคู่ควรที่จะรู้จักพระองค์เมื่อพระองค์เสด็จมา\n\n2. ดังนั้น เราจะพยายามระลึกถึงพระองค์อยู่เสมอ และกระทำในพระนามของพระองค์ และด้วยเหตุนี้จึงจะทำงานทั้งหมดที่มาถึงเราในอาชีพประจำวันของเราให้ดีที่สุด\n\n3. เท่าที่หน้าที่ปกติของเราจะเอื้ออำนวย เราจะพยายามอุทิศเวลาส่วนหนึ่งในแต่ละวันให้กับงานที่แน่นอนซึ่งอาจช่วยเตรียมการสำหรับการเสด็จมาของพระองค์" #- Principles of the Order of the Star in the East
   india_events.14.a: "หนทางที่จะสร้างแรงบันดาลใจให้แก่โลก"
   india_events.14.b: "คณะที่จะทำให้วาระทางโลกของเราเป็นจริง"
 
   india_events.15.t: "แรงบันดาลใจจากสวรรค์"
   india_events.15.d: "ขณะที่ปลีกวิเวกใน [SCOPE.sState('california_state').GetName] [SCOPE.sCharacter('krishnamurti_scope').GetFullName] ได้รับผลกระทบจากอาการทางกายภาพที่แปลกประหลาดและความรู้สึก "แปลกแยก" อย่างรุนแรง [SCOPE.sCharacter('krishnamurti_scope').GetSheHe|U]และผู้ดูแลจากสมาคมเทวปรัชญาของ[SCOPE.sCharacter('krishnamurti_scope').GetHerHis]เชื่อว่ากระบวนการนี้มีลักษณะทางจิตวิญญาณ"
-  india_events.15.f: ""ราวกับว่าทุกสิ่งหยุดนิ่ง ไม่มีการเคลื่อนไหว ไม่มีการไหวติง ความว่างเปล่าโดยสิ้นเชิงของความคิดทั้งปวง ของการเห็นทั้งปวง ไม่มีผู้แปลความหมายเพื่อแปล เพื่อสังเกต เพื่อตรวจสอบ ความกว้างใหญ่อันประมาณมิได้ที่หยุดนิ่งและเงียบสงัดโดยสิ้นเชิง ไม่มีทั้งอวกาศหรือเวลาที่จะครอบคลุมอวกาศนั้น จุดเริ่มต้นและจุดสิ้นสุดของทุกสิ่งอยู่ที่นี่ ไม่มีอะไรที่สามารถพูดถึงมันได้จริงๆ"" #- สมุดบันทึกของกฤษณมูรติ
+  india_events.15.f: ""ราวกับว่าทุกสิ่งหยุดนิ่ง ไม่มีการเคลื่อนไหว ไม่มีการไหวติง ความว่างเปล่าโดยสิ้นเชิงของความคิดทั้งปวง ของการเห็นทั้งปวง ไม่มีผู้แปลความหมายเพื่อแปล เพื่อสังเกต เพื่อตรวจสอบ ความกว้างใหญ่อันประมาณมิได้ที่หยุดนิ่งและเงียบสงัดโดยสิ้นเชิง ไม่มีทั้งอวกาศหรือเวลาที่จะครอบคลุมอวกาศนั้น จุดเริ่มต้นและจุดสิ้นสุดของทุกสิ่งอยู่ที่นี่ ไม่มีอะไรที่สามารถพูดถึงมันได้จริงๆ"" #- Krishnamurti's Notebook
   india_events.15.a: "จะเป็นจริงได้หรือ? เขาได้รับการสัมผัสจากสวรรค์หรือไม่?"
   india_events.15.b: "ชายผู้นี้มีปัญหา ไม่มีอะไรมากไปกว่านั้น"
 
   india_events.16.t: "ดินแดนที่ไร้เส้นทาง"
   india_events.16.d: "ในการประกาศ ณ การประชุมประจำปีของคณะดาราใน [SCOPE.sState('star_camp_state').GetName] [SCOPE.sCharacter('krishnamurti_scope').GetFullName] ได้ปฏิเสธผู้ติดตามของเขาและประกาศยุบคณะ สมาคมเทวปรัชญาตกอยู่ในความสับสนจากการประกาศดังกล่าว"
-  india_events.16.f: ""ข้าพเจ้ายืนยันว่าสัจธรรมเป็นดินแดนที่ไร้เส้นทาง และท่านไม่สามารถเข้าถึงมันได้ไม่ว่าจะด้วยเส้นทางใดๆ ไม่ว่าจะด้วยศาสนาใดๆ ไม่ว่าจะด้วยนิกายใดๆ นั่นคือมุมมองของข้าพเจ้า และข้าพเจ้ายึดมั่นในสิ่งนั้นอย่างเด็ดขาดและไม่มีเงื่อนไข สัจธรรม ซึ่งไร้ขีดจำกัด ปราศจากเงื่อนไข ไม่สามารถเข้าถึงได้ด้วยเส้นทางใดๆ ก็ตาม ไม่สามารถจัดตั้งเป็นองค์กรได้ และไม่ควรมีการจัดตั้งองค์กรใดๆ เพื่อชี้นำหรือบีบบังคับผู้คนไปตามเส้นทางใดเส้นทางหนึ่ง นี่ไม่ใช่การกระทำอันงดงาม เพราะข้าพเจ้าไม่ต้องการผู้ติดตาม และข้าพเจ้าหมายความตามนั้นจริงๆ ในขณะที่ท่านติดตามใครสักคน ท่านก็หยุดที่จะติดตามสัจธรรม"" #- กฤษณมูรติ, 1929
+  india_events.16.f: ""ข้าพเจ้ายืนยันว่าสัจธรรมเป็นดินแดนที่ไร้เส้นทาง และท่านไม่สามารถเข้าถึงมันได้ไม่ว่าจะด้วยเส้นทางใดๆ ไม่ว่าจะด้วยศาสนาใดๆ ไม่ว่าจะด้วยนิกายใดๆ นั่นคือมุมมองของข้าพเจ้า และข้าพเจ้ายึดมั่นในสิ่งนั้นอย่างเด็ดขาดและไม่มีเงื่อนไข สัจธรรม ซึ่งไร้ขีดจำกัด ปราศจากเงื่อนไข ไม่สามารถเข้าถึงได้ด้วยเส้นทางใดๆ ก็ตาม ไม่สามารถจัดตั้งเป็นองค์กรได้ และไม่ควรมีการจัดตั้งองค์กรใดๆ เพื่อชี้นำหรือบีบบังคับผู้คนไปตามเส้นทางใดเส้นทางหนึ่ง นี่ไม่ใช่การกระทำอันงดงาม เพราะข้าพเจ้าไม่ต้องการผู้ติดตาม และข้าพเจ้าหมายความตามนั้นจริงๆ ในขณะที่ท่านติดตามใครสักคน ท่านก็หยุดที่จะติดตามสัจธรรม"" #- Krishnamurti, 1929
   india_events.16.a: "อุดมการณ์แห่งอิสรภาพไม่ต้องการผู้นำ"
   india_events.16.b: "มีเพียงศาสดาโลกเท่านั้นที่ถ่อมตนได้ถึงเพียงนี้"
   india_events.16.c: "บางทีอาจถึงเวลาที่เขาจะเกษียณแล้ว"
@@ -256,57 +260,50 @@
   krishnamurti_available_tt: "[SCOPE.sCharacter('krishnamurti_scope').GetFullName] จะกลายเป็น [concept_agitator] ใน [ROOT.GetCountry.GetName]"
   krishnamurti_retirement_tt: "[SCOPE.sCharacter('krishnamurti_scope').GetFullName] ผู้เคยได้รับการยกย่องว่าเป็นพระเมสสิยาห์ จะเลือนหายไปในความมืด"
 
-  add_small_indian_radicals_tt: "[SCOPE.ScriptValue('small_radicals')|-=1%] ของ [Concept('concept_pop', '$concept_pops$')]#bold ชาวเอเชียใต้#! ใน [ROOT.GetCountry.GetNameNoFlag] จะกลายเป็น [concept_radical] มากขึ้น"
-  add_medium_indian_radicals_tt: "[SCOPE.ScriptValue('medium_radicals')|-=1%] ของ [Concept('concept_pop', '$concept_pops$')]#bold ชาวเอเชียใต้#! ใน [ROOT.GetCountry.GetNameNoFlag] จะกลายเป็น [concept_radical] มากขึ้น"
-  add_large_indian_radicals_tt: "[SCOPE.ScriptValue('large_radicals')|-=1%] ของ [Concept('concept_pop', '$concept_pops$')]#bold ชาวเอเชียใต้#! ใน [ROOT.GetCountry.GetNameNoFlag] จะกลายเป็น [concept_radical] มากขึ้น"
-  add_small_indian_loyalists_tt: "[SCOPE.ScriptValue('small_radicals')|+=1%] ของ [Concept('concept_pop', '$concept_pops$')]#bold ชาวเอเชียใต้#! ใน [ROOT.GetCountry.GetNameNoFlag] จะกลายเป็น [concept_loyalist] มากขึ้น"
-  add_medium_indian_loyalists_tt: "[SCOPE.ScriptValue('medium_radicals')|+=1%] ของ [Concept('concept_pop', '$concept_pops$')]#bold ชาวเอเชียใต้#! ใน [ROOT.GetCountry.GetNameNoFlag] จะกลายเป็น [concept_loyalist] มากขึ้น"
-  add_large_indian_loyalists_tt: "[SCOPE.ScriptValue('large_radicals')|+=1%] ของ [Concept('concept_pop', '$concept_pops$')]#bold ชาวเอเชียใต้#! ใน [ROOT.GetCountry.GetNameNoFlag] จะกลายเป็น [concept_loyalist] มากขึ้น"
+  add_small_indian_radicals_tt: "[Concept('concept_pop', '$concept_pops|q$')] ชาว #bold เอเชียใต้#! [SCOPE.ScriptValue('small_radicals')|-=1%] ใน [ROOT.GetCountry.GetNameNoFlag] กลายเป็น [concept_radical] มากขึ้น"
+  add_medium_indian_radicals_tt: "[Concept('concept_pop', '$concept_pops|q$')] ชาว #bold เอเชียใต้#! [SCOPE.ScriptValue('medium_radicals')|-=1%] ใน [ROOT.GetCountry.GetNameNoFlag] กลายเป็น [concept_radical] มากขึ้น"
+  add_large_indian_radicals_tt: "[Concept('concept_pop', '$concept_pops|q$')] ชาว #bold เอเชียใต้#! [SCOPE.ScriptValue('large_radicals')|-=1%] ใน [ROOT.GetCountry.GetNameNoFlag] กลายเป็น [concept_radical] มากขึ้น"
+  add_small_indian_loyalists_tt: "[Concept('concept_pop', '$concept_pops|q$')] ชาว #bold เอเชียใต้#! [SCOPE.ScriptValue('small_radicals')|+=1%] ใน [ROOT.GetCountry.GetNameNoFlag] กลายเป็น [concept_loyalist] มากขึ้น"
+  add_medium_indian_loyalists_tt: "[Concept('concept_pop', '$concept_pops|q$')] ชาว #bold เอเชียใต้#! [SCOPE.ScriptValue('medium_radicals')|+=1%] ใน [ROOT.GetCountry.GetNameNoFlag] กลายเป็น [concept_loyalist] มากขึ้น"
+  add_large_indian_loyalists_tt: "[Concept('concept_pop', '$concept_pops|q$')] ชาว #bold เอเชียใต้#! [SCOPE.ScriptValue('large_radicals')|+=1%] ใน [ROOT.GetCountry.GetNameNoFlag] กลายเป็น [concept_loyalist] มากขึ้น"
 
  #state only
-  add_huge_indian_radicals_tt: "#v 20%#! ของ [Concept('concept_pop', '$concept_pops$')]#bold ชาวเอเชียใต้#! ใน [SCOPE.sState('swadeshi_state').GetName] จะกลายเป็น [concept_radical] มากขึ้น"
+  add_huge_indian_radicals_tt: "[Concept('concept_pop', '$concept_pops|q$')] ชาว #bold เอเชียใต้#! #v 20%#! ใน [SCOPE.sState('swadeshi_state').GetName] กลายเป็น [concept_radical] มากขึ้น"
 
-  add_small_indian_radicals_third_tt: "[SCOPE.ScriptValue('small_radicals')|-=1%] ของ [Concept('concept_pop', '$concept_pops$')]#bold ชาวเอเชียใต้#! ในประเทศนี้จะกลายเป็น [concept_radical] มากขึ้น"
-  add_medium_indian_radicals_third_tt: "[SCOPE.ScriptValue('medium_radicals')|-=1%] ของ [Concept('concept_pop', '$concept_pops$')]#bold ชาวเอเชียใต้#! ในประเทศนี้จะกลายเป็น [concept_radical] มากขึ้น"
-  add_large_indian_radicals_third_tt: "[SCOPE.ScriptValue('large_radicals')|-=1%] ของ [Concept('concept_pop', '$concept_pops$')]#bold ชาวเอเชียใต้#! ในประเทศนี้จะกลายเป็น [concept_radical] มากขึ้น"
-  add_small_indian_loyalists_third_tt: "[SCOPE.ScriptValue('small_radicals')|+=1%] ของ [Concept('concept_pop', '$concept_pops$')]#bold ชาวเอเชียใต้#! ในประเทศนี้จะกลายเป็น [concept_loyalist] มากขึ้น"
-  add_medium_indian_loyalists_third_tt: "[SCOPE.ScriptValue('medium_radicals')|+=1%] ของ [Concept('concept_pop', '$concept_pops$')]#bold ชาวเอเชียใต้#! ในประเทศนี้จะกลายเป็น [concept_loyalist] มากขึ้น"
-  add_large_indian_loyalists_third_tt: "[SCOPE.ScriptValue('large_radicals')|+=1%] ของ [Concept('concept_pop', '$concept_pops$')]#bold ชาวเอเชียใต้#! ในประเทศนี้จะกลายเป็น [concept_loyalist] มากขึ้น"
+  add_small_indian_radicals_third_tt: "[Concept('concept_pop', '$concept_pops|q$')] ชาว #bold เอเชียใต้#! [SCOPE.ScriptValue('small_radicals')|-=1%] ในประเทศนี้กลายเป็น [concept_radical] มากขึ้น"
+  add_medium_indian_radicals_third_tt: "[Concept('concept_pop', '$concept_pops|q$')] ชาว #bold เอเชียใต้#! [SCOPE.ScriptValue('medium_radicals')|-=1%] ในประเทศนี้กลายเป็น [concept_radical] มากขึ้น"
+  add_large_indian_radicals_third_tt: "[Concept('concept_pop', '$concept_pops|q$')] ชาว #bold เอเชียใต้#! [SCOPE.ScriptValue('large_radicals')|-=1%] ในประเทศนี้กลายเป็น [concept_radical] มากขึ้น"
+  add_small_indian_loyalists_third_tt: "[Concept('concept_pop', '$concept_pops|q$')] ชาว #bold เอเชียใต้#! [SCOPE.ScriptValue('small_radicals')|+=1%] ในประเทศนี้กลายเป็น [concept_loyalist] มากขึ้น"
+  add_medium_indian_loyalists_third_tt: "[Concept('concept_pop', '$concept_pops|q$')] ชาว #bold เอเชียใต้#! [SCOPE.ScriptValue('medium_radicals')|+=1%] ในประเทศนี้กลายเป็น [concept_loyalist] มากขึ้น"
+  add_large_indian_loyalists_third_tt: "[Concept('concept_pop', '$concept_pops|q$')] ชาว #bold เอเชียใต้#! [SCOPE.ScriptValue('large_radicals')|+=1%] ในประเทศนี้กลายเป็น [concept_loyalist] มากขึ้น"
 
-  add_small_european_radicals_tt: "[SCOPE.ScriptValue('small_radicals')|-=1%] ของ [Concept('concept_pop', '$concept_pops$')]#bold ชาวยุโรป#! ใน [ROOT.GetCountry.GetNameNoFlag] จะกลายเป็น [concept_radical] มากขึ้น"
-  add_medium_european_radicals_tt: "[SCOPE.ScriptValue('medium_radicals')|-=1%] ของ [Concept('concept_pop', '$concept_pops$')]#bold ชาวยุโรป#! ใน [ROOT.GetCountry.GetNameNoFlag] จะกลายเป็น [concept_radical] มากขึ้น"
-  add_large_european_radicals_tt: "[SCOPE.ScriptValue('large_radicals')|-=1%] ของ [Concept('concept_pop', '$concept_pops$')]#bold ชาวยุโรป#! ใน [ROOT.GetCountry.GetNameNoFlag] จะกลายเป็น [concept_radical] มากขึ้น"
-  add_small_european_loyalists_tt: "[SCOPE.ScriptValue('small_radicals')|+=1%] ของ [Concept('concept_pop', '$concept_pops$')]#bold ชาวยุโรป#! ใน [ROOT.GetCountry.GetNameNoFlag] จะกลายเป็น [concept_loyalist] มากขึ้น"
-  add_medium_european_loyalists_tt: "[SCOPE.ScriptValue('medium_radicals')|+=1%] ของ [Concept('concept_pop', '$concept_pops$')]#bold ชาวยุโรป#! ใน [ROOT.GetCountry.GetNameNoFlag] จะกลายเป็น [concept_loyalist] มากขึ้น"
-  add_large_european_loyalists_tt: "[SCOPE.ScriptValue('large_radicals')|+=1%] ของ [Concept('concept_pop', '$concept_pops$')]#bold ชาวยุโรป#! ใน [ROOT.GetCountry.GetNameNoFlag] จะกลายเป็น [concept_loyalist] มากขึ้น"
+  add_small_european_radicals_tt: "[Concept('concept_pop', '$concept_pops|q$')] ชาว #bold ยุโรป#! [SCOPE.ScriptValue('small_radicals')|-=1%] ใน [ROOT.GetCountry.GetNameNoFlag] กลายเป็น [concept_radical] มากขึ้น"
+  add_medium_european_radicals_tt: "[Concept('concept_pop', '$concept_pops|q$')] ชาว #bold ยุโรป#! [SCOPE.ScriptValue('medium_radicals')|-=1%] ใน [ROOT.GetCountry.GetNameNoFlag] กลายเป็น [concept_radical] มากขึ้น"
+  add_large_european_radicals_tt: "[Concept('concept_pop', '$concept_pops|q$')] ชาว #bold ยุโรป#! [SCOPE.ScriptValue('large_radicals')|-=1%] ใน [ROOT.GetCountry.GetNameNoFlag] กลายเป็น [concept_radical] มากขึ้น"
+  add_small_european_loyalists_tt: "[Concept('concept_pop', '$concept_pops|q$')] ชาว #bold ยุโรป#! [SCOPE.ScriptValue('small_radicals')|+=1%] ใน [ROOT.GetCountry.GetNameNoFlag] กลายเป็น [concept_loyalist] มากขึ้น"
+  add_medium_european_loyalists_tt: "[Concept('concept_pop', '$concept_pops|q$')] ชาว #bold ยุโรป#! [SCOPE.ScriptValue('medium_radicals')|+=1%] ใน [ROOT.GetCountry.GetNameNoFlag] กลายเป็น [concept_loyalist] มากขึ้น"
+  add_large_european_loyalists_tt: "[Concept('concept_pop', '$concept_pops|q$')] ชาว #bold ยุโรป#! [SCOPE.ScriptValue('large_radicals')|+=1%] ใน [ROOT.GetCountry.GetNameNoFlag] กลายเป็น [concept_loyalist] มากขึ้น"
 
-  notification_koh_i_noor_sent_name: "เพชรโคห์อินัวร์ถูกถวายแด่ผู้ปกครอง"
+  notification_koh_i_noor_sent_name: "เพชรโคอินัวร์ถูกนำขึ้นทูลเกล้าฯ ถวายแด่ผู้ปกครอง"
   notification_koh_i_noor_sent_desc: "เพชรโคห์อินัวร์ในตำนานซึ่งเคยเป็นของจักรวรรดิโมกุล เปอร์เซีย และซิกข์ ได้ถูกยึดโดยกองกำลังของเราและส่งไปยัง [SCOPE.sCountry('overlord_scope').GetCapital.GetCityHubName] ตามคำสั่งของ [SCOPE.sCountry('india_scope').GetRuler.GetPrimaryRoleTitle] แห่งอินเดีย เพชรได้ถูกถวายแด่ [SCOPE.sCountry('overlord_scope').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('overlord_scope').GetRuler.GetFullName] ในฐานะสมบัติจากสงคราม"
-  notification_koh_i_noor_sent_tooltip: "#header $notification_koh_i_noor_sent_name$#!\n$TOOLTIP_DELIMITER$\n$notification_koh_i_noor_sent_desc$"
 
-  notification_koh_i_noor_not_sent_name: "เพชรโคห์อินัวร์ยังคงอยู่ในอินเดีย"
+  notification_koh_i_noor_not_sent_name: "เพชรโคอินัวร์ยังคงอยู่ในอินเดีย"
   notification_koh_i_noor_not_sent_desc: "เพชรโคห์อินัวร์ในตำนานซึ่งเคยเป็นของจักรวรรดิโมกุล เปอร์เซีย และซิกข์ ได้ถูกยึดโดยกองกำลังของเราในอินเดีย เพชรได้ถูกส่งไปยังคลังสมบัติใน [SCOPE.sCountry('india_scope').GetCapital.GetCityHubName] ในฐานะสมบัติจากสงคราม"
-  notification_koh_i_noor_not_sent_tooltip: "#header $notification_koh_i_noor_not_sent_name$#!\n$TOOLTIP_DELIMITER$\n$notification_koh_i_noor_not_sent_desc$"
 
-  notification_koh_i_noor_returned_name: "[SCOPE.sCountry('koh_i_noor_owner_scope').GetName] คืนเพชรโคห์อินัวร์"
+  notification_koh_i_noor_returned_name: "[SCOPE.sCountry('koh_i_noor_owner_scope').GetName] ส่งคืนเพชรโคอินัวร์"
   notification_koh_i_noor_returned_desc: "รัฐบาล[SCOPE.sCountry('koh_i_noor_owner_scope').GetAdjective]ได้ตกลงที่จะคืนเพชรโคห์อินัวร์ให้แก่ [ROOT.GetCountry.GetNameNoFlag] เพื่อเป็นสัญลักษณ์แห่งการปรองดองระหว่างพวกเขาและอดีตอาณานิคมของพวกเขา"
-  notification_koh_i_noor_returned_tooltip: "#header $notification_koh_i_noor_returned_name$#!\n$TOOLTIP_DELIMITER$\n$notification_koh_i_noor_returned_desc$"
 
-  notification_koh_i_noor_not_returned_name: "[SCOPE.sCountry('koh_i_noor_owner_scope').GetName] ปฏิเสธที่จะคืนเพชรโคห์อินัวร์"
+  notification_koh_i_noor_not_returned_name: "[SCOPE.sCountry('koh_i_noor_owner_scope').GetName] ปฏิเสธที่จะส่งคืนเพชรโคอินัวร์"
   notification_koh_i_noor_not_returned_desc: "ผู้ครอบครองเพชรโคห์อินัวร์ในปัจจุบันใน [SCOPE.sCountry('koh_i_noor_owner_scope').GetName] ได้ปฏิเสธที่จะคืนเพชรโคห์อินัวร์ โดยอ้างว่าเป็นสิทธิ์ของตนโดยชอบธรรมตามเงื่อนไขของสนธิสัญญาที่ลงนามกับเจ้าของคนก่อน"
-  notification_koh_i_noor_not_returned_tooltip: "#header $notification_koh_i_noor_not_returned_name$#!\n$TOOLTIP_DELIMITER$\n$notification_koh_i_noor_not_returned_desc$"
 
-  notification_combatting_hindu_german_conspiracy_name: "ค้นพบการสมคบคิดฮินดู-[SCOPE.sCountry('enemy_great_power_scope').GetName]"
+  notification_combatting_hindu_german_conspiracy_name: "ค้นพบแผนสมคบคิดระหว่างฮินดู-[SCOPE.sCountry('enemy_great_power_scope').GetName]"
   notification_combatting_hindu_german_conspiracy_desc: "หน่วยข่าวกรองของเราใน [SCOPE.sCountry('india_scope').GetName] ได้ค้นพบการสมคบคิดที่เกี่ยวข้องกับนักปฏิวัติชาวอินเดียที่ร่วมมือกับสายลับของรัฐบาล[SCOPE.sCountry('enemy_great_power_scope').GetAdjective] ฝ่ายบริหารของ[SCOPE.sCountry('india_scope').GetAdjective]กำลังดำเนินการปราบปรามเพื่อจับกุมผู้ต้องสงสัย"
-  notification_combatting_hindu_german_conspiracy_tooltip: "#header $notification_combatting_hindu_german_conspiracy_name$#!\n$TOOLTIP_DELIMITER$\n$notification_combatting_hindu_german_conspiracy_desc$"
 
-  notification_not_combatting_hindu_german_conspiracy_name: "ค้นพบการสมคบคิดฮินดู-[SCOPE.sCountry('enemy_great_power_scope').GetName]"
+  notification_not_combatting_hindu_german_conspiracy_name: "ค้นพบแผนสมคบคิดระหว่างฮินดู-[SCOPE.sCountry('enemy_great_power_scope').GetName]"
   notification_not_combatting_hindu_german_conspiracy_desc: "หน่วยข่าวกรองของเราใน [SCOPE.sCountry('india_scope').GetName] ได้ค้นพบการสมคบคิดที่เกี่ยวข้องกับนักปฏิวัติชาวอินเดียที่ร่วมมือกับสายลับของรัฐบาล[SCOPE.sCountry('enemy_great_power_scope').GetAdjective] ฝ่ายบริหารของ[SCOPE.sCountry('india_scope').GetAdjective]ได้ดำเนินการสืบสวนสอบสวนอย่างไม่กระตือรือร้นนัก"
-  notification_not_combatting_hindu_german_conspiracy_tooltip: "#header $notification_not_combatting_hindu_german_conspiracy_name$#!\n$TOOLTIP_DELIMITER$\n$notification_not_combatting_hindu_german_conspiracy_desc$"
 
-  notification_besant_to_india_name: "[SCOPE.sCharacter('besant_scope').GetFullName] เดินทางถึง [SCOPE.sCountry('india_scope').GetName]"
-  notification_besant_to_india_desc: "นักเคลื่อนไหวเทวปรัชญา [SCOPE.sCharacter('besant_scope').GetFullName] ได้ย้ายไปอินเดียเพื่อสานต่อความพยายามในการปฏิรูปของ[SCOPE.sCharacter('besant_scope').GetHerHis]"
-  notification_besant_to_india_tooltip: "#header $notification_besant_to_india_name$#!\n$TOOLTIP_DELIMITER$\n$notification_besant_to_india_desc$"
+  notification_besant_to_india_name: "[SCOPE.sCharacter('besant_scope').GetFullName] เดินทางมาถึง [SCOPE.sCountry('india_scope').GetName]"
+  notification_besant_to_india_desc: "[SCOPE.sCharacter('besant_scope').GetFullName] นักเคลื่อนไหวลัทธิเทวญาณ ได้ย้ายมายังอินเดียเพื่อสานต่อความพยายามในการปฏิรูปของ [SCOPE.sCharacter('besant_scope').GetHerHis]"
 
   demand_return_of_koh_i_noor: "เรียกร้องให้คืนเพชรโคห์อินัวร์"
   demand_return_of_koh_i_noor_desc: "อดีตเจ้าอาณานิคมของเราได้นำเพชรโคห์อินัวร์ในตำนานออกจากอินเดียในช่วงที่พวกเขาปกครอง และนำไปไว้ในห้องนิรภัยของตนเอง เราจะยื่นคำร้องเรียกร้องให้ทรัพย์สินที่ถูกขโมยไปของชาติเรากลับคืนมา"
@@ -325,14 +322,14 @@
   is_dominion_or_protectorate_tt: "เป็น [concept_dominion] หรือ [concept_protectorate] ของ [ROOT.GetCountry.GetTopOverlord.GetName]"
   indian_home_rule_granted_tt: "[GetPlayer.GetTopOverlord.GetName] จะมอบ #bold การปกครองตนเอง#! ให้แก่ #v อินเดีย#!"
   granted_india_home_rule_tt: "เราได้เลือกที่จะมอบ #bold การปกครองตนเอง#! ให้แก่ [SCOPE.sCountry('india_scope').GetName]"
-  no_south_asian_primary_cultures_tt: "ไม่มี [Concept('concept_primary_cultures','$concept_primary_cultures$')] ใดของเราที่มีลักษณะ #v $heritage_group_south_asian$#!"
+  no_south_asian_primary_cultures_tt: "ไม่มี [Concept('concept_primary_cultures','$concept_primary_cultures|q$')] ใดของเราที่มีคุณลักษณะ #v $heritage_group_south_asian$#!"
   south_asian_culture_over_60_tt: "วัฒนธรรมใดๆ ที่มีลักษณะ #v $heritage_group_south_asian$#! มี [concept_acceptance] พื้นฐานสูงกว่า #v 60#!"
 
   je_india_home_rule: "การปกครองตนเองของอินเดีย"
   je_india_home_rule_reason: "ทั่วทั้ง [SCOPE.sCountry('india_scope').GetName] จิตสำนึกของชาติกำลังเพิ่มสูงขึ้นในหมู่ประชากรชาวอินเดียพื้นเมือง ชาวอินเดียพื้นเมืองที่ได้รับการศึกษาในโรงเรียนของ[SCOPE.sCountry('overlord_scope').GetAdjectiveNoFlag]และได้รับการจ้างงานจากรัฐบาลอาณานิคมได้เริ่มเคลื่อนไหวเรียกร้องสถานะที่เท่าเทียมกันภายในสถาบันของจักรวรรดิ โอกาสทางเศรษฐกิจที่มากขึ้น และการจัดตั้งการปกครองตนเองสำหรับอินเดียทั้งหมดในท้ายที่สุด\n\nขณะที่ [concept_journal_entry] นี้ใช้งานอยู่ เราจะมีโอกาสยื่นคำร้องต่อ [SCOPE.sCountry('overlord_scope').GetName] เพื่อขออำนาจปกครองตนเองที่มากขึ้นและการปฏิรูปท้องถิ่นอื่นๆ โอกาสที่คำร้องเหล่านี้จะได้รับการยอมรับนั้นขึ้นอยู่กับสถานะของ #bold แถบความคืบหน้า#!"
 
   je_india_nationalism_britain: "ขบวนการชาตินิยมอินเดีย"
-  je_india_nationalism_britain_reason: "ทั่วทั้ง [SCOPE.sCountry('india_scope').GetName] จิตสำนึกของชาติกำลังเพิ่มสูงขึ้นในหมู่ประชากรชาวอินเดียพื้นเมือง ชาวอินเดียพื้นเมืองที่ได้รับการศึกษาในโรงเรียนของ[SCOPE.sCountry('overlord_scope').GetAdjectiveNoFlag]และได้รับการจ้างงานจากรัฐบาลอาณานิคมได้เริ่มเคลื่อนไหวเรียกร้องสถานะที่เท่าเทียมกันภายในสถาบันของจักรวรรดิ โอกาสทางเศรษฐกิจที่มากขึ้น และการปกครองตนเองสำหรับอินเดีย\n\nขณะที่ [concept_journal_entry] นี้ใช้งานอยู่ ขบวนการชาตินิยม[SCOPE.sCountry('india_scope').GetAdjective]จะมีโอกาสยื่นคำร้องต่อเราเพื่อขออำนาจปกครองตนเองที่มากขึ้นและการปฏิรูปท้องถิ่นอื่นๆ ผลกระทบจากการปฏิเสธคำร้องเหล่านี้ขึ้นอยู่กับสถานะของ #bold แถบความคืบหน้า#!\n\n@warning! หาก [Concept('concept_activism','$concept_activism_short$')] ของขบวนการชาตินิยมอินเดียสูงเกินไป ขบวนการจะเปลี่ยนเป้าหมายไปสู่ #bold เอกราชโดยสมบูรณ์#!"
+  je_india_nationalism_britain_reason: "ทั่วทั้ง [SCOPE.sCountry('india_scope').GetName] จิตสำนึกแห่งความเป็นชาติกำลังก่อตัวขึ้นในหมู่ประชากรชาวอินเดียพื้นเมือง ชาวอินเดียพื้นเมืองที่ได้รับการศึกษาในโรงเรียนของ [SCOPE.sCountry('overlord_scope').GetAdjectiveNoFlag] และทำงานให้แก่รัฐบาลอาณานิคมได้เริ่มเคลื่อนไหวเรียกร้องสถานะที่เท่าเทียมกันภายในสถาบันของจักรวรรดิ โอกาสทางเศรษฐกิจที่มากขึ้น และการปกครองตนเองของอินเดีย\n\nในขณะที่ [concept_journal_entry] นี้ยังคงดำเนินอยู่ ขบวนการชาตินิยม [SCOPE.sCountry('india_scope').GetAdjective] จะมีโอกาสยื่นคำร้องต่อเราเพื่อขออำนาจปกครองตนเองที่มากขึ้นและการปฏิรูปในท้องถิ่นอื่นๆ ผลกระทบที่ตามมาจากการปฏิเสธคำร้องเหล่านี้จะขึ้นอยู่กับสถานะของ #bold แถบความคืบหน้า#!\n\n@warning! หาก [Concept('concept_activism','$concept_activism_short|q$')] ของขบวนการชาตินิยมอินเดียเพิ่มสูงขึ้นเกินไป ขบวนการจะเปลี่ยนเป้าหมายไปสู่ #bold เอกราชโดยสมบูรณ์#!"
 
   preserve_british_rule_forever_tt: "รักษาการปกครองของ[ROOT.GetCountry.GetAdjective]เหนือ #v $BHT$#! ไว้ให้นานที่สุด"
 
@@ -341,7 +338,7 @@
   india_home_rule_events.1.f: ""นับจากวันนี้เป็นต้นไป อาณานิคมอินเดียซึ่งอยู่ภายใต้การปกครองโดยตรงของคราวน์ จะจัดตั้งเป็นโดมิเนียนแห่งอินเดีย โดมิเนียนนี้ภายใต้มงกุฎแห่งสหราชอาณาจักรบริเตนใหญ่ จะมีอำนาจนิติบัญญัติเป็นของตนเอง ตราบเท่าที่มิได้ล่วงละเมิด ต่อต้าน หรือขัดต่ออำนาจของคราวน์""
   india_home_rule_events.1.a: "เราได้ฉวยโอกาสของเราไว้แล้ว"
 
-  south_asian_primary_cultures_tt: "[Concept('concept_culture', '$concept_cultures$')]#bold ชาวเอเชียใต้#! ทั้งหมดที่มี [Concept('concept_homeland','$concept_homelands$')] ในชาติของเราจะกลายเป็น [concept_primary_cultures]"
+  south_asian_primary_cultures_tt: "[Concept('concept_culture', '$concept_cultures|q$')] ชาว #bold เอเชียใต้#! ทั้งหมดที่มี [Concept('concept_homeland','$concept_homelands|q$')] อยู่ในประเทศของเราจะกลายเป็น [concept_primary_cultures]"
 
   india_home_rule_events.2.t: "ฝ่ายบริหารอินเดียร้องขอการปฏิรูปรัฐบาล"
   india_home_rule_events.2.d: "เมื่อเผชิญกับแรงกดดันจากขบวนการชาตินิยมอินเดีย รัฐบาลของ [SCOPE.sCountry('india_scope').GetName] ได้ขอการอนุมัติจากเราเพื่ออนุญาตให้มีการเลือกตั้งตามระบอบประชาธิปไตยในตำแหน่งต่างๆ ในฝ่ายบริหารของอินเดีย"
@@ -443,15 +440,15 @@
   je_india_home_rule_progressbar_desc: "ความคืบหน้า: #v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%]#! ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|1]/100)"
 
   home_rule_progress_from_reformist_government: "รัฐบาล [concept_subject] ที่สนับสนุนการปฏิรูป"
-  home_rule_progress_from_imperialist_government: "รัฐบาล [Concept('concept_overlord','$suzerain$')] ที่ก้าวร้าว"
-  home_rule_progress_from_pacifist_government: "รัฐบาล [Concept('concept_overlord','$suzerain$')] ที่รักสันติ"
+  home_rule_progress_from_imperialist_government: "รัฐบาลของ [Concept('concept_overlord','$suzerain|q$')] ที่มีท่าทีก้าวร้าว"
+  home_rule_progress_from_pacifist_government: "รัฐบาลของ [Concept('concept_overlord','$suzerain|q$')] ที่นิยมสันติภาพ"
   home_rule_progress_from_relations: "[concept_relations] ของเจ้าเหนือหัวกับประเทศราช"
   home_rule_progress_from_liberty_desire: "[concept_liberty_desire]"
 
-  BIC_not_able_to_change_distribution_of_power_tt: "[ROOT.GetCountry.GetName] ถูกห้ามไม่ให้เปลี่ยน [concept_law] #bold การกระจายอำนาจ#! ของตนโดยไม่ได้รับอนุญาตจาก [Concept('concept_overlord','$suzerain$')] ของตน"
+  BIC_not_able_to_change_distribution_of_power_tt: "[ROOT.GetCountry.GetName] ถูกห้ามมิให้เปลี่ยนแปลง [concept_law] #bold การกระจายอำนาจ#! โดยไม่ได้รับอนุญาตจาก [Concept('concept_overlord','$suzerain|q$')] ของตน"
 
   je_india_home_rule_request_democracy_permission: "ร้องขอการปฏิรูปรัฐบาล"
-  je_india_home_rule_request_democracy_permission_desc:1 "เสียงเรียกร้องของชาตินิยมเพื่อการปกครองตนเองดังเกินกว่าจะเพิกเฉยได้ เราต้องยื่นคำร้องต่อเจ้าเหนือหัวของเราเพื่อขออนุญาตให้สัมปทานที่จำเป็นในทิศทางนี้\nหาก [SCOPE.sCountry('overlord_scope').GetName] ยอมรับ เราจะสามารถประกาศใช้ [Concept('concept_law', '$concept_laws$')] #b $lawgroup_distribution_of_power$#! ได้"
+  je_india_home_rule_request_democracy_permission_desc:1 "เสียงเรียกร้องของฝ่ายชาตินิยมเพื่อการปกครองตนเองได้ดังกึกก้องเกินกว่าจะเพิกเฉยได้ เราจำต้องยื่นคำร้องต่อผู้ปกครองของเราเพื่อขออนุญาตในการผ่อนปรนตามความจำเป็นในทิศทางนี้\nหาก [SCOPE.sCountry('overlord_scope').GetName] ยินยอม เราจะสามารถตรา [Concept('concept_law', '$concept_laws|q$')] ในหมวด #b $lawgroup_distribution_of_power$#! ได้"
 
   je_india_nationalism_britain_indian_self_governance: "อนุมัติการปกครองตนเองของอินเดีย"
   je_india_nationalism_britain_indian_self_governance_desc: "การปกครองแบบเผด็จการในอินเดียนั้นไม่ยั่งยืนอย่างเห็นได้ชัด เพื่อรักษารัฐบาลอาณานิคมของเราในภูมิภาค เราต้องเสนอโอกาสเพิ่มเติมให้ชาวอินเดียได้มีส่วนร่วมในการปกครองของตนเอง"
@@ -478,16 +475,16 @@
   invoke_doctrine_of_lapse: "อ้างหลักคำสอนว่าด้วยการสิ้นสุด"
   invoke_doctrine_of_lapse_desc: "ผนวก [concept_princely_state] โดยให้เหตุผลว่าขาดทายาทชายหรือการปกครองที่ไร้ความสามารถ"
   invoke_doctrine_of_lapse_action_name: "อ้างหลักคำสอนว่าด้วยการสิ้นสุด"
-  invoke_doctrine_of_lapse_action_notification_name: "[INITIATOR_COUNTRY.GetName] อ้างหลักคำสอนว่าด้วยการสิ้นสุด"
+  invoke_doctrine_of_lapse_action_notification_name: "[INITIATOR_COUNTRY.GetName] บังคับใช้หลักการสิ้นสิทธิ์เมื่อไร้ทายาท"
   invoke_doctrine_of_lapse_action_notification_desc: "[INITIATOR_COUNTRY.GetName] ได้ประกาศว่า [concept_princely_state] ของ [TARGET_COUNTRY.GetName] ถูกปกครองอย่างไร้ความสามารถ โดยสั่งให้ผนวกดินแดนภายใต้หลักคำสอนว่าด้วยการสิ้นสุด"
-  invoke_doctrine_of_lapse_action_notification_third_party_name: "[INITIATOR_COUNTRY.GetName] อ้างหลักคำสอนว่าด้วยการสิ้นสุด"
+  invoke_doctrine_of_lapse_action_notification_third_party_name: "[INITIATOR_COUNTRY.GetName] บังคับใช้หลักการสิ้นสิทธิ์เมื่อไร้ทายาท"
   invoke_doctrine_of_lapse_action_notification_third_party_desc: "[INITIATOR_COUNTRY.GetName] ได้ประกาศว่า [concept_princely_state] ของ [TARGET_COUNTRY.GetName] ถูกปกครองอย่างไร้ความสามารถ โดยสั่งให้ผนวกดินแดนภายใต้หลักคำสอนว่าด้วยการสิ้นสุด"
   
   CAN_USE_DOCTRINE_OF_LAPSE_INSTEAD: "คุณสามารถใช้ [GetDiplomaticActionType('invoke_doctrine_of_lapse').GetName] แทนได้"
 
   britain_might_abandon_india_tt: "หากเกิด [concept_civil_war] ขึ้น [ROOT.GetCountry.GetTopOverlord.GetName] อาจเลือกที่จะ #b ละทิ้งอินเดีย#!"
 
-  princely_state_lapsed_tt: "[SCOPE.sCountry('target_country').GetName] จะถูกส่ง [Concept('concept_diplomatic_demand', '$concept_diplomatic_demand_short$')] เพื่อ #b การผนวกดินแดน#!"
+  princely_state_lapsed_tt: "[SCOPE.sCountry('target_country').GetName] จะได้รับ [Concept('concept_diplomatic_demand', '$concept_diplomatic_demand_short|q$')] เพื่อ #b ผนวกดินแดน#!"
 
   india_nationalism_events.1.t: "อนาธิปไตย"
   india_nationalism_events.1.d: "ความไม่สงบที่ไม่ได้รับการตรวจสอบใน [SCOPE.sCountry('india_scope').GetName] ได้นำไปสู่การเกิดสงครามกลางเมืองทั่วอนุทวีปอินเดีย บุคคลสำคัญในสังคม[ROOT.GetCountry.GetAdjective]ได้เสนอให้ละทิ้งอนุทวีปที่กำลังล่มสลายให้เผชิญชะตากรรมของตนเอง"
@@ -504,10 +501,10 @@
 
   is_princely_state_tt: "เป็น [concept_princely_state]"
 
-  every_indian_subject_made_independent_tt: "[Concept('concept_subject','$concept_subjects$')]#b ชาวอินเดีย#! ของเราจะกลายเป็น #b เอกราช#!"
-  european_pops_may_flee_tt: "[Concept('concept_pop', '$concept_pops$')] ใน #bold อินเดีย#! ที่มี [Concept('concept_heritage_trait','$concept_heritage_trait_short$')] และ [Concept('concept_discrimination_trait_group','$concept_discrimination_trait_group_short$')] สาย $heritage_group_european$ อาจลี้ภัยไปยังดินแดนที่เหลือของเรา"
-  most_european_pops_abandon_india_tt: "[Concept('concept_pop','$concept_pops$')]#bold ชาวยุโรป#! จำนวนมากจะอพยพออกจาก [ROOT.GetCountry.GetName]"
-  some_european_pops_abandon_india_tt: "[Concept('concept_pop','$concept_population$')]#bold ชาวยุโรป#! ส่วนใหญ่ของเราจะอพยพไปยัง [SCOPE.sState('calcutta_scope').GetName]"
+  every_indian_subject_made_independent_tt: "[Concept('concept_subject','$concept_subjects|q$')] ชาว #b อินเดีย#! ของเราจะได้รับ #b เอกราช#!"
+  european_pops_may_flee_tt: "[Concept('concept_pop', '$concept_pops|q$')] ใน #bold อินเดีย#! ที่มี [Concept('concept_discrimination_trait_group','$concept_discrimination_trait_group_short|q$')] [Concept('concept_heritage_trait','$concept_heritage_trait_short|q$')] $heritage_group_european$ อาจหลบหนีไปยังดินแดนที่เหลืออยู่ของเรา"
+  most_european_pops_abandon_india_tt: "[Concept('concept_pop','$concept_pops|q$')] ชาว #bold ยุโรป#! จำนวนมากจะอพยพออกจาก [ROOT.GetCountry.GetName]"
+  some_european_pops_abandon_india_tt: "[Concept('concept_pop','$concept_population|q$')] ชาว #bold ยุโรป#! ส่วนใหญ่ของเราจะอพยพไปยัง [SCOPE.sState('calcutta_scope').GetName]"
 
   bengal_free_state_tt: "เราจะประกาศอำนาจอธิปไตยของเราในฐานะ #bold $dyn_c_bengal_free_state$#!"
 
@@ -531,9 +528,8 @@
   india_nationalism_events.5.a: "วีรบุรุษกลับคืนสู่มาตุภูมิ"
   india_nationalism_events.5.b: "สั่งให้หนังสือพิมพ์เก็บเรื่องนี้ให้เงียบ"
 
-  notification_gandhi_leaves_name: "[SCOPE.sCharacter('gandhi_scope').GetLastName] ออกจาก [SCOPE.sCountry('gandhi_exit_scope').GetName]"
+  notification_gandhi_leaves_name: "[SCOPE.sCharacter('gandhi_scope').GetLastName] เดินทางออกจาก [SCOPE.sCountry('gandhi_exit_scope').GetName]"
   notification_gandhi_leaves_desc: "[SCOPE.sCharacter('gandhi_scope').GetFullName] ได้ออกจาก [SCOPE.sCountry('gandhi_exit_scope').GetName] โดยพยายามที่จะช่วยเหลือขบวนการเอกราชของอินเดีย"
-  notification_gandhi_leaves_tooltip: "#header $notification_gandhi_leaves_name$#!\n$TOOLTIP_DELIMITER$\n$notification_gandhi_leaves_desc$"
 
   modifier_father_of_satyagraha: "บิดาแห่งสัตยาเคราะห์"
   modifier_india_massacred_protesters:1 "มรณสักขีแห่งอินเดีย"
@@ -559,7 +555,6 @@
 
   notification_prisoner_out_of_jail_name: "[SCOPE.sCharacter('prisoner_scope').GetFullName] ได้รับการปล่อยตัวจากเรือนจำ"
   notification_prisoner_out_of_jail_desc: "[SCOPE.sCharacter('prisoner_scope').GetFullName] ซึ่งก่อนหน้านี้ถูกจับกุมในข้อหาที่เกี่ยวข้องกับกิจกรรมทางการเมืองของ[SCOPE.sCharacter('prisoner_scope').GetHerHis] ได้รับการปล่อยตัวจากเรือนจำแล้ว"
-  notification_prisoner_out_of_jail_tooltip: "#header $notification_prisoner_out_of_jail_name$#!\n$TOOLTIP_DELIMITER$\n$notification_prisoner_out_of_jail_desc$"
 
   to_jail_3_tt: "[SCOPE.sCharacter('prisoner_scope').GetFullName] จะถูก #bold จำคุก#! เป็นเวลา #v 3 ปี#!"
   to_jail_5_tt: "[SCOPE.sCharacter('prisoner_scope').GetFullName] จะถูก #bold จำคุก#! เป็นเวลา #v 5 ปี#!"
@@ -577,7 +572,7 @@
   jail.1.c: "[SCOPE.sCharacter('prisoner_scope').GetSheHe|U]ได้ทดสอบความอดทนของเรามานานเกินไปแล้ว สิบปี"
   jail.1.e: "เราไม่ต้องการให้เกิดเรื่องอื้อฉาว ปล่อย[SCOPE.sCharacter('prisoner_scope').GetHerHim]ไปพร้อมกับคำเตือน"
 
-  indian_igs_change_ideologies_tt: "[Concept('concept_interest_group', '$concept_interest_groups$')] จะเปลี่ยน [Concept('concept_ideology','$concept_ideologies$')] ของตนเพื่อสะท้อนสถานการณ์ของชาติใหม่"
+  indian_igs_change_ideologies_tt: "[Concept('concept_interest_group', '$concept_interest_groups|q$')] จะเปลี่ยนแปลง [Concept('concept_ideology','$concept_ideologies|q$')] ของตนเพื่อสะท้อนถึงสถานการณ์ใหม่ของชาติ"
 
   INDIA_SUBJECT: "[concept_subject]อาณานิคม"
   LIBERTY_DESIRE: "[concept_liberty_desire]"
@@ -585,11 +580,11 @@
   at_least_ten_acceptance_5_pops_tt: "มีกลุ่มประชากรจากวัฒนธรรมที่แตกต่างกันอย่างน้อยสิบกลุ่มที่ระดับ @acceptance_status_5! $full_acceptance$"
   achievement_our_words_are_backed_1_tt: "[concept_ruler] คือ $Mohandas$ $Gandhi$"
 
-  achievement_be_prepared_tt: "รัฐใดๆ มี [concept_harvest_condition] ที่เป็นลบโดยมี [Concept('concept_harvest_condition_intensity','$concept_harvest_condition_intensity_short$')] สูงกว่า 5"
+  achievement_be_prepared_tt: "มีรัฐใดรัฐหนึ่งที่มี [concept_harvest_condition] เชิงลบโดยมี [Concept('concept_harvest_condition_intensity','$concept_harvest_condition_intensity_short|q$')] สูงกว่า 5"
   achievement_be_prepared_2_tt: "ไม่มี [concept_famine] ที่ใช้งานอยู่ใน [concept_state] ที่เป็นเจ้าของ"
-  achievement_be_prepared_3_tt: "มีระดับการลงทุน 3 หรือสูงกว่าใน [concept_institution] ที่ช่วยบรรเทาผลกระทบของ [Concept('concept_harvest_condition','$concept_harvest_conditions$')] หรือ [Concept('concept_famine','$concept_famines$')]"
+  achievement_be_prepared_3_tt: "มีระดับการลงทุนตั้งแต่ 3 ขึ้นไปใน [concept_institution] ที่ช่วยบรรเทาผลกระทบจาก [Concept('concept_harvest_condition','$concept_harvest_conditions|q$')] หรือ [Concept('concept_famine','$concept_famines|q$')]"
 
-  real_movement_achievement_tt: "มี $movement_communist$ โดยมี [Concept('concept_political_movement_support','$concept_political_movement_support_short$')] สูงกว่า #v 50%#!"
+  real_movement_achievement_tt: "มี $movement_communist$ ที่มี [Concept('concept_political_movement_support','$concept_political_movement_support_short|q$')] เกินกว่า #v 50%#!"
 
   sepoy_mutiny_events.11.t: "บริษัทอันทรงเกียรติ"
   sepoy_mutiny_events.11.d: "ระบอบเผด็จการอันเมตตาของ [ROOT.GetCountry.GetName] ได้นำไปสู่การปรับปรุงอย่างเห็นได้ชัดในทุกด้านของชีวิตสาธารณะ ภัยคุกคามจากการกบฏของชนพื้นเมืองได้ถูกกำจัดไป และการปกครองของบริษัทได้ถูกยึดไว้อย่างมั่นคง"
@@ -617,7 +612,8 @@
   add_modifier_india_crown_rule_tt: "[ROOT.GetCountry.GetNameNoFlag] ได้รับ #tooltippable;tooltip:[GetPlayer.GetTooltipTag],modifier_india_crown_rule_tt $modifier_india_crown_rule$#! อย่างถาวร"
 
   je_federation_of_india: "[SCOPE.GetRootScope.GetCountry.GetCustom('get_federation_union')]แห่งอินเดีย"
-  je_federation_of_india_reason: "[SCOPE.GetRootScope.GetCountry.GetCustom('get_federation_of_india_intro_text')]\n\nขณะที่ [concept_journal_entry] นี้ดำเนินอยู่ [concept_princely_state] ที่เป็น [Concept('concept_subject', '$concept_subjects$')] ที่มี [concept_liberty_desire] ต่ำ และ [concept_relations] สูง จะยื่นคำร้องเพื่อเข้าร่วม [SCOPE.GetRootScope.GetCountry.GetCustom('get_federation_union')] เป็นครั้งคราว\n\n#b [concept_privy_purse]:#!\nอดีตผู้ปกครองของ #b รัฐมหาราชา#! จะมีสิทธิ์ได้รับบำนาญของรัฐเป็นค่าตอบแทนสำหรับการเข้าร่วม [SCOPE.GetRootScope.GetCountry.GetCustom('get_federation_union')] การจ่ายเงิน $concept_privy_purse$ จะเพิ่ม #b ค่าใช้จ่ายของชาติ#! จำนวน @money![GetPlayer.MakeScope.ScriptValue('privy_purse_multiplier_base')|D-] เท่าของจำนวน #b รัฐมหาราชา#! ที่ถูกผนวกโดยใช้ [concept_journal_entry] นี้[SCOPE.GetRootScope.GetCountry.GetCustom('get_federation_of_india_diploplay_text')]"
+  je_federation_of_india_concluded: "สหพันธรัฐอินเดีย"
+  je_federation_of_india_reason: "[SCOPE.GetRootScope.GetCountry.GetCustom('get_federation_of_india_intro_text')]\n\nในขณะที่ [concept_journal_entry] นี้ยังคงดำเนินอยู่ [Concept('concept_subject', '$concept_subjects|q$')] ที่เป็น [concept_princely_state] ซึ่งมี [concept_liberty_desire] ต่ำและมี [concept_relations] สูงจะยื่นคำร้องเป็นครั้งคราวเพื่อขอผนวกรวมเข้าสู่ [SCOPE.GetRootScope.GetCountry.GetCustom('get_federation_union')]\n\n#b [concept_privy_purse]:#!\nอดีตผู้ปกครองของ #b รัฐมหาราชา#! จะมีสิทธิ์ได้รับเงินบำนาญจากรัฐเพื่อเป็นการชดเชยสำหรับการผนวกรวมเข้าสู่ [SCOPE.GetRootScope.GetCountry.GetCustom('get_federation_union')] การจ่ายเงิน $concept_privy_purse$ จะเพิ่ม #b รายจ่ายของชาติ#! เป็นจำนวน @money![GetPlayer.MakeScope.ScriptValue('privy_purse_multiplier_base')|D-] คูณด้วยจำนวน #b รัฐมหาราชา#! ที่ถูกผนวกโดยใช้ [concept_journal_entry] นี้[SCOPE.GetRootScope.GetCountry.GetCustom('get_federation_of_india_diploplay_text')]"
   je_federation_of_india_reason_intro_home_rule: "ตามเงื่อนไขของ #b พระราชบัญญัติการปกครองตนเองของอินเดีย#! #b รัฐเจ้าชาย#! ใดๆ อาจยื่นคำร้องขอเข้าร่วม [ROOT.GetCountry.GetName] ได้"
   je_federation_of_india_reason_intro_independence: "กระบวนการได้รับเอกราชของเราได้ทิ้ง #b รัฐเจ้าชาย#! ที่ปกครองตนเองไว้มากมายกระจัดกระจายทั่วอนุทวีปอินเดีย หากเศษซากของยุคอาณานิคมเหล่านี้ไม่ถูกรวมเข้ากับ [ROOT.GetCountry.GetNameNoFlag] อย่างเหมาะสม การดำรงอยู่ต่อไปของพวกมันอาจเป็นข้ออ้างสำหรับการแบ่งแยกชาติของเราต่อไป"
   je_federation_of_india_reason_diploplay_info_tt: "\n\n@information! ชาติอินเดียที่เป็นเอกราชอาจถูกผนวกเข้ากับ [ROOT.GetCountry.GetName] ผ่าน [concept_diplomatic_play] $dp_unify_india$"
@@ -628,7 +624,7 @@
   je_federation_of_india_union: "สหภาพ"
 
   has_earned_home_rule_tt: "[ROOT.GetCountry.GetNameNoFlag] ได้รับ #b การปกครองตนเอง#! แล้ว"
-  all_princely_states_have_acceded_to_the_federation_tt: "[Concept('concept_princely_state','$concept_princely_states$')] ทั้งหมดได้เข้าร่วม [ROOT.GetCountry.GetName] แล้ว"
+  all_princely_states_have_acceded_to_the_federation_tt: "[Concept('concept_princely_state','$concept_princely_states|q$')] ทั้งหมดได้เข้าร่วมกับ [ROOT.GetCountry.GetName] แล้ว"
   invite_princely_states_cooldown_tt: "#b ไม่ได้#! ใช้การกระทำนี้ในช่วง #b ปี#! ที่ผ่านมา"
 
   je_federation_of_india_invite_princely_states: "เชิญรัฐเจ้าชาย"
@@ -654,7 +650,7 @@
 
   federation_of_india.4.t: "[SCOPE.sCountry('relevant_princely_state').GetName] ร้องขอการเข้าร่วม"
   federation_of_india.4.d: "[SCOPE.sCountry('relevant_princely_state').GetRuler.GetPrimaryRoleTitle] แห่ง [SCOPE.sCountry('relevant_princely_state').GetNameNoFlag] ได้ร้องขอการเข้าร่วมรัฐของ[SCOPE.sCountry('relevant_princely_state').GetRuler.GetHerHis]ใน [ROOT.GetCountry.GetCustom('get_federation_union')] แห่ง $BHT$"
-  federation_of_india.4.f: ""ข้าพเจ้า [SCOPE.sCountry('relevant_princely_state').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('relevant_princely_state').GetRuler.GetLastNameNoFormatting] ผู้ปกครองแห่ง [SCOPE.sCountry('relevant_princely_state').GetNameNoFormatting] ในการใช้อำนาจอธิปไตยของข้าพเจ้าในและเหนือรัฐของข้าพเจ้าดังกล่าว ขอทำตราสารผนวกดินแดนฉบับนี้ และ,\n\n1. ข้าพเจ้าขอประกาศในที่นี้ว่าข้าพเจ้าเข้าร่วม [ROOT.GetCountry.GetCustom('get_federation_union')] แห่ง $BHT$ ด้วยเจตนาว่า [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle], สภานิติบัญญัติแห่งสหพันธรัฐ, ศาลสหพันธรัฐ, และหน่วยงานอื่นใดที่จัดตั้งขึ้นเพื่อวัตถุประสงค์ของ [ROOT.GetCountry.GetCustom('get_federation_union')] จะโดยอำนาจแห่งตราสารผนวกดินแดนฉบับนี้ของข้าพเจ้า แต่ต้องอยู่ภายใต้เงื่อนไขของตราสารนี้เสมอ และเพื่อวัตถุประสงค์ของ [ROOT.GetCountry.GetCustom('get_federation_union')] เท่านั้น ใช้อำนาจในส่วนที่เกี่ยวกับรัฐ [SCOPE.sCountry('relevant_princely_state').GetNameNoFormatting]"" #- ฉบับดัดแปลงเล็กน้อยจากตราสารผนวกดินแดนอย่างเป็นทางการ
+  federation_of_india.4.f: ""ข้าพเจ้า [SCOPE.sCountry('relevant_princely_state').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('relevant_princely_state').GetRuler.GetLastNameNoFormatting] ผู้ปกครองแห่ง [SCOPE.sCountry('relevant_princely_state').GetNameNoFormatting] ในการใช้อำนาจอธิปไตยของข้าพเจ้าในและเหนือรัฐของข้าพเจ้าดังกล่าว ขอทำตราสารผนวกดินแดนฉบับนี้ และ,\n\n1. ข้าพเจ้าขอประกาศในที่นี้ว่าข้าพเจ้าเข้าร่วม [ROOT.GetCountry.GetCustom('get_federation_union')] แห่ง $BHT$ ด้วยเจตนาว่า [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle], สภานิติบัญญัติแห่งสหพันธรัฐ, ศาลสหพันธรัฐ, และหน่วยงานอื่นใดที่จัดตั้งขึ้นเพื่อวัตถุประสงค์ของ [ROOT.GetCountry.GetCustom('get_federation_union')] จะโดยอำนาจแห่งตราสารผนวกดินแดนฉบับนี้ของข้าพเจ้า แต่ต้องอยู่ภายใต้เงื่อนไขของตราสารนี้เสมอ และเพื่อวัตถุประสงค์ของ [ROOT.GetCountry.GetCustom('get_federation_union')] เท่านั้น ใช้อำนาจในส่วนที่เกี่ยวกับรัฐ [SCOPE.sCountry('relevant_princely_state').GetNameNoFormatting]"" #- Lightly modified version of the official Instrument of Accession.
   federation_of_india.4.a: "เป็นการเลือกที่ชาญฉลาด"
   federation_of_india.4.b: "เราไม่ต้องการดินแดนเพิ่มอีก"
 
@@ -667,30 +663,26 @@
 
   warning_may_cause_massive_debt_tt: "@warning! จะทำให้เกิด #b $modifier_privy_purse_payments$#! เพิ่มเติมสูงสุดถึง @money![GetPlayer.MakeScope.ScriptValue('privy_purse_value_potential')|D-]"
 
-  add_claims_on_india_tt: "[ROOT.GetCountry.GetName] ได้รับ [Concept('concept_claim', '$concept_claims$')] ในทุก [Concept('concept_state', '$concept_states$')] ของ [GetGeographicRegion('geographic_region_india').GetName]"
+  add_claims_on_india_tt: "[ROOT.GetCountry.GetName] ได้รับ [Concept('concept_claim', '$concept_claims|q$')] เหนือ [Concept('concept_state', '$concept_states|q$')] ทั้งหมดใน [GetGeographicRegion('geographic_region_india').GetName]"
 
   no_federation_je_tt: "#b ไม่ได้#! มี [concept_journal_entry] #v สหพันธรัฐอินเดีย#! ที่ใช้งานอยู่"
   no_union_je_tt: "#b ไม่ได้#! มี [concept_journal_entry] #v สหภาพอินเดีย#! ที่ใช้งานอยู่"
 
-  all_princely_states_get_invitation_tt: "[Concept('concept_princely_state','$concept_princely_states$')] ที่มีสิทธิ์ทั้งหมดจะได้รับเชิญให้เข้าร่วม [ROOT.GetCountry.GetNameNoFlag]"
-  eligible_states_include_tt: "[Concept('concept_princely_state','$concept_princely_states$')] ที่มีสิทธิ์ ได้แก่: #indent_newline:3 "
+  all_princely_states_get_invitation_tt: "[Concept('concept_princely_state','$concept_princely_states|q$')] ที่มีคุณสมบัติครบถ้วนทั้งหมดจะได้รับเชิญให้เข้าร่วมกับ [ROOT.GetCountry.GetNameNoFlag]"
+  eligible_states_include_tt: "[Concept('concept_princely_state','$concept_princely_states|q$')] ที่มีคุณสมบัติครบถ้วน ได้แก่: #indent_newline:3 "
   eligible_country_entry_tt: "[THIS.GetCountry.GetName]"
-  eligible_country_entry_last_tt: "[THIS.GetCountry.GetName]#!\n• และอีก [GetPlayer.MakeScope.ScriptValue('num_princely_state_subjects_eligible_for_federation_minus_three')|v0] รัฐ (จากทั้งหมด [GetPlayer.MakeScope.ScriptValue('num_princely_state_subjects')|v0] [Concept('concept_subject', '$concept_subjects$')] [concept_princely_state])"
+  eligible_country_entry_last_tt: "[THIS.GetCountry.GetName]#!\n• และอีก [GetPlayer.MakeScope.ScriptValue('num_princely_state_subjects_eligible_for_federation_minus_three')|v0] แห่ง (จาก [Concept('concept_subject', '$concept_subjects|q$')] ที่เป็น [concept_princely_state] ทั้งหมด [GetPlayer.MakeScope.ScriptValue('num_princely_state_subjects')|v0] แห่ง)"
 
-  notification_joins_union_of_india_name: "[SCOPE.sCountry('princely_state_scope').GetName] เข้าร่วม [SCOPE.sCountry('india_scope').GetNameNoFlag]"
+  notification_joins_union_of_india_name: "[SCOPE.sCountry('princely_state_scope').GetName] ผนวกรวมเข้าสู่ [SCOPE.sCountry('india_scope').GetNameNoFlag]"
   notification_joins_union_of_india_desc: "[SCOPE.sCountry('princely_state_scope').GetRuler.GetPrimaryRoleTitle] แห่ง [SCOPE.sCountry('princely_state_scope').GetName] ได้ลงนามในตราสารผนวกดินแดนเพื่อเข้าร่วม [SCOPE.sCountry('india_scope').GetNameNoFlag]"
-  notification_joins_union_of_india_tooltip: "#header $notification_joins_union_of_india_name$#!\n$TOOLTIP_DELIMITER$\n$notification_joins_union_of_india_desc$"
 
-  notification_refuses_to_join_union_of_india_name: "[SCOPE.sCountry('princely_state_scope').GetName] ปฏิเสธการเข้าร่วม [SCOPE.sCountry('india_scope').GetNameNoFlag]"
+  notification_refuses_to_join_union_of_india_name: "[SCOPE.sCountry('princely_state_scope').GetName] ปฏิเสธการผนวกรวมเข้าสู่ [SCOPE.sCountry('india_scope').GetNameNoFlag]"
   notification_refuses_to_join_union_of_india_desc: "[SCOPE.sCountry('princely_state_scope').GetRuler.GetPrimaryRoleTitle] แห่ง [SCOPE.sCountry('princely_state_scope').GetName] ได้ปฏิเสธคำเชิญให้เข้าร่วม [SCOPE.sCountry('india_scope').GetNameNoFlag] ส่งผลให้ [concept_relations] ระหว่างสองรัฐเสื่อมลง"
-  notification_refuses_to_join_union_of_india_tooltip: "#header $notification_refuses_to_join_union_of_india_name$#!\n$TOOLTIP_DELIMITER$\n$notification_refuses_to_join_union_of_india_desc$"
 
   upset_every_princely_state_federation_tt: "[concept_liberty_desire] ของ [concept_princely_state] ทุกแห่งจะเพิ่มขึ้น #r 30#! และ [concept_relations] จะเสื่อมลง #r 50#!"
 
   notification_overlord_government_reform_accepted_name: "[SCOPE.sCountry('india_overlord_scope').GetName] ยอมรับการปฏิรูปรัฐบาล"
-  notification_overlord_government_reform_accepted_desc: "[SCOPE.sCountry('india_overlord_scope').GetName] ได้อนุมัติคำขอของเราในการทำให้การบริหารของเราเป็นประชาธิปไตย ขณะนี้เราสามารถประกาศใช้ [Concept('concept_law', '$concept_laws$')] #b $lawgroup_distribution_of_power$#! ได้แล้ว"
-  notification_overlord_government_reform_accepted_tooltip: "#header $notification_overlord_government_reform_accepted_name$#!\n$TOOLTIP_DELIMITER$\n$notification_overlord_government_reform_accepted_desc$"
+  notification_overlord_government_reform_accepted_desc: "[SCOPE.sCountry('india_overlord_scope').GetName] ได้อนุมัติคำร้องของเราในการปรับเปลี่ยนการบริหารราชการแผ่นดินให้เป็นประชาธิปไตย บัดนี้เราสามารถตรา [Concept('concept_law', '$concept_laws|q$')] ในหมวด #b $lawgroup_distribution_of_power$#! ได้แล้ว"
 
   notification_overlord_government_reform_denied_name: "[SCOPE.sCountry('india_overlord_scope').GetName] ปฏิเสธการปฏิรูปรัฐบาล"
-  notification_overlord_government_reform_denied_desc: "[SCOPE.sCountry('india_overlord_scope').GetName] ได้ปฏิเสธคำร้องขอของเราในการปฏิรูปการปกครองให้เป็นประชาธิปไตย [Concept('concept_radical', '$concept_radicalism$')] ในหมู่ #b $heritage_group_south_asian$#! [Concept('concept_pop','$concept_pops$')] ของเราได้เพิ่มขึ้นอันเป็นผลมาจากเหตุนี้\n\nเราอาจร้องขอการปฏิรูปอีกครั้งใน #v 5 years#!"
-  notification_overlord_government_reform_denied_tooltip: "#header $notification_overlord_government_reform_denied_name$#!\n$TOOLTIP_DELIMITER$\n$notification_overlord_government_reform_denied_desc$"
+  notification_overlord_government_reform_denied_desc: "[SCOPE.sCountry('india_overlord_scope').GetName] ได้ปฏิเสธคำร้องของเราในการปรับเปลี่ยนการบริหารราชการแผ่นดินให้เป็นประชาธิปไตย ส่งผลให้ [Concept('concept_radical', '$concept_radicalism|q$')] ในหมู่ [Concept('concept_pop','$concept_pops|q$')] กลุ่ม #b $heritage_group_south_asian$#! ของเราเพิ่มสูงขึ้น\n\nเราสามารถยื่นคำร้องขอปฏิรูปได้อีกครั้งในอีก #v 5 ปี#!"

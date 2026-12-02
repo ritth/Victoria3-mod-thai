@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  # Ship Names
 
  # Debug
@@ -41,14 +41,14 @@
  # NB: Prefix loc strings must include a space at the end in order to function properly ("HMS " not "HMS")
  ship_prefix_blank: ""
  # British Empire
- ship_prefix_hms: "HMS " # His/Her Majesty's Ship
- ship_prefix_hmas: "HMAS " # His/Her Majesty's Australian Ship
- ship_prefix_hmnzs: "HMNZS " # His/Her Majesty's New Zealand Ship
+ ship_prefix_hms: "HMS " # His/Her Majesty's Ship 
+ ship_prefix_hmas: "HMAS " # His/Her Majesty's Australian Ship 
+ ship_prefix_hmnzs: "HMNZS " # His/Her Majesty's New Zealand Ship 
  ship_prefix_rims: "RIMS " # Royal Indian Marine Ship
- ship_prefix_hmis: "HMIS " # His/Her Majesty's Indian Ship
- ship_prefix_hmsas: "HMSAS " # His/Her Majesty's South African Ship
- ship_prefix_hmvs: "HMVS " # His/Her Majesty's Victorian Ship
- ship_prefix_hmqs: "HMQS " # His/Her Majesty's Queensland Ship
+ ship_prefix_hmis: "HMIS " # His/Her Majesty's Indian Ship 
+ ship_prefix_hmsas: "HMSAS " # His/Her Majesty's South African Ship 
+ ship_prefix_hmvs: "HMVS " # His/Her Majesty's Victorian Ship 
+ ship_prefix_hmqs: "HMQS " # His/Her Majesty's Queensland Ship 
  ship_prefix_hmcs_1: "HMCS " # His/Her Majesty's Colonial Ship
  ship_prefix_hmcs_2: "HMCS " # His/Her Majesty's Canadian Ship
  # Germany (incl. Austria)
@@ -80,7 +80,7 @@
  # Romania
  ship_prefix_nms: "NMS " # Nava Majestăţii Sale
  # Serbia / Yugoslavia
- ship_prefix_kb: "KB " # Kraljevski brod
+ ship_prefix_kb: "KB " # Kraljevski brod 
 
  ### Ship Names
  sn_maeander: "มีแอนเดอร์"
@@ -1167,15 +1167,15 @@
  sn_nordstjernen: "นอร์ดสแชร์เนน"
  sn_ellida: "เอลลิดา"
  sn_nornen: "นอร์เนน"
- sn_tordenskjold: "ทอร์เดนสกิยอลด์"
- sn_harald_haarfagre: "ฮาราลด์ ฮอร์ฟักเร"
- sn_eidsvold: "เอดส์โวลด์"
- sn_norge: "นอร์เก"
- sn_bjoergvin: "บเยอร์กวิน"
- sn_nidaros: "นีดารอส"
- sn_skorpionen: "สกอร์ปิโอเนน"
- sn_mjoelner: "มเยิลเนอร์"
- sn_thrudvang: "ทรูดวังก์"
+ sn_tordenskjold: "ทอร์เดนสกิยอลด์" 
+ sn_harald_haarfagre: "ฮาราลด์ ฮอร์ฟักเร" 
+ sn_eidsvold: "เอดส์โวลด์" 
+ sn_norge: "นอร์เก" 
+ sn_bjoergvin: "บเยอร์กวิน" 
+ sn_nidaros: "นีดารอส" 
+ sn_skorpionen: "สกอร์ปิโอเนน" 
+ sn_mjoelner: "มเยิลเนอร์" 
+ sn_thrudvang: "ทรูดวังก์" 
  sn_thor: "ธอร์"
  sn_hO_ken: "เฮอเกน"
  sn_hoken: "โฮเคน"

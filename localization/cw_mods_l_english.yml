@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
   MODS_DEPENDENCY_NONE: "ไม่มีการพึ่งพา"
   MODS_DEPENDENCY_UNKNOWN: "ไม่ทราบรายการที่พึ่งพา"
   MODS_DEPENDENCY_ENTRY_ACTIVE: "$MOD_NAME$ เวอร์ชัน $MOD_VERSION$"

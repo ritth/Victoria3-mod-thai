@@ -1,43 +1,49 @@
-﻿l_english: 
+﻿l_english:
  # States
  TRIGGER_ANY_STATE_IN_GEOGRAPHIC_REGION: "[concept_state] ใดๆ ใน [GeographicRegion.GetName]:"
  TRIGGER_ANY_STATE_IN_GEOGRAPHIC_REGION_NOT: "ไม่มี [concept_state] ใน [GeographicRegion.GetName]:"
- TRIGGER_ANY_STATE_IN_GEOGRAPHIC_REGION_ALL: "[Concept('concept_state', '$concept_states$')] ทั้งหมดใน [GeographicRegion.GetName]:"
- TRIGGER_ANY_STATE_IN_GEOGRAPHIC_REGION_ALL_NOT: "ไม่มี [Concept('concept_state', '$concept_states$')] ใน [GeographicRegion.GetName]:"
- TRIGGER_ANY_STATE_IN_GEOGRAPHIC_REGION_COUNT: "$PARAMETERS$ $FILTER$[Concept('concept_state', '$concept_states$')] ใน [GeographicRegion.GetName]:"
- TRIGGER_ANY_STATE_IN_GEOGRAPHIC_REGION_PERCENT: "$PARAMETERS$ จาก $FILTER$[Concept('concept_state', '$concept_states$')] ใน [GeographicRegion.GetName]:"
+ TRIGGER_ANY_STATE_IN_GEOGRAPHIC_REGION_ALL: "[Concept('concept_state', '$concept_states|q$')] ทั้งหมดใน [GeographicRegion.GetName]:"
+ TRIGGER_ANY_STATE_IN_GEOGRAPHIC_REGION_ALL_NOT: "ไม่มี [Concept('concept_state', '$concept_states|q$')] ใดใน [GeographicRegion.GetName]:"
+ TRIGGER_ANY_STATE_IN_GEOGRAPHIC_REGION_COUNT: "$PARAMETERS$ $FILTER$[Concept('concept_state', '$concept_states|q$')] ใน [GeographicRegion.GetName]:"
+ TRIGGER_ANY_STATE_IN_GEOGRAPHIC_REGION_COUNT_FIRST: "$PARAMETERS$ $FILTER$[Concept('concept_state', '$concept_states|q$')] ใน [GeographicRegion.GetName]:"
+ TRIGGER_ANY_STATE_IN_GEOGRAPHIC_REGION_COUNT_THIRD: "$PARAMETERS$ $FILTER$[Concept('concept_state', '$concept_states|q$')] ใน [GeographicRegion.GetName]:"
+ TRIGGER_ANY_STATE_IN_GEOGRAPHIC_REGION_PERCENT: "$PARAMETERS$ ของ $FILTER$[Concept('concept_state', '$concept_states|q$')] ใน [GeographicRegion.GetName]:"
 
  # State Regions
  TRIGGER_ANY_STATE_REGION_IN_GEOGRAPHIC_REGION: "[concept_state_region] ใดๆ ใน [GeographicRegion.GetName]:"
  TRIGGER_ANY_STATE_REGION_IN_GEOGRAPHIC_REGION_NOT: "ไม่มี [concept_state_region] ใน [GeographicRegion.GetName]:"
- TRIGGER_ANY_STATE_REGION_IN_GEOGRAPHIC_REGION_ALL: "[Concept('concept_state_region', '$concept_state_regions$')] ทั้งหมดใน [GeographicRegion.GetName]:"
- TRIGGER_ANY_STATE_REGION_IN_GEOGRAPHIC_REGION_ALL_NOT: "ไม่มี [Concept('concept_state_region', '$concept_state_regions$')] ใน [GeographicRegion.GetName]:"
- TRIGGER_ANY_STATE_REGION_IN_GEOGRAPHIC_REGION_COUNT: "$PARAMETERS$ $FILTER$[Concept('concept_state_region', '$concept_state_regions$')] ใน [GeographicRegion.GetName]:"
- TRIGGER_ANY_STATE_REGION_IN_GEOGRAPHIC_REGION_PERCENT: "$PARAMETERS$ จาก $FILTER$[Concept('concept_state_region', '$concept_state_regions$')] ใน [GeographicRegion.GetName]:"
+ TRIGGER_ANY_STATE_REGION_IN_GEOGRAPHIC_REGION_ALL: "[Concept('concept_state_region', '$concept_state_regions|q$')] ทั้งหมดใน [GeographicRegion.GetName]:"
+ TRIGGER_ANY_STATE_REGION_IN_GEOGRAPHIC_REGION_ALL_NOT: "ไม่มี [Concept('concept_state_region', '$concept_state_regions|q$')] ใดใน [GeographicRegion.GetName]:"
+ TRIGGER_ANY_STATE_REGION_IN_GEOGRAPHIC_REGION_COUNT: "$PARAMETERS$ $FILTER$[Concept('concept_state_region', '$concept_state_regions|q$')] ใน [GeographicRegion.GetName]:"
+ TRIGGER_ANY_STATE_REGION_IN_GEOGRAPHIC_REGION_PERCENT: "$PARAMETERS$ ของ $FILTER$[Concept('concept_state_region', '$concept_state_regions|q$')] ใน [GeographicRegion.GetName]:"
 
  # Strategic Regions
  TRIGGER_ANY_STRATEGIC_REGION_IN_GEOGRAPHIC_REGION: "[concept_strategic_region] ใดๆ ใน [GeographicRegion.GetName]:"
  TRIGGER_ANY_STRATEGIC_REGION_IN_GEOGRAPHIC_REGION_NOT: "ไม่มี [concept_strategic_region] ใน [GeographicRegion.GetName]:"
- TRIGGER_ANY_STRATEGIC_REGION_IN_GEOGRAPHIC_REGION_ALL: "[Concept('concept_strategic_region', '$concept_strategic_regions$')] ทั้งหมดใน [GeographicRegion.GetName]:"
- TRIGGER_ANY_STRATEGIC_REGION_IN_GEOGRAPHIC_REGION_ALL_NOT: "ไม่มี [Concept('concept_strategic_region', '$concept_strategic_regions$')] ใน [GeographicRegion.GetName]:"
- TRIGGER_ANY_STRATEGIC_REGION_IN_GEOGRAPHIC_REGION_COUNT: "$PARAMETERS$ $FILTER$[Concept('concept_strategic_region', '$concept_strategic_regions$')] ใน [GeographicRegion.GetName]:"
- TRIGGER_ANY_STRATEGIC_REGION_IN_GEOGRAPHIC_REGION_PERCENT: "$PARAMETERS$ จาก $FILTER$[Concept('concept_strategic_region', '$concept_strategic_regions$')] ใน [GeographicRegion.GetName]:"
+ TRIGGER_ANY_STRATEGIC_REGION_IN_GEOGRAPHIC_REGION_ALL: "[Concept('concept_strategic_region', '$concept_strategic_regions|q$')] ทั้งหมดใน [GeographicRegion.GetName]:"
+ TRIGGER_ANY_STRATEGIC_REGION_IN_GEOGRAPHIC_REGION_ALL_NOT: "ไม่มี [Concept('concept_strategic_region', '$concept_strategic_regions|q$')] ใดใน [GeographicRegion.GetName]:"
+ TRIGGER_ANY_STRATEGIC_REGION_IN_GEOGRAPHIC_REGION_COUNT: "$PARAMETERS$ $FILTER$[Concept('concept_strategic_region', '$concept_strategic_regions|q$')] ใน [GeographicRegion.GetName]:"
+ TRIGGER_ANY_STRATEGIC_REGION_IN_GEOGRAPHIC_REGION_PERCENT: "$PARAMETERS$ ของ $FILTER$[Concept('concept_strategic_region', '$concept_strategic_regions|q$')] ใน [GeographicRegion.GetName]:"
 
  # Provinces
  TRIGGER_ANY_PROVINCE_IN_GEOGRAPHIC_REGION: "[concept_province] ใดๆ ใน [GeographicRegion.GetName]:"
  TRIGGER_ANY_PROVINCE_IN_GEOGRAPHIC_REGION_NOT: "ไม่มี [concept_province] ใน [GeographicRegion.GetName]:"
- TRIGGER_ANY_PROVINCE_IN_GEOGRAPHIC_REGION_ALL: "[Concept('concept_province', '$concept_provinces$')] ทั้งหมดใน [GeographicRegion.GetName]:"
- TRIGGER_ANY_PROVINCE_IN_GEOGRAPHIC_REGION_ALL_NOT: "ไม่มี [Concept('concept_province', '$concept_provinces$')] ใน [GeographicRegion.GetName]:"
- TRIGGER_ANY_PROVINCE_IN_GEOGRAPHIC_REGION_COUNT: "$PARAMETERS$ $FILTER$[Concept('concept_province', '$concept_provinces$')] ใน [GeographicRegion.GetName]:"
- TRIGGER_ANY_PROVINCE_IN_GEOGRAPHIC_REGION_PERCENT: "$PARAMETERS$ จาก $FILTER$[Concept('concept_province', '$concept_provinces$')] ใน [GeographicRegion.GetName]:"
+ TRIGGER_ANY_PROVINCE_IN_GEOGRAPHIC_REGION_ALL: "[Concept('concept_province', '$concept_provinces|q$')] ทั้งหมดใน [GeographicRegion.GetName]:"
+ TRIGGER_ANY_PROVINCE_IN_GEOGRAPHIC_REGION_ALL_NOT: "ไม่มี [Concept('concept_province', '$concept_provinces|q$')] ใดใน [GeographicRegion.GetName]:"
+ TRIGGER_ANY_PROVINCE_IN_GEOGRAPHIC_REGION_COUNT: "$PARAMETERS$ $FILTER$[Concept('concept_province', '$concept_provinces|q$')] ใน [GeographicRegion.GetName]:"
+ TRIGGER_ANY_PROVINCE_IN_GEOGRAPHIC_REGION_PERCENT: "$PARAMETERS$ ของ $FILTER$[Concept('concept_province', '$concept_provinces|q$')] ใน [GeographicRegion.GetName]:"
 
  # Countries
  TRIGGER_ANY_COUNTRY_IN_GEOGRAPHIC_REGION: "[concept_country] ใดๆ ใน [GeographicRegion.GetName]:"
  TRIGGER_ANY_COUNTRY_IN_GEOGRAPHIC_REGION_NOT: "ไม่มี [concept_country] ใน [GeographicRegion.GetName]:"
- TRIGGER_ANY_COUNTRY_IN_GEOGRAPHIC_REGION_ALL: "[Concept('concept_country', '$concept_countries$')] ทั้งหมดใน [GeographicRegion.GetName]:"
- TRIGGER_ANY_COUNTRY_IN_GEOGRAPHIC_REGION_ALL_NOT: "ไม่มี [Concept('concept_country', '$concept_countries$')] ใน [GeographicRegion.GetName]:"
- TRIGGER_ANY_COUNTRY_IN_GEOGRAPHIC_REGION_COUNT: "$PARAMETERS$ $FILTER$[Concept('concept_country', '$concept_countries$')] ใน [GeographicRegion.GetName]:"
- TRIGGER_ANY_COUNTRY_IN_GEOGRAPHIC_REGION_PERCENT: "$PARAMETERS$ จาก $FILTER$[Concept('concept_country', '$concept_countries$')] ใน [GeographicRegion.GetName]:"
+ TRIGGER_ANY_COUNTRY_IN_GEOGRAPHIC_REGION_ALL: "[Concept('concept_country', '$concept_countries|q$')] ทั้งหมดใน [GeographicRegion.GetName]:"
+ TRIGGER_ANY_COUNTRY_IN_GEOGRAPHIC_REGION_ALL_NOT: "ไม่มี [Concept('concept_country', '$concept_countries|q$')] ใดใน [GeographicRegion.GetName]:"
+ TRIGGER_ANY_COUNTRY_IN_GEOGRAPHIC_REGION_COUNT: "$PARAMETERS$ $FILTER$[Concept('concept_country', '$concept_countries|q$')] ใน [GeographicRegion.GetName]:"
+ TRIGGER_ANY_COUNTRY_IN_GEOGRAPHIC_REGION_COUNT_FIRST: "$PARAMETERS$ $FILTER$[Concept('concept_country', '$concept_countries|q$')] ใน [GeographicRegion.GetName]:"
+ TRIGGER_ANY_COUNTRY_IN_GEOGRAPHIC_REGION_COUNT_THIRD: "$PARAMETERS$ $FILTER$[Concept('concept_country', '$concept_countries|q$')] ใน [GeographicRegion.GetName]:"
+ TRIGGER_ANY_COUNTRY_IN_GEOGRAPHIC_REGION_PERCENT: "$PARAMETERS$ ของ $FILTER$[Concept('concept_country', '$concept_countries|q$')] ใน [GeographicRegion.GetName]:"
+ TRIGGER_ANY_COUNTRY_IN_GEOGRAPHIC_REGION_PERCENT_FIRST: "$PARAMETERS$ ของ $FILTER$[Concept('concept_country', '$concept_countries|q$')] ใน [GeographicRegion.GetName]:"
+ TRIGGER_ANY_COUNTRY_IN_GEOGRAPHIC_REGION_PERCENT_THIRD: "$PARAMETERS$ ของ $FILTER$[Concept('concept_country', '$concept_countries|q$')] ใน [GeographicRegion.GetName]:"
 
  SCOPE_DEBUG_GEOGRAPHIC_REGION: "ภูมิภาคทางภูมิศาสตร์ ($KEY$)"
 
@@ -102,6 +108,8 @@
  geographic_region_latin_america: "ลาตินอเมริกา"
  geographic_region_north_andes: "แอนดีสตอนเหนือ"
  geographic_region_greater_canada: "มหาแคนาดา"
+ geographic_region_canadian_confederation: "สมาพันธรัฐแคนาดา"
+ geographic_region_southern_cone: "กรวยใต้"
 
  geographic_region_colonial_new_spain: "นิวสเปนยุคอาณานิคม"
  geographic_region_colonial_new_grenada: "นิวกรานาดายุคอาณานิคม"
@@ -140,6 +148,7 @@
  geographic_region_allahabad_bombay_line: "เส้นทางอลาหาบาด-บอมเบย์"
  geographic_region_bombay_madras_line: "เส้นทางบอมเบย์-มัดราส"
  geographic_region_gujarat_bombay_line: "เส้นทางคุชราต-บอมเบย์"
+ geographic_region_qing_empire: "จักรวรรดิชิง"
 
  # Seismic Regions
  geographic_region_ring_of_fire: "วงแหวนแห่งไฟ"
@@ -149,11 +158,39 @@
  geographic_region_great_rift_valley: "หุบเขาทรุดเลื่อนขนาดใหญ่"
  geographic_region_great_rift_valley_desc: "เขตทรุดตัวของทวีปที่ยังคงเคลื่อนตัวอยู่และมีการสั่นสะเทือนทางธรณีวิทยาบางประการ"
 
+ # Maritime Hazard Regions
+ geographic_region_polar_seas: "ทะเลขั้วโลก"
+ geographic_region_polar_seas_desc: "น่านน้ำที่ติดกับเขตขั้วโลก ซึ่งมักเกิดน้ำแข็งในทะเล"
+ geographic_region_tropical_seas: "ทะเลเขตร้อน"
+ geographic_region_tropical_seas_desc: "น่านน้ำที่ติดกับเส้นศูนย์สูตร ซึ่งมักเกิดพายุหมุนเขตร้อน"
+
  #Content
  geographic_region_wet_process_coffee_region: "แนวพื้นที่ปลูกกาแฟความชื้นสูง"
  geographic_region_new_world: "โลกใหม่"
  geographic_region_old_world: "โลกเก่า"
  geographic_region_krakatoa_tsunami_zone: "เขตภัยพิบัติสึนามิกรากะตัว"
+ geographic_region_east_slavic_states: "มาตุภูมิชาวสลาฟตะวันออก"
+ geographic_region_diocese_of_kamchatka: "สังฆมณฑลคัมชัตคา"
+ geographic_region_baltic_governorates: "เขตผู้ว่าการบอลติก"
+ geographic_region_congress_poland: "คองเกรสโปแลนด์"
+ geographic_region_trans_siberian_line: "เส้นทางรถไฟสายทรานส์-ไซบีเรีย"
+ geographic_region_french_revolution_zone: "พื้นที่การปฏิวัติฝรั่งเศส"
+ geographic_region_russia_western_borderlands: "พื้นที่พรมแดนตะวันตก"
+ geographic_region_rcw_north: "รัสเซียตอนเหนือ"
+ geographic_region_rcw_petrograd: "เปโตรกราด"
+ geographic_region_rcw_central: "รัสเซียตอนกลาง"
+ geographic_region_rcw_volga: "วอลกา"
+ geographic_region_rcw_urals: "เทือกเขาอูราล"
+ geographic_region_rcw_south: "รัสเซียตอนใต้"
+ geographic_region_rcw_ukraine: "ยูเครน"
+ geographic_region_rcw_west: "พรมแดนตะวันตก"
+ geographic_region_rcw_baltic: "บอลติก"
+ geographic_region_rcw_west_siberia: "ไซบีเรียตะวันตก"
+ geographic_region_rcw_east_siberia: "ไซบีเรียตะวันออก"
+ geographic_region_rcw_far_east: "ตะวันออกไกล"
+ geographic_region_rcw_steppe: "ทุ่งหญ้าสเตปป์คาซัค"
+ geographic_region_rcw_turkestan: "เตอร์กิสถาน"
+ geographic_region_rcw_transcaucasia: "ทรานส์คอเคเชีย"
 
  # New SRs
  geographic_region_northern_europe: "$region_northern_europe$"
@@ -187,6 +224,14 @@
  geographic_region_pacific_coast: "$region_pacific_coast$"
  geographic_region_southern_africa: "$region_southern_africa$"
  geographic_region_arabia: "$region_arabia$"
+ geographic_region_northwestern_russia: "รัสเซียตะวันตกเฉียงเหนือ"
+ geographic_region_central_russia: "รัสเซียกลาง"
+ geographic_region_southern_russia: "รัสเซียใต้"
+ geographic_region_russian_siberia: "ไซบีเรีย"
+ geographic_region_priamurye: "ปรีอามูร์เย"
+ geographic_region_transcaucasia: "ทรานส์คอเคเชีย"
+ geographic_region_russian_eurasia: "ยูเรเชียของรัสเซีย"
+ geographic_region_austria: "ออสเตรีย"
 
  # Old SRs
  geographic_region_england_old: "$region_england$"

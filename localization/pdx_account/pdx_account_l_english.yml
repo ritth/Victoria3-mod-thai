@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  REVIEW_LEGAL_DOCUMENT: "ตรวจสอบเอกสารทางกฎหมาย"
  CREATE_SOCIAL_PROFILE_ERROR: "ข้อผิดพลาด: [CreateSocialProfileWindow.GetErrorMessage]"
  POPS_LOGIN_RESET_PASSWORD_EMAIL_SENT: "ส่งอีเมลไปยัง [LoginView.GetEmail] แล้ว โปรดทำตามคำแนะนำในอีเมลเพื่อรีเซ็ตรหัสผ่าน"

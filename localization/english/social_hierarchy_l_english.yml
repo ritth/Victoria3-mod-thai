@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 #SocialClass.GetStrata links
  upper_strata_concept: "[concept_upper_strata]"
  middle_strata_concept: "[concept_middle_strata]"
@@ -33,4 +33,4 @@
  dalit: "ทลิต"
  dalit_desc: "คำที่ใช้อธิบายผู้ที่เกิดนอกสี่วรรณะ ชาวทลิตไม่มีทางเข้าร่วมในลำดับชั้นได้ ด้วยเหตุนี้ พวกเขาจึงถูกขับไล่และทำให้เป็นคนชายขอบมาหลายชั่วอายุคน ชาวทลิตถูกบังคับให้ทำงานต่ำต้อยและไม่ได้รับสิทธิหรืออภิสิทธิ์ใดๆ"
 
- STRATA_CONCEPTS_DEPEND_ON_SOCIAL_HIERARCHY: "$concept_pops$ ใดที่จะอยู่ในชั้นสังคมนี้ขึ้นอยู่กับ [concept_social_hierarchy] ของ [Concept('concept_country','$concept_country_possessive$')]"
+ STRATA_CONCEPTS_DEPEND_ON_SOCIAL_HIERARCHY: "$concept_pops$ ใดบ้างที่จัดอยู่ในชนชั้นนี้ขึ้นอยู่กับ [concept_social_hierarchy] [Concept('concept_country','$concept_country_possessive|q$')]"

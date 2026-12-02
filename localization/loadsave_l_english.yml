@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  JOMINI_LOAD_GAME_FAILED_TITLE: "โหลดเซฟเกมล้มเหลว"
  JOMINI_LOAD_GAME_FAILED_DESC: "ไม่สามารถโหลดเซฟเกมได้ อาจเนื่องมาจากสาเหตุต่อไปนี้:\n#indent_newline:2 • เซฟเกมถูกสร้างด้วยเกมเวอร์ชันที่เข้ากันไม่ได้\n• เซฟเกมใช้ชุด DLC ที่แตกต่างกัน\n• ไฟล์เซฟเสียหาย#!"
  JOMINI_LOAD_INCOMPATIBLE_GAME_TITLE: "เซฟเกมอาจเข้ากันไม่ได้"

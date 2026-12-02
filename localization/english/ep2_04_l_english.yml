@@ -1,8 +1,8 @@
-﻿l_english: 
+﻿l_english:
 
 japan_politics.1.t: "การเรียนรู้เชิงปฏิบัติ"
 japan_politics.1.d: "การเปิดประเทศของ [ROOT.GetCountry.GetName] ได้ทำให้สำนักวิชาฮอลันดาส่วนใหญ่ล้าสมัย ความคิดใหม่ๆ ได้เริ่มกวาดผ่านชุมชนปัญญาชนของ [ROOT.GetCountry.GetAdjectiveNoFormatting] โดยสิ่งแรกในหมู่สิ่งเหล่านั้นคือสำนักวิชา "การเรียนรู้เชิงปฏิบัติ""
-japan_politics.1.f: ""สิ่งสำคัญคือทุกคนต้องควบคุมความประพฤติของตนตามหลักการแห่งมนุษยธรรม ศึกษาเล่าเรียนอย่างมุ่งมั่นเพื่อให้ได้มาซึ่งความรู้ที่กว้างขวาง และพัฒนาความสามารถที่เหมาะสมกับชาติของตน ดังนั้น รัฐบาลจะสามารถปกครองได้ง่ายขึ้น และประชาชนจะยอมรับการปกครองได้อย่างน่าพึงใจ โดยแต่ละคนต่างค้นพบตำแหน่งแห่งที่ของตนและช่วยกันรักษาความสงบสุขของชาติ สิ่งนี้ควรเป็นเป้าหมายเดียวเท่านั้น"\n\n—ฟูกูซาวา ยูกิจิ, "การส่งเสริมการเรียนรู้""
+japan_politics.1.f: ""สิ่งสำคัญคือทุกคนต้องควบคุมความประพฤติของตนตามหลักการแห่งมนุษยธรรม ศึกษาเล่าเรียนอย่างมุ่งมั่นเพื่อให้ได้มาซึ่งความรู้ที่กว้างขวาง และพัฒนาความสามารถที่เหมาะสมกับชาติของตน ดังนั้น รัฐบาลจะสามารถปกครองได้ง่ายขึ้น และประชาชนจะยอมรับการปกครองได้อย่างน่าพึงใจ โดยแต่ละคนต่างค้นพบตำแหน่งแห่งที่ของตนและช่วยกันรักษาความสงบสุขของชาติ สิ่งนี้ควรเป็นเป้าหมายเดียวเท่านั้น"\n\n—ฟูกูซาวา ยูกิจิ, "การส่งเสริมการเรียนรู้"" # Translated by Eiichi Kiyooka
 japan_politics.1.a: "ความมั่งคั่งผ่านการเรียนรู้"
 
 japan_politics.2.t: "ตระกูลใหญ่"
@@ -16,8 +16,10 @@ japan_politics.3.f: "ชิโซะค่อยๆ หันศีรษะไ�
 japan_politics.3.a: "ความเข้มแข็งของชาติคือสันติสุขของพลเมือง"
 
 je_meiji_restoration_imperial_victory_header: "เพื่อบรรลุชัยชนะของฝ่าย #b จักรพรรดิ#:\n"
+je_meiji_restoration_imperial_victory_conclusion_desc: "$concept_journal_entry$ สิ้นสุดลงด้วยชัยชนะของฝ่าย #b จักรวรรดิ#!"
 je_meiji_restoration_on_imperial_victory_header: "เมื่อฝ่าย #b จักรพรรดิ#! ได้รับชัยชนะ:\n$EFFECT$"
 je_meiji_restoration_shogunate_victory_header: "เพื่อบรรลุชัยชนะของฝ่าย #b โชกุน#:\n"
+je_meiji_restoration_shogunate_victory_conclusion_desc: "$concept_journal_entry$ สิ้นสุดลงด้วยชัยชนะของฝ่าย #b รัฐบาลโชกุน#!"
 je_meiji_restoration_on_shogunate_victory_header: "เมื่อฝ่าย #b โชกุน#! ได้รับชัยชนะ:\n$EFFECT$"
 
 emperor_returns_to_throne_tt: "#b $RULER_TITLE_EMPEROR$#! จะเข้ามาแทนที่ $RULER_TITLE_SHOGUN$ ในฐานะ [concept_ruler]"
@@ -74,8 +76,8 @@ je_has_timed_out_tt: "[concept_journal_entry] ได้ #b หมดเวลา
 
 ep2_meiji.4.t: "สงคราม [ROOT.GetCountry.GetCustom('get_sexagenary_cycle_term')]"
 ep2_meiji.4.d: "ด้วยความห่างเหินจากการถูกริบที่ดินและบรรดาศักดิ์ [SCOPE.sCharacter('shogun_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('shogun_scope').GetFullName] และเหล่าข้ารับใช้ผู้ภักดีของ [SCOPE.sCharacter('shogun_scope').GetHerHis] จึงได้ก่อกบฏต่อราชสำนัก [SCOPE.sCharacter('shogun_scope').GetSheHe|U] แสวงหาการพลิกกลับการฟื้นฟูอำนาจของจักรพรรดิ และรื้อฟื้นบากูฟุ"
-ep2_meiji.4.f: ""ข้ารับใช้ของพระองค์ [SCOPE.sCharacter('shogun_scope').GetFirstNameNoFormatting] ได้พิจารณาสถานการณ์อย่างตั้งใจตั้งแต่วันที่เก้าของเดือนที่แล้ว พบว่าไม่มีเหตุการณ์ใดเหล่านี้นำมาจากพระราชประสงค์ที่แท้จริงของราชสำนัก ทว่ามาจากแผนการสมคบคิดของเหล่าเสนาบดีผู้ทรยศของลอร์ด [SCOPE.sCharacter('councilor_scope').GetLastNameNoFormatting] ทั้งสิ้น สิ่งนี้เป็นที่รู้กันทั่วทั้งแผ่นดิน โดยเฉพาะในเอโดะ นางาซากิ จังหวัดยาชู และโซชู ซึ่งมีเหตุความไม่สงบเกิดขึ้น\n\nเนื่องจากการกระทำเหล่านี้เป็นสิ่งที่น่ารังเกียจต่อทั้งสวรรค์และมนุษย์ เราจึงขอวิงวอนให้ฝ่าพระบาทออกกฤษฎีกาเพื่อให้เหล่าเสนาบดีผู้ทรยศดังกล่าวข้างต้นยอมจำนน หากคำขอนี้ไม่ได้รับการตอบสนอง เราจะไม่มีทางเลือกอื่นนอกจากต้องดำเนินการประหารชีวิตพวกเขาต่อไป""
-ep2_meiji.4.a: "นี่คือความปรารถนาของเรา: สังหารคนทรยศ และรื้อฟื้นสันติภาพ"
+ep2_meiji.4.f: ""ข้ารับใช้ของพระองค์ [SCOPE.sCharacter('shogun_scope').GetFirstNameNoFormatting] ได้พิจารณาสถานการณ์อย่างตั้งใจตั้งแต่วันที่เก้าของเดือนที่แล้ว พบว่าไม่มีเหตุการณ์ใดเหล่านี้นำมาจากพระราชประสงค์ที่แท้จริงของราชสำนัก ทว่ามาจากแผนการสมคบคิดของเหล่าเสนาบดีผู้ทรยศของลอร์ด [SCOPE.sCharacter('councilor_scope').GetLastNameNoFormatting] ทั้งสิ้น สิ่งนี้เป็นที่รู้กันทั่วทั้งแผ่นดิน โดยเฉพาะในเอโดะ นางาซากิ จังหวัดยาชู และโซชู ซึ่งมีเหตุความไม่สงบเกิดขึ้น\n\nเนื่องจากการกระทำเหล่านี้เป็นสิ่งที่น่ารังเกียจต่อทั้งสวรรค์และมนุษย์ เราจึงขอวิงวอนให้ฝ่าพระบาทออกกฤษฎีกาเพื่อให้เหล่าเสนาบดีผู้ทรยศดังกล่าวข้างต้นยอมจำนน หากคำขอนี้ไม่ได้รับการตอบสนอง เราจะไม่มีทางเลือกอื่นนอกจากต้องดำเนินการประหารชีวิตพวกเขาต่อไป"" # Edited petition by Yoshinobu
+ep2_meiji.4.a: "นี่คือความปรารถนาของเรา: สังหารคนทรยศ และรื้อฟื้นสันติภาพ" # Emperor Meiji's plausibly fraudulent imperial decree of 1867
 ep2_meiji.4.b: "องค์จักรพรรดิทรงตกอยู่ภายใต้อิทธิพลของพวกโจรโฉด"
 
 ep2_meiji.41.d: "ด้วยความโกรธแค้นต่อความพยายามของตระกูล [SCOPE.sCharacter('shogun_scope').GetLastName] ในการยึดกุมอำนาจ พันธมิตรของแคว้นฝ่ายฟื้นฟูอำนาจได้ก่อกบฏต่อ [SCOPE.sCharacter('shogun_scope').GetFullName] พวกเขาแสวงหาการรื้อฟื้นความเป็นใหญ่ทางการเมืองขององค์จักรพรรดิ ให้เป็นอิสระจากอิทธิพลของตระกูลโทกูงาวะ"
@@ -104,7 +106,7 @@ ep2_meiji.52.a: "กิ่งก้านสาขาโอบกอดเขา
 
 ep2_meiji.6.t: "ประกาศโองการฟื้นฟูพระราชอำนาจ"
 ep2_meiji.6.d: "ผู้ต่อต้านตระกูล [SCOPE.sCharacter('shogun_scope').GetLastName] ภายในราชสำนักได้โน้มน้าวให้องค์จักรพรรดิออกโองการฟื้นฟูพระราชอำนาจของพระองค์เองอย่างเป็นทางการ โองการดังกล่าวได้ยุบเลิกรัฐบาลโชกุน และจัดตั้งรัฐบาลที่กีดกัน [SCOPE.sCharacter('shogun_scope').GetFullName] ออกจากตำแหน่งทางการใดๆ"
-ep2_meiji.6.f: "" [SCOPE.sCharacter('shogun_scope').GetFullNameNoFormatting] ได้ขอคืนพระราชอำนาจการบริหารที่เคยได้รับมอบหมายมาอย่างยาวนาน และยามนี้ปรารถนาที่จะลาออกจากตำแหน่งโชกุน ข้อเสนอของเขาได้รับการยอมรับแล้ว ประเทศชาติกำลังถูกคุกคามด้วยอันตรายที่มิอาจเปรียบเปรยได้ ซึ่งเป็นที่ทราบกันดีว่าองค์จักรพรรดิพระองค์ก่อนทรงวิตกพระราชหฤทัยอย่างยิ่ง ด้วยเหตุนี้ จึงได้มีการตัดสินใจจากการไตร่ตรองอันชาญฉลาดของฝ่าพระบาทว่า ให้วางรากฐานสำหรับการฟื้นฟูการปกครองของจักรพรรดิและฟื้นฟูเกียรติภูมิของชาติ\n\nนับจากนี้ไป ตำแหน่งเซ็สโซ คัมปากุ และโชกุน จะถูกยกเลิก และตำแหน่งทั้งสาม ได้แก่ หัวหน้าที่ปรึกษา ที่ปรึกษาแห่งรัฐ และที่ปรึกษาแห่งพระราชวัง จะถูกจัดตั้งขึ้น ทุกสิ่งจะถูกตัดสินผ่านการหารืออันสมเหตุสมผลของประชาชน โดยไม่มีการแบ่งแยกค้าราชการพลเรือนและทหาร ระหว่างขุนนางและสามัญชน""
+ep2_meiji.6.f: "" [SCOPE.sCharacter('shogun_scope').GetFullNameNoFormatting] ได้ขอคืนพระราชอำนาจการบริหารที่เคยได้รับมอบหมายมาอย่างยาวนาน และยามนี้ปรารถนาที่จะลาออกจากตำแหน่งโชกุน ข้อเสนอของเขาได้รับการยอมรับแล้ว ประเทศชาติกำลังถูกคุกคามด้วยอันตรายที่มิอาจเปรียบเปรยได้ ซึ่งเป็นที่ทราบกันดีว่าองค์จักรพรรดิพระองค์ก่อนทรงวิตกพระราชหฤทัยอย่างยิ่ง ด้วยเหตุนี้ จึงได้มีการตัดสินใจจากการไตร่ตรองอันชาญฉลาดของฝ่าพระบาทว่า ให้วางรากฐานสำหรับการฟื้นฟูการปกครองของจักรพรรดิและฟื้นฟูเกียรติภูมิของชาติ\n\nนับจากนี้ไป ตำแหน่งเซ็สโซ คัมปากุ และโชกุน จะถูกยกเลิก และตำแหน่งทั้งสาม ได้แก่ หัวหน้าที่ปรึกษา ที่ปรึกษาแห่งรัฐ และที่ปรึกษาแห่งพระราชวัง จะถูกจัดตั้งขึ้น ทุกสิ่งจะถูกตัดสินผ่านการหารืออันสมเหตุสมผลของประชาชน โดยไม่มีการแบ่งแยกค้าราชการพลเรือนและทหาร ระหว่างขุนนางและสามัญชน"" #- Modifier text of the Great Proclamation of the Restoration of Imperial Rule
 ep2_meiji.6.a: "โดดเดี่ยวในความมืดมิด"
 
 ep2_meiji.7.t: "ระบบไทคุน"
@@ -143,7 +145,7 @@ ep2_meiji_pulse.1.a: "แคว้น [SCOPE.sCharacter('daimyo_scope').GetCusto
 
 ep2_meiji_pulse.11.t: "กรณีพิพาท [SCOPE.sCharacter('richardson_scope').GetLastNameNoFormatting]"
 ep2_meiji_pulse.11.d: "ในขณะที่กำลังดำเนินธุรกิจใน [SCOPE.sCountry('japan_scope').GetName] พ่อค้าชาว [ROOT.GetCountry.GetAdjectiveNoFlag] นามว่า [SCOPE.sCharacter('richardson_scope').GetFullNameNoFormatting] ได้ถูกลอบสังหารโดยเจ้าเมืองท้องถิ่น [SCOPE.sCharacter('daimyo_scope').GetFullName] โดยเจ้าเมืองท่านนั้นอ้างว่า [SCOPE.sCharacter('daimyo_scope').GetHerselfHimself] การกระทำของตนมีความชอบธรรมตามกฎหมายแห่งแผ่นดิน [SCOPE.sCharacter('daimyo_scope').GetHerHis] และปฏิเสธที่จะจ่ายค่าสินไหมทดแทนใดๆ สำหรับอาชญากรรม [SCOPE.sCharacter('daimyo_scope').GetHerHis] ของตน"
-ep2_meiji_pulse.11.f: "#b บทบรรณาธิการ#!\n\nภายใต้สถานการณ์ปัจจุบัน เราขอย้ำว่า [ROOT.GetCountry.GetNameNoFormatting] ไม่มีทางเลือกอื่นใดนอกจากการเตรียมพร้อมสำหรับสงครามครั้งใหญ่ หรือมิฉะนั้นก็ต้องบอกลาญี่ปุ่น การสละฐานที่มั่นที่ได้มาที่นั่นย่อมมิใช่วิสัยที่จะนำมาพิจารณา และด้วยเหตุนี้เราจึงอาจต้องเตรียมรับมือกับความขัดแย้งระหว่างสองจักรวรรดิ ชาว [SCOPE.sCulture('primary_culture_scope').GetCustom('getPluralDemonym')] หลายคนไม่ชอบความคิดนี้ ทว่า [SCOPE.GetRootScope.GetCountry.GetCustom('generic_newspaper_type')] แห่ง [ROOT.GetCountry.GetCapital.GetCityHubName] ถือว่าเรื่องนี้นอกจากจะหลีกเลี่ยงไม่ได้แล้ว ยังมีความชอบธรรมอีกด้วย เพียงเพราะเหตุผลที่ชาวญี่ปุ่นปฏิเสธที่จะลงทัณฑ์ผู้ลอบสังหาร [SCOPE.sCharacter('richardson_scope').GetLastNameNoFormatting]... (#italic อ่านต่อหน้า 2#!)""
+ep2_meiji_pulse.11.f: "#b บทบรรณาธิการ#!\n\nภายใต้สถานการณ์ปัจจุบัน เราขอย้ำว่า [ROOT.GetCountry.GetNameNoFormatting] ไม่มีทางเลือกอื่นใดนอกจากการเตรียมพร้อมสำหรับสงครามครั้งใหญ่ หรือมิฉะนั้นก็ต้องบอกลาญี่ปุ่น การสละฐานที่มั่นที่ได้มาที่นั่นย่อมมิใช่วิสัยที่จะนำมาพิจารณา และด้วยเหตุนี้เราจึงอาจต้องเตรียมรับมือกับความขัดแย้งระหว่างสองจักรวรรดิ ชาว [SCOPE.sCulture('primary_culture_scope').GetCustom('getPluralDemonym')] หลายคนไม่ชอบความคิดนี้ ทว่า [SCOPE.GetRootScope.GetCountry.GetCustom('generic_newspaper_type')] แห่ง [ROOT.GetCountry.GetCapital.GetCityHubName] ถือว่าเรื่องนี้นอกจากจะหลีกเลี่ยงไม่ได้แล้ว ยังมีความชอบธรรมอีกด้วย เพียงเพราะเหตุผลที่ชาวญี่ปุ่นปฏิเสธที่จะลงทัณฑ์ผู้ลอบสังหาร [SCOPE.sCharacter('richardson_scope').GetLastNameNoFormatting]... (#italic อ่านต่อหน้า 2#!)"" #largely copied from The Anglo-Japanese War, New York Times, 1863
 ep2_meiji_pulse.11.a: "ต้องมี #italic ใครบางคน#! ชดใช้ จงนำเรื่องนี้ขึ้นทูลต่อไทคุน"
 ep2_meiji_pulse.11.b: "เราปรารถนาที่จะเข้าไปพัวพันในบูรพาทิศมากไปกว่านี้จริงๆ หรือ?"
 
@@ -187,6 +189,12 @@ ep2_meiji_pulse.3.f: "เสียงกัมปนาทราวก้อง�
 ep2_meiji_pulse.3.a: "ชาวต่างชาติทำในสิ่งที่พวกเรามิอาจทำได้"
 ep2_meiji_pulse.3.b: "ช่วยเหลือแคว้นในการบรรลุข้อตกลง"
 ep2_meiji_pulse.3.c: "เสนอท่าเรือให้แก่ชาวตะวันตกเพื่อแลกกับการทำสนธิสัญญา"
+
+ep2_meiji_pulse.12.t: "ข้อตกลงชิโมโนเซกิ"
+ep2_meiji_pulse.12.d: "นายทหารเรือของเราในตะวันออกไกลรายงานว่าเกิดการยิงปะทะกันหลายครั้งในช่องแคบชิโมโนเซกิ การโจมตีดังกล่าวมีรายงานว่าได้รับคำสั่งจากขุนนางท้องถิ่นคือไดเมียวแห่ง $domain_choshu$ และ [SCOPE.sCountry('japan_scope').GetName] ได้ตกลงยุติความเป็นปรปักษ์ผ่าน [concept_treaty] [SCOPE.sTreaty('shimonoseki_treaty_scope').GetName]"
+ep2_meiji_pulse.12.f: "รายงานฉบับนั้นยังคงวางอยู่บนโต๊ะทำงานใน [ROOT.GetCountry.GetCapital.GetCityHubName] นานหลังจากเสียงปืนใหญ่สงบลง มีข่าวลือว่าหนึ่งในรัฐมนตรีได้สูญเสียญาติสนิทไปในการปะทะครั้งหนึ่งที่ชิโมโนเซกิ หน้ากระดาษซึ่งระบุรายชื่อผู้เสียชีวิตสี่นายและบาดเจ็บเจ็ดนายนั้นยับยู่ยี่จนช้ำกว่าจะถูกนำไปเก็บเข้าตู้เอกสาร"
+ep2_meiji_pulse.12.a: "ย่อมเป็นธรรมแล้วที่พวกเขาจะต้องชดใช้ให้เรา"
+shimonoseki_settlement_treaty_tt: "เราอยู่ภายใต้ [Concept('concept_binding_period', '$concept_binding_period_bound|q$')] ตาม [concept_treaty] [SCOPE.sTreaty('shimonoseki_treaty_scope').GetName] ร่วมกับ [SCOPE.sCountry('japan_scope').GetName]"
 
 treaty_name_shimonoseki_war_indemnity: "ค่าปฏิกรรมสงครามชิโมโนเซกิ"
 modifier_defeated_westerners: "ปราบปรามกองกำลังรบตะวันตกสำเร็จ"
@@ -252,7 +260,7 @@ modifier_shogun_snubbed_emperor: "เพิกเฉยต่อพระบร�
 choshu_domain_beats_modern_warship_tt: "#b แคว้น $domain_choshu$#! จะได้รับชัยชนะเหนือชาวต่างชาติ"
 choshu_domain_loses_to_modern_warship_tt: "#b แคว้น $domain_choshu$#! จะถูกบีบบังคับให้ยอมจำนน"
 
-sonno_joi_status_tt: "[Concept('concept_activism', '$concept_activism_short$')] ของ [SelectLocalization(SCOPE.sPoliticalMovement('meiji_movement_scope').IsValid, SCOPE.sPoliticalMovement('meiji_movement_scope').GetName, 'movement_meiji_restorationist_name')] คือ [LabelingHelper.GetLabelForRadicalism(SCOPE.sPoliticalMovement('meiji_movement_scope').GetRadicalism)] ([SCOPE.sPoliticalMovement('meiji_movement_scope').GetRadicalism|v0%])"
+sonno_joi_status_tt: "[Concept('concept_activism', '$concept_activism_short|q$')] ของ [SelectLocalization(SCOPE.sPoliticalMovement('meiji_movement_scope').IsValid, SCOPE.sPoliticalMovement('meiji_movement_scope').GetName, 'movement_meiji_restorationist_name')] อยู่ในระดับ [LabelingHelper.GetLabelForRadicalism(SCOPE.sPoliticalMovement('meiji_movement_scope').GetRadicalism)] ([SCOPE.sPoliticalMovement('meiji_movement_scope').GetRadicalism|v0%])"
 sonno_joi_defeated_tt: "#v $movement_meiji_restorationist_name#!$ ถูก #b ปราบปรามลงได้#!"
 
 shogunate_has_a_vision_tt: "#b รัฐบาลโชกุน#! ได้ตัดสินใจเลือกแผนการปฏิรูปแล้ว"
@@ -298,8 +306,8 @@ je_meiji_restoration_imperial_marriage: "จัดเตรียมการอ
 je_meiji_restoration_imperial_marriage_desc: "โครงการ #b Kōbu Gattai#! จำต้องมีการรวมตัวในความหมายที่ตรงตัวที่สุด—นั่นคือการอภิเษกสมรสทางการเมืองระหว่าง $RULER_TITLE_SHOGUN$ ผู้นั่งเมืองในปัจจุบันกับเจ้าหญิงแห่งราชวงศ์จักรพรรดิ ในการทำให้การรวมตัวนี้เป็นจริง $RULER_TITLE_SHOGUN$ ต้องเตรียมพร้อมที่จะปฏิบัติตามเงื่อนไขสำคัญที่กำหนดโดยราชสำนักจักรพรรดิ"
 je_meiji_restoration_imperial_marriage_conditions_tt: "การเสร็จสิ้น [concept_journal_entry] #v $je_meiji_imperial_marriage$#!:\n• $im_closed_borders_tt$\n• $im_free_trade_tt$\n• $im_treaty_port_tt$\n• หากมีผลบังคับใช้: #indent_newline:3 \n• $im_broken_applicable_treaty_tt$"
 im_treaty_port_tt: "ไม่มี [concept_state] ใดใน [GetGeographicRegion('geographic_region_home_islands').GetName] ที่เป็น [concept_treaty_port]"
-im_closed_borders_tt: "ได้ $concept_enactment_of_laws_enacted$ รูปแบบใดรูปแบบหนึ่งของ [GetLawType('law_closed_borders').GetName]"
-im_free_trade_tt: "#b ไม่ได้#! $concept_enactment_of_laws_enacted$ รูปแบบใดรูปแบบหนึ่งของ [GetLawType('law_free_trade').GetName]"
+im_closed_borders_tt: "ได้ [Concept('concept_enactment_of_laws', '$concept_enactment_of_laws_enacted|q$')] กฎหมาย [GetLawType('law_closed_borders').GetName] รูปแบบใดรูปแบบหนึ่ง"
+im_free_trade_tt: "#b มิได้#! [Concept('concept_enactment_of_laws', '$concept_enactment_of_laws_enacted|q$')] กฎหมาย [GetLawType('law_free_trade').GetName] รูปแบบใดรูปแบบหนึ่ง"
 im_broken_applicable_treaty_tt: "ได้ละเมิด [concept_treaty] ประเภท $trade_privilege$, $foreign_investment_rights$ หรือ $law_commitment$ กับ [concept_country] ต่างชาติ"
 
 shape_of_shogunate_conditions_future_tt: "$RULER_TITLE_SHOGUN$ ต้องเลือกข้อใดข้อหนึ่งต่อไปนี้: #indent_newline:3 \n$kobu_gattai_trigger_conditions_future_tt$\n$kogi_yoron_trigger_conditions_future_tt$#!"
@@ -380,7 +388,7 @@ sexagenary_cycle_57: "โคชิน"
 sexagenary_cycle_58: "ชินยู"
 sexagenary_cycle_59: "จินจุตสึ"
 sexagenary_cycle_60: "คิงาอิ"
-shogunate.1.t: "การแต่งตั้ง [SCOPE.sCharacter('shogun_scope').GetFirstName]"
+shogunate.1.t: "การแต่งตั้ง [SCOPE.sCharacter('shogun_scope').GetFirstName]" # Ieyoshi
 shogunate.1.d: "ในฐานะผู้นำคนใหม่ของตระกูล [SCOPE.sCharacter('shogun_scope').GetLastName] ทางด้าน [SCOPE.sCharacter('shogun_scope').GetFullName] จึงได้รับแต่งตั้งให้ดำรงตำแหน่งโชกุนโดยจักรพรรดิ ทว่าโชกุนคนใหม่นี้กลับถูกสบประมาทโดย [SCOPE.gsInterestGroup('daimyo_scope').GetName] จำนวนมาก เนื่องจากยังมิอาจสร้างบารมีและอำนาจส่วนตนขึ้นมาได้"
 shogunate.1.f: "เหล่าไดเมียวในเครื่องแต่งกายหลากสีสันเดินเรียงรายผ่านโถงโอฮิโรมา บนแท่นประทับสูงสุดนั้น โชกุนนั่งตระหง่านในชุดสีดำสลับแดง โดยมีกล่องบรรจุพระบรมราชโองการวางอยู่ทางด้านขวา\n\nขุนนางในชุดสีแดง สีน้ำเงิน และสีม่วง ต่างก้มศีรษะลงกราบเบื้องหน้าท่านทีละคน พลางน้อมถวายดาบและทองคำเป็นราชบรรณาการ โชกุนมิได้เอ่ยพจน์ใด ๆ และผู้ที่กำลังหมอบกราบก็เช่นกัน ส่วนผู้ที่มีบรรดาศักดิ์ต่ำกว่าซึ่งถูกห้ามมิให้เข้าเฝ้าต่างเบียดเสียดกันอยู่ภายนอกโถง เสียงสวดพร่ำดังแว่วมาจากสวนด้านนอก"
 shogunate.1.a: "โกโชชิน, โกโชชิน!"
@@ -391,12 +399,12 @@ shogunate.2.f: "ห้องนอนของ [SCOPE.sCharacter('armed_forces_l
 shogunate.2.a: "เหล่ากลุ่มอำนาจภายในของ [GetLawType('law_bakufu').GetName] จักได้ในสิ่งที่ต้องการ"
 shogunate.2.b: "สถานการณ์เช่นนี้จำเป็นต้องมีผู้นำที่เด็ดขาด"
 
-shogunate.3.t: "การแต่งตั้ง [SCOPE.sCharacter('shogun_scope').GetFirstName]"
+shogunate.3.t: "การแต่งตั้ง [SCOPE.sCharacter('shogun_scope').GetFirstName]" # Iesada
 shogunate.3.d: "ในฐานะผู้นำคนใหม่ของตระกูล [SCOPE.sCharacter('shogun_scope').GetLastName] ทางด้าน [SCOPE.sCharacter('shogun_scope').GetFullName] จึงได้รับแต่งตั้งให้ดำรงตำแหน่งโชกุนโดยจักรพรรดิ ด้วยสภาพร่างกายที่เจ็บออด ๆ แอด ๆ มาตั้งแต่เยาว์วัย สภาวะสุขภาพของโชกุนจึงได้จุดชนวนให้เกิดการแย่งชิงเพื่อสืบทอดตำแหน่งต่อจากเขาขึ้นเสียแล้ว"
 shogunate.3.f: "$shogunate.1.f$"
 shogunate.3.a: "โกโชชิน, โกโชชิน!"
 
-shogunate.4.t: "การแต่งตั้ง [SCOPE.sCharacter('shogun_scope').GetFirstName]"
+shogunate.4.t: "การแต่งตั้ง [SCOPE.sCharacter('shogun_scope').GetFirstName]" # Yoshinobu
 shogunate.4.d: "ในฐานะผู้นำคนใหม่ของตระกูล [SCOPE.sCharacter('shogun_scope').GetLastName] ทางด้าน [SCOPE.sCharacter('shogun_scope').GetFullName] จึงได้รับแต่งตั้งให้ดำรงตำแหน่งโชกุนโดยจักรพรรดิ เหล่าผู้สนับสนุนของโชกุนคนใหม่ในแคว้นหัวปฏิรูปต่างมีความคาดหวังอย่างสูงต่อการปกครองของเขา"
 shogunate.4.f: "$shogunate.1.f$"
 shogunate.4.a: "โกโชชิน, โกโชชิน!"
@@ -407,14 +415,14 @@ shogunate.5.f: "ผู้ส่งสารใบหน้าเรียบเ�
 shogunate.5.a: "เจตจำนงของโชกุนคือการให้ [SCOPE.sCharacter('iemochi_scope').GetFirstName] เป็นผู้ปกครอง"
 shogunate.5.b: "ราชสำนักจักรพรรดิจำเป็นต้องมีผู้สืบทอดตำแหน่งที่มีประสบการณ์"
 
-shogunate.6.t: "การแต่งตั้ง [SCOPE.sCharacter('shogun_scope').GetFirstName]"
+shogunate.6.t: "การแต่งตั้ง [SCOPE.sCharacter('shogun_scope').GetFirstName]" # Iemochi
 shogunate.6.d: "ในฐานะผู้นำคนใหม่ของตระกูล [SCOPE.sCharacter('shogun_scope').GetLastName] ทางด้าน [SCOPE.sCharacter('shogun_scope').GetFullName] จึงได้รับแต่งตั้งให้ดำรงตำแหน่งโชกุนโดยจักรพรรดิ แม้ว่าจะยังเยาว์วัย ทว่าโชกุนก็มีชื่อเสียงในด้านความเด็ดเดี่ยวและการตัดสินใจที่ถี่ถ้วนรอบคอบเสียแล้ว"
 shogunate.6.f: "$shogunate.1.f$"
 shogunate.6.a: "โกโชชิน, โกโชชิน!"
 shogunate.6.a_regency: "[SCOPE.sCharacter('shogun_scope').GetSheHe|U] จะปกครองภายใต้ผู้พิทักษ์ที่ซื่อสัตย์"
 shogunate.6.b_regency: "ประนีประนอมกับฝ่ายฮิโตสึบาชิ—แต่งตั้ง [SCOPE.sCharacter('yoshinobu_scope').GetFirstName] เป็นผู้พิทักษ์ของ[SCOPE.sCharacter('shogun_scope').GetHerHis]"
 
-shogunate.7.t: "การแต่งตั้ง [SCOPE.sCharacter('shogun_scope').GetFirstName]"
+shogunate.7.t: "การแต่งตั้ง [SCOPE.sCharacter('shogun_scope').GetFirstName]" # Iesato
 shogunate.7.d: "ในฐานะผู้นำคนใหม่ของตระกูล [SCOPE.sCharacter('shogun_scope').GetLastName] ทางด้าน [SCOPE.sCharacter('shogun_scope').GetFullName] จึงได้รับแต่งตั้งให้ดำรงตำแหน่งโชกุนโดยจักรพรรดิ ด้วยความเป็นผู้รอบรู้โลกและมีใจเปิดกว้าง โชกุนจึงได้รับการคาดหมายว่าจะให้การอุปถัมภ์ฝ่ายหัวปฏิรูปของ [GetLawType('law_bakufu').GetName]"
 shogunate.7.f: "$shogunate.1.f$"
 shogunate.7.a: "โกโชชิน, โกโชชิน!"
@@ -451,7 +459,7 @@ japan_monarchy.1.a: "ขอพระชนมายุยิ่งยืนน�
 
 japan_monarchy.2.t: "ยุคเมจิ"
 japan_monarchy.2.d: "เจ้าชาย [SCOPE.sCharacter('emperor_scope').GetFirstName] ได้เสด็จขึ้นครองราชย์เบื้องบนบัลลังก์เบญจมาศในฐานะจักรพรรดิแห่งญี่ปุ่น การขึ้นครองราชย์ของ[SCOPE.sCharacter('emperor_scope').GetHerHis|U] นับเป็นการเริ่มต้นของยุค[SCOPE.sCharacter('emperor_scope').GetFirstName] ซึ่งตั้งนามตามคำมั่นสัญญาแห่งการปกครองอันปราดเปรื่อง"
-japan_monarchy.2.f: "เสียงฆ้องดังขึ้น และม่านบังตาถูกยกขึ้น เพียงชั่วพริบตาเดียว เหล่าผู้เข้าเฝ้าได้เห็นจักรพรรดิทรงฉลองพระองค์ผ้าไหมสีเหลืองปักลวดลายวิจิตร พระพักตร์ถูกบดบังไปกึ่งหนึ่ง กล่องลงรักสีเขียววางอยู่บนแท่นทางด้านซ้ายของพระองค์ บรรจุไว้ซึ่งพระแสงขรรค์และอัญมณีศักดิสิทธิ์ จากนั้นต้นเรือนก็ส่งเสียงอาณัติ และพวกเขาก็ก้มตาลงมองพื้นทันที ผู้ประกาศเริ่มเอ่ยพจน์ด้วยน้ำเสียงอันหนักแน่นและมั่นคง\n\n"นับแต่กาลโบราณในยุคแห่งทวยเทพ รากฐานของแว่นแคว้นได้ถูกสถาปนาขึ้น และหลังจากนั้น ณ คาชิฮารา องค์จักรพรรดิผู้เป็นเทวอวตารได้ทรงสถาปนาราชวงศ์จักรพรรดิ สายพระโลหิตแห่งราชวงศ์จึงได้สืบทอดต่อกันมาโดยมิขาดสาย เพื่อให้เป็นไปตามจารีตโบราณและแบบแผนแห่งรัชกาลก่อนหน้า บัดนี้เราขอรับการสืบทอดอาณัติแห่งสวรรค์และขึ้นสถิตบนพระมหาบัลลังก์จักรพรรดิอันยิ่งใหญ่"""
+japan_monarchy.2.f: "เสียงฆ้องดังขึ้น และม่านบังตาถูกยกขึ้น เพียงชั่วพริบตาเดียว เหล่าผู้เข้าเฝ้าได้เห็นจักรพรรดิทรงฉลองพระองค์ผ้าไหมสีเหลืองปักลวดลายวิจิตร พระพักตร์ถูกบดบังไปกึ่งหนึ่ง กล่องลงรักสีเขียววางอยู่บนแท่นทางด้านซ้ายของพระองค์ บรรจุไว้ซึ่งพระแสงขรรค์และอัญมณีศักดิสิทธิ์ จากนั้นต้นเรือนก็ส่งเสียงอาณัติ และพวกเขาก็ก้มตาลงมองพื้นทันที ผู้ประกาศเริ่มเอ่ยพจน์ด้วยน้ำเสียงอันหนักแน่นและมั่นคง\n\n"นับแต่กาลโบราณในยุคแห่งทวยเทพ รากฐานของแว่นแคว้นได้ถูกสถาปนาขึ้น และหลังจากนั้น ณ คาชิฮารา องค์จักรพรรดิผู้เป็นเทวอวตารได้ทรงสถาปนาราชวงศ์จักรพรรดิ สายพระโลหิตแห่งราชวงศ์จึงได้สืบทอดต่อกันมาโดยมิขาดสาย เพื่อให้เป็นไปตามจารีตโบราณและแบบแผนแห่งรัชกาลก่อนหน้า บัดนี้เราขอรับการสืบทอดอาณัติแห่งสวรรค์และขึ้นสถิตบนพระมหาบัลลังก์จักรพรรดิอันยิ่งใหญ่""" # Very heavily pared down excerpt of the rites at Meiji's enthronement
 japan_monarchy.2.a: "ขอพระชนมายุยิ่งยืนนาน ดั่งเม็ดทรายบนชายฝั่ง"
 
 japan_monarchy.3.t: "ยุคไทโช"
@@ -466,7 +474,7 @@ japan_monarchy.4.a: "ขอพระชนมายุยิ่งยืนน�
 
 japan_monarchy.5.t: "หนึ่งจักรพรรดิ หนึ่งรัชศก"
 japan_monarchy.5.d: "ด้วยอำนาจนำทางการเมืองของราชสำนักจักรพรรดิได้รับการฟื้นฟู จักรพรรดิจึงทรงตราพระบรมราชโองการปฏิรูประบบรัชศก โดยรัชศกใหม่จะถูกประกาศขึ้นพร้อมกับการเสด็จขึ้นครองราชย์ของจักรพรรดิพระองค์ใหม่ และจะคงอยู่ตลอดระยะเวลาที่พระองค์ทรงปกครอง"
-japan_monarchy.5.f: "#bold พระบรมราชโองการ#!\n\nการสถาปนารัชศกใหม่เมื่อองค์อธิปัตย์ผู้ศักดิ์สิทธิ์ได้รับอาณัติแห่งสวรรค์ ถือเป็นแบบอย่างอันล้ำเลิศของยุคสมัยอันรุ่งเรือง และเป็นมาตรฐานสำหรับหมื่นชั่วอายุคน เมื่อได้สืบทอดสายพระโลหิตอันยิ่งใหญ่และได้บริหารราชการแผ่นดินนานัปการด้วยตนเอง บัดนี้เราขอเปลี่ยนนามรัชศกเพื่อทำเครื่องหมายการเริ่มต้นใหม่ร่วมกับราษฎรทั้งหลายภายในแว่นแคว้น นับจากนี้ไป [ROOT.GetCountry.GetCustom('JAP_era_year_name')] จะถูกเรียกขานเป็นปีแรกของ [SCOPE.sCharacter('emperor_scope').GetFirstNameNoFormatting] ตั้งแต่วันนี้เป็นต้นไป ระบบเก่าจะถูกปฏิรูป โดยกำหนดให้หลักการหนึ่งนามรัชศกต่อหนึ่งรัชกาลเป็นธรรมเนียมปฏิบัติสืบไป"
+japan_monarchy.5.f: "#bold พระบรมราชโองการ#!\n\nการสถาปนารัชศกใหม่เมื่อองค์อธิปัตย์ผู้ศักดิ์สิทธิ์ได้รับอาณัติแห่งสวรรค์ ถือเป็นแบบอย่างอันล้ำเลิศของยุคสมัยอันรุ่งเรือง และเป็นมาตรฐานสำหรับหมื่นชั่วอายุคน เมื่อได้สืบทอดสายพระโลหิตอันยิ่งใหญ่และได้บริหารราชการแผ่นดินนานัปการด้วยตนเอง บัดนี้เราขอเปลี่ยนนามรัชศกเพื่อทำเครื่องหมายการเริ่มต้นใหม่ร่วมกับราษฎรทั้งหลายภายในแว่นแคว้น นับจากนี้ไป [ROOT.GetCountry.GetCustom('JAP_era_year_name')] จะถูกเรียกขานเป็นปีแรกของ [SCOPE.sCharacter('emperor_scope').GetFirstNameNoFormatting] ตั้งแต่วันนี้เป็นต้นไป ระบบเก่าจะถูกปฏิรูป โดยกำหนดให้หลักการหนึ่งนามรัชศกต่อหนึ่งรัชกาลเป็นธรรมเนียมปฏิบัติสืบไป" # Shortened 'One Emperor, One Era' edict - 今後年號ハ御一代一號ニ定メ慶應四年ヲ改テ明治元年ト爲ス及詔書
 japan_monarchy.5.a: "ให้ผู้มีอำนาจหน้าที่นำไปปฏิบัติให้เกิดผล"
 
 japan_monarchy.6.t: "การสวรรคตของไดโจเทนโน (อดีตจักรพรรดิ)"
@@ -646,11 +654,12 @@ iwakura_mission.9.f: "[ROOT.Var('expedition_leader_storage_var').GetCharacter.Ge
 iwakura_mission.9.a: "บ้านเกิดคือทัศนียภาพอันงดงามที่สุดเหนือสิ่งอื่นใด"
 
 je_iwakura_mission: "การฟื้นฟูพระราชอำนาจ: คณะทูต [ROOT.Var('expedition_leader_storage_var').GetCharacter.GetLastName]"
+je_iwakura_mission_concluded: "การฟื้นฟูเมจิ: คณะทูตอิวาคุระ"
 je_iwakura_mission_reason: "ในฐานะส่วนหนึ่งของมาตรการการปรับปรุงประเทศให้ทันสมัย รัฐบาลใหม่ของ [ROOT.GetCountry.GetName] ได้ส่ง [ROOT.Var('expedition_leader_storage_var').GetCharacter.GetFullName] พร้อมด้วยคณะรัฐมนตรีและนักปราชญ์จำนวนมากไปปฏิบัติภารกิจทางการทูตทั่วโลกตะวันตก คณะทูต [ROOT.Var('expedition_leader_storage_var').GetCharacter.GetLastName] มุ่งหมายที่จะเจรจาข้อตกลงใหม่เกี่ยวกับสนธิสัญญาที่ไม่เป็นธรรมกับชาติตะวันตก และทำการสืบเสาะเกี่ยวกับรากฐานทางการเมืองและเทคโนโลยีของประเทศมหาอำนาจ\n\nสำหรับแต่ละ #b เดือน#! ที่คณะทูตยังคงพำนักอยู่ในประเทศใดประเทศหนึ่ง จะมีโอกาสที่จะรวบรวมข้อค้นพบเกี่ยวกับกฎหมายหรือเทคโนโลยีของประเทศนั้น ๆ ข้อค้นพบเหล่านี้จะส่งผลต่อรายงานที่คณะทูตจะยื่นเมื่อเดินทางกลับ ตลอดจน [concept_ideology] ของผู้นำคณะเดินทาง"
 
-iwakura_mission_leader_change_ideology_tt: "[ROOT.Var('expedition_leader_storage_var').GetCharacter.GetFullName] จะเปลี่ยน [concept_ideology] ของตนให้สอดคล้องกับ [Concept('concept_law','$concept_laws$')] ของ [Concept('concept_country','$concept_countries$')] ที่ได้ไปเยือน"
-iwakura_mission_leader_traits_tt: "[ROOT.Var('expedition_leader_storage_var').GetCharacter.GetFullName] จะได้รับ [Concept('concept_character_trait','$concept_character_traits_short$')] [GetCharacterTrait('masterful_diplomat').GetName] และ [GetCharacterTrait('explorer').GetName]"
-effects_depend_on_visited_countries_tt: "ผลลัพธ์เพิ่มเติมจะถูกกำหนดโดย [Concept('concept_law','$concept_laws$')] และ [Concept('concept_technology','$concept_technologies$')] ของ [Concept('concept_country','$concept_countries$')] ที่ได้ไปเยือน"
+iwakura_mission_leader_change_ideology_tt: "[ROOT.Var('expedition_leader_storage_var').GetCharacter.GetFullName] จะเปลี่ยน [concept_ideology] ของตนให้สอดคล้องกับ [Concept('concept_law','$concept_laws|q$')] ของ [Concept('concept_country','$concept_countries|q$')] ที่เดินทางไปเยือน"
+iwakura_mission_leader_traits_tt: "[ROOT.Var('expedition_leader_storage_var').GetCharacter.GetFullName] ได้รับ [Concept('concept_character_trait','$concept_character_traits_short|q$')] [GetCharacterTrait('masterful_diplomat').GetName] และ [GetCharacterTrait('explorer').GetName]"
+effects_depend_on_visited_countries_tt: "ผลกระทบเพิ่มเติมจะขึ้นอยู่กับ [Concept('concept_law','$concept_laws|q$')] และ [Concept('concept_technology','$concept_technologies|q$')] ของ [Concept('concept_country','$concept_countries|q$')] ที่เดินทางไปเยือน"
 
 add_western_mission_je_1_tt: "เพิ่ม #v คณะทูต [SCOPE.sCharacter('expedition_leader_1').GetLastName]#! ลงในบันทึกประจำวันของ [ROOT.GetCountry.GetNameNoFlag|V]"
 add_western_mission_je_2_tt: "เพิ่ม #v คณะทูต [SCOPE.sCharacter('expedition_leader_2').GetLastName]#! ลงในบันทึกประจำวันของ [ROOT.GetCountry.GetNameNoFlag|V]"
@@ -664,9 +673,9 @@ iwakura_mission_status_loc_returned_home: "คณะทูต [ROOT.Var('expedit
 iwakura_mission_status_loc_returning_home: "คณะทูต [ROOT.Var('expedition_leader_storage_var').GetCharacter.GetLastName] กำลังเดินทางกลับสู่ #v $JAP$#!"
 iwakura_mission_status_loc_blank: ""
 
-iwakura_mission_misc_laws_tt: "[Concept('concept_interest_group','$concept_interest_groups$')] ใน รัฐบาล ได้ [Concept('concept_endorse_oppose','$concept_endorsed$')] [Concept('concept_law','$concept_laws$')] ของต่างประเทศที่ได้สังเกตการณ์"
-iwakura_mission_land_reform_laws_tt: "ได้สังเกตการณ์ [Concept('concept_law','$concept_laws$')] ในหมวด [GetLawGroup('lawgroup_land_reform').GetName] อันก้าวหน้าของต่างประเทศ"
-high_world_progressiveness_tt: "[Concept('concept_law','$concept_laws$')] ของ [Concept('concept_country','$concept_countries$')] ที่ได้ไปเยือนมีค่าเฉลี่ยความก้าวหน้าในระดับสูง"
+iwakura_mission_misc_laws_tt: "สังเกตการณ์ [Concept('concept_law','$concept_laws|q$')] ต่างประเทศที่ได้รับ [Concept('concept_endorse_oppose','$concept_endorsed|q$')] จาก [Concept('concept_interest_group','$concept_interest_groups|q$')] ในรัฐบาล"
+iwakura_mission_land_reform_laws_tt: "สังเกตการณ์ [Concept('concept_law','$concept_laws|q$')] ด้าน [GetLawGroup('lawgroup_land_reform').GetName] ที่ก้าวหน้าของต่างประเทศ"
+high_world_progressiveness_tt: "[Concept('concept_law','$concept_laws|q$')] ของ [Concept('concept_country','$concept_countries|q$')] ที่เดินทางไปเยือนมีค่าเฉลี่ยความก้าวหน้าในระดับสูง"
 iwakura_mission_good_economy_tt: "ได้ไปเยือน [concept_country] ที่มีความก้าวหน้าทางอุตสาหกรรม"
 
 iwakura_mission_decision: "ส่งคณะทูตสู่ตะวันตก"
@@ -697,41 +706,38 @@ modifier_iwakura_mission_production_tech_bonus: "กระบวนการท�
 modifier_iwakura_mission_tech_bonus: "นวัตกรรมจากต่างแดน"
 modifier_iwakura_mission_land_justice_bonus: "การปฏิรูปที่ดินที่นำเข้ามา"
 
-land_reform_laws_in_foreign_countries_tt: "เนื่องจากการสังเกตการณ์ [Concept('concept_law','$concept_laws$')] ในแนวคิด [GetIdeology('ideology_agrarian').GetName] ของต่างประเทศ:"
-socialist_laws_in_foreign_countries_tt: "เนื่องจากการสังเกตการณ์ [Concept('concept_law','$concept_laws$')] ในแนวคิด [GetIdeology('ideology_utopian').GetName] ของต่างประเทศ:"
-market_liberal_laws_in_foreign_countries_tt: "เนื่องจากการสังเกตการณ์ [Concept('concept_law','$concept_laws$')] ในแนวคิด [GetIdeology('ideology_market_liberal').GetName] ของต่างประเทศ:"
-protectionist_laws_in_foreign_countries_tt: "เนื่องจากการสังเกตการณ์ [Concept('concept_law','$concept_laws$')] ในแนวคิด [GetIdeology('ideology_protectionist').GetName] ของต่างประเทศ:"
-liberal_laws_in_foreign_countries_tt: "เนื่องจากการสังเกตการณ์ [Concept('concept_law','$concept_laws$')] ในแนวคิด [GetIdeology('ideology_liberal_leader').GetName] ของต่างประเทศ:"
-positivist_laws_in_foreign_countries_tt: "เนื่องจากการสังเกตการณ์ [Concept('concept_law','$concept_laws$')] ในแนวคิด [GetIdeology('ideology_positivist').GetName] ของต่างประเทศ:"
-humanitarian_laws_in_foreign_countries_tt: "เนื่องจากการสังเกตการณ์ [Concept('concept_law','$concept_laws$')] ในแนวคิด [GetIdeology('ideology_humanitarian').GetName] ของต่างประเทศ:"
-social_democratic_laws_in_foreign_countries_tt: "เนื่องจากการสังเกตการณ์ [Concept('concept_law','$concept_laws$')] ในแนวคิด [GetIdeology('ideology_social_democrat').GetName] ของต่างประเทศ:"
-fascist_laws_in_foreign_countries_tt: "เนื่องจากการสังเกตการณ์ [Concept('concept_law','$concept_laws$')] ในแนวคิด [GetIdeology('ideology_fascist').GetName] ของต่างประเทศ:"
+land_reform_laws_in_foreign_countries_tt: "เนื่องจากการสังเกตการณ์ [Concept('concept_law','$concept_laws|q$')] แนวคิด [GetIdeology('ideology_agrarian').GetName] ในต่างประเทศ:"
+socialist_laws_in_foreign_countries_tt: "เนื่องจากการสังเกตการณ์ [Concept('concept_law','$concept_laws|q$')] แนวคิด [GetIdeology('ideology_utopian').GetName] ในต่างประเทศ:"
+market_liberal_laws_in_foreign_countries_tt: "เนื่องจากการสังเกตการณ์ [Concept('concept_law','$concept_laws|q$')] แนวคิด [GetIdeology('ideology_market_liberal').GetName] ในต่างประเทศ:"
+protectionist_laws_in_foreign_countries_tt: "เนื่องจากการสังเกตการณ์ [Concept('concept_law','$concept_laws|q$')] แนวคิด [GetIdeology('ideology_protectionist').GetName] ในต่างประเทศ:"
+liberal_laws_in_foreign_countries_tt: "เนื่องจากการสังเกตการณ์ [Concept('concept_law','$concept_laws|q$')] แนวคิด [GetIdeology('ideology_liberal_leader').GetName] ในต่างประเทศ:"
+positivist_laws_in_foreign_countries_tt: "เนื่องจากการสังเกตการณ์ [Concept('concept_law','$concept_laws|q$')] แนวคิด [GetIdeology('ideology_positivist').GetName] ในต่างประเทศ:"
+humanitarian_laws_in_foreign_countries_tt: "เนื่องจากการสังเกตการณ์ [Concept('concept_law','$concept_laws|q$')] แนวคิด [GetIdeology('ideology_humanitarian').GetName] ในต่างประเทศ:"
+social_democratic_laws_in_foreign_countries_tt: "เนื่องจากการสังเกตการณ์ [Concept('concept_law','$concept_laws|q$')] แนวคิด [GetIdeology('ideology_state_socialist').GetName] ในต่างประเทศ:"
+fascist_laws_in_foreign_countries_tt: "เนื่องจากการสังเกตการณ์ [Concept('concept_law','$concept_laws|q$')] แนวคิด [GetIdeology('ideology_fascist').GetName] ในต่างประเทศ:"
 
 iwakura_mission_submits_report_tt: "คณะทูต [ROOT.Var('expedition_leader_storage_var').GetCharacter.GetLastName] จะเดินทางกลับสู่ [ROOT.GetCountry.GetCapital.GetCityHubName]"
 
-notification_iwakura_mission_visited_name: "ได้รับการเยือนจากคณะทูต [SCOPE.sCountry('japan_scope').GetAdjective]"
+notification_iwakura_mission_visited_name: "คณะทูตจาก [SCOPE.sCountry('japan_scope').GetAdjective] เดินทางมาเยือน"
 notification_iwakura_mission_visited_desc: "คณะทูตทางการทูตของ [SCOPE.sCountry('japan_scope').GetAdjective] ซึ่งนำโดย [SCOPE.sCharacter('iwakura_scope').GetFullName] ได้มาเยือนประเทศของเรา คณะทูต [SCOPE.sCharacter('iwakura_scope').GetLastNameNoFormatting] ได้แสดงความสนใจในอุตสาหกรรมและสถาบันทางการเมืองของเรา"
-notification_iwakura_mission_visited_tooltip: "#header $notification_iwakura_mission_visited_name$#!\n$TOOLTIP_DELIMITER$\n$notification_iwakura_mission_visited_desc$"
 
 notification_iwakura_mission_learns_laws_name: "คณะทูต [SCOPE.sCharacter('iwakura_scope').GetLastName] สังเกตการณ์กฎหมาย"
 notification_iwakura_mission_learns_laws_desc: "คณะทูต [SCOPE.sCharacter('iwakura_scope').GetLastName] ได้สำรวจสถาบันทางการเมืองของ [SCOPE.sCountry('current_expedition_location_scope').GetAdjectiveNoFlag] และรวบรวมข้อมูลเชิงลึกเกี่ยวกับนโยบายของ [SCOPE.sLaw('iwakura_law_learning').GetName]"
-notification_iwakura_mission_learns_laws_tooltip: "#header $notification_iwakura_mission_learns_laws_name$#!\n$TOOLTIP_DELIMITER$\n$notification_iwakura_mission_learns_laws_desc$"
 
 notification_iwakura_mission_learns_techs_name: "คณะทูต [SCOPE.sCharacter('iwakura_scope').GetLastName] สังเกตการณ์เทคโนโลยี"
 notification_iwakura_mission_learns_techs_desc: "คณะทูต [SCOPE.sCharacter('iwakura_scope').GetLastName] ได้สำรวจโครงสร้างพื้นฐานและแหล่งอุตสาหกรรมของ [SCOPE.sCountry('current_expedition_location_scope').GetAdjectiveNoFlag] และรวบรวมข้อมูลเชิงลึกเกี่ยวกับเทคโนโลยีตะวันตก"
-notification_iwakura_mission_learns_techs_tooltip: "#header $notification_iwakura_mission_learns_techs_name$#!\n$TOOLTIP_DELIMITER$\n$notification_iwakura_mission_learns_techs_desc$"
 
 ## je_meiji_restoration GUI
 DAIMYOS_LIST_HEADER: "#v ไดเมียวแห่ง $JAP$#!"
-DAIMYO_LOYALTY_IMPACT_TOKUGAWA_TT: "[Character.GetFullNameNoFormatting|v] กำลังเข้าข้างกลุ่ม #v $movement_tokugawa_loyalist_name$#! และเพิ่มความดึงดูดของ [Concept('concept_political_movement', '$concept_political_movement_short$')] ใน #v $DOMAIN_FROM_CHARACTER_FULL$#! ([Character.GetHomeState.GetName]) เป็นจำนวน [Character.GetHomeState.MakeScope.ScriptValue('state_daimyo_loyalty_impact_tokugawa')|=+0%]\nนี่เป็นผลมาจาก [concept_loyalty] ระดับ #v [LabelingHelper.GetLabelForLoyaltyCFixedPoint(Character.GetLoyalty)]#! ของ [Character.GetHerHis] ซึ่งมีค่าเท่ากับ [Character.GetLoyalty|0v]"
-DAIMYO_LOYALTY_IMPACT_RESTORATIONIST_TT: "[Character.GetFullNameNoFormatting|v] กำลังเข้าข้างกลุ่ม #v $movement_meiji_restorationist$#! และเพิ่มความดึงดูดของ [Concept('concept_political_movement', '$concept_political_movement_short$')] ใน #v $DOMAIN_FROM_CHARACTER_FULL$#! ([Character.GetHomeState.GetName]) เป็นจำนวน [Character.GetHomeState.MakeScope.ScriptValue('state_daimyo_loyalty_impact_restorationist')|=+0%]\nนี่เป็นผลมาจาก [concept_loyalty] ระดับ #v [LabelingHelper.GetLabelForLoyaltyCFixedPoint(Character.GetLoyalty)]#! ของ [Character.GetHerHis] ซึ่งมีค่าเท่ากับ [Character.GetLoyalty|0v]"
-DAIMYO_LOYALTY_IMPACT_NO_MOVEMENT_TT: "ในขณะนี้ [Character.GetFullNameNoFormatting|v] มิได้เข้าข้าง [Concept('concept_political_movement', '$concept_political_movement_short$')] ใด ๆ"
+DAIMYO_LOYALTY_IMPACT_TOKUGAWA_TT: "[Character.GetFullNameNoFormatting|v] เข้าข้าง #v $movement_tokugawa_loyalist_name$#! และเพิ่มแรงดึงดูดของ [Concept('concept_political_movement', '$concept_political_movement_short|q$')] ใน #v $DOMAIN_FROM_CHARACTER_FULL$#! ([Character.GetHomeState.GetName]) ขึ้น [Character.GetHomeState.MakeScope.ScriptValue('state_daimyo_loyalty_impact_tokugawa')|=+0%]\nทั้งนี้เป็นผลมาจาก [concept_loyalty] ในระดับ #v [LabelingHelper.GetLabelForLoyaltyCFixedPoint(Character.GetLoyalty)]#! ของ [Character.GetHerHis] ([Character.GetLoyalty|0v])"
+DAIMYO_LOYALTY_IMPACT_RESTORATIONIST_TT: "[Character.GetFullNameNoFormatting|v] เข้าข้าง #v $movement_meiji_restorationist$#! และเพิ่มแรงดึงดูดของ [Concept('concept_political_movement', '$concept_political_movement_short|q$')] ใน #v $DOMAIN_FROM_CHARACTER_FULL$#! ([Character.GetHomeState.GetName]) ขึ้น [Character.GetHomeState.MakeScope.ScriptValue('state_daimyo_loyalty_impact_restorationist')|=+0%]\nทั้งนี้เป็นผลมาจาก [concept_loyalty] ในระดับ #v [LabelingHelper.GetLabelForLoyaltyCFixedPoint(Character.GetLoyalty)]#! ของ [Character.GetHerHis] ([Character.GetLoyalty|0v])"
+DAIMYO_LOYALTY_IMPACT_NO_MOVEMENT_TT: "ขณะนี้ [Character.GetFullNameNoFormatting|v] มิได้เข้าข้าง [Concept('concept_political_movement', '$concept_political_movement_short|q$')] ใด"
 DOMAIN_FROM_CHARACTER_FULL: "แคว้น [Character.GetCustom('japan_domain_by_character')]"
 DOMAIN_FROM_STATE_FULL: "#v แคว้น [State.GetCustom('japan_domain_by_state')]#!"
 
 # Character Interactions
 patronize: "อุปถัมภ์"
-patronize_desc: "#lore มอบการอุปถัมภ์แก่ [Character.GetFullName] เพื่อส่งเสริมเส้นทางอาชีพทางการเมืองของ [Character.GetHerHis]#!\n\n@information! การปฏิสัมพันธ์นี้จะใช้ @aut! [concept_authority] มากยิ่งขึ้น หาก [concept_character] มี [Concept('concept_character_trait','$concept_character_traits_short$')] [GetCharacterTrait('alcoholic').GetName], [GetCharacterTrait('cocaine_addiction').GetName], [GetCharacterTrait('opium_addiction').GetName] หรือ [GetCharacterTrait('expensive_tastes').GetName]"
+patronize_desc: "#lore มอบการอุปถัมภ์แก่ [Character.GetFullName] เพื่อส่งเสริมเส้นทางการเมืองของ [Character.GetHerHis]#!\n\n@information! การดำเนินการนี้จะใช้ @aut! [concept_authority] มากขึ้น หาก [concept_character] มี [Concept('concept_character_trait','$concept_character_traits_short|q$')] [GetCharacterTrait('alcoholic').GetName], [GetCharacterTrait('cocaine_addiction').GetName], [GetCharacterTrait('opium_addiction').GetName] หรือ [GetCharacterTrait('expensive_tastes').GetName]"
 
 ostracize: "กีดกัน"
 ostracize_desc: "#lore จัดการกีดกัน [Character.GetFullName] เพื่อขัดขวางเส้นทางอาชีพทางการเมืองของ [Character.GetHerHis]#!"
@@ -751,41 +757,41 @@ modifier_patronized_politician: "นักการเมืองที่ไ�
 modifier_ostracized_leader: "ผู้นำที่ถูกกีดกัน"
 modifier_ostracized_politician: "นักการเมืองที่ถูกกีดกัน"
 
-patronized_up_to_three_chars: "ในปัจจุบันมี [Concept('concept_character','$concept_characters$')] อื่นของ [THIS.GetCountry.GetAdjectiveNoFlag] น้อยกว่า #v 3#! คนที่ได้รับการ #b อุปถัมภ์#!"
-ostracized_up_to_three_chars: "ในปัจจุบันมี [Concept('concept_character','$concept_characters$')] อื่นของ [THIS.GetCountry.GetAdjectiveNoFlag] น้อยกว่า #v 3#! คนที่ถูก #b กีดกัน#!"
+patronized_up_to_three_chars: "มี [Concept('concept_character','$concept_characters|q$')] ชาว [THIS.GetCountry.GetAdjectiveNoFlag] อื่นๆ ที่กำลัง #b ได้รับการอุปถัมภ์#! อยู่ไม่ถึง #v 3#! คน"
+ostracized_up_to_three_chars: "มี [Concept('concept_character','$concept_characters|q$')] ชาว [THIS.GetCountry.GetAdjectiveNoFlag] อื่นๆ ที่กำลัง #b ถูกขับไล่ออกจากสังคม#! อยู่ไม่ถึง #v 3#! คน"
 
 HOSTING_DIPLOMATIC_MISSION: "กำลังต้อนรับคณะทูต"
 
 # Zaibatsu
 je_zaibatsu: "จักรวรรดิแห่งบรรษัท"
-je_zaibatsu_reason: "การเปลี่ยนผ่านสู่ระบบอุตสาหกรรมอย่างรวดเร็วของ [ROOT.GetCountry.GetName] ได้นำพาเศรษฐกิจส่วนใหญ่เข้ามาอยู่ภายใต้ร่มเงาของ [concept_zaibatsu] บรรษัทเหล่านี้ได้รับผลกำไรอย่างงามจากการพัวพันกับสถาบันต่าง ๆ ของรัฐ จนกลายเป็นอวัยวะสำคัญภายในโครงสร้างทางทหารและอุตสาหกรรมของ #v $JAP$#!\n\nลักษณะการกระจุกตัวของทุนในแบบ [ROOT.GetCountry.GetAdjectiveNoFormatting] ส่งผลให้ประเทศกลายเป็นผู้แข่งขันในระดับสากล ทว่าต้องแลกมาด้วยการสูญเสียอำนาจทางการเมืองที่ตกไปอยู่ในมือของกลุ่มไซบัตสึและผู้อุปถัมภ์ทางการทหารของพวกเขาเพิ่มมากขึ้นทุกที[SCOPE.GetRootScope.GetCountry.GetCustom('zaibatsu_democracy_snippet')]\n$ZAIBATSU_LIST_HEADER$$ZAIBATSU_LIST_CONTENT$"
+je_zaibatsu_reason: "การพัฒนาอุตสาหกรรมอย่างรวดเร็วของ [ROOT.GetCountry.GetName] ได้นำพาเศรษฐกิจส่วนใหญ่เข้ามาอยู่ภายใต้ร่มเงาของ [glossary_zaibatsu] วิสาหกิจเหล่านี้กอบโกยผลกำไรอย่างมหาศาลจากการผูกพันกับสถาบันของรัฐ จนกลายเป็นฟันเฟืองสำคัญในโครงสร้างอุตสาหกรรมทหารของ #v $JAP$#!\n\nลักษณะการกระจุกตัวของทุนแห่ง [ROOT.GetCountry.GetAdjectiveNoFormatting] ได้ผลักดันให้ประเทศก้าวขึ้นมาเป็นคู่แข่งในเวทีโลก ทว่าต้องแลกมาด้วยอำนาจทางการเมืองที่ตกอยู่ในมือของกลุ่มไซบัตสึและผู้อุปถัมภ์ฝ่ายทหารมากยิ่งขึ้นเรื่อยๆ[SCOPE.GetRootScope.GetCountry.GetCustom('zaibatsu_democracy_snippet')]\n$ZAIBATSU_LIST_HEADER$$ZAIBATSU_LIST_CONTENT$"
 je_zaibatsu_complete_header: "เพื่อ #b เสริมสร้างความมั่นคง#! ให้แก่ไซบัตสึ:\n"
+je_zaibatsu_complete_conclusion_desc: "$concept_journal_entry$ สิ้นสุดลงด้วยการ #b เสริมสร้างความมั่นคง#! ให้แก่กลุ่มไซบัตสึ"
 je_zaibatsu_on_complete_header: "เมื่อ #b เสริมสร้างความมั่นคง#! ให้แก่ไซบัตสึ:\n$EFFECT$"
 je_zaibatsu_fail_header: "เพื่อ #b ลดบทบาท#! ของไซบัตสึ:\n"
+je_zaibatsu_fail_conclusion_desc: "$concept_journal_entry$ สิ้นสุดลงด้วยการ #b จำกัดอำนาจ#! ของกลุ่มไซบัตสึ"
 je_zaibatsu_on_fail_header: "เมื่อ #b ลดบทบาท#! ของไซบัตสึ:\n$EFFECT$"
 
 zaibatsu_democracy_info: "\n\nในขณะที่ [concept_journal_entry] นี้มีผลอยู่ [concept_electoral_confidence] จะลดลง #v 0.5%#! ต่อเดือน"
 
-two_more_more_company_slots_tt: "สามารถจัดตั้ง [Concept('concept_company','$concept_companies$')] ได้มากกว่า [SCOPE.ScriptValue('je_zaibatsu_company_slots_threshold')|v0] แห่ง"
+two_more_more_company_slots_tt: "สามารถจัดตั้ง [Concept('concept_company','$concept_companies|q$')] ได้มากกว่า [SCOPE.ScriptValue('je_zaibatsu_company_slots_threshold')|v0] แห่ง"
 
-glossary_zaibatsu: "#b #italic ไซบัตสึ (Zaibatsu)#!#! คือกลุ่มบริษัททางการเงินและอุตสาหกรรมที่ดำเนินกิจการในลักษณะบูรณาการแนวดิ่งและมีครอบครัวเป็นเจ้าของ\n\nโดยทั่วไปแล้ว ไซบัตสึจะถูกจัดระเบียบรอบบริษัทโฮลดิ้งและธนาคาร ซึ่งถือหุ้นส่วนความเป็นเจ้าของในบริษัทลูกหลายแห่ง โดยปกติจะเป็นบริษัทในภาคอุตสาหกรรม กลุ่มไซบัตสึเติบโตมาจากกลุ่มพ่อค้าแบบครอบครัวในช่วงปลายยุคเอโดะ ซึ่งใช้ความมั่งคั่งที่มีอยู่เดิมและความสัมพันธ์กับรัฐเพื่อรวบรวมอำนาจควบคุมฐานอุตสาหกรรมส่วนใหญ่ของญี่ปุ่น"
-
-country_levels_owned_by_zaibatsu_100_tt: "[Concept('concept_building_level','$concept_building_levels$')] มากกว่า [SCOPE.ScriptValue('je_zaibatsu_possible_levels_threshold')|v0] ระดับ มี [concept_zaibatsu] เป็นเจ้าของ (ปัจจุบันคือ [SCOPE.ScriptValue('country_levels_owned_by_zaibatsu')|v0])"
-country_levels_owned_by_zaibatsu_250_tt: "[Concept('concept_building_level','$concept_building_levels$')] มากกว่า [SCOPE.ScriptValue('je_zaibatsu_complete_levels_threshold')|v0] ระดับ มี [concept_zaibatsu] เป็นเจ้าของ (ปัจจุบันคือ [SCOPE.ScriptValue('country_levels_owned_by_zaibatsu')|v0])"
-fraction_of_country_levels_owned_by_zaibatsu_ge_to_10_tt: "[Concept('concept_building_level','$concept_building_levels$')] ที่มี [concept_zaibatsu] เป็นเจ้าของ มีสัดส่วนมากกว่าหรือเท่ากับ [SCOPE.ScriptValue('je_zaibatsu_possible_fraction_threshold')|v%0] ของ $concept_building_levels$ ทั้งหมดของ [ROOT.GetCountry.GetAdjective] (ปัจจุบันคือ [SCOPE.ScriptValue('fraction_of_country_levels_owned_by_zaibatsu')|v%])"
-fraction_of_country_levels_owned_by_zaibatsu_ge_to_25_tt: "[Concept('concept_building_level','$concept_building_levels$')] ที่มี [concept_zaibatsu] เป็นเจ้าของ มีสัดส่วนมากกว่าหรือเท่ากับ [SCOPE.ScriptValue('je_zaibatsu_complete_fraction_threshold')|v%0] ของ $concept_building_levels$ ทั้งหมดของ [ROOT.GetCountry.GetAdjective] (ปัจจุบันคือ [SCOPE.ScriptValue('fraction_of_country_levels_owned_by_zaibatsu')|v%])"
-fraction_of_country_levels_owned_by_zaibatsu_less_than_10_tt: "[Concept('concept_building_level','$concept_building_levels$')] ที่มี [concept_zaibatsu] เป็นเจ้าของ มีสัดส่วนน้อยกว่า [SCOPE.ScriptValue('je_zaibatsu_possible_fraction_threshold')|v%0] ของ $concept_building_levels$ ทั้งหมดของ [ROOT.GetCountry.GetAdjective] (ปัจจุบันคือ [SCOPE.ScriptValue('fraction_of_country_levels_owned_by_zaibatsu')|v%])"
+country_levels_owned_by_zaibatsu_100_tt: "มี [Concept('concept_building_level','$concept_building_levels|q$')] ที่ถือครองโดย [glossary_zaibatsu] มากกว่า [SCOPE.ScriptValue('je_zaibatsu_possible_levels_threshold')|v0] ระดับ (ปัจจุบัน [SCOPE.ScriptValue('country_levels_owned_by_zaibatsu')|v0])"
+country_levels_owned_by_zaibatsu_250_tt: "มี [Concept('concept_building_level','$concept_building_levels|q$')] ที่ถือครองโดย [glossary_zaibatsu] มากกว่า [SCOPE.ScriptValue('je_zaibatsu_complete_levels_threshold')|v0] ระดับ (ปัจจุบัน [SCOPE.ScriptValue('country_levels_owned_by_zaibatsu')|v0])"
+fraction_of_country_levels_owned_by_zaibatsu_ge_to_10_tt: "[Concept('concept_building_level','$concept_building_levels|q$')] ที่ถือครองโดย [glossary_zaibatsu] มีสัดส่วนมากกว่าหรือเท่ากับ [SCOPE.ScriptValue('je_zaibatsu_possible_fraction_threshold')|v%0] ของ $concept_building_levels$ ทั้งหมดใน [ROOT.GetCountry.GetAdjective] (ปัจจุบัน [SCOPE.ScriptValue('fraction_of_country_levels_owned_by_zaibatsu')|v%])"
+fraction_of_country_levels_owned_by_zaibatsu_ge_to_25_tt: "[Concept('concept_building_level','$concept_building_levels|q$')] ที่ถือครองโดย [glossary_zaibatsu] มีสัดส่วนมากกว่าหรือเท่ากับ [SCOPE.ScriptValue('je_zaibatsu_complete_fraction_threshold')|v%0] ของ $concept_building_levels$ ทั้งหมดใน [ROOT.GetCountry.GetAdjective] (ปัจจุบัน [SCOPE.ScriptValue('fraction_of_country_levels_owned_by_zaibatsu')|v%])"
+fraction_of_country_levels_owned_by_zaibatsu_less_than_10_tt: "[Concept('concept_building_level','$concept_building_levels|q$')] ที่ถือครองโดย [glossary_zaibatsu] มีสัดส่วนน้อยกว่า [SCOPE.ScriptValue('je_zaibatsu_possible_fraction_threshold')|v%0] ของ $concept_building_levels$ ทั้งหมดใน [ROOT.GetCountry.GetAdjective] (ปัจจุบัน [SCOPE.ScriptValue('fraction_of_country_levels_owned_by_zaibatsu')|v%])"
 voting_power_wealth_threshold_below_10_tt: "เกณฑ์ [concept_wealth] สำหรับการออกเสียงลงคะแนนอยู่ต่ำกว่า [SCOPE.ScriptValue('je_zaibatsu_fail_voting_power_threshold')|v0]"
 
 modifier_zaibatsu_oligarchy: "คณาธิปไตยไซบัตสึ"
 modifier_zaibatsu_oligarchy_democratic: "$modifier_zaibatsu_oligarchy$"
 
-ZAIBATSU_LIST_HEADER: "$TOOLTIP_DELIMITER$\n[concept_zaibatsu] ที่มีผลอยู่ใน [ROOT.GetCountry.GetName]:"
+ZAIBATSU_LIST_HEADER: "$TOOLTIP_DELIMITER$\n[glossary_zaibatsu] ที่ดำเนินกิจการอยู่ใน [ROOT.GetCountry.GetName]:"
 ZAIBATSU_LIST_CONTENT: "#indent_newline:3 \n[GetScriptedGui('je_zaibatsu_companies_sgui').ExecuteTooltip(GuiScope.SetRoot(ROOT.GetCountry.MakeScope).End)]#!"
-ZAIBATSU_LIST_ENTRY: "[THIS.GetCompany.GetCompanyType.GetName] ([THIS.GetCompany.GetProsperity|v] [concept_prosperity]): เป็นเจ้าของ [Concept('concept_building_level','$concept_building_levels$')] จำนวน [THIS.GetCompany.GetNumOwnedBuildingLevels|v] ระดับ"
-ZAIBATSU_LIST_EMPTY: "ไม่มี [concept_company] ของ [ROOT.GetCountry.GetAdjectiveNoFlag] ที่เป็น [concept_zaibatsu]"
+ZAIBATSU_LIST_ENTRY: "[THIS.GetCompany.GetCompanyType.GetName] ([concept_prosperity] [THIS.GetCompany.GetProsperity|v]): ถือครอง [Concept('concept_building_level','$concept_building_levels|q$')] จำนวน [THIS.GetCompany.GetNumOwnedBuildingLevels|v] ระดับ"
+ZAIBATSU_LIST_EMPTY: "ไม่มี [concept_company] ของ [ROOT.GetCountry.GetAdjectiveNoFlag] แห่งใดที่เป็น [glossary_zaibatsu]"
 
-command_economy_or_cooperative_ownership_tt: "มีการประกาศใช้รูปแบบใดรูปแบบหนึ่งของ [GetLawType('law_command_economy').GetName] หรือ [GetLawType('law_cooperative_ownership').GetName]"
+command_economy_or_cooperative_ownership_tt: "ได้ [Concept('concept_enactment_of_laws', '$concept_enactment_of_laws_enacted|q$')] กฎหมาย [GetLawType('law_command_economy').GetName] หรือ [GetLawType('law_cooperative_ownership').GetName] รูปแบบใดรูปแบบหนึ่ง"
 
 zaibatsu.1.t: "จักรวรรดิแห่งบรรษัท"
 zaibatsu.1.d: "ความเป็นพันธมิตรอันยั่งยืนระหว่างรัฐ [ROOT.GetCountry.GetAdjective] และ [SCOPE.gsInterestGroup('zaibatsu_ig').GetName] ได้สร้างความมั่นคงให้แก่อำนาจของกลุ่มบริษัทในเครือภายใน [SCOPE.GetRootScope.GetCountry.GetCustom('country_legislature_name')] บรรดานักการเมืองอาจทำหน้าที่ปกครอง ทว่าเหล่าขุนศึกและผู้บริหารจะเป็นผู้กุมบังเหียน"
@@ -802,7 +808,7 @@ zaibatsu.2.a: "อำนาจอธิปไตยย่อมเป็นข�
 zaibatsu.2.b: "จงให้ราษฎรได้ประจักษ์ว่า—[SCOPE.GetRootScope.GetCountry.GetCustom('country_legislature_name')] จะไม่ถูกซื้อด้วยเงินตรา"
 
 country_electoral_confidence_over_time: "การเปลี่ยนแปลง [concept_electoral_confidence] รายเดือน"
-country_electoral_confidence_over_time_desc: "การเพิ่มขึ้นหรือลดลงรายเดือนต่อ [concept_electoral_confidence] ของ [Concept('concept_country','$concept_country_possessive$')]"
+country_electoral_confidence_over_time_desc: "การเพิ่มขึ้นหรือลดลงรายเดือนของ [concept_electoral_confidence] ของ [Concept('concept_country','$concept_country_possessive|q$')]"
 
 modifier_japan_reasserted_control: "ทำลายระบบผู้ขายน้อยราย"
 modifier_defeated_zaibatsu_ig: "ความพ่ายแพ้ของระบอบคณาธิปไตย"
@@ -842,11 +848,11 @@ modifier_shinpan_daimyo_restoration: "$modifier_shinpan_daimyo$"
 
 owns_hokushinetsu_state_tt: "เป็นเจ้าของรัฐในภูมิภาค [GetStateRegion('STATE_KANSAI').GetName]"
 has_taikunate_tt: "[concept_law] ที่มีผลบังคับใช้อยู่มีบทบัญญัติเพิ่มเติม [GetAmendmentType('amendment_taikunate').GetName] [concept_amendment]"
-mikasa_es_su_casa_tt: "มี [concept_treaty] การ $ship_transfer$ เรือ $ship_type_pre_dreadnought$ กับ [concept_country] ที่มี [Concept('concept_primary_cultures','$concept_primary_culture$')] เป็น #v $language_hispanophone$#!"
-four_gold_mines_in_hokkaido_tt: "มี $building_gold_mine$ จำนวน #v 4#! [Concept('concept_building_level', '$concept_building_levels_short$')] ในภูมิภาค [GetStateRegion('STATE_HOKKAIDO').GetName]"
-all_has_unnecessary_promotion_tt: "มี [Concept('concept_interest_group', '$concept_interest_groups$')] อย่างน้อย #v 7#! กลุ่มใน [ROOT.GetCountry.GetName] ที่มีสถานะ #v $unnecessary_promotion$#!"
+mikasa_es_su_casa_tt: "มี [concept_treaty] $ship_transfer$ ประเภท $ship_type_pre_dreadnought$ กับ [concept_country] ที่มี [Concept('concept_primary_cultures','$concept_primary_culture|q$')] ในกลุ่ม #v $language_hispanophone$#!"
+four_gold_mines_in_hokkaido_tt: "มี $building_gold_mine$ จำนวน #v 4#! [Concept('concept_building_level', '$concept_building_levels_short|q$')] ใน [GetStateRegion('STATE_HOKKAIDO').GetName]"
+all_has_unnecessary_promotion_tt: "มี [Concept('concept_interest_group', '$concept_interest_groups|q$')] อย่างน้อย #v 7#! กลุ่มใน [ROOT.GetCountry.GetName] ที่มี #v $unnecessary_promotion$#!"
 is_france_or_spain_tt: "มี [concept_primary_cultures] เป็นวัฒนธรรม [GetCulture('french').GetName] หรือ [GetCulture('spanish').GetName]"
-is_producing_3_prestige_goods_tt: "มี [Concept('concept_company', '$concept_companies$')] ของประเทศ [ROOT.GetCountry.GetAdjective] จำนวน #v 3#! แห่งที่กำลังผลิต [Concept('concept_prestige_good', '$concept_prestige_goods$')]"
+is_producing_3_prestige_goods_tt: "มี [Concept('concept_company', '$concept_companies|q$')] ของ [ROOT.GetCountry.GetAdjective] จำนวน #v 3#! แห่งที่กำลังผลิต [Concept('concept_prestige_good', '$concept_prestige_goods|q$')]"
 achievement_knock_knock_tt: "ได้บีบบังคับให้เกิด [concept_treaty] ร่วมกับ [concept_country] อื่นโดยการขู่กรรโชกด้วย [concept_naval_hostilities]"
 
 jap_abolish_edo_system: "$je_end_edo_system_button_name$"
@@ -859,7 +865,7 @@ abolish_edo_system_available_later_tt: "ตัวเลือกในการ 
 
 faced_sufficient_pressure_to_abolish_sakoku_tt: "เหตุการณ์ภายนอกได้สร้างแรงกดดันต่อ [GetLawType('law_sakoku').GetName]"
 modifier_ended_sakoku_movement: "เปิดประเทศญี่ปุ่น"
-government_ig_dislikes_sakoku_tt: "มี [concept_interest_group] ภายใน [concept_government] ที่กำลัง [Concept('concept_endorse_oppose','$concept_opposes$')] [GetLawType('law_sakoku').GetName]"
+government_ig_dislikes_sakoku_tt: "มี [concept_interest_group] ใน [concept_government] ที่ [Concept('concept_endorse_oppose','$concept_opposes|q$')] กฎหมาย [GetLawType('law_sakoku').GetName]"
 
 jap_upgrade_the_shinsengumi: "ปฏิรูปกลุ่มชินเซ็นกุมิ"
 jap_upgrade_the_shinsengumi_desc: "$law_shinsengumi$ ได้พิสูจน์ให้เห็นถึงประโยชน์ในการปราบปรามกิจกรรมก่อความไม่สงบในเมืองหลวง ด้วยการปรับปรุงระบบกลไกข้าราชการเมื่อเร็ว ๆ นี้ หน่วยนี้อาจทำหน้าที่เป็นต้นแบบสำหรับกองกำลังทั่วทั้งญี่ปุ่นที่อุทิศตนเพื่อการรักษาความสงบเรียบร้อยในทำนองเดียวกัน"
@@ -898,13 +904,21 @@ no_retreat_to_ezo_tt: "[SCOPE.sCharacter('tokugawa_exile_leader_scope').GetFullN
 
 generic_officer_title: "ผู้บัญชาการ"
 
-notification_ezo_tokugawa_heir_arrives_name: "[SCOPE.sCharacter('shogun_scope').GetFullName] เดินทางมาถึงเอะโสะ"
+notification_ezo_tokugawa_heir_arrives_name: "[SCOPE.sCharacter('shogun_scope').GetFullName] เดินทางถึงเอโซะ"
 notification_ezo_tokugawa_heir_arrives_desc: "รัฐบาล [SCOPE.sCountry('japan_scope').GetAdjective] ได้อนุมัติให้ [SCOPE.sCharacter('shogun_scope').GetFullName] ผู้สืบทอดตระกูล [SCOPE.sCharacter('shogun_scope').GetLastNameNoFormatting] เข้ามาตั้งถิ่นฐานในเอะโสะในฐานะ $RULER_TITLE_SOSAI$ คนใหม่ของเรา"
-notification_ezo_tokugawa_heir_arrives_tooltip: "#header $notification_ezo_tokugawa_heir_arrives_name$#!\n$TOOLTIP_DELIMITER$\n$notification_ezo_tokugawa_heir_arrives_desc$"
 
-notification_ezo_japan_accepts_terms_name: "รัฐบาล [SCOPE.sCountry('imperial_government_scope').GetAdjective] ยอมรับฎีกา"
+notification_ezo_japan_accepts_terms_name: "รัฐบาลแห่ง [SCOPE.sCountry('imperial_government_scope').GetAdjective] ยอมรับคำร้อง"
 notification_ezo_japan_accepts_terms_desc: "รัฐบาลของ [SCOPE.sCountry('imperial_government_scope').GetName] ได้ยอมรับฎีกาของ [SCOPE.sCharacter('tokugawa_exile_leader_scope').GetFullName] ในการอนุญาตให้ข้าราชบริพารเก่าของตระกูลโทกูงาวะตั้งถิ่นฐานบน [SCOPE.sState('ezo_state').GetName] เพื่อเป็นการแลกเปลี่ยนกับคำปฏิญาณตนแห่งความภักดีจากบรรดาผู้ติดตามของ [SCOPE.sCharacter('tokugawa_exile_leader_scope').GetHerHis]"
-notification_ezo_japan_accepts_terms_tooltip: "#header $notification_ezo_japan_accepts_terms_name$#!\n$TOOLTIP_DELIMITER$\n$notification_ezo_japan_accepts_terms_desc$"
 
 modifier_taikun: "ไทกุนแห่งญี่ปุ่น"
 absolute_HUB_NAME_STATE_KYOTO_mine_japanese: "คาเมโอกะ"
+
+restoration_map_shogunate_daimyo: "#b แคว้น [SCOPE.sCharacter('daimyo_map_character').GetCustom('japan_domain_by_character')]#! จงรักภักดีต่อ #b $RULER_TITLE_SHOGUN$#! เป็นสำคัญ\nแรงดึงดูดของ [Concept('concept_political_movement', '$concept_political_movement_short|q$')] ที่มีต่อ #v $movement_tokugawa_loyalist_name$#! ใน [concept_state] นี้เพิ่มขึ้น [SCOPE.sCharacter('daimyo_map_character').GetHomeState.MakeScope.ScriptValue('state_daimyo_loyalty_impact_tokugawa')|=+0%]"
+restoration_map_imperial_daimyo: "#b แคว้น [SCOPE.sCharacter('daimyo_map_character').GetCustom('japan_domain_by_character')]#! จงรักภักดีต่อ #b $RULER_TITLE_EMPEROR$#! เป็นสำคัญ\nแรงดึงดูดของ [Concept('concept_political_movement', '$concept_political_movement_short|q$')] ที่มีต่อ #v $movement_meiji_restorationist_name$#! ใน [concept_state] นี้เพิ่มขึ้น [SCOPE.sCharacter('daimyo_map_character').GetHomeState.MakeScope.ScriptValue('state_daimyo_loyalty_impact_restorationist')|=+0%]"
+restoration_map_satsuma_ryukyu: "[THIS.GetState.GetName] เป็นอดีตดินแดนของ #v $RYU$#! ซึ่งอยู่ภายใต้การควบคุมโดยตรงของ #b แคว้นซัตสึมะ#! นับตั้งแต่การรุกรานในปีที่ #v 11#! แห่ง #v #tooltippable;tooltip:[GetPlayer.GetTooltipTag],keicho_era_tt ยุคเคโช#!#!"
+keicho_era_tt: "ตุลาคม ค.ศ. 1596–กรกฎาคม ค.ศ. 1615"
+restoration_map_ryukyu: "[THIS.GetState.GetName] อยู่ภายใต้การปกครองของ #v อาณาจักร $RYU$#! ซึ่งเป็นรัฐบริวารของ #b แคว้นซัตสึมะ#!"
+restoration_map_ezochi: "[THIS.GetState.GetName] เป็นภูมิภาคชายแดนที่บริหารงานโดยผู้แทนจาก #b แคว้นมัตสึมาเอะ#!\n@information! หากเกิด [concept_civil_war] ขึ้น [THIS.GetState.GetOwner.GetName] จะเข้าข้างฝ่ายผู้ควบคุม #b แคว้นมัตสึมาเอะ#!"
+restoration_map_shinpan_daimyo: "#b $character_title_daimyo$#! ที่โดดเด่นที่สุดใน [THIS.GetState.GetName] คือ [SCOPE.sCharacter('daimyo_map_character').GetInterestGroup.GetTextIcon] [SCOPE.sCharacter('daimyo_map_character').GetFullName] ซึ่งเป็น #b $character_title_daimyo$ ชินปัง#! แห่งตระกูล [SCOPE.sCharacter('daimyo_map_character').GetLastName]\n@information! #b $character_title_daimyo$ ชินปัง#! มีแนวโน้มโดยธรรมชาติที่จะเข้าข้าง #b $RULER_TITLE_SHOGUN$#! มากกว่า"
+restoration_map_fudai_daimyo: "#b $character_title_daimyo$#! ที่โดดเด่นที่สุดใน [THIS.GetState.GetName] คือ [SCOPE.sCharacter('daimyo_map_character').GetInterestGroup.GetTextIcon] [SCOPE.sCharacter('daimyo_map_character').GetFullName] ซึ่งเป็น #b $character_title_daimyo$ ฟุได#! แห่งตระกูล [SCOPE.sCharacter('daimyo_map_character').GetLastName]\n@information! #b $character_title_daimyo$ ฟุได#! มีแนวโน้มโดยธรรมชาติที่จะเข้าข้าง #b $RULER_TITLE_SHOGUN$#! มากกว่า"
+restoration_map_tozama_daimyo: "#b $character_title_daimyo$#! ที่โดดเด่นที่สุดใน [THIS.GetState.GetName] คือ [SCOPE.sCharacter('daimyo_map_character').GetInterestGroup.GetTextIcon] [SCOPE.sCharacter('daimyo_map_character').GetFullName] ซึ่งเป็น #b $character_title_daimyo$ โทซามะ#! แห่งตระกูล [SCOPE.sCharacter('daimyo_map_character').GetLastName]\n@information! #b $character_title_daimyo$ โทซามะ#! มีแนวโน้มโดยธรรมชาติที่จะเข้าข้าง #b $RULER_TITLE_EMPEROR$#! มากกว่า"

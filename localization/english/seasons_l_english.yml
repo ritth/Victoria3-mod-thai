@@ -1,0 +1,19 @@
+﻿l_english:
+ COLD_SEVERITY_NAME_INSIGNIFICANT: "$concept_cold_intensity_insignificant$"
+ COLD_SEVERITY_NAME_MODERATE: "$concept_cold_intensity_moderate$"
+ COLD_SEVERITY_NAME_SEVERE: "$concept_cold_intensity_severe$"
+
+ STATE_REGION_COLD_EFFECT_MAP_TOOLTIP: "#header [concept_cold_intensity]#!\n#b [STATE_REGION.GetColdSeverityName]#! (#v [STATE_REGION.GetColdEffect|%0]#!) ใน [STATE_REGION.GetName]\n$TOOLTIP_DELIMITER$\n#title ผลกระทบ:#!#indent_newline:3 \n$EFFECTS$#!"
+ STATE_REGION_COLD_EFFECT_MAP_TOOLTIP_SEA_EFFECTS: "@ship_speed! [STATE_REGION.GetColdFleetSpeedMultiplier|%0+=] [concept_ship_speed]\n@supply! [STATE_REGION.GetColdSupplyShipMultiplier|%0-=] [Concept('concept_supply_ship','$concept_supply_ships|q$')] ที่จำเป็นสำหรับ[Concept('concept_supply_route','$concept_supply_routes|q$')]ที่แล่นผ่าน"
+ STATE_REGION_COLD_EFFECT_MAP_TOOLTIP_LAND_EFFECTS: "[STATE.GetWorldMarketAccessColdMultiplier|%0+=] [concept_world_market_access] ใน [STATE.GetNameWithCountryFlag] จาก$concept_cold_intensity$ระดับ #b [STATE.GetWorldMarketHub.GetStateRegion.GetNavalExitStateRegion.GetColdSeverityName]#! (#v [STATE.GetWorldMarketHub.GetStateRegion.GetNavalExitStateRegion.GetColdEffect|%0]#!) ใน [STATE.GetWorldMarketHub.GetStateRegion.GetNavalExitStateRegion.GetName] ซึ่งเป็นจุดที่[concept_world_market_hub] [STATE.GetWorldMarketHub.GetNameWithCountryFlag] ออกสู่ทะเล"
+ STATE_REGION_COLD_EFFECT_MAP_TOOLTIP_NO_EFFECTS: "#italic ไม่มีผลกระทบ#!"
+
+ STATE_STATUS_ITEM_COLD: "[concept_cold_intensity]\n#b [State.GetStateRegion.GetColdSeverityName]#! (#v [State.GetStateRegion.GetColdEffect|%0]#!)"
+ STATE_TT_COLD_INTENSITY: "[concept_cold_intensity]: #b [State.GetStateRegion.GetColdSeverityName]#! (#v [State.GetStateRegion.GetColdEffect|%0]#!)"
+ WORLD_MARKET_ACCESS_COLD_FACTOR: "#n x$VALUE|2$#! จาก[concept_cold_intensity]ระดับ #b $COLD_SEVERITY$#! (#v [STATE_REGION.GetColdEffect|%0]#!) ใน [STATE_REGION.GetName]"
+
+ MILITARY_FORMATION_COLD_SUPPLY_FACTOR_DESC: "#v [MilitaryFormation.GetColdSupplyFactor|%0-]#! เนื่องจาก[concept_cold_intensity]ระดับ #b [SelectLocalization(MilitaryFormation.IsSupplyRouteInSevereCold, 'concept_cold_intensity_severe', 'concept_cold_intensity_moderate')]#! (#v [MilitaryFormation.GetSupplyRouteColdEffect|%0]#!) ใน[concept_sea_node]ตลอดเส้นทางเสบียง"
+ FLEET_TRAVEL_TIME_SPEED_BREAKDOWN_ENTRY_COLD: "@ship_speed! #v $SPEED|D$#!/วัน ใน [STATE_REGION.GetName] ($MULT|v%0+$ จากระดับ[concept_cold]ที่ [STATE_REGION.GetColdEffect|v%0])"
+ TRAVEL_TIME_WEATHER_WARNING: "@warning! สภาพอากาศตลอดเส้นทางส่งผลต่อ[concept_ship_speed] ดังนั้นระยะเวลาเดินทางจึงเปลี่ยนแปลงไปตามฤดูกาล"
+ TRAVEL_TIME_WEATHER_WARNING_SHORT: "@warning! สภาพอากาศส่งผลต่อ[concept_ship_speed]"
+ FLEET_SPEED_COLD_EFFECT_TITLE: "[concept_cold]ใน [STATE_REGION.GetName]"

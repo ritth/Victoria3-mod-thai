@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
   je_the_krakow_uprising: "การลุกฮือที่กรากุฟ"
   je_the_krakow_uprising_reason: "[concept_revolution] ที่กำลังโหมกระหน่ำในเสรีนคร [SCOPE.sCountry('krakow_scope').GetName] กำลังจะปลดปล่อยคลื่นลูกใหม่ของการปลุกระดมชาตินิยมโปแลนด์ในแคว้นกาลิเซีย จะต้องทำให้เมืองสงบลงและผนวกรวมเข้าเป็นส่วนหนึ่งของ [ROOT.GetCountry.GetName] อย่างสมบูรณ์"
@@ -12,7 +12,7 @@
 
   krakow.2.t: "แกรนด์ดัชชีแห่งกรากุฟ"
   krakow.2.d: "เมื่อการปฏิวัติในกรากุฟถูกบดขยี้ อดีตเสรีนครได้ถูกรวมเข้ากับราชอาณาจักรกาลิเซียและโลโดเมเรียในฐานะแกรนด์ดัชชีแห่งกรากุฟ การกระทำนี้ได้ก่อให้เกิดความขัดแย้งในยุโรปจากการละเมิดสนธิสัญญาเวียนนา"
-  krakow.2.f: ""แผนการใดก็ตามที่คิดขึ้นมาอย่างพอประมาณจะต้องล้มเหลว เมื่อสถานการณ์ถูกกำหนดให้สุดขั้ว"" #- เคลเมนส์ ฟอน เมตเตอร์นิช
+  krakow.2.f: ""แผนการใดก็ตามที่คิดขึ้นมาอย่างพอประมาณจะต้องล้มเหลว เมื่อสถานการณ์ถูกกำหนดให้สุดขั้ว""
   krakow.2.a: "มุ่งเน้นไปที่การบรรเทาผลกระทบทางการทูต"
   krakow.2.b: "ปราบปรามอุดมการณ์หัวรุนแรงของพวกเขาต่อไป"
 
@@ -120,7 +120,7 @@
 
   red_scare.20.t: "ความน่าสะพรึงกลัวที่แนบเนียนกว่า"
   red_scare.20.d: "หลังจากหลายปีของการโฆษณาชวนเชื่อที่แข่งขันกันและความไม่ไว้วางใจทางสังคม ภัยแดงได้ลดระดับลงสู่ระดับที่สามารถจัดการได้มากขึ้น ในขณะที่หลายคนยังคงเฝ้าระวังกิกรรมของคอมมิวนิสต์ วันเวลาแห่งความกลัวที่ไม่มีใครเทียบได้ใน [ROOT.GetCountry.GetName] ก็ได้สิ้นสุดลง"
-  red_scare.20.f: ""เราได้ผ่านพ้นขั้นตอนในการพัฒนาทางการเมืองที่การล่าแม่มดเป็นกีฬาที่ได้รับอนุญาตไปแล้ว"" #- ชาร์ลส์ อีแวนส์ ฮิวจ์ส
+  red_scare.20.f: ""เราได้ผ่านพ้นขั้นตอนในการพัฒนาทางการเมืองที่การล่าแม่มดเป็นกีฬาที่ได้รับอนุญาตไปแล้ว""
   red_scare.20.a: "ชาติของเราจะปลอดภัย"
   red_scare.20.b: "เราต้องสำนึกผิดต่อการกระทำเกินเลยของเราเอง"
 
@@ -172,17 +172,18 @@
 
   je_positivist_movement: "ขั้นตอนปฏิฐาน"
   je_positivist_movement_reason: "ผู้ติดตามทฤษฎีทางสังคมของปฏิฐานนิยมได้เริ่มรวมตัวกันเพื่อการปฏิรูปทางการเมืองใน [ROOT.GetCountry.GetName] พวกปฏิฐานนิยมปรารถนาที่จะมุ่งเน้นไปที่อนาคตของ [ROOT.GetCountry.GetNameNoFormatting] และเพื่อให้ประเทศชาติพัฒนาและเข้าสู่ยุคอุตสาหกรรมภายใต้การปกครองของผู้เชี่ยวชาญทางเทคนิค\n\nผลกระทบเมื่อสิ้นสุด [concept_journal_entry] นี้จะขึ้นอยู่กับระดับอิทธิพลที่ #bold พวกปฏิฐานนิยม#! ได้รับ\n\n#italic ปฏิฐานนิยมคือทฤษฎีทางปรัชญาที่ว่าทุกสิ่งสามารถสืบทอดได้ด้วยตรรกะและเหตุผลจากประสาทสัมผัส ขบวนการปฏิฐานนิยมสนับสนุนการปฏิรูปตามหลักการทางวิทยาศาสตร์ เพื่อก้าวข้ามขั้นตอน "เทววิทยา" และ "อภิปรัชญา" ตามทฤษฎีของพัฒนาการของมนุษย์ และเพื่อสร้างสังคมบนพื้นฐานของความรู้อย่างถ่องแท้เกี่ยวกับโลกธรรมชาติ#! "
-  is_democratic_tt: "ประเทศนี้อนุญาตให้มี [Concept('concept_votes','$concept_voting$')] ใน [Concept('concept_election','$concept_elections$')]"
+  is_democratic_tt: "[concept_country] นี้อนุญาตให้มีการ [Concept('concept_votes','$concept_voting|q$')] ในการ [Concept('concept_election','$concept_elections|q$')]"
+  is_democratic_not_tt: "[concept_country] นี้ #b ไม่#! อนุญาตให้มีการ [Concept('concept_votes','$concept_voting|q$')] ในการ [Concept('concept_election','$concept_elections|q$')]"
 
   positivist_progress_bar: "ปฏิฐานนิยม"
   positivist_progress_bar_desc: "ความคืบหน้า: #v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%]#! ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|1]/100)"
 
-  positivism_progress_from_movement_support_tt: "[Concept('concept_political_movement_support', '$concept_political_movement_support_short$')] ของ #b $movement_positivist$#!"
-  positivism_progress_from_movement_activism_tt: "[Concept('concept_activism', '$concept_activism_short$')] ของ #b $movement_positivist$#!"
+  positivism_progress_from_movement_support_tt: "[Concept('concept_political_movement_support', '$concept_political_movement_support_short|q$')] ของ #b $movement_positivist$#!"
+  positivism_progress_from_movement_activism_tt: "[Concept('concept_activism', '$concept_activism_short|q$')] ของ #b $movement_positivist$#!"
 
   positivism.1.t: "เพื่อเคารพมนุษยชาติ"
   positivism.1.d: "[SCOPE.sCharacter('comte_scope').GetFullName] นักปรัชญาด้านวิทยาศาสตร์ที่เอกอลโปลีเทคนิคใน [SCOPE.sState('paris_scope').GetName] ได้ตีพิมพ์บทความเกี่ยวกับการจัดระเบียบสังคมใหม่ตามหลักการปฏิฐานนิยม"
-  positivism.1.f: "“เมื่อพิจารณาจากแง่มุมทางศีลธรรม วิทยาศาสตร์ หรือกวีนิพนธ์ มันย่อมมีคุณค่าเท่าเทียมกัน และมันเป็นหลักการเพียงหนึ่งเดียวที่จะสามารถนำพามนุษยชาติผ่านพ้นวิกฤตการณ์อันน่าสะพรึงกลัวที่สุดที่เธอเคยประสบมาได้อย่างปลอดภัย บัดนี้ย่อมเป็นที่ประจักษ์แก่ทุกคนแล้วว่า พลังแห่งการพิสูจน์เชิงประจักษ์ ซึ่งเป็นพลังอันเป็นเอกลักษณ์ของยุคสมัยใหม่ และยังคงรักษาลักษณะของการทำลายล้างไว้เป็นส่วนใหญ่ ได้รับการบ่มเพาะและยกระดับขึ้นโดยลัทธิปฏิฐานนิยม”\n\n—โอกิสต์ กงต์, #italic ทัศนะทั่วไปเกี่ยวกับลัทธิปฏิฐานนิยม#!"
+  positivism.1.f: "“เมื่อพิจารณาจากแง่มุมทางศีลธรรม วิทยาศาสตร์ หรือกวีนิพนธ์ มันย่อมมีคุณค่าเท่าเทียมกัน และมันเป็นหลักการเพียงหนึ่งเดียวที่จะสามารถนำพามนุษยชาติผ่านพ้นวิกฤตการณ์อันน่าสะพรึงกลัวที่สุดที่เธอเคยประสบมาได้อย่างปลอดภัย บัดนี้ย่อมเป็นที่ประจักษ์แก่ทุกคนแล้วว่า พลังแห่งการพิสูจน์เชิงประจักษ์ ซึ่งเป็นพลังอันเป็นเอกลักษณ์ของยุคสมัยใหม่ และยังคงรักษาลักษณะของการทำลายล้างไว้เป็นส่วนใหญ่ ได้รับการบ่มเพาะและยกระดับขึ้นโดยลัทธิปฏิฐานนิยม”\n\n—โอกิสต์ กงต์, #italic ทัศนะทั่วไปเกี่ยวกับลัทธิปฏิฐานนิยม#!" #- Auguste Comte
   positivism.1.a: "คุณูปการที่น่าสนใจต่อวงการวิชาการของ [ROOT.GetCountry.GetAdjective]"
   positivism.1.b: "ความคิดของเขาเกี่ยวกับฟิสิกส์สังคมควรได้รับการพิจารณาอย่างใกล้ชิด"
   positivism.1.c: "หากเขาปรารถนาที่จะเปลี่ยนแปลงสังคม เขาก็สามารถลองได้"
@@ -220,7 +221,7 @@
   positivism.4.f: "สำหรับขาย: วิหารแห่งมนุษยชาติ ถูกปลดจากการเป็นสถานที่ศักดิ์สิทธิ์\n\nทำเลสวยงามใจกลาง [SCOPE.sState('capital_scope').GetCityHubName] การออกแบบที่แข็งแรงและกว้างขวาง สามารถรองรับผู้คนที่มีความคิดคล้ายกันได้หลายร้อยคนสำหรับทุกการรวมตัว เหมาะสำหรับโรงเรียนที่กำลังจะเปิดใหม่\n\nเปิดให้สอบถาม"
   positivism.4.a: "อีกหนึ่งการออกแบบที่ยิ่งใหญ่ เลือนหายไปในความมืดมน"
   positivism.4.b: "พวกเขาจะไล่ตามความฝันที่เป็นไปไม่ได้ตลอดไป"
-  remove_positivism_vars_tt: "[Concept('concept_interest_group', '$concept_interest_groups$')] จะไม่มีแนวโน้มที่จะเลือกตัวละครปฏิฐานนิยมอีกต่อไป"
+  remove_positivism_vars_tt: "[Concept('concept_interest_group', '$concept_interest_groups|q$')] จะไม่มีแนวโน้มในการคัดเลือกบุคคลแนวคิดปฏิฐานนิยม (Positivist) เพิ่มขึ้นอีกต่อไป"
 
   positivism_pulse.1.t: "ผู้ปฏิบัติปฏิฐานนิยม"
   positivism_pulse.1.d: "ปรัชญาของปฏิฐานนิยมได้แพร่กระจายไปไกลกว่าคริสตจักรปฏิฐานนิยม โดยมี [GetPopType('engineers').GetName] [GetPopType('academics').GetName] และ [GetPopType('officers').GetName] จำนวนมากนำหลักการทางวิทยาศาสตร์มาใช้เพื่อบรรลุความทะเยอทะยานในการปฏิรูปของตน"
@@ -244,7 +245,7 @@
   positivism_pulse.3.a: "พวกเขาควรจะยึดติดกับเรื่องการทหาร"
   positivism_pulse.3.b: "พวกเขาทำได้เพียงปรับปรุง [SCOPE.gsInterestGroup('armed_forces_ig').GetName] เท่านั้น"
   armed_forces_positivists_tt: "[SCOPE.gsInterestGroup('armed_forces_ig').GetName] จะมีแนวโน้มที่จะเลือกผู้นำปฏิฐานนิยมมากขึ้นในอนาคต"
-  armed_forces_positivists_large_tt: "[SCOPE.gsInterestGroup('armed_forces_ig').GetName] จะมีแนวโน้มที่จะเลือกผู้นำปฏิฐานนิยมมากขึ้นอย่างมากเมื่อ [Concept('concept_political_movement_pressure', '$concept_political_movement_pressured_short$')] โดย [concept_political_movement] ที่เกี่ยวข้อง"
+  armed_forces_positivists_large_tt: "[SCOPE.gsInterestGroup('armed_forces_ig').GetName] จะมีแนวโน้มอย่างยิ่งในการคัดเลือกผู้นำแนวคิดปฏิฐานนิยมเมื่อถูก [Concept('concept_political_movement_pressure', '$concept_political_movement_pressured_short|q$')] โดย [concept_political_movement] ที่เกี่ยวข้อง"
 
   positivism_pulse.4.t: "ทฤษฎีและปฏิบัติ"
   positivism_pulse.4.d: "ผู้สนับสนุนการปฏิรูปปฏิฐานนิยมที่โดดเด่นหลายคนได้เข้าไปพัวพันกับข้อพิพาทกับคริสตจักรปฏิฐานนิยมเกี่ยวกับกิจกรรมทางการเมืองของพวกเขา จุดยืนดั้งเดิมของคริสตจักรคือสมาชิกไม่ควรดำเนินกิจกรรมทางการเมืองนอกคริสตจักร"
@@ -442,13 +443,11 @@
   formed_gran_colombia_tt: "ได้ก่อตั้งประเทศ #variable กรันโคลอมเบีย#! แล้ว"
 
   modifier_seeking_gran_colombia: "กำลังแสวงหากรันโคลอมเบีย"
-  notification_gran_colombia_seeking_warning_name: "[SCOPE.sCountry('colombia_seeker_scope').GetName] แสวงหาการฟื้นฟูกรันโคลอมเบีย"
-  notification_gran_colombia_seeking_warning_desc: "[SCOPE.sCountry('colombia_seeker_scope').GetName] ได้แสดงเจตจำนงที่จะฟื้นฟูประเทศ #variable กรันโคลอมเบีย#! โดยอ้างสิทธิ์ในดินแดนเดิมทั้งหมด"
-  notification_gran_colombia_seeking_warning_tooltip: "#header $notification_gran_colombia_seeking_warning_name$#!\n$TOOLTIP_DELIMITER$\n$notification_gran_colombia_seeking_warning_desc$"
+  notification_gran_colombia_seeking_warning_name: "[SCOPE.sCountry('colombia_seeker_scope').GetName] มุ่งหมายฟื้นฟูแกรนโคลอมเบีย"
+  notification_gran_colombia_seeking_warning_desc: "[SCOPE.sCountry('colombia_seeker_scope').GetName] ได้ประกาศเจตนารมณ์ที่จะฟื้นฟูชาติ #variable แกรนโคลอมเบีย#! โดยอ้างสิทธิ์เหนือดินแดนเดิมทั้งหมด"
 
-  notification_gran_colombia_meddling_haiti_name: "[SCOPE.sCountry('colombia_seeker_scope').GetName] ปลุกระดมในหมู่ประชากรชาว [SCOPE.sCulture('caribeno_scope').GetName]"
+  notification_gran_colombia_meddling_haiti_name: "[SCOPE.sCountry('colombia_seeker_scope').GetName] ปลุกระดม [Concept('concept_pop','$concept_pops|q$')] ชาว [SCOPE.sCulture('caribeno_scope').GetName] ให้มีแนวคิดหัวรุนแรง"
   notification_gran_colombia_meddling_haiti_desc: "การฟื้นฟูของ [SCOPE.sCountry('colombia_seeker_scope').GetName] ได้ส่งเสริมความไม่พอใจอย่างมากและความรู้สึกชาตินิยมในหมู่ประชากรชาว [SCOPE.sCulture('caribeno_scope').GetName] ที่อาศัยอยู่ทางตะวันออกของฮิสปันโยลา"
-  notification_gran_colombia_meddling_haiti_tooltip: "#header $notification_gran_colombia_meddling_haiti_name$#!\n$TOOLTIP_DELIMITER$\n$notification_gran_colombia_meddling_haiti_desc$"
 
   gran_colombia.1.t: "กรันโคลอมเบีย"
   gran_colombia.1.d: "ด้วยพัฒนาการล่าสุด บุคคลบางคนในรัฐบาลของ [ROOT.GetCountry.GetRuler.GetLastName] ได้ให้ความสนใจในการแสวงหาการรวมชาติของรัฐโบลิเวียทางตอนเหนือ และการฟื้นฟูรัฐกรันโคลอมเบียในอดีต"
@@ -471,9 +470,8 @@
   andean_major_formation_available_tt: "[concept_nation_formation] หลัก #variable สหพันธรัฐแห่งเทือกเขาแอนดีส#! จะพร้อมใช้งาน"
   andean_federation_reqs_tt: "ได้จัดตั้ง #v $PBC$#!, #v $PLT$#! หรือ #v $GCO$#! แล้ว"
 
-  notification_andean_federation_seeking_warning_name: "[SCOPE.sCountry('andes_seeker_scope').GetName] แสวงหาการจัดตั้งสหพันธรัฐแห่งเทือกเขาแอนดีส"
-  notification_andean_federation_seeking_warning_desc: "[SCOPE.sCountry('andes_seeker_scope').GetName] ได้แสดงเจตจำนงที่จะจัดตั้ง #variable สหพันธรัฐแห่งเทือกเขาแอนดีส#! ซึ่งครอบคลุมทั่วทั้งภูมิภาคเทือกเขาแอนดีส"
-  notification_andean_federation_seeking_warning_tooltip: "#header $notification_andean_federation_seeking_warning_name$#!\n$TOOLTIP_DELIMITER$\n$notification_andean_federation_seeking_warning_desc$"
+  notification_andean_federation_seeking_warning_name: "[SCOPE.sCountry('andes_seeker_scope').GetName] มุ่งหมายจัดตั้งสหพันธรัฐแอนดีส"
+  notification_andean_federation_seeking_warning_desc: "[SCOPE.sCountry('andes_seeker_scope').GetName] ได้ประกาศเจตนารมณ์ที่จะจัดตั้ง #variable สหพันธรัฐแห่งเทือกเขาแอนดีส#! ซึ่งครอบคลุมภูมิภาคแอนดีสทั้งหมด"
 
   andean_federation.1.t: "ข้อเสนอสหพันธรัฐ"
   andean_federation.1.d: "การเติบโตของ [ROOT.GetCountry.GetName] จนกลายเป็นประเทศที่ทรงอำนาจและเป็นปึกแผ่นได้เป็นแรงบันดาลใจให้ผู้สนับสนุนหัวรุนแรงในความทะเยอทะยานของซีมอน โบลิวาร์ ผู้มีวิสัยทัศน์เหล่านี้เสนอให้ทบทวนเป้าหมายของสภาปานามาในการจัดตั้งสหพันธรัฐที่รวมเป็นหนึ่งซึ่งทอดยาวไปตามเทือกเขาแอนดีสทั้งหมด"
@@ -494,9 +492,8 @@
   formed_la_plata_tt: "ได้ก่อตั้งประเทศ #variable รีโอเดลาปลาตา#! แล้ว"
 
   modifier_seeking_la_plata: "ผู้อ้างสิทธิ์ในลาปลาตา"
-  notification_la_plata_seeking_warning_name: "[SCOPE.sCountry('la_plata_seeker_scope').GetName] แสวงหาการฟื้นฟูรีโอเดลาปลาตา"
+  notification_la_plata_seeking_warning_name: "[SCOPE.sCountry('la_plata_seeker_scope').GetName] มุ่งหมายฟื้นฟูริโอเดลาปลาตา"
   notification_la_plata_seeking_warning_desc: "[SCOPE.sCountry('la_plata_seeker_scope').GetName] ได้แสดงเจตจำนงที่จะฟื้นฟูประเทศ #variable รีโอเดลาปลาตา#! โดยอ้างสิทธิ์ในดินแดนของอดีตจังหวัดรวมทั้งหมด"
-  notification_la_plata_seeking_warning_tooltip: "#header $notification_la_plata_seeking_warning_name$#!\n$TOOLTIP_DELIMITER$\n$notification_la_plata_seeking_warning_desc$"
 
   la_plata.1.t: "จิตวิญญาณแห่งตูกูมัน"
   la_plata.1.d:1 "การฟื้นฟูอำนาจทางการทหารของ [ROOT.GetCountry.GetName] เมื่อไม่นานมานี้ ได้จุดชนวนความถวิลหาต่อความสามัคคีในยุคสงครามประกาศเอกราช เสียงเรียกร้องแสวงหาการฟื้นฟูสหจังหวัดแห่งริโอเดลาปลาตาได้เริ่มดังกึกก้องไปทั่ว [ROOT.GetCountry.GetNameNoFormatting]"
@@ -546,6 +543,7 @@
   
   add_je_new_republic_tt: "เพิ่ม #v [ROOT.GetCountry.GetCustom('brz_republic_or_state')]ใหม่#! ไปยังบันทึกเหตุการณ์ของ [ROOT.GetCountry.GetNameNoFlag|U]"
   je_new_republic: "[ROOT.GetCountry.GetCustom('brz_republic_or_state')]ใหม่"
+  je_new_republic_concluded: "รัฐใหม่" # brz_state is the fallback for brz_republic_or_state
   je_new_republic_reason: "[SCOPE.sCharacter('vargas_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('vargas_scope').GetFullName] และผู้สนับสนุนของ [SCOPE.sCharacter('vargas_scope').GetHerHis] ได้โค่นล้มรัฐบาลชุดก่อนของ [ROOT.GetCountry.GetName] และได้จัดตั้งระบอบการปกครองใหม่บนพื้นฐานของลัทธิชาตินิยมและการปรับปรุงรัฐให้ทันสมัย"
 
   brz_republic: "สาธารณรัฐ"
@@ -559,13 +557,12 @@
   populist_unrest_progress_bar: "ความไม่สงบของประชานิยม"
   populist_unrest_progress_bar_desc: "ความคืบหน้า: #v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%]#! ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|1]/100)"
 
-  populism_progress_from_radicals_tt: "[Concept('concept_state', '$concept_states$')] ใน [concept_turmoil]"
-  populism_progress_from_loyalists_tt: "[Concept('concept_state', '$concept_states$')] ที่มี [Concept('concept_loyalist','$concept_loyalists$')]"
-  populism_progress_from_movement_support_tt: "[Concept('concept_political_movement_support', '$concept_political_movement_support_short$')] ของ [Concept('concept_political_movement','$concept_political_movements$')] ที่มีอุดมการณ์ [GetIdeology('ideology_modernizer').GetName], [GetIdeology('ideology_liberal').GetName] และ [GetIdeology('ideology_positivist').GetName]"
-  populism_progress_from_movement_activism_tt: "[Concept('concept_activism', '$concept_activism_short$')] ของ [Concept('concept_political_movement','$concept_political_movements$')] ที่มีอุดมการณ์ [GetIdeology('ideology_modernizer').GetName], [GetIdeology('ideology_liberal').GetName] และ [GetIdeology('ideology_positivist').GetName]"
+  populism_progress_from_radicals_tt: "[Concept('concept_state', '$concept_states|q$')] ที่อยู่ในภาวะ [concept_turmoil]"
+  populism_progress_from_loyalists_tt: "[Concept('concept_state', '$concept_states|q$')] ที่มี [Concept('concept_loyalist','$concept_loyalists|q$')]"
+  populism_progress_from_movement_support_tt: "[Concept('concept_political_movement_support', '$concept_political_movement_support_short|q$')] ของ [Concept('concept_political_movement','$concept_political_movements|q$')] แนวคิด [GetIdeology('ideology_modernizer').GetName], [GetIdeology('ideology_liberal').GetName] และ [GetIdeology('ideology_positivist').GetName]"
+  populism_progress_from_movement_activism_tt: "[Concept('concept_activism', '$concept_activism_short|q$')] ของ [Concept('concept_political_movement','$concept_political_movements|q$')] แนวคิด [GetIdeology('ideology_modernizer').GetName], [GetIdeology('ideology_liberal').GetName] และ [GetIdeology('ideology_positivist').GetName]"
   populism_progress_from_pb_tt: "[concept_clout] ของ #v $ig_petty_bourgeoisie$#!"
-  populism_progress_from_laws_tt: "[Concept('concept_institution', '$concept_institutions$')] #bold การรักษาความปลอดภัย#! และ #bold กิจการภายในประเทศ#!"
-  populism_progress_from_events_tt: "เหตุการณ์และผลกระทบอื่นๆ"
+  populism_progress_from_events_tt: "$EVENTS_AND_OTHER_EFFECTS$"
 
   change_misc_populism_drift_1_down_tt: "ความคืบหน้า #variable ความไม่สงบของประชานิยม#! รายเดือนจะ #bold ลดลง#! #bold 1#!"
   change_misc_populism_drift_2_down_tt: "ความคืบหน้า #variable ความไม่สงบของประชานิยม#! รายเดือนจะ #bold ลดลง#! #bold 2#!"
@@ -606,7 +603,7 @@
 
   BRZ_populism.3.t: "ความหวังที่พังทลาย"
   BRZ_populism.3.d: "ด้วยความพยายามของสถาบันของเรา ขบวนการประชานิยมที่กำลังเติบโตได้สลายไปเป็นอากาศธาตุ การปกครองของ [SCOPE.gsInterestGroup('landowners_ig').GetName] จะดำเนินต่อไปใน [ROOT.GetCountry.GetName] ในอนาคตอันใกล้นี้"
-  BRZ_populism.3.f: ""#italic โคโรเนล#! รายงานฉบับล่าสุดเข้ามาแล้ว ความพยายามของตำรวจและทหารส่วนใหญ่ได้ควบคุมศูนย์กลางสำคัญทุกแห่งไว้หมดแล้ว ผู้เห็นต่างที่ยังเคลื่อนไหวอยู่จะไม่สามารถเคลื่อนไหวได้โดยที่เราไม่รู้"\n\n"ยอดเยี่ยม #italic ร้อยโท#! บอกคนของคุณให้แยกตัวหัวโจกออกมา อย่าทำร้ายคนอื่น ผมแน่ใจว่ามีไร่กาแฟที่ต้องการ 'บริการชุมชน' ของพวกเขา...""
+  BRZ_populism.3.f: ""#italic Coronel,#! the last reports have come through. Most policing and military efforts have put a stranglehold on every major hub. Any active dissidents won't be able to move without us knowing."\n\n"Excellent, #italic tenente.#! Tell your men to single out the ringleaders. Don't harm the others. I'm sure there are coffee fields that could use their... ‘community service.'""
   BRZ_populism.3.a: "ยังมีผู้ที่รู้ว่าใครให้ประโยชน์แก่พวกเขา"
   BRZ_populism.3.b: "ภัยคุกคามอีกอย่างถูกปราบปรามแล้ว สำหรับตอนนี้"
 
@@ -677,7 +674,7 @@
 
   BRZ_vargas.6.t: "การเคลื่อนไหวของกลุ่มอินทีกราลิสต์"
   BRZ_vargas.6.d: "[SCOPE.sCharacter('integralist_agitator').GetFullName] ได้ก่อตั้งพรรคอินทีกราลิสต์แอคชั่นแห่ง [ROOT.GetCountry.GetAdjective] ซึ่งเป็นพรรคขวาจัดและอนุรักษ์นิยมดั้งเดิมที่มีเป้าหมายเพื่อปราบปรามฝ่ายซ้ายและประดิษฐานคำสอนของคาทอลิกไว้ในโครงสร้างของรัฐ"
-  BRZ_vargas.6.f: ""การปฏิวัติแห่งตนเองไม่สามารถเริ่มต้นสำหรับบราซิลได้ในขณะที่ระบอบการปกครองแห่งความเห็นแก่ตัวยังคงปกครองอยู่ เรา กองหน้าแห่งลัทธิอินทีกราลิสต์ จะบดขยี้ความเห็นแก่ตัวของลัทธิมาร์กซ์และก้าวข้ามขอบเขตของลัทธิวัตถุนิยม เราต้องทำ เพราะบราซิลเรียกร้อง!"\n\nท่ามกลางเสียงปรบมืออย่างล้นหลามของผู้ศรัทธาที่แท้จริง มีชายคนหนึ่งพร้อมสมุดบันทึก แม้ภายนอกจะเป็นนักข่าว แต่ผู้อุปถัมภ์ที่แท้จริงของเขากลับเป็นคนที่สนใจพันธมิตรที่สะดวกสบายมากกว่า พวกปลุกระดมเหล่านี้จะกลายเป็นพันธมิตรเช่นนั้น"
+  BRZ_vargas.6.f: ""การปฏิวัติแห่งตัวตนไม่อาจเริ่มต้นขึ้นเพื่อบราซิลได้ ตราบใดที่ระบอบแห่งความเห็นแก่ตัวยังคงปกครองอยู่ พวกเรา แนวหน้าแห่งลัทธิบูรณาการนิยม จะบดขยี้ความเห็นแก่ตัวของ $marxism$ และก้าวข้ามขอบเขตแห่งวัตถุนิยม เราต้องทำเช่นนั้น เพราะบราซิลเรียกร้อง!"\n\nท่ามกลางเสียงปรบมือกึกก้องของเหล่าผู้ศรัทธา มีชายผู้หนึ่งถือสมุดบันทึกยืนอยู่ แม้ภายนอกจะดูเหมือนนักข่าว ทว่าผู้อุปถัมภ์ที่แท้จริงของเขากลับเป็นผู้ที่ใส่ใจเรื่องพันธมิตรเฉพาะกิจมากกว่า และพวกนักปลุกระดมเหล่านี้ก็เหมาะที่จะเป็นพันธมิตรเช่นนั้น"
   BRZ_vargas.6.a: "[SCOPE.sCharacter('integralist_agitator').GetSheHe|U] จะเป็นพันธมิตรที่มีประโยชน์"
   BRZ_vargas.6.b: "การพัฒนาที่โชคดี"
   brz_integralist_action_tt: "เราจะมีโอกาสเปิดรับอุดมการณ์ฝ่าย #bold บูรณาการนิยม#! มากยิ่งขึ้น หาก #v $je_new_republic$#! เสร็จสิ้นลงด้วยความสำเร็จ"
@@ -745,7 +742,7 @@
   peru_bolivia_events.7.f: "เหล่าจารชนส่งจดหมายรายงาน—ซึ่งเปี่ยมด้วยความโกรธแค้น ความปราชัย และความสยดสยองในทำนองเดียวกัน—ว่าความระส่ำระสายใด ๆ ภายในสมาพันธรัฐใหม่นั้นได้สิ้นสุดลงนานแล้ว หากปราศจากความขุ่นเคืองที่หลงเหลือให้จุดชนวน ความไม่แน่นอนให้ก่อตัว หรือความแตกแยกในหมู่สภานิติบัญญัติ ประชาชนแห่งเปรู-โบลิเวียย่อมมองเห็น [ROOT.GetCountry.GetNameNoFormatting] เป็นเพียงสิ่งเดียวเท่านั้น: นั่นคือผู้รุกรานที่ริษยา"
   peru_bolivia_events.7.a: "เราถูกบังคับให้เผชิญหน้ากับคู่แข่งรายใหม่"
 
-  all_restorers_lose_prestige_tt: "[Concept('concept_country', '$concept_countries$')] ที่มีส่วนร่วมทั้งหมดซึ่งเป็นปฏิปักษ์ต่อ #b สมาพันธรัฐ#! จะสูญเสีย [concept_prestige] และได้รับ [Concept('concept_radical', '$concept_radicals$')] เพิ่มขึ้น"
+  all_restorers_lose_prestige_tt: "[Concept('concept_country', '$concept_countries|q$')] ที่เกี่ยวข้องทั้งหมดซึ่งเป็นปรปักษ์ต่อ #b สมาพันธรัฐ#! จะสูญเสีย [concept_prestige] และมี [Concept('concept_radical', '$concept_radicals|q$')] เพิ่มขึ้น"
 
   peru_bolivia_events.8.t: "เพื่อเปรูเสรี"
   peru_bolivia_events.8.d: "รัฐของเราได้รับเอกราชจากสมาพันธ์แล้ว ด้วยอำนาจอธิปไตยที่เพิ่งค้นพบใหม่ของเรา เราอาจเลือกที่จะฟื้นฟูรัฐธรรมนูญฉบับก่อนหน้าของเราและแสวงหาการฟื้นฟูเปรูที่รวมเป็นหนึ่ง หรือสร้างเส้นทางใหม่ของเราเองในฐานะ [ROOT.GetCountry.GetName] ที่เป็นอิสระ"
@@ -768,32 +765,32 @@
 
   peru_bolivia_completion_nonbolivia_tt: "สมาพันธ์เปรู-โบลิเวียจะ [Concept('concept_unification', 'รวมชาติ')] เป็น [concept_country] เดียว"
  
-  peru_bolivia_dead_tt: "[SCOPE.sCountry('bolivia_scope').GetName] ไม่มีอยู่จริง หรือสูญเสีย [Concept('concept_subject', '$concept_subjects$')] ที่มีวัฒนธรรม [SCOPE.sCulture('south_andean_culture').GetName] และ [SCOPE.sCulture('quechua_culture').GetName] ทั้งหมดไปแล้ว"
+  peru_bolivia_dead_tt: "[SCOPE.sCountry('bolivia_scope').GetName] มิได้ดำรงอยู่แล้ว หรือได้สูญเสีย [Concept('concept_subject', '$concept_subjects|q$')] ชาว [SCOPE.sCulture('south_andean_culture').GetName] และ [SCOPE.sCulture('quechua_culture').GetName] ทั้งหมดไปแล้ว"
 
   peru_bolivia_success_tt: "#bold แถบความคืบหน้า#! ถึง #variable 120#! แล้ว ซึ่งเป็นการรวมอำนาจการปกครองของ #bold สมาพันธ์เปรู-โบลิเวีย#!"
 
   je_war_of_the_confederation:1 "สงครามแห่งสมาพันธรัฐ"
-  je_war_of_the_confederation_reason: "ด้วยประชากรเชื้อสายยุโรปที่มากกว่า ทรัพยากรที่ยังไม่ได้ใช้ประโยชน์ และตำแหน่งทางยุทธศาสตร์ #bold สมาพันธ์เปรู-โบลิเวีย#! ที่แข็งแกร่งจึงเป็นภัยคุกคามต่อผลประโยชน์ของชาติ [SCOPE.sCountry('home_country_scope').GetAdjective] อย่างยิ่ง เพื่อรักษาสมดุลแห่งอำนาจ #bold สมาพันธ์#! จะต้องถูกทำให้เป็นมิตรกับรัฐของเราหรือถูกรื้อถอนโดยใช้กำลัง\n\nความทะเยอทะยานของ #bold สมาพันธ์เปรู-โบลิเวีย#! สามารถหลีกเลี่ยงได้โดยการบังคับให้พวกเขาปล่อย [Concept('concept_subject', '$concept_subjects$')] ของตนก่อนที่แถบความคืบหน้าจะถึง #variable 100%#!"
+  je_war_of_the_confederation_reason: "ด้วยประชากรเชื้อสายยุโรปที่มีจำนวนมากกว่า ทรัพยากรที่ยังไม่ถูกนำมาใช้ และทำเลยุทธศาสตร์ #bold สมาพันธรัฐเปรู-โบลิเวีย#! ที่เป็นปึกแผ่นจึงเป็นภัยคุกคามต่อความอยู่รอดและผลประโยชน์แห่งชาติของ [SCOPE.sCountry('home_country_scope').GetAdjective] เพื่อธำรงไว้ซึ่งดุลแห่งอำนาจ #bold สมาพันธรัฐ#! จะต้องถูกทำให้เป็นมิตรกับรัฐของเรา หรือไม่ก็ต้องถูกทำลายลงด้วยกำลัง\n\nสามารถขัดขวางความทะเยอทะยานของ #bold สมาพันธรัฐเปรู-โบลิเวีย#! ได้โดยบังคับให้ปลดปล่อย [Concept('concept_subject', '$concept_subjects|q$')] ของตนก่อนที่แถบความคืบหน้าจะถึง #variable 100%#!"
 
   modifier_against_the_confederation: "ต่อต้านสมาพันธ์"
 
-  peruvian_claims_tt: "เราจะได้รับ [Concept('concept_claim', '$concept_claims$')] ในส่วนที่เหลือของ #bold เปรู#!"
+  peruvian_claims_tt: "เราจะได้รับ [Concept('concept_claim', '$concept_claims|q$')] เหนือดินแดนส่วนที่เหลือของ #bold เปรู#!"
 
   modifier_confederation_diplomatic_success: "สันติภาพในเทือกเขาแอนดีส"
   modifier_confederation_war_success: "ชัยชนะของชาติ"
   modifier_confederation_failure: "สูญหายในเงา"
 
   je_south_american_national_identity_emergence: "ชาติ [ROOT.GetCountry.GetAdjective]"
-  je_south_american_national_identity_emergence_reason: "เอกราชของ [ROOT.GetCountry.GetName] จากสเปนได้ก่อให้เกิดกระแสชาตินิยมทั่วประเทศ ในขณะที่ชาติของเราก้าวไปสู่อนาคต ปัญญาชนของเราพยายามสร้างอัตลักษณ์ใหม่ ซึ่งเป็นอัตลักษณ์ที่เป็น [SCOPE.sCulture('new_national_culture').GetName] อย่างโดดเด่นและเป็นหนึ่งเดียว\n\nเงื่อนไขต่อไปนี้จะเป็นประโยชน์ต่อกระบวนการพัฒนา #bold อัตลักษณ์ชาติ#! ของเรา:\n• [Concept('concept_interest_group','$concept_interest_groups$')] ที่มีอุดมการณ์ [GetIdeology('ideology_patriotic').GetName] หรือ [GetIdeology('ideology_liberal').GetName] ซึ่ง [concept_in_government] หรือมี [concept_clout] สูง\n• [Concept('concept_war','$concept_wars$')] ที่กำลังดำเนินอยู่ซึ่งมี [concept_war_support] สูง\n• อาคาร [GetBuildingType('building_university').GetName], [GetBuildingType('building_arts_academy').GetName] และ [GetBuildingType('building_government_administration').GetName] ที่มี [concept_occupancy] สูง\n• [concept_prestige] ของชาติสูง\n• ไม่ได้เป็นเจ้าของ [Concept('concept_homeland','$concept_homelands$')] ที่ไม่ใช่วัฒนธรรม [SCOPE.sCulture('old_national_culture').GetName]\n\nความคืบหน้าของ #bold การตื่นตัวของชาติ#! นี้คาดว่าจะดำเนินไป #tooltippable;tooltip:[Country.GetTooltipTag],je_south_american_national_identity_emergence_special_tooltip [Country.MakeScope.Var('national_identity_progress_var_next').GetValue|+=]#! ในเดือนหน้า\n\n@warning! การทำ [concept_journal_entry] นี้สำเร็จจะทำให้ [ROOT.GetCountry.GetName] ไม่สามารถดำเนินการตาม #bold ความทะเยอทะยานระดับชาติที่ยิ่งใหญ่กว่า#!"
-  je_south_american_national_identity_emergence_special_tooltip: "อัตรานี้กำหนดโดยสิ่งต่อไปนี้:\n#variable [Country.MakeScope.Var('national_identity_progress_from_igs').GetValue|+=]#! จาก [concept_clout] ของ [Concept('concept_interest_group','$concept_interest_groups$')] ที่มีอุดมการณ์ [GetIdeology('ideology_patriotic').GetName] และ [GetIdeology('ideology_liberal').GetName]\n#variable [Country.MakeScope.Var('national_identity_progress_from_wars').GetValue|+=]#! จาก [Concept('concept_war','$concept_wars$')] ที่กำลังดำเนินอยู่\n#variable [Country.MakeScope.Var('national_identity_progress_from_universities').GetValue|+=]#! จากอาคาร [GetBuildingType('building_university').GetName], [GetBuildingType('building_arts_academy').GetName] และ [GetBuildingType('building_government_administration').GetName]\n#variable [Country.MakeScope.Var('national_identity_progress_from_prestige').GetValue|+=]#! จาก [concept_prestige]\n#variable [Country.MakeScope.Var('national_identity_progress_from_homelands').GetValue|+=]#! จากการเป็นเจ้าของ [Concept('concept_homeland','$concept_homelands$')] ที่ไม่ใช่วัฒนธรรม [Concept('concept_primary_cultures','$concept_primary_culture$')]\n#variable [Country.MakeScope.Var('national_identity_progress_var_add').GetValue|+=]#! จากผลกระทบอื่นๆ"
+  je_south_american_national_identity_emergence_concluded: "ปฐมกำเนิดแห่งประชาชาติ"
+  je_south_american_national_identity_emergence_reason: "การได้รับเอกราชของ [ROOT.GetCountry.GetName] จากสเปนได้ก่อให้เกิดกระแสชาตินิยมคุกรุ่นขึ้นทั่วทั้งประเทศ เมื่อชาติของเราพัฒนาเข้าสู่อนาคต เหล่าปัญญาชนของเราจึงมุ่งหวังที่จะหล่อหลอมอัตลักษณ์ใหม่ อันเป็นอัตลักษณ์ที่โดดเด่นและเป็นของชาว [SCOPE.sCulture('new_national_culture').GetName] โดยเฉพาะ\n\nเงื่อนไขต่อไปนี้จะช่วยเกื้อหนุนกระบวนการพัฒนา #bold อัตลักษณ์แห่งชาติ#! ของเรา:\n• [Concept('concept_interest_group','$concept_interest_groups|q$')] แนวคิด [GetIdeology('ideology_patriotic').GetName], [GetIdeology('ideology_militarist').GetName] หรือ [GetIdeology('ideology_liberal').GetName] ที่ [concept_in_government] หรือมี [concept_clout] สูง\n• [Concept('concept_war','$concept_wars|q$')] ที่กำลังดำเนินอยู่โดยมี [concept_war_support] สูง\n• สิ่งปลูกสร้าง [GetBuildingType('building_university').GetName], [GetBuildingType('building_art_academy').GetName] และ [GetBuildingType('building_government_administration').GetName] ที่มี [concept_occupancy] สูง\n• [concept_prestige] แห่งชาติอยู่ในระดับสูง\n• ไม่ครอบครอง [Concept('concept_homeland','$concept_homelands|q$')] ที่มิใช่ของชาว [SCOPE.sCulture('old_national_culture').GetName]\n\nความคืบหน้าของ #bold การตื่นตัวแห่งชาติ#! นี้คาดว่าจะเพิ่มขึ้นอีก #tooltippable;tooltip:[Country.GetTooltipTag],je_south_american_national_identity_emergence_special_tooltip [Country.MakeScope.Var('national_identity_progress_var_next').GetValue|+=]#! ในเดือนหน้า\n\n@warning! การบรรลุ [concept_journal_entry] นี้จะตัดสิทธิ์ [ROOT.GetCountry.GetName] จากการดำเนิน #bold แผนการอันทะเยอทะยานเพื่อรวมประชาชาติในวงกว้าง#!"
+  je_south_american_national_identity_emergence_special_tooltip: "อัตรานี้กำหนดโดยปัจจัยดังต่อไปนี้:\n#variable [Country.MakeScope.Var('national_identity_progress_from_igs').GetValue|+=]#! จาก [concept_clout] ของ [Concept('concept_interest_group','$concept_interest_groups|q$')] แนวคิด [GetIdeology('ideology_patriotic').GetName], [GetIdeology('ideology_militarist').GetName] และ [GetIdeology('ideology_liberal').GetName]\n#variable [Country.MakeScope.Var('national_identity_progress_from_wars').GetValue|+=]#! จาก [Concept('concept_war','$concept_wars|q$')] ที่กำลังดำเนินอยู่\n#variable [Country.MakeScope.Var('national_identity_progress_from_universities').GetValue|+=]#! จากสิ่งปลูกสร้าง [GetBuildingType('building_university').GetName], [GetBuildingType('building_art_academy').GetName] และ [GetBuildingType('building_government_administration').GetName]\n#variable [Country.MakeScope.Var('national_identity_progress_from_prestige').GetValue|+=]#! จาก [concept_prestige]\n#variable [Country.MakeScope.Var('national_identity_progress_from_homelands').GetValue|+=]#! จากการครอบครอง [Concept('concept_homeland','$concept_homelands|q$')] ที่มิใช่ [Concept('concept_primary_cultures','$concept_primary_culture|q$')]\n#variable [Country.MakeScope.Var('national_identity_progress_var_add').GetValue|+=]#! จากผลกระทบอื่น ๆ"
   je_south_american_national_identity_emergence_goal: "ความคืบหน้าของ #bold อัตลักษณ์ชาติ#! ของ [ROOT.GetCountry.GetAdjectiveNoFormatting] ที่กำลังเกิดขึ้นได้ถึง #variable 100%#! แล้ว"
   
-  completed_pan_national_project_tt: "เราได้ทำ [Concept('concept_journal_entry', '$concept_journal_entries$')] #bold สมาพันธ์เปรู-โบลิเวีย#!, #bold กรันโคลอมเบีย#! หรือ #bold ความทะเยอทะยานของโบลิวาร์#! สำเร็จแล้ว"
-  notification_bol_salaverry_death_name: "การประหารชีวิต [SCOPE.sCharacter('salaverry_scope').GetFullName]"
+  completed_pan_national_project_tt: "เราได้บรรลุ [Concept('concept_journal_entry', '$concept_journal_entries|q$')] ใด ๆ ในกลุ่ม #bold สมาพันธรัฐเปรู-โบลิเวีย#!, #bold แกรนโคลอมเบีย#! หรือ #bold ปณิธานของโบลิวาร์#! สำเร็จแล้ว"
+  notification_bol_salaverry_death_name: "[SCOPE.sCharacter('salaverry_scope').GetFullName] ถูกประหารชีวิต"
   notification_bol_salaverry_death_desc: "การเสียชีวิตของผู้นำฝ่ายค้านเปรูได้เป็นจุดสิ้นสุดของสงครามกลางเมืองเปรู และเป็นจุดเริ่มต้นของ #bold สมาพันธ์เปรู-โบลิเวีย#!"
-  notification_bol_salaverry_death_tooltip: "#header $notification_bol_salaverry_death_name$#!\n$TOOLTIP_DELIMITER$\n$notification_bol_salaverry_death_desc$"
 
-  bol_no_revolutions_tt: "ไม่มี [Concept('concept_subject', '$concept_subjects$')] ชาว [SCOPE.sCulture('south_andean_culture').GetName] และชาว [SCOPE.sCulture('quechua_culture').GetName] ของ [SCOPE.sCountry('bolivia_scope').GetNameNoFlag] คนใดที่กำลังอยู่ใน [concept_civil_war] ในขณะนี้"
+  bol_no_revolutions_tt: "ไม่มี [Concept('concept_subject', '$concept_subjects|q$')] ชาว [SCOPE.sCulture('south_andean_culture').GetName] และ [SCOPE.sCulture('quechua_culture').GetName] ของ [SCOPE.sCountry('bolivia_scope').GetNameNoFlag] แห่งใดที่กำลังอยู่ในภาวะ [concept_civil_war]"
 
   usa_two_party_system: "ระบบสองพรรคของอเมริกา"
   from_southern_interests: "จากผลประโยชน์ของฝ่ายใต้"
@@ -802,10 +799,12 @@
 
   communism.10.t: "ผู้กดขี่และผู้ถูกกดขี่"
   communism.10.d: "ในขณะที่อุตสาหกรรมของเรามีความสำคัญต่ออนาคตของชาติ [ROOT.GetCountry.GetAdjective] มากขึ้นเรื่อยๆ ชนชั้นแรงงานก็เช่นกัน ขบวนการแรงงานที่แตกต่างกันได้เริ่มรวมตัวกันภายใต้อุดมการณ์สังคมนิยม"
-  communism.10.f: ""...การพัฒนาของอุตสาหกรรมสมัยใหม่จึงตัดรากฐานที่ชนชั้นกระฎุมพีใช้ในการผลิตและจัดสรรผลิตภัณฑ์ออกไป ดังนั้นสิ่งที่ชนชั้นกระฎุมพีผลิตขึ้น เหนือสิ่งอื่นใด คือสัปเหร่อของตนเอง การล่มสลายของมันและชัยชนะของชนชั้นกรรมาชีพจึงเป็นสิ่งที่หลีกเลี่ยงไม่ได้เช่นเดียวกัน"" #- แถลงการณ์พรรคคอมมิวนิสต์
+  communism.10.f: ""...การพัฒนาของอุตสาหกรรมสมัยใหม่จึงตัดรากฐานที่ชนชั้นกระฎุมพีใช้ในการผลิตและจัดสรรผลิตภัณฑ์ออกไป ดังนั้นสิ่งที่ชนชั้นกระฎุมพีผลิตขึ้น เหนือสิ่งอื่นใด คือสัปเหร่อของตนเอง การล่มสลายของมันและชัยชนะของชนชั้นกรรมาชีพจึงเป็นสิ่งที่หลีกเลี่ยงไม่ได้เช่นเดียวกัน"" #- The Communist Manifesto
   communism.10.a: "พายุกำลังใกล้เข้ามา"
   communism.10.b: "สักวันหนึ่งโลกจะเป็นอิสระ"
-  communism_var_tick_05_tt: "ความไม่สงบของ #bold สังคมนิยม#! จะ #bold เพิ่มขึ้น#! #variable 0.5#! ทุกเดือน"
+  communism_var_tick_025_tt: "ความไม่สงบฝ่าย #bold สังคมนิยม#! จะ #bold เพิ่มขึ้น#! เดือนละ #variable 0.25#!"
+  communism_10_b_option_tt: "มี [concept_interest_group] ที่มิได้ถูก [concept_marginalized] ซึ่งเป็นประเภท $ig_trade_unions$ หรือมี [concept_leader] ที่ยึดมั่นใน [concept_ideology] $ideology_socialist$"
+  communism_10_b_option_not_tt: "ไม่มี [concept_interest_group] ที่มิได้ถูก [concept_marginalized] ซึ่งเป็นประเภท $ig_trade_unions$ หรือมี [concept_leader] ที่ยึดมั่นใน [concept_ideology] $ideology_socialist$"
 
   communism.11.t: "แนวกันไฟ"
   communism.11.d: "ไม่ว่าจะผ่านความไว้วางใจของประชาชนหรือกระบองของทหารของเรา [ROOT.GetCountry.GetName] ก็ได้ผ่านพ้นคลื่นแห่งการปลุกระดมสังคมนิยมที่คุกคามมันไปได้อย่างไม่บุบสลาย"
@@ -813,7 +812,7 @@
   communism.11.a: "ชัยชนะสำหรับ [ROOT.GetCountry.GetNameNoFormatting] ทุกคน"
   communism.11.b: "สิ่งต่างๆ จะไม่มีวันเหมือนเดิมอีกต่อไป"
 
-  communism_je_1_fail_tt: "ตัวละคร [GetIdeology('ideology_communist').GetName], [GetIdeology('ideology_anarchist').GetName] และ [GetIdeology('ideology_vanguardist').GetName] จะปรากฏตัวบ่อยขึ้นมากใน [ROOT.GetCountry.GetNameNoFlag]"
+  communism_je_1_fail_tt: "บุคคลแนวคิด [GetIdeology('ideology_communist_leader').GetName], [GetIdeology('ideology_anarchist').GetName] และ [GetIdeology('ideology_vanguardist').GetName] จะปรากฏตัวบ่อยขึ้นอย่างมากใน [ROOT.GetCountry.GetNameNoFlag]"
   communism_je_1_complete_tt: "ขบวนการสังคมนิยม [ROOT.GetCountry.GetAdjectiveNoFlag] จะอ่อนแอลงในอนาคตอันใกล้นี้"
 
   modifier_defeated_initial_socialist_movement: "ชัยชนะต่อสังคมนิยม"
@@ -827,50 +826,38 @@
 
   slow_cultural_development_progress_tt: "การพัฒนาวัฒนธรรม [SCOPE.sCulture('new_national_culture').GetName] ที่เป็นเอกลักษณ์จะ #bold ช้าลง#! แต่ไม่ถูกขัดขวาง"
 
-  notification_brz_brazil_coup_name: "รัฐประหารสาธารณรัฐใน [SCOPE.sCountry('brazil_scope').GetName]"
+  notification_brz_brazil_coup_name: "รัฐประหารฝ่ายสาธารณรัฐนิยมใน [SCOPE.sCountry('brazil_scope').GetName]"
   notification_brz_brazil_coup_desc: "ระบอบกษัตริย์ของ [SCOPE.sCountry('brazil_scope').GetAdjective] ได้ล่มสลายลงด้วยการรัฐประหารที่นำโดย [SCOPE.gsInterestGroup('landowners_ig').GetName] และ [SCOPE.gsInterestGroup('armed_forces_ig').GetName] ได้มีการประกาศสาธารณรัฐเหนืออดีตจักรวรรดิบราซิล"
-  notification_brz_brazil_coup_tooltip: "#header $notification_brz_brazil_coup_name$#!\n$TOOLTIP_DELIMITER$\n$notification_brz_brazil_coup_desc$"
 
   notification_pbc_peru_bolivia_collapse_name: "การล่มสลายของสมาพันธ์เปรู-โบลิเวีย"
   notification_pbc_peru_bolivia_collapse_desc: "สมาพันธ์เปรู-โบลิเวียได้ล่มสลายลงจากแรงกดดันภายในและภายนอก โดยประเทศสมาชิกเดิมได้ยกเลิกความสัมพันธ์ทางกฎหมายของตน"
-  notification_pbc_peru_bolivia_collapse_tooltip: "#header $notification_pbc_peru_bolivia_collapse_name$#!\n$TOOLTIP_DELIMITER$\n$notification_pbc_peru_bolivia_collapse_desc$"
 
-  notification_pbc_peru_bolivia_success_name: "สนธิสัญญาแห่ง [SCOPE.sState('arequipa_state').GetNameNoFormatting] ได้รับการลงนาม"
+  notification_pbc_peru_bolivia_success_name: "ลงนามในสนธิสัญญาแห่ง [SCOPE.sState('arequipa_state').GetNameNoFormatting]"
   notification_pbc_peru_bolivia_success_desc: "ผู้แทนของเปรูและโบลิเวียได้ให้สัตยาบันรัฐธรรมนูญอย่างเป็นทางการเหนือสหภาพ ในที่สุดก็ได้ทำให้ [SCOPE.sCountry('pbc_scope').GetName] แข็งแกร่งขึ้น"
-  notification_pbc_peru_bolivia_success_tooltip: "#header $notification_pbc_peru_bolivia_success_name$#!\n$TOOLTIP_DELIMITER$\n$notification_pbc_peru_bolivia_success_desc$"
 
   notification_gco_unification_name: "การฟื้นฟู [SCOPE.sCountry('gco_scope').GetName]"
   notification_gco_unification_desc: "รัฐบาลของ [SCOPE.sCountry('gco_scope').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('gco_scope').GetRuler.GetFullName] ได้ประกาศการฟื้นฟูรัฐ [SCOPE.sCountry('gco_scope').GetName]"
-  notification_gco_unification_tooltip: "#header $notification_gco_unification_name$#!\n$TOOLTIP_DELIMITER$\n$notification_gco_unification_desc$"
 
-  notification_fnd_unification_name: "ประกาศ [SCOPE.sCountry('federation_scope').GetName]"
+  notification_fnd_unification_name: "ประกาศก่อตั้ง [SCOPE.sCountry('federation_scope').GetName]"
   notification_fnd_unification_desc: "รัฐบาลของ [SCOPE.sCountry('federation_scope').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('federation_scope').GetRuler.GetFullName] ได้ประกาศการก่อตั้ง [SCOPE.sCountry('federation_scope').GetName] ซึ่งเป็นรัฐอภิมหาอำนาจขนาดใหญ่ที่รวมอเมริกาที่พูดภาษาสเปนส่วนใหญ่เข้าด้วยกัน"
-  notification_fnd_unification_tooltip: "#header $notification_fnd_unification_name$#!\n$TOOLTIP_DELIMITER$\n$notification_fnd_unification_desc$"
 
-  notification_plt_unification_name: "การประกาศ [SCOPE.sCountry('plt_scope').GetName]"
+  notification_plt_unification_name: "การประกาศสถาปนา [SCOPE.sCountry('plt_scope').GetName]"
   notification_plt_unification_desc: "รัฐบาลของ [SCOPE.sCountry('plt_scope').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('plt_scope').GetRuler.GetFullName] ได้ประกาศการฟื้นฟู [SCOPE.sCountry('plt_scope').GetName] โดยอ้างสิทธิ์ในดินแดนของอดีตเขตอุปราชและจังหวัดรวม"
-  notification_plt_unification_tooltip: "#header $notification_fnd_unification_name$#!\n$TOOLTIP_DELIMITER$\n$notification_fnd_unification_desc$"
 
-  notification_brz_isabel_accession_name: "การสวรรคตของดอม เปดรูที่ 2"
+  notification_brz_isabel_accession_name: "การสวรรคตของดอม เปโดรที่ 2"
   notification_brz_isabel_accession_desc: "จักรพรรดิแห่งบราซิล เปดรูที่ 2 ได้สวรรคตแล้ว โดยมี [SCOPE.sCountry('brazil_scope').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('brazil_scope').GetRuler.GetFullName] ขึ้นครองราชย์สืบต่อ"
-  notification_brz_isabel_accession_tooltip: "#header $notification_brz_isabel_accession_name$#!\n$TOOLTIP_DELIMITER$\n$notification_brz_isabel_accession_desc$"
 
-  notification_sa_culture_genesis_name: "การกำเนิดของวัฒนธรรม [SCOPE.sCulture('new_national_culture').GetName]"
+  notification_sa_culture_genesis_name: "จุดกำเนิดแห่งวัฒนธรรม [SCOPE.sCulture('new_national_culture').GetName]"
   notification_sa_culture_genesis_desc: "[SCOPE.sCountry('south_america_nation_scope').GetName] ซึ่งก่อนหน้านี้เป็นที่รู้จักในฐานะชาติ [SCOPE.sCulture('old_national_culture').GetName] ได้ประสบกับการตื่นตัวทางวัฒนธรรมอย่างกว้างขวาง โดยเปลี่ยนไปสู่วัฒนธรรม [SCOPE.sCulture('new_national_culture').GetName] ที่โดดเด่น"
-  notification_sa_culture_genesis_tooltip: "#header $notification_sa_culture_genesis_name$#!\n$TOOLTIP_DELIMITER$\n$notification_sa_culture_genesis_desc$"
 
-  notification_brz_cultural_unification_name: "[SCOPE.sCountry('brazil_scope').GetName] รวมวัฒนธรรมแห่งชาติ"
+  notification_brz_cultural_unification_name: "[SCOPE.sCountry('brazil_scope').GetName] รวมวัฒนธรรมแห่งชาติเป็นหนึ่งเดียว"
   notification_brz_cultural_unification_desc: "[SCOPE.sCountry('brazil_scope').GetAdjective] ได้รวมวัฒนธรรมระดับภูมิภาคที่แตกต่างกันเข้าเป็นอัตลักษณ์ [SCOPE.sCulture('brazilian_culture_scope').GetName] เดียวได้สำเร็จ"
-  notification_brz_cultural_unification_tooltip: "#header $notification_brz_cultural_unification_name$#!\n$TOOLTIP_DELIMITER$\n$notification_brz_cultural_unification_desc$"
 
   notification_brz_navy_completed_name: "[SCOPE.sCountry('brazil_scope').GetName] ปรับปรุงกองทัพเรือให้ทันสมัย"
   notification_brz_navy_completed_desc: "ช่วงเวลาที่ยาวนานของการปรับปรุงและขยายกองทัพเรือโดย [SCOPE.sCountry('brazil_scope').GetAdjective] [SCOPE.gsInterestGroup('navy_scope').GetName] ได้บรรลุผลแล้ว โดยตอนนี้ [SCOPE.sCountry('brazil_scope').GetAdjectiveNoFormatting] เป็นหนึ่งในกองทัพเรือที่น่าเกรงขามที่สุดในโลก"
-  notification_brz_navy_completed_tooltip: "#header $notification_brz_navy_completed_name$#!\n$TOOLTIP_DELIMITER$\n$notification_brz_navy_completed_desc$"
 
-  notification_brz_amazon_border_treaty_colombia_name: "สนธิสัญญาโบโกตาได้รับการลงนาม"
+  notification_brz_amazon_border_treaty_colombia_name: "ลงนามในสนธิสัญญาโบโกตา"
   notification_brz_amazon_border_treaty_colombia_desc: "[SCOPE.sCountry('colombia_border_treaty_country_scope').GetName] และ [SCOPE.sCountry('brazil_scope').GetName] ได้ลงนามในสนธิสัญญาชายแดน โดยกำหนดเขตแดนของตนและรวมพื้นที่ป่าฝนแอมะซอนทางตอนเหนือเข้าอยู่ภายใต้การควบคุมของ [SCOPE.sCountry('brazil_scope').GetAdjectiveNoFormatting] มากขึ้น"
-  notification_brz_amazon_border_treaty_colombia_tooltip: "#header $notification_brz_amazon_border_treaty_colombia_name$#!\n$TOOLTIP_DELIMITER$\n$notification_brz_amazon_border_treaty_colombia_desc$"
 
-  notification_brz_amazon_border_treaty_bolivia_name: "สนธิสัญญาอายากูโชได้รับการลงนาม"
+  notification_brz_amazon_border_treaty_bolivia_name: "ลงนามในสนธิสัญญาอายากูโช"
   notification_brz_amazon_border_treaty_bolivia_desc: "[SCOPE.sCountry('bolivia_border_treaty_country_scope').GetName] และ [SCOPE.sCountry('brazil_scope').GetName] ได้ลงนามในสนธิสัญญาชายแดน โดยกำหนดเขตแดนของตนและรวมพื้นที่ป่าฝนแอมะซอนทางตอนใต้เข้าอยู่ภายใต้การควบคุมของ [SCOPE.sCountry('brazil_scope').GetAdjectiveNoFormatting] มากขึ้น"
-  notification_brz_amazon_border_treaty_bolivia_tooltip: "#header $notification_brz_amazon_border_treaty_bolivia_name$#!\n$TOOLTIP_DELIMITER$\n$notification_brz_amazon_border_treaty_bolivia_desc$"

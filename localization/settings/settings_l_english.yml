@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  SETTINGS_PAGE_GRAPHICS: "กราฟิก"
  SETTINGS_PAGE_GAME: "เกม"
  SETTINGS_PAGE_SYSTEM: "ระบบ"
@@ -43,4 +43,4 @@
  SETTINGS_INPUT_BINDING_MODIFIERS_WARNING_TEXT: "คำเตือน: การกำหนดปุ่มไม่สามารถมีเพียงแค่ปุ่มดัดแปรได้"
  SETTINGS_PAGE_ACCOUNT: "บัญชี"
  SETTING_TELEMETRY_CONSENT: "ส่งข้อมูลการใช้งานตามความสมัครใจ"
- SETTING_TELEMETRY_CONSENT_TOOLTIP: "#T การยินยอมให้ข้อมูลการใช้งาน\n#!อนุญาตให้ส่งข้อมูลการใช้งานตามความสมัครใจไปยัง Paradox Interactive"
+ SETTING_TELEMETRY_CONSENT_TOOLTIP:0 "#T การยินยอมให้ข้อมูลการใช้งาน\n#!อนุญาตให้ส่งข้อมูลการใช้งานตามความสมัครใจไปยัง Paradox Interactive"

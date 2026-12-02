@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
 modifier_balgaria_arming: "การเสริมสร้างแสนยานุภาพของบัลแกเรีย"
 modifier_prussia_of_the_balkans: "ปรัสเซียแห่งคาบสมุทรบอลข่าน"
@@ -12,7 +12,6 @@ modifier_bul_ultranationalist_rhetoric: "วาทกรรมคลั่งช
 modifier_bul_embraced_yugoslavism: "การยอมรับอุดมการณ์ยูโกสลาฟ"
 
 je_prussia_of_the_balkans: "ปรัสเซียแห่งคาบสมุทรบอลข่าน"
-je_prussia_of_the_balkans_desc: "[concept_army_power_projection] อยู่ที่ [SCOPE.GetRootScope.GetCountry.GetArmyPowerProjection|0] / 1000"
 je_prussia_of_the_balkans_reason: "จักรวรรดิบัลแกเรียเคยแผ่ขยายอาณาเขตจากทะเลดำจรดทะเลไอโอเนียนและทะเลอีเจียน ประชาชนของเรามุ่งมั่นที่จะฟื้นฟูเกียรติภูมิในอดีตของเรากลับคืนมา \n\nชาติที่ถือกำเนิดขึ้นใหม่ของเรามิอาจพึ่งพาความช่วยเหลือจากผู้แข็งแกร่งภายนอกพรมแดนได้ ด้วยเทคโนโลยี กำลังรบ และจำนวนที่มหาศาล เราจะสร้างกองทัพที่สามารถปกป้องเอกราช ผลประโยชน์ และความทะเยอทะยานของเรา"
 
 bularia_military_progress_bar: "ความแข็งแกร่งของกองทัพ"
@@ -29,11 +28,11 @@ bulgaria_events.1.c: "นี่คือจุดเริ่มต้นขอ�
 
 bulgaria_pursued_greater_yugoslavism_tt: "ได้แสวงหา #v อุดมการณ์ยูโกสลาเวียอันยิ่งใหญ่#! ในอีเวนต์ #v $bulgaria_events.1.t$#!"
 bulgaria_unlock_yugoslavia_tt: "เราจะสามารถก่อตั้ง #v $YUG$#! ได้"
-bulgarian_empire_homeland_tt: "[GetStateRegion('STATE_MACEDONIA').GetName], [GetStateRegion('STATE_EASTERN_SERBIA').GetName] และ [GetStateRegion('STATE_EASTERN_THRACE').GetName] จะกลายเป็น [Concept('concept_homeland','$concept_homelands$')] ของ [GetCulture('bulgarian').GetName] เมื่อยึดครองได้"
+bulgarian_empire_homeland_tt: "[GetStateRegion('STATE_MACEDONIA').GetName], [GetStateRegion('STATE_EASTERN_SERBIA').GetName] และ [GetStateRegion('STATE_EASTERN_THRACE').GetName] จะกลายเป็น [Concept('concept_homeland','$concept_homelands|q$')] ของชาว [GetCulture('bulgarian').GetName] เมื่อได้มาครอบครอง"
 bulgarian_empire_claims_tt: "[ROOT.GetCountry.GetName] ได้รับ [concept_claim] ในทุกๆ [concept_state] ที่ยังไม่ได้ครอบครองใน [GetGeographicRegion('geographic_region_greater_bulgaria').GetName]"
 
 bulgaria_events.2.t: "เป็นอิสระในท้ายที่สุด"
-bulgaria_events.2.d: "ในที่สุดบัลแกเรียก็ได้กลายเป็นชาติเอกราช ใครควรจะเป็นผู้ปกครองเราผ่านความวุ่นวายของการเปลี่ยนแปลงนี้ไปสู่อนาคตที่รุ่งเรือง?"
+bulgaria_events.2.d:  "ในที่สุดบัลแกเรียก็ได้กลายเป็นชาติเอกราช ใครควรจะเป็นผู้ปกครองเราผ่านความวุ่นวายของการเปลี่ยนแปลงนี้ไปสู่อนาคตที่รุ่งเรือง?"
 #Below quote is straight from the wiki, but it suits well.
 bulgaria_events.2.f: ""เจ้าชายเฟอร์ดินานด์ ซึ่งมาจากราชวงศ์โคบูร์ก เป็นลูกพี่ลูกน้องของบิดาข้าพเจ้า และข้าพเจ้าจำได้ว่าท่านกล่าวไว้เมื่อเรากลับถึงโรงแรมว่า การที่เป็นบุตรคนเล็กสุดของตระกูล เขาย่อมถูกมองว่าเป็นคนโง่โดยธรรมชาติ 'แต่' บิดาของข้าพเจ้ากล่าว 'สำหรับคนโง่ของตระกูลแล้ว เขาก็ทำได้ไม่เลวนักสำหรับตัวเอง และข้าพเจ้าก็คงไม่ประหลาดใจถ้าเขาจะพิสูจน์ให้ทุกคนเห็นว่าพวกเขาคิดผิด'" \n\n—เลดี้ เฮเลนา ไกลเคิน"
 bulgaria_events.2.a: "สนับสนุนหลานชายของซาร์"

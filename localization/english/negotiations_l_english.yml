@@ -1,15 +1,15 @@
-﻿l_english: 
+﻿l_english:
 
 ##amenability factors
-amenability_base: "$MANEUVERS_BASE_VALUE$"
+amenability_base: "$MANEUVERS_BASE_VALUE$" #base value
 amenability_legitimacy: "[concept_legitimacy] ของ [InterestGroup.GetCountry.GetNameNoFlag] ([InterestGroup.GetCountry.GetGovernmentLegitimacy])"
 amenability_clout: "[concept_clout] ของ [InterestGroup.GetNameNoIcon] ([InterestGroup.GetClout|%1])"
-amenability_pressuring_supporting_movements: "[Concept('concept_political_movement_pressure','$concept_political_movement_pressured_short$')] โดย [Concept('concept_political_movement','$concept_political_movements$')] ที่สนับสนุน [concept_law] นี้"
+amenability_pressuring_supporting_movements: "ถูก[Concept('concept_political_movement_pressure','$concept_political_movement_pressured_short|q$')]โดย[Concept('concept_political_movement','$concept_political_movements|q$')]ที่สนับสนุน[concept_law]ฉบับนี้"
 
-amenability_pressuring_opposing_movements: "[Concept('concept_political_movement_pressure','$concept_political_movement_pressured_short$')] โดย [Concept('concept_political_movement','$concept_political_movements$')] ที่คัดค้าน [concept_law] นี้"
+amenability_pressuring_opposing_movements: "ถูก[Concept('concept_political_movement_pressure','$concept_political_movement_pressured_short|q$')]โดย[Concept('concept_political_movement','$concept_political_movements|q$')]ที่คัดค้าน[concept_law]ฉบับนี้"
 amenability_approval: "[concept_approval] ของ [InterestGroup.GetNameNoIcon] ([InterestGroup.GetApprovalValue|0])"
 amenability_law_likely_to_pass: "อย่างไรเสีย [concept_law] ก็มีแนวโน้มที่จะผ่านอยู่ดี"
-amenability_law_worried_to_be_tie_breaker: "อาจเปลี่ยนทิศทางของ [Concept('concept_enactment_of_laws', '$concept_enactment_of_laws_enactment$')] นี้ได้"
+amenability_law_worried_to_be_tie_breaker: "อาจพลิกสถานการณ์ของ[Concept('concept_enactment_of_laws', '$concept_enactment_of_laws_enactment|q$')]นี้ได้"
 amenability_law_makes_no_difference: "มั่นใจว่าอย่างไรเสียกฎหมายนี้จะล้มเหลวอยู่ดี"
 amenability_in_gov: "การร่วมอยู่ใน [concept_government]"
 amenability_neutral_and_opposing: "[concept_approval] อยู่ในระดับ #v เป็นกลาง#! ทว่าคัดค้านกฎหมาย"
@@ -19,7 +19,11 @@ amenability_ruler_popularity: "[concept_popularity] ของ [concept_ruler]"
 amenability_ig_additional_adds: "#indent_newline:3 ตัวดัดแปลงเพิ่มเติมกับ [InterestGroup.GetName]:\n[InterestGroup.GetModifier.GetDescFor('interest_group_amenability_add')]#!"
 amenability_country_additional_adds: "#indent_newline:3 ตัวดัดแปลงเพิ่มเติม:\n[InterestGroup.GetCountry.GetModifier.GetDescFor('country_amenability_add')]#!"
 amenability_already_letting_go: "ยอมปล่อยให้กฎหมายผ่านแล้วเนื่องจากมี [concept_approval] สูง"
-amenability_too_large_gap: "[Concept('concept_endorse_oppose','$concept_opposes$')] [concept_law] มากกว่า #v 2#! ขั้น"
+amenability_too_large_gap: "[Concept('concept_endorse_oppose','$concept_opposes|q$')][concept_law]มากกว่า #v 2#! ระดับ"
+amenability_law_needs_their_support: "เชื่อว่า[concept_law]ไม่อาจผ่านได้หากปราศจากพวกเขา"
+amenability_law_enactment_chance_too_low: "โอกาส[Concept('concept_enactment_success', '$concept_enactment_success|q$')]อยู่ที่ [InterestGroup.MakeScope.ScriptValue('negotiation_min_enactment_chance')|%0]"
+amenability_could_coup_instead: "อาจก่อ[concept_coup]ได้สำเร็จ"
+amenability_is_staging_coup: "กำลังก่อ[concept_coup]"
 
 ##modifiers
  bribed_ig_benefits: "ของกำนัลและเงินอุดหนุน"
@@ -35,15 +39,15 @@ amenability_too_large_gap: "[Concept('concept_endorse_oppose','$concept_opposes$
  negotiate_promise_failed_effects: "\n\n ความล้มเหลวจะส่งผลกระทบดังต่อไปนี้:"
  negotiation_failed_quest: "ถูกหลอกลวง"
  negotiation_failed_quest_legit: "วาจาไร้ค่า"
- negotiation_completed_quest:1 "บรรลุข้อผูกพันในการเจรจาแล้ว"
- negotiation_extended_quest:1 "เลื่อนกำหนดข้อผูกพันในการเจรจาออกไป"
+ negotiation_completed_quest: "บรรลุข้อผูกพันในการเจรจาแล้ว"
+ negotiation_extended_quest: "เลื่อนกำหนดข้อผูกพันในการเจรจาออกไป"
  negotiation_pushing_for_law: "การผลักดันกฎหมายตามสัญญา"
 
 ##Special loc:
- negotiate_promise_tt:1 "จนกว่าจะบรรลุข้อผูกพัน:"
- FailurePromiseLine_1: "ความล้มเหลวจะส่งผลให้ [ROOT.GetInterestGroup.GetName] [Concept('concept_radicalized_interest_group', '$concept_radicalize$')|l] เป็นบางส่วน อย่างไรก็ตาม บทลงโทษจะได้รับการลดหย่อนหากเราบรรลุข้อผูกพันได้บางส่วน\n"
- FailurePromiseLine_2: "ความล้มเหลวจะส่งผลให้ [ROOT.GetInterestGroup.GetName] [Concept('concept_radicalized_interest_group', '$concept_radicalize$')|l] #r อย่างมีนัยสำคัญ#! อย่างไรก็ตาม บทลงโทษจะได้รับการลดหย่อนหากเราบรรลุข้อผูกพันได้บางส่วน\n"
- FailurePromiseLine_3: "ความล้มเหลวจะส่งผลให้ [ROOT.GetInterestGroup.GetName] [Concept('concept_radicalized_interest_group', '$concept_radicalize$')|l] #r โดยสมบูรณ์#! อย่างไรก็ตาม บทลงโทษจะได้รับการลดหย่อนหากเราบรรลุข้อผูกพันได้บางส่วน\n"
+ negotiate_promise_tt: "จนกว่าจะบรรลุข้อผูกพัน:"
+ FailurePromiseLine_1: "ความล้มเหลวจะทำให้ [ROOT.GetInterestGroup.GetName] [Concept('concept_radicalized_interest_group', '$concept_radicalize|q$')|l]บางส่วน อย่างไรก็ตาม บทลงโทษจะลดลงหากเราบรรลุคำมั่นได้บางส่วน\n"
+ FailurePromiseLine_2: "ความล้มเหลวจะทำให้ [ROOT.GetInterestGroup.GetName] [Concept('concept_radicalized_interest_group', '$concept_radicalize|q$')|l]#r อย่างมีนัยสำคัญ#! อย่างไรก็ตาม บทลงโทษจะลดลงหากเราบรรลุคำมั่นได้บางส่วน\n"
+ FailurePromiseLine_3: "ความล้มเหลวจะทำให้ [ROOT.GetInterestGroup.GetName] [Concept('concept_radicalized_interest_group', '$concept_radicalize|q$')|l]#r โดยสมบูรณ์#! อย่างไรก็ตาม บทลงโทษจะลดลงหากเราบรรลุคำมั่นได้บางส่วน\n"
  will_not_negotiate_again_tt: "จะไม่ยอมเจรจาอีกจนกว่าจะรักษาข้อผูกพันไว้ได้"
  law_two_years_tt: "บทลงโทษจะได้รับการลดหย่อนหาก [ROOT.GetCountry.GetName] พยายามผลักดันกฎหมาย [SCOPE.sLaw('government_petition_law').GetName] ให้มีผลบังคับใช้อย่างน้อย #v 24 เดือน#! \n#v ผลกระทบจากความล้มเหลวในปัจจุบัน:#!"
  closer_we_get_neg_tt: "บทลงโทษจะได้รับการลดหย่อนเมื่อเราเข้าใกล้การบรรลุข้อผูกพันมากขึ้น \n#v ผลกระทบจากความล้มเหลวในปัจจุบัน:#!"
@@ -54,7 +58,7 @@ amenability_too_large_gap: "[Concept('concept_endorse_oppose','$concept_opposes$
  negotiation_tier_1: "ร่วมมือร่วมใจ"
 
  #Toast for failing a Commitment
- notification_neg_failed_quest_toast_name: "ละเลยข้อผูกพัน"
+ notification_neg_failed_quest_toast_name: "การรักษาคำมั่นล้มเหลว"
  notification_neg_failed_quest_toast_desc: "[SCOPE.gsInterestGroup('ig').GetName] ไม่พอใจที่เราไม่สามารถทำตามสัญญาที่ให้ไว้ได้"
 
 ###events
@@ -96,7 +100,7 @@ amenability_too_large_gap: "[Concept('concept_endorse_oppose','$concept_opposes$
 ##Shared Buttons
  negotiation_go_away_button: "ละทิ้งข้อผูกพัน"
  negotiation_go_away_button_desc: "เนื่องด้วยสถานการณ์ที่มิอาจคาดการณ์ได้ และด้วยความเสียใจอย่างสุดซึ้งของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle|l] ความพยายามนี้จะถูกเลื่อนออกไปในภายหลัง"
- has_been_abandoned_neg_tt:1 "ข้อผูกพันนี้ถูก #b ละทิ้ง#! แล้ว"
+ has_been_abandoned_neg_tt: "ข้อผูกพันนี้ถูก #b ละทิ้ง#! แล้ว"
  discard_petition_neg_tt: "เราจะละทิ้งข้อผูกพันของเราที่มีต่อ [SCOPE.gsInterestGroup('ig').GetName]"
  time_runs_out_tt: "หมดเวลา"
  already_asked_for_extension_neg_tt: "ยังมิได้ประกาศเลื่อนกำหนดการ"
@@ -133,14 +137,14 @@ notification_help_from_ig_desc: "การย้ำเตือนพันธ�
 ##Promise to build Buildings JE
 
  negotiation.1.o5: "บางทีหากเราลองลงทุนใน [SCOPE.gsInterestGroup('ig').MakeScope.Var('promised_building_type').GetBuildingType.GetName] ให้มากขึ้น"
- promise_build_tt: "เราต้องเพิ่มจำนวนของ [SCOPE.gsInterestGroup('ig').MakeScope.Var('promised_building_type').GetBuildingType.GetName] ใน [Concept('concept_state', '$concept_states$')] ของเราจาก [SCOPE.gsInterestGroup('ig').MakeScope.ScriptValue('building_levels_existing')|v0] เป็น [SCOPE.gsInterestGroup('ig').MakeScope.Var('building_level_increase').GetValue|v0] ภายในเวลา #v 10 ปี#! [SCOPE.gsInterestGroup('ig').GetCustom('FailurePromiseLine')]"
+ promise_build_tt: "เราต้องเพิ่มจำนวน [SCOPE.gsInterestGroup('ig').MakeScope.Var('promised_building_type').GetBuildingType.GetName] ใน[Concept('concept_state', '$concept_states|q$')]ของเรา จาก [SCOPE.gsInterestGroup('ig').MakeScope.ScriptValue('building_levels_existing')|v0] เป็น [SCOPE.gsInterestGroup('ig').MakeScope.Var('building_level_increase').GetValue|v0] ภายใน #v 10 ปี#! [SCOPE.gsInterestGroup('ig').GetCustom('FailurePromiseLine')]"
 
  je_negotiate_buildings: "ข้อผูกพัน: การลงทุนอันทรงคุณค่า"
 je_negotiate_buildings_status: "เราได้ก่อสร้างไปแล้ว [SCOPE.gsInterestGroup('ig').MakeScope.ScriptValue('building_levels_existing')|v0] / [SCOPE.gsInterestGroup('ig').MakeScope.Var('building_level_increase').GetValue|v0] [SCOPE.gsInterestGroup('ig').MakeScope.Var('promised_building_type').GetBuildingType.GetName]"
-je_negotiate_buildings_reason: "เราได้ให้สัญญาแก่ [SCOPE.gsInterestGroup('ig').GetName] ว่าจะก่อสร้าง [SCOPE.gsInterestGroup('ig').MakeScope.Var('promised_building_type').GetBuildingType.GetName] เพิ่มเติมภายใน [Concept('concept_state', '$concept_states$')] ของเรา ซึ่งเป็นการกระทำที่จะช่วยยกระดับเศรษฐกิจของ[ROOT.GetCountry.GetAdjective]ได้อย่างแน่นอน"
+je_negotiate_buildings_reason: "เราได้ให้คำมั่นแก่ [SCOPE.gsInterestGroup('ig').GetName] ว่าจะก่อสร้าง [SCOPE.gsInterestGroup('ig').MakeScope.Var('promised_building_type').GetBuildingType.GetName] เพิ่มเติมภายใน[Concept('concept_state', '$concept_states|q$')]ของเรา อันเป็นการดำเนินการที่จะช่วยพัฒนาเศรษฐกิจของ[ROOT.GetCountry.GetAdjective]อย่างแน่นอน"
 
  negotiation.1.o6: "เราต้องลงทุนใน [SCOPE.gsInterestGroup('ig').MakeScope.Var('promised_building_group').GetBuildingGroup.GetName]"
- promise_building_group_tt: "เราต้องเพิ่ม [SCOPE.gsInterestGroup('ig').MakeScope.Var('promised_building_group').GetBuildingGroup.GetName] ใน [Concept('concept_state', '$concept_states$')] ของเราจาก [SCOPE.gsInterestGroup('ig').MakeScope.ScriptValue('building_group_levels_existing')|v0] เป็น [SCOPE.gsInterestGroup('ig').MakeScope.Var('building_group_level_increase').GetValue|v0] ภายในเวลา #v 10 ปี#! [SCOPE.gsInterestGroup('ig').GetCustom('FailurePromiseLine')]"
+ promise_building_group_tt: "เราต้องเพิ่ม [SCOPE.gsInterestGroup('ig').MakeScope.Var('promised_building_group').GetBuildingGroup.GetName] ใน[Concept('concept_state', '$concept_states|q$')]ของเรา จาก [SCOPE.gsInterestGroup('ig').MakeScope.ScriptValue('building_group_levels_existing')|v0] เป็น [SCOPE.gsInterestGroup('ig').MakeScope.Var('building_group_level_increase').GetValue|v0] ภายใน #v 10 ปี#! [SCOPE.gsInterestGroup('ig').GetCustom('FailurePromiseLine')]"
 
 
 
@@ -170,8 +174,8 @@ neg_taxes_progress_bar_desc: "จำนวนเดือนที่เหล�
 tax_low: "#v ต่ำ#! หรือ #v ต่ำมาก#!"
 tax_very_low: "#v ต่ำมาก#!"
 neg_tax_bar_lowering_desc: "[concept_taxes] ยังคงอยู่ที่ระดับ [SCOPE.GetRootScope.GetCountry.GetCustom('GetPromisedTaxLevelOneWord')]"
-NEGOTIATE_LAW_SUCCESS_CHANCE_INCREASE_TT: "[THIS.GetInterestGroup.GetName] จะสนับสนุน [ROOT.GetCountry.GetLawBeingEnacted.GetName] ส่งผลให้โอกาสสำเร็จของ [Concept('concept_enactment_success', '$concept_enactment_success$')] เพิ่มขึ้น #g [THIS.ScriptValue('law_enactment_change')|=0%]#!"
-NEGOTIATE_LAW_STALL_CHANCE_DECREASE_TT: "[THIS.GetInterestGroup.GetName] จะยุติการคัดค้าน [ROOT.GetCountry.GetLawBeingEnacted.GetName] ส่งผลให้โอกาสหยุดชะงักของ [Concept('concept_enactment_stall', '$concept_enactment_stall$')] ลดลง #g -[THIS.ScriptValue('law_enactment_change')|0%]#!"
+NEGOTIATE_LAW_SUCCESS_CHANCE_INCREASE_TT: "[THIS.GetInterestGroup.GetName] จะสนับสนุน [ROOT.GetCountry.GetLawBeingEnacted.GetName] ทำให้โอกาส[Concept('concept_enactment_success', '$concept_enactment_success|q$')]เพิ่มขึ้น #g [THIS.ScriptValue('law_enactment_change')|=0%]#!"
+NEGOTIATE_LAW_STALL_CHANCE_DECREASE_TT: "[THIS.GetInterestGroup.GetName] จะยุติการคัดค้าน [ROOT.GetCountry.GetLawBeingEnacted.GetName] ทำให้โอกาส[Concept('concept_enactment_stall', '$concept_enactment_stall|q$')]ลดลง #g -[THIS.ScriptValue('law_enactment_change')|0%]#!"
 
 
 negotiation.1.o8: "เรามาเพิ่มข้อกำหนดปลีกย่อยเกี่ยวกับ [SCOPE.gsInterestGroup('ig').MakeScope.Var('negotiation_amendment_type').GetAmendmentType.GetName] กันเถิด"

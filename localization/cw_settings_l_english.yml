@@ -1,5 +1,5 @@
-﻿l_english: 
- # General 
+﻿l_english:
+ # General
  SETTING_VALUE_NONE: "$VALUE$"
  SETTING_VALUE_TOTAL_PERCENTAGE: "$VALUE|%/0$"
  SETTING_VALUE_PERCENTAGE: "$VALUE|%0$"
@@ -164,6 +164,8 @@
  SETTING_AUDIO_OPTION_TV_TOOLTIP: "#T $SETTING_AUDIO_OPTION_TV$\n#!มิกซ์เสียงสำหรับ $SETTING_AUDIO_OPTION_TV$ และลำโพงจอภาพ"
  SETTING_AUDIO_OPTION_NIGHTMODE: "โหมดกลางคืน"
  SETTING_AUDIO_OPTION_NIGHTMODE_TOOLTIP: "#T $SETTING_AUDIO_OPTION_NIGHTMODE$\n#!ทำให้เสียงนุ่มลงสำหรับการเล่นตอนกลางคืน ลดเสียงแหลมลง และบีบอัดช่วงไดนามิกของเสียง"
+ SETTING_MUSIC_SHUFFLE_MODE: "โหมดสุ่มเพลง"
+ SETTING_MUSIC_SHUFFLE_MODE_TOOLTIP: "$MUSIC_PLAYER_SHUFFLE_MODE_DESC$.\n\n$MUSIC_PLAYER_SHUFFLE_MODE_LEAST_PLAYED$: $MUSIC_PLAYER_SHUFFLE_MODE_LEAST_PLAYED_DESC$.\n$MUSIC_PLAYER_SHUFFLE_MODE_RANDOM$: $MUSIC_PLAYER_SHUFFLE_MODE_RANDOM_DESC$.\n$MUSIC_PLAYER_SHUFFLE_MODE_WEIGHTED$: $MUSIC_PLAYER_SHUFFLE_MODE_WEIGHTED_DESC$."
  SETTING_MUSIC_DENSITY: "ความหนาแน่นของเพลง"
  SETTING_MUSIC_DENSITY_TOOLTIP: "ควบคุมความสมดุลระหว่างเพลงเต็ม, ความเงียบ และส่วนเพลงประกอบบรรยากาศ\n\nเข้มข้น = ส่วนใหญ่เป็นเพลงที่เล่นต่อกันไปเรื่อย ๆ คล้ายกับ 'สถานีวิทยุ'\nสมดุล = ความสมดุลที่สมบูรณ์แบบระหว่างเพลง, ความเงียบ และการสร้างบรรยากาศ\nผ่อนคลาย = ส่วนใหญ่เป็นส่วนเพลงที่ผ่อนคลายซึ่งให้ประสบการณ์อารมณ์ที่ดีขึ้นและรู้สึกซ้ำซากน้อยลงหลังจากเล่นไปหลายชั่วโมง”"
   # Game

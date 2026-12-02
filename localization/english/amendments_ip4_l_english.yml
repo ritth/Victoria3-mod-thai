@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  amendment_corporate_state_nominating_body_tu: "อคติฝักใฝ่ฝ่ายแรงงาน"
  amendment_corporate_state_nominating_body_tu_desc: "องค์กรผู้เสนอชื่อสำหรับสภาบรรษัทของรัฐมีอคติอย่างเป็นระบบต่อสมาคมแรงงานและสหภาพแรงงาน"
 
@@ -188,3 +188,26 @@ amendment_economic_regeneration_1_desc: "ความสำเร็จของ
 
 amendment_economic_regeneration_2: "มรดกแห่งการฟื้นฟู"
 amendment_economic_regeneration_2_desc: "ความสำเร็จของการฟื้นฟูนำไปสู่ความเชื่อมั่นของนักลงทุนที่เพิ่มขึ้นอย่างรวดเร็ว ตราบใดที่รัฐยังคงดำเนินตามแนวทางปัจจุบัน รัฐจะมีทุนรอนเหลือเฟือ"
+
+ amendment_agrarian_party_dominance: "รัฐพรรคเกษตรกร"
+ amendment_agrarian_party_dominance_desc: "ประเทศนี้ปกครองด้วยระบบพรรคการเมืองเดียว โดยมี $party_agrarian$ เป็นผู้กุมอำนาจเบ็ดเสร็จ"
+ amendment_anarchist_party_dominance: "สังคมอนาธิปไตยนำเดี่ยว"
+ amendment_anarchist_party_dominance_desc: "ประเทศนี้ปกครองด้วยระบบพรรคการเมืองเดียว โดยมี $party_anarchist$ เป็นผู้กุมอำนาจเบ็ดเสร็จ"
+ amendment_communist_party_dominance: "รัฐพรรคคอมมิวนิสต์"
+ amendment_communist_party_dominance_desc: "ประเทศนี้ปกครองด้วยระบบพรรคการเมืองเดียว โดยมี $party_communist$ เป็นผู้กุมอำนาจเบ็ดเสร็จ"
+ amendment_conservative_party_dominance: "รัฐพรรคอนุรักษนิยม"
+ amendment_conservative_party_dominance_desc: "ประเทศนี้ปกครองด้วยระบบพรรคการเมืองเดียว โดยมี $party_conservative$ เป็นผู้กุมอำนาจเบ็ดเสร็จ"
+ amendment_fascist_party_dominance: "รัฐพรรคฟาสซิสต์"
+ amendment_fascist_party_dominance_desc: "ประเทศนี้ปกครองด้วยระบบพรรคการเมืองเดียว โดยมี $party_fascist$ เป็นผู้กุมอำนาจเบ็ดเสร็จ"
+ amendment_free_trade_party_dominance: "รัฐพรรคการค้าเสรี"
+ amendment_free_trade_party_dominance_desc: "ประเทศนี้ปกครองด้วยระบบพรรคการเมืองเดียว โดยมี $party_free_trade$ เป็นผู้กุมอำนาจเบ็ดเสร็จ"
+ amendment_liberal_party_dominance: "รัฐพรรคเสรีนิยม"
+ amendment_liberal_party_dominance_desc: "ประเทศนี้ปกครองด้วยระบบพรรคการเมืองเดียว โดยมี $party_liberal$ เป็นผู้กุมอำนาจเบ็ดเสร็จ"
+ amendment_military_party_dominance: "รัฐพรรคทหาร"
+ amendment_military_party_dominance_desc: "ประเทศนี้ปกครองด้วยระบบพรรคการเมืองเดียว โดยมี $party_military$ เป็นผู้กุมอำนาจเบ็ดเสร็จ"
+ amendment_radical_party_dominance: "รัฐพรรคหัวรุนแรง"
+ amendment_radical_party_dominance_desc: "ประเทศนี้ปกครองด้วยระบบพรรคการเมืองเดียว โดยมี $party_radicals$ เป็นผู้กุมอำนาจเบ็ดเสร็จ"
+ amendment_religious_party_dominance: "รัฐพรรคศาสนา"
+ amendment_religious_party_dominance_desc: "ประเทศนี้ปกครองด้วยระบบพรรคการเมืองเดียว โดยมี $party_religious$ เป็นผู้กุมอำนาจเบ็ดเสร็จ"
+ amendment_socialist_party_dominance: "รัฐพรรคสังคมนิยม"
+ amendment_socialist_party_dominance_desc: "ประเทศนี้ปกครองด้วยระบบพรรคการเมืองเดียว โดยมี $party_socialist$ เป็นผู้กุมอำนาจเบ็ดเสร็จ"

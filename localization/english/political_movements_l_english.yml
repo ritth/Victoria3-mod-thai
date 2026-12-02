@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  movement_religious_majority: "ขบวนการเสียงส่วนใหญ่ทางศาสนา"
  movement_religious_majority_short: "นักธรรมเนียมศาสนา"
  movement_religious_majority_name: "ขบวนการผู้นิยมประเพณี[RELIGION.GetNameNoFormatting]"
@@ -34,21 +34,25 @@
  movement_anti_slavery_name: "$movement_anti_slavery$"
  movement_anti_slavery_icon: "@movement_anti_slavery!"
 
- movement_royalist_constitutional: "ขบวนการนิยมกษัตริย์"
+ movement_royalist_constitutional: "ขบวนการ[COUNTRY.GetCustom('royalist_or_tsarist_movement')]"
  movement_royalist_constitutional_short: "กษัตริย์นิยม"
  movement_royalist_constitutional_name: "$movement_royalist_constitutional$"
  movement_royalist_constitutional_icon: "@movement_royalist_constitutional!"
 
- movement_royalist_absolutist: "ขบวนการสมบูรณาญาสิทธิราชย์นิยม"
+ movement_royalist_absolutist: "ขบวนการ[COUNTRY.GetCustom('absolutist_or_tsarist_movement')]"
  movement_royalist_absolutist_short: "สมบูรณาญาสิทธิราชย์นิยม"
  movement_royalist_absolutist_name: "$movement_royalist_absolutist$"
  movement_royalist_absolutist_icon: "@movement_royalist_absolutist!"
 
+ absolutist_movement: "สมบูรณาญาสิทธิราชย์"
+ royalist_movement: "กษัตริย์นิยม"
+ tsarist_movement: "ซาร์นิยม"
+
  movement_india_pan_national: "ขบวนการรวมชาติอินเดีย"
  movement_india_pan_national_name: "$movement_india_pan_national$"
  movement_india_pan_national_short: "ชาตินิยมอินเดีย"
- movement_india_pan_national_icon: "@movement_india_pan_national"
- 
+ movement_india_pan_national_icon: "@movement_india_pan_national!"
+
  custom_moral_majority: "เสียงส่วนใหญ่ผู้ทรงศีลธรรม"
  custom_preservation_movement: "ขบวนการอนุรักษ์"
  custom_fraternal_association: "สมาคมภราดรภาพ"
@@ -89,6 +93,9 @@
  movement_liberal: "ขบวนการเสรีนิยม"
  movement_liberal_short: "เสรีนิยม"
  movement_liberal_name: "$movement_liberal$"
+ movement_anti_communist: "ขบวนการขาว"
+ movement_anti_communist_short: "ขาว"
+ movement_anti_communist_name: "$movement_anti_communist$"
  movement_radical: "ขบวนการหัวรุนแรง"
  movement_radical_short: "หัวรุนแรง"
  movement_radical_name: "$movement_radical$"
@@ -166,3 +173,7 @@
  movement_tokugawa_loyalist_short: "ผู้ภักดีต่อโทกูงาวะ"
  movement_tokugawa_loyalist_name: "ขบวนการซาบากุ"
  movement_tokugawa_loyalist_icon: "@movement_tokugawa_loyalist!"
+
+ movement_cossack: "ขบวนการคอสแซค"
+ movement_cossack_name: "$movement_cossack$"
+ movement_cossack_short: "คอสแซค"

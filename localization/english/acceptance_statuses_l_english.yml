@@ -1,26 +1,26 @@
-﻿l_english: 
+﻿l_english:
  violent_hostility: "ความเป็นปรปักษ์อย่างรุนแรง"
  violent_hostility_desc: "ผู้คนที่มีสถานะนี้จะถูกดูหมิ่น เหยียดหยาม และข่มเหงอย่างเปิดเผย จนคนทั่วไปยอมที่จะกำจัดพวกเขาให้หมดสิ้นไปจากพื้นโลก ดีกว่าที่จะต้องเสียพลังงานและเวลาในการผนวกรวมพวกเขาเข้ากับสังคม"
  violent_hostility_only_icon: "@acceptance_status_1!"
- 
+
  cultural_erasure: "การลบล้างวัฒนธรรม"
  cultural_erasure_desc: "ผู้คนที่มีสถานะนี้ตกอยู่ภายใต้อำนาจของสังคมผู้มีอำนาจ ซึ่งมีเป้าหมายหลักในการลบล้างวัฒนธรรม ประเพณี และระบบความเชื่อของคนเหล่านี้ ต่อเมื่อนั้นกลุ่มผู้มีอำนาจจึงจะเริ่มแสวงหาหนทางที่จะผนวกคนเหล่านี้เข้ากับสังคมกระแสหลัก"
  cultural_erasure_only_icon: "@acceptance_status_2!"
- 
+
  open_prejudice: "อคติอย่างเปิดเผย"
  open_prejudice_desc: "ผู้คนที่มีสถานะนี้ได้รับอนุญาตให้อาศัยอยู่ร่วมกับสมาชิกคนอื่น ๆ ในสังคม อย่างไรก็ตาม สภาวะการอยู่ร่วมกันที่ดูเหมือนเป็นกลางนี้ต้องแลกมากับการที่ขนบธรรมเนียมและระบบความเชื่อของตนถูกตรวจสอบและไม่ยอมรับอยู่ตลอดเวลาจากกลุ่มคนที่มีสถานะสูงกว่า"
  open_prejudice_only_icon: "@acceptance_status_3!"
- 
+
  second_rate_citizen: "พลเมืองชั้นสอง"
  second_rate_citizen_desc: "ผู้คนที่มีสถานะนี้ได้รับผลประโยชน์ทางสังคมมากมายในนาม แม้กระนั้น พวกเขายังคงถูกมองและปฏิบัติเยี่ยงชนชั้นรองจากสังคม และมักต้องเผชิญกับการเลือกปฏิบัติ สิทธิที่จำกัด และการเข้าถึงทรัพยากรและโอกาสที่ถูกจำกัด"
  second_rate_citizen_only_icon: "@acceptance_status_4!"
- 
+
  full_acceptance: "การยอมรับอย่างสมบูรณ์"
  full_acceptance_desc: "ผู้คนที่มีสถานะนี้เป็นสมาชิกของสังคมที่ได้รับการยอมรับอย่างสมบูรณ์ ได้รับประโยชน์จากการเลื่อนชั้นทางสังคมได้อย่างไร้ขีดจำกัดและเสถียรภาพอันเป็นอภิสิทธิ์ ค่านิยมหลัก ระบบความเชื่อ และชื่อเสียงทางเศรษฐกิจและสังคมของพวกเขาได้หล่อหลอมโครงสร้างของสังคมที่ทุกคนปรารถนาที่จะเป็น"
  full_acceptance_only_icon: "@acceptance_status_5!"
 
  ACCEPTANCE_STATUS_POPULATION_HEADER_AND_VALUE: "ประชากร\n[AcceptanceStatusSegment.GetTotalPopulation|Kv]"
- ACCEPTANCE_STATUS_DISTRIBUTION_LABEL_COUNTRY: "[concept_acceptance_status] ของ [Concept('concept_pop', '$concept_pops$')] ใน [Country.GetNameNoFormatting]"
+ ACCEPTANCE_STATUS_DISTRIBUTION_LABEL_COUNTRY: "[concept_acceptance_status]ของ[Concept('concept_pop', '$concept_pops|q$')]ใน [Country.GetNameNoFormatting]"
  SELECTED_ACCEPTANCE_STATUS_THRESHOLDS: "[concept_acceptance]: #v [AcceptanceStatusSegment.GetStatus.GetLowerBound]#! ถึง #v [AcceptanceStatusSegment.GetStatus.GetUpperBound]#!"
  ACCEPTANCE_STATUS_THRESHOLDS_DESC: "[concept_acceptance] ระหว่าง [AcceptanceStatus.GetLowerBound|v] และ [AcceptanceStatus.GetUpperBound|v]"
  ACCEPTANCE_STATUS_TT_COUNTRY_HEADER: "ใน [Country.GetName]:"
@@ -37,12 +37,12 @@
  SOCIAL_CLASS_TT_TYPE: "[concept_social_class]"
  SOCIAL_CLASS_TT_SOCIAL_HIERARCHY: "เป็นส่วนหนึ่งของ [SocialClass.GetSocialHierarchy.GetName]"
  SOCIAL_CLASS_TT_STRATA: "อยู่ภายใต้ [SocialClass.GetStrataConcept]"
- SOCIAL_CLASS_TT_POPULATION: "@population! [SocialClass.GetTotalPopulationIn(GetPlayer)|vD] [SocialClass.GetName] [Concept('concept_pop','$concept_pops$')] ใน [GetPlayer.GetName]"
- SOCIAL_CLASS_TT_PROFESSIONS_HEADING: "[Concept('concept_profession', '$concept_professions$')]:"
- SOCIAL_CLASS_TT_SPECIAL_TRIGGER: "[Concept('concept_pop', '$concept_pops$')] จะต้องมีคุณสมบัติตามนี้ด้วย:\n[SocialClass.GetPopTriggerDesc]"
+ SOCIAL_CLASS_TT_POPULATION: "@population! [Concept('concept_pop','$concept_pops|q$')]ชนชั้น [SocialClass.GetName] จำนวน [SocialClass.GetTotalPopulationIn(GetPlayer)|vD] ใน [GetPlayer.GetName]"
+ SOCIAL_CLASS_TT_PROFESSIONS_HEADING: "[Concept('concept_profession', '$concept_professions|q$')]:"
+ SOCIAL_CLASS_TT_SPECIAL_TRIGGER: "[Concept('concept_pop', '$concept_pops|q$')]ต้องมีคุณสมบัติตามเงื่อนไขนี้ด้วย:\n[SocialClass.GetPopTriggerDesc]"
  SOCIAL_HIERARCHY_TT_AFFECTED_POPS: "หากมีผลใน [concept_country] จะใช้กับ [concept_pop] ใดๆ ที่:\n[SocialHierarchy.GetPopTriggerDesc]"
- SOCIAL_HIERARCHY_TT_CLASSES: "[Concept('concept_social_class', '$concept_social_classes$')]:\n[SocialHierarchy.GetAllSocialClassesDesc]"
- ACCEPTANCE_STATUS_NO_POPULATION_IN_COUNTRY: "ไม่มี [Concept('concept_pop','$concept_pops$')] ที่มี [Concept('concept_acceptance_status','$concept_acceptance_status_short$')] [AcceptanceStatus.GetName]"
+ SOCIAL_HIERARCHY_TT_CLASSES: "[Concept('concept_social_class', '$concept_social_classes|q$')]:\n[SocialHierarchy.GetAllSocialClassesDesc]"
+ ACCEPTANCE_STATUS_NO_POPULATION_IN_COUNTRY: "ไม่มี[Concept('concept_pop','$concept_pops|q$')]ที่มี[Concept('concept_acceptance_status','$concept_acceptance_status_short|q$')]ระดับ [AcceptanceStatus.GetName]"
  ACCEPTANCE_STATUS_REPRESENTATIVE_POP_TOOLTIP: "[Pop.GetCulture.GetName] [Pop.GetReligion.GetName] [Pop.GetPopType.GetNameNoIcon]"
 
  ACCEPTANCE_STATUS_SEGMENT_SIMPLE_TEXT_TOOLTIP: "#tooltip_header [AcceptanceStatus.GetName]#!\n[AcceptanceStatusSegment.GetPopulationDesc][ConcatIfNeitherEmpty('\n', AddLocalizationIf(GreaterThan_int64( AcceptanceStatusSegment.GetTotalPopulationIncreasingInAcceptance,'(int64)0' ), 'ACCEPTANCE_STATUS_SEGMENT_POPULATION_DECREASING' ))]"
@@ -50,53 +50,53 @@
  CULTURE_TT_ACCEPTANCE_MOD: "$ACCEPTANCE_OF_CULTURE_TERM$: [Culture.GetAcceptanceIn(GetPlayer)|=v]\n#indent_newline:3    [Culture.GetAcceptanceDescIn(GetPlayer)]#!"
  RELIGION_TT_ACCEPTANCE_MOD: "$ACCEPTANCE_OF_RELIGION_TERM$: [Religion.GetAcceptanceIn(GetPlayer)|=v]\n#indent_newline:3    [Religion.GetAcceptanceDescIn(GetPlayer)]#!"
 
- ACCEPTANCE_FROM_PRIMARY_CULTURE: "#v $VALUE|=+0$#! จากการเป็น [Concept('concept_primary_cultures','$concept_primary_culture$')]"
+ ACCEPTANCE_FROM_PRIMARY_CULTURE: "#v $VALUE|=+0$#! จากการเป็น[Concept('concept_primary_cultures','$concept_primary_culture|q$')]"
 
- ACCEPTANCE_FROM_SHARED_HERITAGE_TRAIT: "#v $VALUE|=+0$#! จากการมี [Concept('concept_heritage_trait','$concept_heritage_trait_short$')] [Concept('concept_discrimination_trait','$concept_discrimination_trait_short$')] ([DISCRIMINATION_TRAIT.GetName]) ร่วมกับ [Concept('concept_primary_cultures','$concept_primary_culture$')]"
- ACCEPTANCE_FROM_SHARED_HERITAGE_TRAIT_GROUP: "#v $VALUE|=+0$#! จากการมี [Concept('concept_heritage_trait','$concept_heritage_trait_short$')] [Concept('concept_discrimination_trait_group','$concept_discrimination_trait_group_short$')] ([DISCRIMINATION_TRAIT_GROUP.GetName]) ร่วมกับ [Concept('concept_primary_cultures','$concept_primary_culture$')]"
- ACCEPTANCE_FROM_NO_SHARED_HERITAGE_TRAIT: "#v $VALUE|=+0$#! จากการไม่มี [Concept('concept_heritage_trait','$concept_heritage_trait_short$')] [Concept('concept_discrimination_trait','$concept_discrimination_trait_short$')] ร่วมกับ [Concept('concept_primary_cultures','$concept_primary_culture$')]"
+ ACCEPTANCE_FROM_SHARED_HERITAGE_TRAIT: "#v $VALUE|=+0$#! จากการมี[Concept('concept_discrimination_trait','$concept_discrimination_trait_short|q$')][Concept('concept_heritage_trait','$concept_heritage_trait_short|q$')] ([DISCRIMINATION_TRAIT.GetName]) ร่วมกับ[Concept('concept_primary_cultures','$concept_primary_culture|q$')]"
+ ACCEPTANCE_FROM_SHARED_HERITAGE_TRAIT_GROUP: "#v $VALUE|=+0$#! จากการมี[Concept('concept_discrimination_trait_group','$concept_discrimination_trait_group_short|q$')][Concept('concept_heritage_trait','$concept_heritage_trait_short|q$')] ([DISCRIMINATION_TRAIT_GROUP.GetName]) ร่วมกับ[Concept('concept_primary_cultures','$concept_primary_culture|q$')]"
+ ACCEPTANCE_FROM_NO_SHARED_HERITAGE_TRAIT: "#v $VALUE|=+0$#! จากการไม่มี[Concept('concept_discrimination_trait','$concept_discrimination_trait_short|q$')][Concept('concept_heritage_trait','$concept_heritage_trait_short|q$')]ร่วมกับ[Concept('concept_primary_cultures','$concept_primary_culture|q$')]"
 
- ACCEPTANCE_FROM_SHARED_LANGUAGE_TRAIT: "#v $VALUE|=+0$#! จากการมี [Concept('concept_language_trait','$concept_language_trait_short$')] [Concept('concept_discrimination_trait','$concept_discrimination_trait_short$')] ([DISCRIMINATION_TRAIT.GetName]) ร่วมกับ [Concept('concept_primary_cultures','$concept_primary_culture$')]"
- ACCEPTANCE_FROM_SHARED_LANGUAGE_TRAIT_GROUP: "#v $VALUE|=+0$#! จากการมี [Concept('concept_language_trait','$concept_language_trait_short$')] [Concept('concept_discrimination_trait_group','$concept_discrimination_trait_group_short$')] ([DISCRIMINATION_TRAIT_GROUP.GetName]) ร่วมกับ [Concept('concept_primary_cultures','$concept_primary_culture$')]"
- ACCEPTANCE_FROM_NO_SHARED_LANGUAGE_TRAIT: "#v $VALUE|=+0$#! จากการไม่มี [Concept('concept_language_trait','$concept_language_trait_short$')] [Concept('concept_discrimination_trait','$concept_discrimination_trait_short$')] ร่วมกับ [Concept('concept_primary_cultures','$concept_primary_culture$')]"
+ ACCEPTANCE_FROM_SHARED_LANGUAGE_TRAIT: "#v $VALUE|=+0$#! จากการมี[Concept('concept_discrimination_trait','$concept_discrimination_trait_short|q$')][Concept('concept_language_trait','$concept_language_trait_short|q$')] ([DISCRIMINATION_TRAIT.GetName]) ร่วมกับ[Concept('concept_primary_cultures','$concept_primary_culture|q$')]"
+ ACCEPTANCE_FROM_SHARED_LANGUAGE_TRAIT_GROUP: "#v $VALUE|=+0$#! จากการมี[Concept('concept_discrimination_trait_group','$concept_discrimination_trait_group_short|q$')][Concept('concept_language_trait','$concept_language_trait_short|q$')] ([DISCRIMINATION_TRAIT_GROUP.GetName]) ร่วมกับ[Concept('concept_primary_cultures','$concept_primary_culture|q$')]"
+ ACCEPTANCE_FROM_NO_SHARED_LANGUAGE_TRAIT: "#v $VALUE|=+0$#! จากการไม่มี[Concept('concept_discrimination_trait','$concept_discrimination_trait_short|q$')][Concept('concept_language_trait','$concept_language_trait_short|q$')]ร่วมกับ[Concept('concept_primary_cultures','$concept_primary_culture|q$')]"
 
- ACCEPTANCE_FROM_SHARED_TRADITION_TRAIT: "#v $VALUE|=+0$#! จากการมี [Concept('concept_tradition_trait','$concept_tradition_trait_short$')] [Concept('concept_discrimination_trait','$concept_discrimination_trait_short$')] ([DISCRIMINATION_TRAIT.GetName]) ร่วมกับ [Concept('concept_primary_cultures','$concept_primary_culture$')]"
- ACCEPTANCE_FROM_NO_SHARED_TRADITION_TRAIT: "#v $VALUE|=+0$#! จากการไม่มี [Concept('concept_tradition_trait','$concept_tradition_trait_short$')] [Concept('concept_discrimination_trait','$concept_discrimination_trait_short$')] ร่วมกับ [Concept('concept_primary_cultures','$concept_primary_culture$')]"
+ ACCEPTANCE_FROM_SHARED_TRADITION_TRAIT: "#v $VALUE|=+0$#! จากการมี[Concept('concept_discrimination_trait','$concept_discrimination_trait_short|q$')][Concept('concept_tradition_trait','$concept_tradition_trait_short|q$')] ([DISCRIMINATION_TRAIT.GetName]) ร่วมกับ[Concept('concept_primary_cultures','$concept_primary_culture|q$')]"
+ ACCEPTANCE_FROM_NO_SHARED_TRADITION_TRAIT: "#v $VALUE|=+0$#! จากการไม่มี[Concept('concept_discrimination_trait','$concept_discrimination_trait_short|q$')][Concept('concept_tradition_trait','$concept_tradition_trait_short|q$')]ร่วมกับ[Concept('concept_primary_cultures','$concept_primary_culture|q$')]"
 
  ACCEPTANCE_FROM_STATE_RELIGION: "#v $VALUE|=+0$#! จากการเป็น [concept_state_religion]"
 
- ACCEPTANCE_FROM_SHARED_RELIGIOUS_TRAIT: "#v $VALUE|=+0$#! จากการมี [Concept('concept_heritage_trait','$concept_heritage_trait_short$')] [Concept('concept_discrimination_trait','$concept_discrimination_trait_short$')] ([DISCRIMINATION_TRAIT.GetName]) ร่วมกับ [concept_state_religion]"
- ACCEPTANCE_FROM_RELIGIOUS_TRAIT_GROUP: "#v $VALUE|=+0$#! จากการมี [Concept('concept_heritage_trait','$concept_heritage_trait_short$')] [Concept('concept_discrimination_trait_group','$concept_discrimination_trait_group_short$')] ([DISCRIMINATION_TRAIT_GROUP.GetName]) ร่วมกับ [concept_state_religion]"
+ ACCEPTANCE_FROM_SHARED_RELIGIOUS_TRAIT: "#v $VALUE|=+0$#! จากการมี[Concept('concept_discrimination_trait','$concept_discrimination_trait_short|q$')][Concept('concept_heritage_trait','$concept_heritage_trait_short|q$')] ([DISCRIMINATION_TRAIT.GetName]) ร่วมกับ[concept_state_religion]"
+ ACCEPTANCE_FROM_RELIGIOUS_TRAIT_GROUP: "#v $VALUE|=+0$#! จากการมี[Concept('concept_discrimination_trait_group','$concept_discrimination_trait_group_short|q$')][Concept('concept_heritage_trait','$concept_heritage_trait_short|q$')] ([DISCRIMINATION_TRAIT_GROUP.GetName]) ร่วมกับ[concept_state_religion]"
  ACCEPTANCE_FROM_NO_RELIGIOUS_SIMILARITY: "#v $VALUE|=+0$#! เป็น [concept_acceptance] พื้นฐานสำหรับ [concept_religion]"
 
  ACCEPTANCE_FROM_LOCAL_ACCEPTANCE: "#v $VALUE|=+0$#! จาก [concept_acceptance] ของ [concept_cultural_community]"
 
  ACCEPTANCE_FROM_LIVING_IN_HOMELAND: "#v $VALUE|=+0$#! จากการอาศัยอยู่ใน [concept_homeland]"
  ACCEPTANCE_FROM_NOT_LIVING_IN_HOMELAND: "#v $VALUE|=+0$#! จากการไม่ได้อาศัยอยู่ใน [concept_homeland]"
- ACCEPTANCE_ONLY:1 "[concept_acceptance]:"
+ ACCEPTANCE_ONLY: "[concept_acceptance]:"
 
  ACCEPTANCE_OF_RELIGION: "$ACCEPTANCE_OF_RELIGION_TERM$:"
  ACCEPTANCE_OF_CULTURE: "$ACCEPTANCE_OF_CULTURE_TERM$:"
- ACCEPTANCE_STATUS_SEGMENT_POP_DESC_COUNTRY: "$POPSIZE|kv$ ($VALUE|%$) [Concept('concept_pop', '$concept_pops$')] มี [Concept('concept_acceptance_status','$concept_acceptance_status_short$')] นี้"
- ACCEPTANCE_STATUS_SEGMENT_POP_DESC_CULTURE_IN_COUNTRY: "$POPSIZE|kv$ ($VALUE|%$) [Concept('concept_pop', '$concept_pops$')] ของ [Culture.GetName] มี [Concept('concept_acceptance_status','$concept_acceptance_status_short$')] นี้"
- ACCEPTANCE_STATUS_SEGMENT_POP_DESC_RELIGION_COUNTRY: "$POPSIZE|kv$ ($VALUE|%$) [Concept('concept_pop', '$concept_pops$')] ของ [Religion.GetName] มี [Concept('concept_acceptance_status','$concept_acceptance_status_short$')] นี้"
+ ACCEPTANCE_STATUS_SEGMENT_POP_DESC_COUNTRY: "[Concept('concept_pop', '$concept_pops|q$')]จำนวน $POPSIZE|kv$ ($VALUE|%$) มี[Concept('concept_acceptance_status','$concept_acceptance_status_short|q$')]นี้"
+ ACCEPTANCE_STATUS_SEGMENT_POP_DESC_CULTURE_IN_COUNTRY: "[Concept('concept_pop', '$concept_pops|q$')]เชื้อสาย [Culture.GetName] จำนวน $POPSIZE|kv$ ($VALUE|%$) มี[Concept('concept_acceptance_status','$concept_acceptance_status_short|q$')]นี้"
+ ACCEPTANCE_STATUS_SEGMENT_POP_DESC_RELIGION_COUNTRY: "[Concept('concept_pop', '$concept_pops|q$')]ผู้นับถือ [Religion.GetName] จำนวน $POPSIZE|kv$ ($VALUE|%$) มี[Concept('concept_acceptance_status','$concept_acceptance_status_short|q$')]นี้"
 
- ACCEPTANCE_OF_CULTURE_TERM: "[concept_acceptance] ของ [Culture.GetName]"
- ACCEPTANCE_OF_CULTURE_TOOLTIP: "#header $ACCEPTANCE_OF_CULTURE_TERM$#!\nปัจจุบัน: [Culture.GetAcceptanceIn(GetPlayer)|=v]\n[Concept('concept_pop', '$concept_pops$')] [Culture.GetNameNoFormatting] ทั้งหมดใน [GetPlayer.GetName] จะได้รับ $concept_acceptance$ จำนวนนี้\n$TOOLTIP_DELIMITER$\n[Culture.GetAcceptanceDescIn(GetPlayer)]"
+ ACCEPTANCE_OF_CULTURE_TERM: "[concept_acceptance] ของ [Culture.GetName]" #note that DATA_CULTURAL_COMMUNITY_NAME_TOOLTIP uses a variant of this wording since it does not have access to Culture directly
+ ACCEPTANCE_OF_CULTURE_TOOLTIP: "#header $ACCEPTANCE_OF_CULTURE_TERM$#!\nปัจจุบัน: [Culture.GetAcceptanceIn(GetPlayer)|=v]\n[Concept('concept_pop', '$concept_pops|q$')]ชาว [Culture.GetNameNoFormatting] ทั้งหมดใน [GetPlayer.GetName] ได้รับ$concept_acceptance$เท่านี้\n$TOOLTIP_DELIMITER$\n[Culture.GetAcceptanceDescIn(GetPlayer)]"
 
  ACCEPTANCE_OF_RELIGION_TERM: "[concept_acceptance] ของ [concept_religion] [Religion.GetName]"
- ACCEPTANCE_OF_RELIGION_TOOLTIP: "#header $ACCEPTANCE_OF_RELIGION_TERM$#!\nปัจจุบัน: [Religion.GetAcceptanceIn(GetPlayer)|=v]\n[Concept('concept_pop', '$concept_pops$')] [Religion.GetNameNoFormatting] ทั้งหมดใน [GetPlayer.GetName] จะได้รับ $concept_acceptance$ จำนวนนี้[AddLocalizationIf( Not(StringIsEmpty(Religion.GetAcceptanceDescIn(GetPlayer))) , 'ACCEPTANCE_OF_RELIGION_TOOLTIP_BREAKDOWN')]"
+ ACCEPTANCE_OF_RELIGION_TOOLTIP: "#header $ACCEPTANCE_OF_RELIGION_TERM$#!\nปัจจุบัน: [Religion.GetAcceptanceIn(GetPlayer)|=v]\n[Concept('concept_pop', '$concept_pops|q$')]ผู้นับถือ [Religion.GetNameNoFormatting] ทั้งหมดใน [GetPlayer.GetName] ได้รับ$concept_acceptance$เท่านี้[AddLocalizationIf( Not(StringIsEmpty(Religion.GetAcceptanceDescIn(GetPlayer))) , 'ACCEPTANCE_OF_RELIGION_TOOLTIP_BREAKDOWN')]"
  ACCEPTANCE_OF_RELIGION_TOOLTIP_BREAKDOWN: "\n$TOOLTIP_DELIMITER$\n[Religion.GetAcceptanceDescIn(GetPlayer)]"
- 
+
  POP_ACCEPTANCE_VALUE_WITH_BREAKDOWN: "[concept_acceptance]: [Pop.GetAcceptanceValue|v]\n#indent_newline:3    [Pop.GetAcceptanceValueDesc]#!"
 
- 
- SOCIAL_CLASS_ACCEPTANCE_STATUS_TOOLTIP: "#tooltip_header [SocialClass.GetName] [Concept('concept_acceptance_status','$concept_acceptance_statuses$')]#!\n$SOCIAL_CLASS_ACCEPTANCE_STATUS_TOOLTIP_RANGE$\n\n$SOCIAL_CLASS_ACCEPTANCE_STATUS_TOOLTIP_EFFECTS_HEADER$\n[SocialClass.GetEffectsDescIn(GetPlayer.Self)]"
- SOCIAL_CLASS_ACCEPTANCE_STATUS_TOOLTIP_RANGE: "[SelectLocalization( ObjectsEqual(SocialClass.GetMinAllowedStatusIn(GetPlayer.Self), SocialClass.GetMaxAllowedStatusIn(GetPlayer.Self)), 'SOCIAL_CLASS_ACCEPTANCE_STATUS_TOOLTIP_RANGE_1', 'SOCIAL_CLASS_ACCEPTANCE_STATUS_TOOLTIP_RANGE_2')]"
- SOCIAL_CLASS_ACCEPTANCE_STATUS_TOOLTIP_RANGE_1: "[Concept('concept_pop', '$concept_pops$')] [SocialClass.GetName] สามารถมีได้เพียง [concept_acceptance_status] [SocialClass.GetMinAllowedStatusIn(GetPlayer.Self).GetName] เท่านั้น"
- SOCIAL_CLASS_ACCEPTANCE_STATUS_TOOLTIP_RANGE_2: "[Concept('concept_pop', '$concept_pops$')] [SocialClass.GetName] สามารถมี [concept_acceptance_status] ระหว่าง [SocialClass.GetMinAllowedStatusIn(GetPlayer.Self).GetName] และ [SocialClass.GetMaxAllowedStatusIn(GetPlayer.Self).GetName]"
- 
 
- SOCIAL_CLASS_ACCEPTANCE_STATUS_TOOLTIP_EFFECTS_HEADER: "ผลกระทบภายใต้ [Concept('concept_law','$concept_laws$')] ปัจจุบัน:"
+ SOCIAL_CLASS_ACCEPTANCE_STATUS_TOOLTIP: "#tooltip_header [Concept('concept_acceptance_status','$concept_acceptance_statuses|q$')]ของ [SocialClass.GetName]#!\n$SOCIAL_CLASS_ACCEPTANCE_STATUS_TOOLTIP_RANGE$\n\n$SOCIAL_CLASS_ACCEPTANCE_STATUS_TOOLTIP_EFFECTS_HEADER$\n[SocialClass.GetEffectsDescIn(GetPlayer.Self)]"
+ SOCIAL_CLASS_ACCEPTANCE_STATUS_TOOLTIP_RANGE: "[SelectLocalization( ObjectsEqual(SocialClass.GetMinAllowedStatusIn(GetPlayer.Self), SocialClass.GetMaxAllowedStatusIn(GetPlayer.Self)), 'SOCIAL_CLASS_ACCEPTANCE_STATUS_TOOLTIP_RANGE_1', 'SOCIAL_CLASS_ACCEPTANCE_STATUS_TOOLTIP_RANGE_2')]"
+ SOCIAL_CLASS_ACCEPTANCE_STATUS_TOOLTIP_RANGE_1: "[Concept('concept_pop', '$concept_pops|q$')]ชนชั้น [SocialClass.GetName] สามารถมี[concept_acceptance_status]ได้เฉพาะระดับ [SocialClass.GetMinAllowedStatusIn(GetPlayer.Self).GetName] เท่านั้น"
+ SOCIAL_CLASS_ACCEPTANCE_STATUS_TOOLTIP_RANGE_2: "[Concept('concept_pop', '$concept_pops|q$')]ชนชั้น [SocialClass.GetName] สามารถมี[concept_acceptance_status]อยู่ระหว่างระดับ [SocialClass.GetMinAllowedStatusIn(GetPlayer.Self).GetName] ถึง [SocialClass.GetMaxAllowedStatusIn(GetPlayer.Self).GetName]"
+
+
+ SOCIAL_CLASS_ACCEPTANCE_STATUS_TOOLTIP_EFFECTS_HEADER: "ผลกระทบภายใต้[Concept('concept_law','$concept_laws|q$')]ปัจจุบัน:"
 
  CHARACTER_ACCEPTANCE_TOOLTIP: "#tooltip_header การยอมรับตัวละคร#!\nปัจจุบัน: [AcceptanceStatus.GetName]\n$TOOLTIP_DELIMITER$\n[concept_acceptance]: [Character.GetAcceptanceValueIn( GetPlayer )|v]\n#indent_newline:3 $TAB$[Character.GetAcceptanceValueDescIn( GetPlayer )]#!"

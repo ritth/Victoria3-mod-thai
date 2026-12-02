@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 # Fallback treaty name is found in interfaces_l_english
 
 ### Historical Treaties
@@ -21,6 +21,14 @@ treaty_name_swe_pru_trade: "ข้อตกลงการค้าสวีเ�
 treaty_name_prussian_military_mission_to_turkey: "คณะผู้แทนปรัสเซียในจักรวรรดิออตโตมัน"
 treaty_name_treaty_of_adrianople: "สนธิสัญญาเอเดรียโนเปิล"
 anglo_american_convention_of_1818: "อนุสัญญาอังกฤษ-อเมริกา ค.ศ. 1818"
+treaty_name_treaty_of_london: "สนธิสัญญาลอนดอน"
+treaty_name_treaty_of_aigun: "สนธิสัญญาไอกุน"
+treaty_name_treaty_of_beijing: "สนธิสัญญาปักกิ่ง"
+treaty_name_chuguchak_protocol: "พิธีสารชูกูชัก"
+treaty_name_treaty_of_ayacucho: "สนธิสัญญาอายากูโช"
+treaty_name_treaty_of_bogota: "สนธิสัญญาโบโกตา"
+treaty_name_treaty_of_turin: "สนธิสัญญาตูริน"
+treaty_name_lease_of_berar: "สัญญาเช่าเบราร์"
 
 ### Dynamic Treaties
 # Generic
@@ -56,7 +64,7 @@ treaty_name_treaty_of_reciprocity_between_country_and_country: "สนธิส�
 treaty_name_treaty_of_reciprocity: "สนธิสัญญาต่างตอบแทน"
 
 # Investment Rights
-treaty_name_name_concession: "สัมปทาน $SIGNING_LOCATION$"
+treaty_name_name_concession: "สัมปทาน $SIGNING_LOCATION$" # Consider replacing with [SECOND_COUNTRY.GetNameInSomeWayOrForm] at one point in future
 
 # Offer Protectorate
 treaty_name_perpetual_truce_of_peace_and_friendship: "สัญญาหยุดยิงถาวรเพื่อสันติภาพและมิตรภาพ"

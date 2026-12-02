@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  SETTING_AUTOSAVE_TO_CLOUD:0 "บันทึกอัตโนมัติไปยังคลาวด์"
  SETTING_SAVE_FILE_FORMAT:0 "รูปแบบไฟล์บันทึกเริ่มต้น"
  SETTING_SAVE_FILE_FORMAT_TOOLTIP:0 "ตัวเลือกนี้จะถูกแทนที่ในโหมด Ironman, คลาวด์ และ Debug"
@@ -6,7 +6,7 @@
  OPTION_SAVE_FILE_ZIP_TEXT_ALL:0 "ข้อความที่บีบอัด"
  OPTION_SAVE_FILE_ZIP_BINARY_ALL:0 "ไบนารีที่บีบอัด"
  SETTING_TOOLTIP_MODE:0 "โหมดคำแนะนำเครื่องมือ"
- SETTING_TOOLTIP_MODE_TOOLTIP:2 "#T $SETTING_TOOLTIP_MODE$#!\nเลือกวิธีที่คำแนะนำเครื่องมือควรจะล็อก:\n   #b ทิศทางการเคลื่อนเมาส์#! - ล็อกเมื่อคุณเลื่อนเมาส์ไปยังคำแนะนำเครื่องมือ\n   #b ล็อกตามเวลา#! - ล็อกหลังจากเวลาที่กำหนด\n   #b ล็อกด้วยการกระทำ#! - ล็อกด้วยปุ่มกลางของเมาส์\n   #b ล็อกตามเวลาหรือด้วยการกระทำ#! - สามารถใช้ได้ทั้งการล็อกตามเวลาหรือการล็อกด้วยการกระทำ"
+ SETTING_TOOLTIP_MODE_TOOLTIP: "#T $SETTING_TOOLTIP_MODE$#!\nเลือกวิธีที่คำแนะนำเครื่องมือควรจะล็อก:\n   #b ทิศทางการเคลื่อนเมาส์#! - ล็อกเมื่อคุณเลื่อนเมาส์ไปยังคำแนะนำเครื่องมือ\n   #b ล็อกตามเวลา#! - ล็อกหลังจากเวลาที่กำหนด\n   #b ล็อกด้วยการกระทำ#! - ล็อกด้วยปุ่มกลางของเมาส์\n   #b ล็อกตามเวลาหรือด้วยการกระทำ#! - สามารถใช้ได้ทั้งการล็อกตามเวลาหรือการล็อกด้วยการกระทำ"
  SETTING_TOOLTIP_MODE_NO_LOCK:0 "ไม่ล็อก"
  SETTING_TOOLTIP_MODE_MOUSE_TENDENCY:0 "ทิศทางการเคลื่อนเมาส์"
  SETTING_TOOLTIP_MODE_LOCK_ON_ACTION_MOUSE_ANCHOR:0 "ล็อกด้วยการกระทำ (ยึดกับเมาส์)"
@@ -14,7 +14,7 @@
  SETTING_TOOLTIP_MODE_LOCK_ON_ACTION_WIDGET_ANCHOR:0 "ล็อกด้วยการกระทำ"
  SETTING_TOOLTIP_MODE_LOCK_ON_TIMER_WIDGET_ANCHOR:0 "ล็อกตามเวลา"
  SETTING_TOOLTIP_MODE_LOCK_ON_TIMER_OR_ACTION_WIDGET_ANCHOR: "ล็อกตามเวลาหรือด้วยการกระทำ"
- SETTING_TOOLTIP_DELAY_TOOLTIP:1 "#T $SETTING_TOOLTIP_DELAY$#!\nตั้งค่าการหน่วงเวลาก่อนที่คำแนะนำเครื่องมือจะปรากฏขึ้นเมื่อวางเมาส์เหนือองค์ประกอบที่มีคำแนะนำเครื่องมือ"
+ SETTING_TOOLTIP_DELAY_TOOLTIP: "#T $SETTING_TOOLTIP_DELAY$#!\nตั้งค่าการหน่วงเวลาก่อนที่คำแนะนำเครื่องมือจะปรากฏขึ้นเมื่อวางเมาส์เหนือองค์ประกอบที่มีคำแนะนำเครื่องมือ"
  SETTING_TOOLTIP_DELAY:0 "การหน่วงเวลาก่อนแสดง"
  SETTING_TOOLTIP_UNLOCK_TIME:0 "การหน่วงเวลาปลดล็อก"
  SETTING_TOOLTIP_UNLOCK_TIME_TOOLTIP:0 "#T $SETTING_TOOLTIP_UNLOCK_TIME$#!\nตั้งค่าการหน่วงเวลาก่อนที่คำแนะนำเครื่องมือจะถูกปลดล็อก"
@@ -25,7 +25,7 @@
  SETTING_TOOLTIP_OPEN_TIME_WHEN_ANOTHER_LOCKED_TOOLTIP:0 "#T $SETTING_TOOLTIP_OPEN_TIME_WHEN_ANOTHER_LOCKED$#!\nตั้งค่าการหน่วงเวลาก่อนที่คำแนะนำเครื่องมือจะถูกล็อกเมื่อมีคำแนะนำเครื่องมืออื่นเปิดอยู่แล้ว"
  SETTINGS_CATEGORY_ADVANCED_GRAPHICS:0 "ขั้นสูง"
  SETTINGS_CATEGORY_AUDIO_GENERAL:0 "ทั่วไป"
- SETTINGS_CATEGORY_SFX:1 "เอฟเฟกต์เสียง"
+ SETTINGS_CATEGORY_SFX: "เอฟเฟกต์เสียง"
  SETTINGS_CATEGORY_MFX:0 "เพลง"
  SETTINGS_CATEGORY_LANGUAGE:0 "ภาษา"
  SETTINGS_CATEGORY_SAVE_GAMES:0 "บันทึกเกม"
@@ -35,7 +35,7 @@
  SETTINGS_CATEGORY_MAP_CONTROLS:0 "การควบคุมแผนที่"
  SETTINGS_CATEGORY_MAPMODES:0 "โหมดแผนที่"
  SETTING_SHADER_QUALITY:0 "คุณภาพของ Shader"
- SETTING_SHADER_QUALITY_TOOLTIP:1 "#T คุณภาพของ Shader\n#!กำหนดคุณภาพของ Shader และเอฟเฟกต์ต่าง ๆ\n\n#T สูง:#! ปรับปรุงคุณภาพของเอฟเฟกต์ Shader บางอย่างโดยแลกกับประสิทธิภาพ\n\n#T ปานกลาง:#! การตั้งค่าเริ่มต้นสำหรับประสบการณ์กราฟิกที่ตั้งใจไว้\n\n#T ต่ำ:#! การตั้งค่านี้สร้างขึ้นสำหรับเครื่องที่มีสเปคต่ำและไม่แนะนำเนื่องจากคุณภาพของภาพที่ลดลง Shader หลายตัวถูกทำให้ง่ายขึ้นเพื่อเพิ่มประสิทธิภาพด้านกราฟิก"
+ SETTING_SHADER_QUALITY_TOOLTIP: "#T คุณภาพของ Shader\n#!กำหนดคุณภาพของ Shader และเอฟเฟกต์ต่าง ๆ\n\n#T สูง:#! ปรับปรุงคุณภาพของเอฟเฟกต์ Shader บางอย่างโดยแลกกับประสิทธิภาพ\n\n#T ปานกลาง:#! การตั้งค่าเริ่มต้นสำหรับประสบการณ์กราฟิกที่ตั้งใจไว้\n\n#T ต่ำ:#! การตั้งค่านี้สร้างขึ้นสำหรับเครื่องที่มีสเปคต่ำและไม่แนะนำเนื่องจากคุณภาพของภาพที่ลดลง Shader หลายตัวถูกทำให้ง่ายขึ้นเพื่อเพิ่มประสิทธิภาพด้านกราฟิก"
  SETTING_SHOW_NUDITY:0 "แสดงภาพเปลือย"
  SETTING_SHOW_NUDITY_TOOLTIP:0 "#T $SETTING_SHOW_NUDITY$#!\nตั้งค่าว่าจะให้ตัวละครแสดงภาพเปลือยได้หรือไม่"
 
@@ -50,6 +50,21 @@
  RESET_SETTINGS_TO_DEFAULT: "รีเซ็ตเป็น #b ค่าเริ่มต้น#!"
 
  SETTINGS_CATEGORY_DAYNIGHT_CYCLE: "วัฏจักรกลางวันกลางคืน"
+ SETTING_CHARACTER_PANNING: "การแพนตัวละคร"
+ SETTING_CHARACTER_PANNING_TOOLTIP: "#T $SETTING_CHARACTER_PANNING$#!\nตัวละครบนแผงตัวละครจะหันตามเมาส์ และพื้นหลังจะเลื่อนตามอย่างสอดคล้องกัน"
+ SETTING_SEASONS_ENABLED: "เปิดใช้งานฤดูกาล"
+ SETTING_SEASONS_ENABLED_TOOLTIP: "#T $SETTING_SEASONS_ENABLED$#!\nเปิดใช้งานภาพเอฟเฟกต์ฤดูกาลบนแผนที่: หิมะ น้ำค้างแข็ง น้ำแข็งในทะเล และสีสันของใบไม้"
+ SETTING_SEASONS_SEA_ICE: "น้ำแข็งในทะเล"
+ SETTING_SEASONS_SEA_ICE_TOOLTIP: "#T $SETTING_SEASONS_SEA_ICE$#!\nทะเลที่จับตัวเป็นน้ำแข็งในฤดูหนาว: น้ำแข็งชายฝั่งตามแนวชายฝั่งอันหนาวเหน็บ และแผ่นน้ำแข็งลอยในน่านน้ำขั้วโลก"
+ SETTING_SEASONS_FOLIAGE: "สีสันฤดูใบไม้ร่วงและฤดูใบไม้ผลิ"
+ SETTING_SEASONS_FOLIAGE_TOOLTIP: "#T $SETTING_SEASONS_FOLIAGE$#!\nสีสันของใบไม้และพื้นดินตามฤดูกาลในฤดูใบไม้ร่วงและฤดูใบไม้ผลิ โดยไม่มีผลต่อหิมะ"
+ SETTING_SEASONS_FORCED: "กำหนดฤดูกาลคงที่"
+ SETTING_SEASONS_FORCED_TOOLTIP: "#T $SETTING_SEASONS_FORCED$#!\nคงสภาพแผนที่ไว้ที่ฤดูกาลเดียวตลอดทั้งปี ตามปฏิทินของซีกโลกเหนือ ส่วนซีกโลกใต้จะแสดงฤดูกาลที่ตรงข้ามกัน"
+ FORCED_SEASON_OFF: "ปิด"
+ FORCED_SEASON_WINTER: "ฤดูหนาว"
+ FORCED_SEASON_SPRING: "ฤดูใบไม้ผลิ"
+ FORCED_SEASON_SUMMER: "ฤดูร้อน"
+ FORCED_SEASON_AUTUMN: "ฤดูใบไม้ร่วง"
  SETTING_DAYNIGHT_CYCLE: "เปิดใช้งานวัฏจักรกลางวันกลางคืน"
  SETTING_DAYNIGHT_CYCLE_TOOLTIP: "#T $SETTING_DAYNIGHT_CYCLE$#!\nเปิดใช้งานวัฏจักรกลางวันและกลางคืนสำหรับการเคลื่อนที่ของดวงอาทิตย์"
  SETTING_DAYNIGHT_SYSTEMTIME: "เปิดใช้งานการซิงค์เวลาท้องถิ่น"
@@ -65,8 +80,8 @@
  SETTING_SUNRISE_SET_TIME_HOUR: "ชั่วโมงที่ตั้งค่าด้วยตนเอง"
  SETTING_SUNRISE_SET_TIME_HOUR_TOOLTIP: "#T $SETTING_SUNRISE_SET_TIME_HOUR$#!\nล็อกเวลาไว้ที่ชั่วโมงนี้\n\n#!ใช้เมื่อเปิดใช้งานการตั้งเวลาด้วยตนเองเท่านั้น#"
 
- SETTING_BUILDINGS_CUTOFF:1 "ลดการแสดงอาคารที่อยู่ไกล"
- SETTING_BUILDINGS_CUTOFF_TOOLTIP:1 "#T $SETTING_BUILDINGS_CUTOFF$#!\nแสดงอาคารบนแผนที่น้อยลง ยิ่งอยู่ไกลจากกล้องมากเท่าไหร่\n\nการเปิดใช้งานอาจเพิ่มประสิทธิภาพ"
+ SETTING_BUILDINGS_CUTOFF: "ลดการแสดงอาคารที่อยู่ไกล"
+ SETTING_BUILDINGS_CUTOFF_TOOLTIP: "#T $SETTING_BUILDINGS_CUTOFF$#!\nแสดงอาคารบนแผนที่น้อยลง ยิ่งอยู่ไกลจากกล้องมากเท่าไหร่\n\nการเปิดใช้งานอาจเพิ่มประสิทธิภาพ"
 
  SETTING_SHOW_NOTIFICATION_FEED_NEXT_TO_OUTLINER: "การแจ้งเตือนทางด้านซ้ายของโครงร่าง"
  SETTING_SHOW_NOTIFICATION_FEED_NEXT_TO_OUTLINER_TOOLTIP: "#t $SETTING_SHOW_NOTIFICATION_FEED_NEXT_TO_OUTLINER$#!\nวางฟีดการแจ้งเตือนไว้ทางด้านซ้ายของโครงร่าง"
@@ -96,6 +111,8 @@
  SETTING_OCCUPATION_STRIPES_TOOLTIP: "#T $SETTING_OCCUPATION_STRIPES$#!\nเปิดใช้งานลายทางสีเป็นภาพการยึดครองบนแผนที่แทนพื้นผิวธงประเทศ"
  SETTING_CULTURE_RELIGION_MINORITY_BLEND: "การผสมผสานชนกลุ่มน้อยในโหมดแผนที่วัฒนธรรม/ศาสนา"
  SETTING_CULTURE_RELIGION_MINORITY_BLEND_TOOLTIP: "#T $SETTING_CULTURE_RELIGION_MINORITY_BLEND$#!\nใช้การผสมผสานสีของชนกลุ่มน้อยแบบเก่าแทนที่การใช้ลายทางในโหมดแผนที่ภาพรวมวัฒนธรรมหรือศาสนา"
+ SETTING_SHOW_SELECTED_SUPPLY_ROUTE: "เส้นทางเสบียงของกองกำลังที่เลือก"
+ SETTING_SHOW_SELECTED_SUPPLY_ROUTE_TOOLTIP: "#T $SETTING_SHOW_SELECTED_SUPPLY_ROUTE$#!\nแสดง[Concept('concept_supply_route', '$concept_supply_route|q$')]ของ[Concept('concept_military_formation', '$concept_military_formation|q$')]ที่เลือกไว้บนแผนที่เสมอ แทนที่จะแสดงเฉพาะเมื่อชี้เมาส์บนค่าสถานะ[Concept('concept_supply', '$concept_supply|q$')]"
 
 
  SETTING_PORTRAIT_RENDER_SCALE: "การปรับขนาดการเรนเดอร์ภาพบุคคล"

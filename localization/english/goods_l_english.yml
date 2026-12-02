@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  ammunition:0 "กระสุน"
  small_arms:0 "อาวุธขนาดเล็ก"
  radios:0 "วิทยุ"
@@ -7,7 +7,7 @@
  aeroplanes:0 "อากาศยาน"
  manowars:0 "เรือรบแมนโอวอร์"
  ironclads:0 "เรือหุ้มเกราะ"
-  
+
  dye:0 "สีย้อม"
  wool:0 "ขนสัตว์"
  silk:0 "ผ้าไหม"
@@ -22,7 +22,8 @@
  oil:0 "น้ำมัน"
  gold:0 "ทองคำ"
  merchant_marine: "พาณิชย์นาวี"
-  
+ copper: "ทองแดง"
+
  steel:0 "เหล็กกล้า"
  glass:0 "แก้ว"
  fertilizer:0 "ปุ๋ย"
@@ -34,7 +35,7 @@
  steamers:0 "เรือกลไฟ"
  electricity:0 "ไฟฟ้า"
  transportation:0 "การขนส่ง"
-  
+
  luxury_clothes:0 "เสื้อผ้าหรูหรา"
  luxury_furniture:0 "เฟอร์นิเจอร์หรูหรา"
  porcelain:0 "เครื่องกระเบื้อง"
@@ -46,7 +47,7 @@
  sugar:0 "น้ำตาล"
  automobiles:0 "รถยนต์"
  fine_art:0 "วิจิตรศิลป์"
- 
+
  grain:0 "ธัญพืช"
  fish:0 "ปลา"
  meat:0 "เนื้อสัตว์"
@@ -57,7 +58,7 @@
  groceries:0 "ของชำ"
  furniture:0 "เฟอร์นิเจอร์"
  services:0 "บริการ"
-  
+
  popneed_simple_clothing:0 "เสื้อผ้าเรียบง่าย"
  popneed_basic_food:0 "อาหารพื้นฐาน"
  popneed_heating:0 "การทำความร้อน"
@@ -136,6 +137,12 @@ prestige_good_sherry: "เหล้าเชอร์รี"
 prestige_good_cigars: "ซิการ์"
 prestige_good_havana_sugar: "น้ำตาลฮาวานา"
 prestige_good_port_wine: "พอร์ตไวน์"
+
+# IP5 goods
+prestige_good_sikorsky_aeroplanes: "อากาศยานซิคอร์สกี"
+prestige_good_fiskars_tools: "เครื่องมือฟิสคาร์ส"
+prestige_good_maslosoyuz_butter: "เนยมาสโลโซยุซ"
+prestige_good_sateen_clothes: "เสื้อผ้าผ้าซาติน"
 
 # Generic Prestige Goods
 prestige_good_generic_groceries: "ของชำรสเลิศ"

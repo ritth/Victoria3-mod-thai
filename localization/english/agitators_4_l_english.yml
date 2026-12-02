@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
   #This used to be the nihilism file but is now just the Victoria file.
   #Nihilism
   je_nihilist_movement: "ขบวนการสุญญัตินิยม"
@@ -56,7 +56,7 @@
 
   nihilism.3.t: "สู่การเลือนหาย"
   nihilism.3.d: "ความขัดแย้งภายในขบวนการสุญญัตินิยมได้นำไปสู่การเผาผลาญตัวเองในที่สุด แต่จิตวิญญาณแห่งความหัวรุนแรงยังไม่จางหายไป อดีตนักสุญญัตินิยมได้แห่กันไปเข้าร่วมขบวนการหัวรุนแรงอื่นๆ เป็นจำนวนมาก"
-  nihilism.3.f: ""...เจ้าคิดว่าข้ากำลังโจมตีพวกเขาเพราะพูดเรื่องไร้สาระงั้นหรือ? ไม่เลยสักนิด! ข้าชอบให้พวกเขาพูดเรื่องไร้สาระ นั่นคือสิทธิพิเศษอย่างหนึ่งของมนุษย์เหนือสิ่งสร้างทั้งปวง ผ่านความผิดพลาดเจ้าจึงเข้าถึงความจริง! ข้าเป็นมนุษย์เพราะข้าผิดพลาด! เจ้าจะไม่มีวันเข้าถึงความจริงใดๆ ได้โดยไม่ทำผิดพลาดสิบสี่ครั้ง และอาจจะเป็นร้อยสิบสี่ครั้งก็เป็นได้ และมันก็เป็นสิ่งที่ดีในแบบของมัน แต่เรากลับทำผิดพลาดด้วยตัวเองไม่ได้ด้วยซ้ำ! พูดเรื่องไร้สาระไปเถิด แต่จงพูดเรื่องไร้สาระของตัวเอง แล้วข้าจะจูบเจ้าเพื่อการนั้น การทำผิดในแบบของตัวเองยังดีกว่าการทำถูกในแบบของคนอื่น"" #- Also Dostoevsky
+  nihilism.3.f: ""...เจ้าคิดว่าข้ากำลังโจมตีพวกเขาเพราะพูดเรื่องไร้สาระงั้นหรือ? ไม่เลยสักนิด! ข้าชอบให้พวกเขาพูดเรื่องไร้สาระ นั่นคือสิทธิพิเศษอย่างหนึ่งของมนุษย์เหนือสิ่งสร้างทั้งปวง ผ่านความผิดพลาดเจ้าจึงเข้าถึงความจริง! ข้าเป็นมนุษย์เพราะข้าผิดพลาด! เจ้าจะไม่มีวันเข้าถึงความจริงใดๆ ได้โดยไม่ทำผิดพลาดสิบสี่ครั้ง และอาจจะเป็นร้อยสิบสี่ครั้งก็เป็นได้ และมันก็เป็นสิ่งที่ดีในแบบของมัน แต่เรากลับทำผิดพลาดด้วยตัวเองไม่ได้ด้วยซ้ำ! พูดเรื่องไร้สาระไปเถิด แต่จงพูดเรื่องไร้สาระของตัวเอง แล้วข้าจะจูบเจ้าเพื่อการนั้น การทำผิดในแบบของตัวเองยังดีกว่าการทำถูกในแบบของคนอื่น""
   nihilism.3.a: "เป็นเพียงรสชาติของความขัดแย้งที่กำลังจะมาถึง"
   nihilism.3.b: "ปล่อยให้พวกเขาเลือนหายไปกับอดีต"
 
@@ -120,6 +120,10 @@
   nihilism.13.f: "“สิ่งใดที่ทำลายได้ก็จงทำลายเสีย สิ่งใดที่ต้านทานแรงฟาดฟันได้ย่อมคู่ควรแก่การอยู่รอด สิ่งที่แตกกระจายเป็นชิ้นเล็กชิ้นน้อยคือขยะชิ้นหนึ่ง ไม่ว่ากรณีใดก็ตาม จงฟาดฟันออกไปทั้งซ้ายและขวา ไม่มีอันตรายใดๆ เกิดจากสิ่งนั้นหรอก”\n\n—ดมิทรี ปิซาเรฟ"
   nihilism.13.a: "[SCOPE.gsInterestGroup('devout_ig').GetName] จะต้องพินาศ เพราะมันต่อต้านความเป็นจริง!"
   nihilism.13.b: "เส้นทางนี้ถูกกำหนดให้ล้มเหลว!"
+
+  all_nihilists_become_socialist_tt: "[Concept('concept_character', '$concept_characters|q$')] แนวคิด [GetIdeology('ideology_nihilist').GetName] ทั้งหมดจะรับเอา [concept_ideology] [GetIdeology('ideology_communist_leader').GetName]"
+  all_nihilists_become_anarchist_tt: "[Concept('concept_character', '$concept_characters|q$')] แนวคิด [GetIdeology('ideology_nihilist').GetName] ทั้งหมดจะรับเอา [concept_ideology] [GetIdeology('ideology_anarchist').GetName]"
+  all_nihilists_become_radical_tt: "[Concept('concept_character', '$concept_characters|q$')] แนวคิด [GetIdeology('ideology_nihilist').GetName] ทั้งหมดจะรับเอา [concept_ideology] [GetIdeology('ideology_radical').GetName]"
 
   #Coup
   modifier_persecuted_general: "นายพลผู้ถูกข่มเหง"
@@ -192,7 +196,7 @@
 
   coup_pulse_events.3.t: "การสนับสนุนที่สำคัญ"
   coup_pulse_events.3.d: "กลุ่มตัวแทนกองกำลังฝ่ายค้านตามปกติของ [SCOPE.gsInterestGroup('critical_support_ig').GetName] ได้เข้าหารัฐบาลเพื่อเสนอความร่วมมือต่อต้าน "กองกำลังที่จะบ่อนทำลายรัฐบาลใน [ROOT.GetCountry.GetName]""
-  coup_pulse_events.3.f: ""แท้จริงแล้ว เราทุกคนต้องร่วมมือกัน มิฉะนั้น เราทุกคนจะต้องถูกแขวนคอแยกกันอย่างแน่นอน"" #- Benjamin Franklin
+  coup_pulse_events.3.f: ""แท้จริงแล้ว เราทุกคนต้องร่วมมือกัน มิฉะนั้น เราทุกคนจะต้องถูกแขวนคอแยกกันอย่างแน่นอน""
   coup_pulse_events.3.a: "ยอมรับความปรารถนาดีของพวกเขา... สำหรับตอนนี้"
   coup_pulse_events.3.b: "เราจะไม่สนับสนุนแผนการของพวกเขาเพื่อต่อต้านเราเอง"
 
@@ -246,13 +250,13 @@
 
   coup_pulse_events.12.t: "บุคคลสำคัญของรัฐได้รับเชิญไปร่วมพิธีทางศาสนา"
   coup_pulse_events.12.d: "บุคคลสำคัญของรัฐหลายคนได้รับเชิญให้เข้าร่วมพิธีทางศาสนาพิเศษที่จัดโดย [SCOPE.gsInterestGroup('coup_ig').GetName] คำเชิญนี้มาอย่างกะทันหัน และรบกวนตารางเวลาของบุคคลหลายคน"
-  coup_pulse_events.12.f: ""ดังนั้น ทุกตัวอย่างใหม่และที่ประสบความสำเร็จของการแยกระหว่างเรื่องของศาสนจักรและเรื่องของฝ่ายอาณาจักรจึงมีความสำคัญ และข้าไม่สงสัยเลยว่าทุกตัวอย่างใหม่จะประสบความสำเร็จ เช่นเดียวกับทุกตัวอย่างที่ผ่านมา ในการแสดงให้เห็นว่าศาสนาและรัฐบาลจะดำรงอยู่ได้อย่างบริสุทธิ์ยิ่งขึ้น ยิ่งพวกมันผสมปนเปกันน้อยลงเท่าใด"" #- James Madison
+  coup_pulse_events.12.f: ""ดังนั้น ทุกตัวอย่างใหม่และที่ประสบความสำเร็จของการแยกระหว่างเรื่องของศาสนจักรและเรื่องของฝ่ายอาณาจักรจึงมีความสำคัญ และข้าไม่สงสัยเลยว่าทุกตัวอย่างใหม่จะประสบความสำเร็จ เช่นเดียวกับทุกตัวอย่างที่ผ่านมา ในการแสดงให้เห็นว่าศาสนาและรัฐบาลจะดำรงอยู่ได้อย่างบริสุทธิ์ยิ่งขึ้น ยิ่งพวกมันผสมปนเปกันน้อยลงเท่าใด""
   coup_pulse_events.12.a: "เรามีตารางเวลาของเราเอง และจะยึดตามนั้น"
   coup_pulse_events.12.b: "ย่อมมีเวลาสำหรับการนมัสการเสมอ"
 
   coup_pulse_events.13.t: "กองทัพส่วนตัว"
   coup_pulse_events.13.d: "สมาชิกหลายคนของ [SCOPE.gsInterestGroup('coup_ig').GetName] ได้ยื่นขอใบอนุญาตเพื่อขยายกองกำลังรักษาความปลอดภัยติดอาวุธของตน โดยอ้างถึงอาชญากรรมที่เพิ่มขึ้นและความเสี่ยงต่อความวุ่นวายในหมู่คนงานของตน"
-  coup_pulse_events.13.f: ""ข้าสงสารชายผู้นั้นที่ต้องการเสื้อคลุมราคาถูกจนชายหรือหญิงที่ผลิตผ้าต้องอดอยากในกระบวนการ"" #- Benjamin Harrison
+  coup_pulse_events.13.f: ""ข้าสงสารชายผู้นั้นที่ต้องการเสื้อคลุมราคาถูกจนชายหรือหญิงที่ผลิตผ้าต้องอดอยากในกระบวนการ""
   coup_pulse_events.13.a: "รัฐต้องผูกขาดการใช้ความรุนแรง"
   coup_pulse_events.13.b: "ธุรกิจคือดาบและโล่ของ [ROOT.GetCountry.GetName]"
 
@@ -264,14 +268,14 @@
 
   coup_pulse_events.15.t: "อุดมการณ์ที่ควรค่าแก่การสนับสนุน?"
   coup_pulse_events.15.d: "มีผู้พบเห็นเจ้าหน้าที่ตำรวจจำนวนมากสนับสนุนความทะเยอทะยานทางการเมืองของ [SCOPE.gsInterestGroup('coup_ig').GetName] ขณะอยู่ในเครื่องแบบ ผู้บัญชาการตำรวจท้องที่ถึงกับเรียกร้องให้มีการฟื้นฟูความสงบเรียบร้อยในประเทศโดยใช้กำลังหากจำเป็น"
-  coup_pulse_events.15.f: ""ความชั่วร้ายอาจมีชัยอยู่ชั่วขณะ อาชญากรรมอาจโอ้อวดชัยชนะต่อหน้าผู้ใช้แรงงานที่ซื่อสัตย์ แต่ในที่สุดกฎหมายจะติดตามผู้กระทำผิดไปสู่ชะตากรรมอันขมขื่น และความอัปยศและการลงโทษจะเป็นส่วนของผู้ที่ทำบาป"" #- Allan Pinkerton
+  coup_pulse_events.15.f: ""ความชั่วร้ายอาจมีชัยอยู่ชั่วขณะ อาชญากรรมอาจโอ้อวดชัยชนะต่อหน้าผู้ใช้แรงงานที่ซื่อสัตย์ แต่ในที่สุดกฎหมายจะติดตามผู้กระทำผิดไปสู่ชะตากรรมอันขมขื่น และความอัปยศและการลงโทษจะเป็นส่วนของผู้ที่ทำบาป""
   coup_pulse_events.15.a: "หน้าที่ของพวกเขาคือการรักษากฎหมาย ไม่ใช่บงการ"
   coup_pulse_events.15.b: "เราจะเป็นใครได้ หากเราไม่มีแม้แต่ความไว้วางใจจากตำรวจของเรา?"
-  state_radicals_increase_coup_tt: "[Concept('concept_pop', '$concept_pops$')] ในรัฐที่มีความแข็งแกร่งทางการเมืองของ [SCOPE.gsInterestGroup('coup_ig').GetName] สูงกว่า 20% จะกลายเป็น [concept_radical] มากขึ้น"
+  state_radicals_increase_coup_tt: "[Concept('concept_pop', '$concept_pops|q$')] ในรัฐที่มีอำนาจทางการเมืองของ [SCOPE.gsInterestGroup('golpista_ig').GetName] เกินกว่า 20% จะกลายเป็น [concept_radical] มากยิ่งขึ้น"
 
   coup_pulse_events.16.t: "โพรมีธีอุสคนใหม่"
   coup_pulse_events.16.d: "[SCOPE.sCharacter('enlightened_despot_scope').GetFullName] สมาชิกคนสำคัญของ [SCOPE.gsInterestGroup('coup_ig').GetName] ได้ออกแถลงการณ์ทางการเมืองพยากรณ์การล่มสลายของสังคมในอนาคตอันใกล้ และความจำเป็นของระบอบการปกครองอันทรงภูมิเพื่อป้องกันเหตุการณ์นั้น"
-  coup_pulse_events.16.f: ""จุดสิ้นสุดของรากฐานของเราคือความรู้ถึงสาเหตุ และการเคลื่อนไหวที่เป็นความลับของสิ่งต่างๆ และการขยายขอบเขตของจักรวรรดิมนุษย์ เพื่อให้บรรลุผลสำเร็จในทุกสิ่งที่เป็นไปได้"" #- Francis Bacon
+  coup_pulse_events.16.f: ""จุดสิ้นสุดของรากฐานของเราคือความรู้ถึงสาเหตุ และการเคลื่อนไหวที่เป็นความลับของสิ่งต่างๆ และการขยายขอบเขตของจักรวรรดิมนุษย์ เพื่อให้บรรลุผลสำเร็จในทุกสิ่งที่เป็นไปได้""
   coup_pulse_events.16.a: "[SCOPE.sCharacter('enlightened_despot_scope').GetFullName] ไม่ใช่ราชาปราชญ์อย่างที่เขาปรารถนาจะเป็น"
   coup_pulse_events.16.b: "ในยามลำบาก เราควรได้รับการคุ้มครองจากผู้ทรงคุณวุฒิที่สุดของเรา"
 
@@ -447,7 +451,7 @@
   agitators_law_events.7.d: "การปลุกระดมสาธารณะที่ [SCOPE.sCharacter('opposing_agitator').GetFullName] ได้สร้างแรงบันดาลใจต่อต้าน [SCOPE.sLaw('current_law_scope').GetName] ได้ทำให้ [SCOPE.gsInterestGroup('neutral_ig').GetName] ปฏิเสธที่จะสนับสนุนกฎหมายในสถานะปัจจุบัน"
   agitators_law_events.7.f: ""เราเสียใจที่ต้องแจ้งให้ท่านทราบว่าความคิดของเราในเรื่องนี้ได้ตัดสินใจแล้ว เป็นที่ชัดเจนว่าการสนับสนุนจากประชาชนต่อต้านกฎหมายในรูปแบบปัจจุบันอย่างรุนแรง และเราไม่มีความสนใจที่จะเข้าข้างข้อเสนอที่ได้แสดงให้เห็นแล้วว่าเป็นพิษโดยสิ้นเชิง""
   agitators_law_events.7.a: "แก้ไขกฎหมายเพื่อให้ได้รับการสนับสนุนมากขึ้น"
-  agitators_law_events.7.b: "ทำให้ [SCOPE.gsInterestGroup('neutral_ig').GetName] เห็นชัดเจนว่าพวกเขาไม่จำเป็น"
+  agitators_law_events.7.b: "ชี้แจงให้ [SCOPE.gsInterestGroup('neutral_ig').GetName] เห็นอย่างชัดเจนว่าพวกเขามิได้มีความจำเป็น"
 
   agitators_law_events.8.t: "กระแสแห่งการดูถูก"
   agitators_law_events.8.d: "[SCOPE.sCharacter('opposing_agitator').GetFullName] ได้เปิดฉากการดูถูกอย่างรุนแรงต่อ [SCOPE.sCharacter('supporting_ig_leader').GetFullName] สำหรับการสนับสนุน [SCOPE.sLaw('current_law_scope').GetName] ของเขา [SCOPE.gsInterestGroup('supporting_ig').GetName] ได้เรียกร้องให้รัฐบาลดำเนินการเพื่อปกป้องเกียรติของ [SCOPE.sCharacter('supporting_ig_leader').GetHerHis]"
@@ -481,7 +485,7 @@
 
   agitators_law_events.13.t: "การเข้าถึงประชาชน"
   agitators_law_events.13.d: "[SCOPE.sCharacter('supporting_agitator').GetFullName] ได้เริ่มเดินทางไปทั่วชนบทเป็นเวลาหนึ่งสัปดาห์ เพื่อเผยแพร่ความตระหนักถึงความจำเป็นของ [SCOPE.sLaw('current_law_scope').GetName] ในหมู่ [SCOPE.gsInterestGroup('peasants_ig').GetName]"
-  agitators_law_events.13.f: ""ช่างเป็นสุขเสียจริง สำหรับข้าที่หัวใจของข้าสามารถรู้สึกถึงความสุขที่เรียบง่ายและบริสุทธิ์เช่นเดียวกับชาวนาที่โต๊ะของเขาเต็มไปด้วยอาหารที่เขาเลี้ยงเอง และผู้ที่ไม่เพียงแต่เพลิดเพลินกับอาหารของเขา แต่ยังจดจำด้วยความยินดีถึงวันที่มีความสุขและเช้าที่สดใสเมื่อเขาปลูกมัน เย็นที่นุ่มนวลเมื่อเขารดน้ำมัน และความสุขที่เขาประสบในการเฝ้าดูการเติบโตของมันในแต่ละวัน"" #- Johann Wolfgang von Goethe
+  agitators_law_events.13.f: ""ช่างเป็นสุขเสียจริง สำหรับข้าที่หัวใจของข้าสามารถรู้สึกถึงความสุขที่เรียบง่ายและบริสุทธิ์เช่นเดียวกับชาวนาที่โต๊ะของเขาเต็มไปด้วยอาหารที่เขาเลี้ยงเอง และผู้ที่ไม่เพียงแต่เพลิดเพลินกับอาหารของเขา แต่ยังจดจำด้วยความยินดีถึงวันที่มีความสุขและเช้าที่สดใสเมื่อเขาปลูกมัน เย็นที่นุ่มนวลเมื่อเขารดน้ำมัน และความสุขที่เขาประสบในการเฝ้าดูการเติบโตของมันในแต่ละวัน""
   agitators_law_events.13.a: "เป็นสาเหตุอันสูงส่ง—และด้วยโชคดี ก็เป็นที่นิยมเช่นกัน"
   agitators_law_events.13.b: "เมื่อ [SCOPE.sCharacter('supporting_agitator').GetFullName] เข้าถึงประชาชน พวกเขาก็เข้าถึง [SCOPE.sCharacter('supporting_agitator').GetHerHim] เช่นกัน"
   agitators_law_events.13.c: "ทำไมต้องสนใจคนนอกที่เสนอแต่คำพูด?"
@@ -495,7 +499,7 @@
 
   agitators_law_events.15.t: "การรับรองจากสื่อ"
   agitators_law_events.15.d: "เสียงแห่ง [SCOPE.sState('newspaper_scope').GetStateRegion.GetCityHubName] หนังสือพิมพ์ยอดนิยมที่ชนชั้น [SCOPE.gsInterestGroup('newspaper_ig').GetName] ทั่ว [ROOT.GetCountry.GetName] อ่าน ได้ตีพิมพ์บทความโดย [SCOPE.sCharacter('supporting_agitator').GetFullName] สนับสนุนการบังคับใช้ [SCOPE.sLaw('current_law_scope').GetName]"
-  agitators_law_events.15.f: "การออกหนังสือพิมพ์โดยไม่มีการส่งเสริมก็เหมือนกับการขยิบตาให้หญิงสาวในความมืด—เจตนาดี แต่ไร้ผล" #- William Randolph Hearst
+  agitators_law_events.15.f: "การออกหนังสือพิมพ์โดยไม่มีการส่งเสริมก็เหมือนกับการขยิบตาให้หญิงสาวในความมืด—เจตนาดี แต่ไร้ผล"
   agitators_law_events.15.a: "เราเป็นใครที่จะต่อต้านเสียงของประชาชน?"
   agitators_law_events.15.b: "เสนอคำขอบคุณของเราไปยังผู้จัดพิมพ์"
 
@@ -507,13 +511,13 @@
 
   agitators_law_events.17.t: "รากหญ้าที่ถูกสร้างขึ้น"
   agitators_law_events.17.d: "ในเบาะแสอื้อฉาวจากอดีตผู้จัดพิมพ์หนังสือพิมพ์ ได้มีการเปิดเผยต่อรัฐบาลว่าคลื่นบทความต่อต้าน [SCOPE.sLaw('current_law_scope').GetName] ล่าสุด แท้จริงแล้วเขียนโดย [SCOPE.sCharacter('opposing_agitator').GetFullName] โดยใช้ชื่อและรูปแบบที่แตกต่างกันทั้งหมด"
-  agitators_law_events.17.f: ""เราถือว่าไม่มีบุคคลหรือกลุ่มบุคคลใดสามารถกำหนดมาตรฐานการแสดงออกสำหรับผู้อื่นได้อย่างถูกต้อง"" #- William Randolph Hearst
+  agitators_law_events.17.f: ""เราถือว่าไม่มีบุคคลหรือกลุ่มบุคคลใดสามารถกำหนดมาตรฐานการแสดงออกสำหรับผู้อื่นได้อย่างถูกต้อง""
   agitators_law_events.17.a: "ดูเหมือนว่าฝ่ายค้านจะมีและไม่มีความเป็นเอกภาพมากกว่าที่เห็น"
   agitators_law_events.17.b: "สาธารณชนคงอยากรู้เรื่องนี้มากขึ้น"
 
   agitators_law_events.18.t: "การลดจำนวนฝ่ายค้าน"
   agitators_law_events.18.d: "ในการแสดงความไม่เป็นเอกภาพในหมู่ฝ่ายตรงข้ามรัฐบาล [SCOPE.sCharacter('opposing_agitator').GetFullName] ได้เปิดเผยชื่อของบุคคลฝ่ายค้านคู่แข่งบางคนอย่างเปิดเผยในใบปลิวฉบับหนึ่งของ [SCOPE.sCharacter('opposing_agitator').GetHerHis] การเปิดเผยตัวตนเหล่านี้ทำให้ตำรวจมีโอกาสอันดี"
-  agitators_law_events.18.f: ""หากปราศจากองค์กรที่แข็งแกร่งซึ่งชำนาญในการต่อสู้ทางการเมืองภายใต้ทุกสถานการณ์และทุกเวลา ก็ไม่อาจมีคำถามถึงแผนปฏิบัติการที่เป็นระบบ ซึ่งส่องสว่างด้วยหลักการที่มั่นคงและดำเนินการอย่างแน่วแน่ ซึ่งสิ่งนี้เท่านั้นที่สมควรแก่ชื่อของยุทธวิธี"" #- Vladimir Lenin, quoting an Iskra article.
+  agitators_law_events.18.f: ""หากปราศจากองค์กรที่แข็งแกร่งซึ่งชำนาญในการต่อสู้ทางการเมืองภายใต้ทุกสถานการณ์และทุกเวลา ก็ไม่อาจมีคำถามถึงแผนปฏิบัติการที่เป็นระบบ ซึ่งส่องสว่างด้วยหลักการที่มั่นคงและดำเนินการอย่างแน่วแน่ ซึ่งสิ่งนี้เท่านั้นที่สมควรแก่ชื่อของยุทธวิธี""
   agitators_law_events.18.a: "ช่างสะดวกเสียนี่กระไร"
   agitators_law_events.18.b: "เราจะไม่ตามใจแผนการที่เหมือนเด็กของ [SCOPE.sCharacter('supporting_agitator').GetHerHis]"
 
@@ -532,7 +536,7 @@
 
   agitators_law_events.21.t: "มรดกแห่งยุคภูมิธรรม"
   agitators_law_events.21.d: "[SCOPE.sCharacter('supporting_agitator').GetFullName] ได้กล่าวสุนทรพจน์ต่อสาธารณะที่น่าเชื่อถือเป็นพิเศษเพื่อสนับสนุน [SCOPE.sLaw('current_law_scope').GetName] เผยแพร่อุดมการณ์ความเสมอภาคและการอ้างอิงวรรณกรรมต่อต้านระบอบกษัตริย์ในปริมาณที่เท่ากัน"
-  agitators_law_events.21.f: ""หากเราต้องการให้สาธารณรัฐแข็งแกร่ง เราต้องสร้างรากฐานของมันก่อน เราไม่จำเป็นต้องมองไปต่างประเทศเพื่อหารากฐานนี้ เราควรแสวงหามันในหัวใจของประชาชนทุกคนในชาติ"" #- Sun Yat-Sen
+  agitators_law_events.21.f: ""หากเราต้องการให้สาธารณรัฐแข็งแกร่ง เราต้องสร้างรากฐานของมันก่อน เราไม่จำเป็นต้องมองไปต่างประเทศเพื่อหารากฐานนี้ เราควรแสวงหามันในหัวใจของประชาชนทุกคนในชาติ""
   agitators_law_events.21.a: "เป็นการแสดงที่ยอดเยี่ยม!"
   agitators_law_events.21.b: "ไม่มีคำพูดใดสามารถล้มล้างระเบียบแห่งสวรรค์ได้"
 
@@ -577,7 +581,7 @@
 
   agitators_law_events.28.t: "เรื่องรักๆ ใคร่ๆ ในสำนักงานเซ็นเซอร์"
   agitators_law_events.28.d: "ภายใต้หน้ากากของนวนิยายรักที่น่าเบื่อเป็นพิเศษ [SCOPE.sCharacter('supporting_agitator').GetFullName] สามารถลักลอบนำข้อความต่อต้านรัฐบาลอย่างแนบเนียนผ่านคณะกรรมการเซ็นเซอร์ได้ เนื้อหาแฝงของนวนิยายสนับสนุนเสรีภาพในการพูดและการปฏิเสธสิ่งที่เรียกว่า "เผด็จการ""
-  agitators_law_events.28.f: ""มันก็เป็นอย่างนี้เสมอไม่ใช่หรือ? ถ้าคนเราตั้งใจจะหาอะไร เขาก็จะเจอมันทุกที่ที่มอง แม้ว่าจะไม่มีร่องรอยของมันเลย เขาก็ยังพบหลักฐานที่ชัดเจน แม้จะไม่มีแม้แต่เงา เขาก็ยังเห็นไม่ใช่แค่เงาของสิ่งที่เขากำลังมองหา แต่เห็นทุกสิ่งที่เขากำลังมองหา เขาเห็นมันในแง่ที่ชัดเจนที่สุด และแง่เหล่านี้ก็ชัดเจนขึ้นทุกครั้งที่มองและคิดใหม่"" #- Nikolai Chernyshevsky, What Is To Be Done?
+  agitators_law_events.28.f: ""มันก็เป็นอย่างนี้เสมอไม่ใช่หรือ? ถ้าคนเราตั้งใจจะหาอะไร เขาก็จะเจอมันทุกที่ที่มอง แม้ว่าจะไม่มีร่องรอยของมันเลย เขาก็ยังพบหลักฐานที่ชัดเจน แม้จะไม่มีแม้แต่เงา เขาก็ยังเห็นไม่ใช่แค่เงาของสิ่งที่เขากำลังมองหา แต่เห็นทุกสิ่งที่เขากำลังมองหา เขาเห็นมันในแง่ที่ชัดเจนที่สุด และแง่เหล่านี้ก็ชัดเจนขึ้นทุกครั้งที่มองและคิดใหม่""
   agitators_law_events.28.a: "เราจะไม่ตรวจสอบหนังสือห้าร้อยหน้าตามอำเภอใจ!"
   agitators_law_events.28.b: "เรียกคืนนวนิยาย และกำหนดให้ส่งคืนฉบับที่มีอยู่"
 
@@ -601,8 +605,12 @@
   pebrine_cure_tt: "เราได้เรียนรู้วิธีแก้ไขการระบาดของ #BOLD โรคเพบริน#! แล้ว ไม่ว่าจะจากการวิจัยในประเทศหรือจากชาติอื่น"
   pebrine_cure_acquire_tt: "ได้ค้นพบวิธีการบรรเทาการระบาดของ #BOLD โรคเพบริน#! ผ่านกฤษฎีกา [GetDecreeType('decree_encourage_agricultural_industry').GetName] แล้ว"
   pebrine_je_fail_tt: "อุตสาหกรรมไหมของ [SCOPE.sCountry('pebrine_country_scope').GetAdjective] ได้รับความเสียหายอย่างหนักในอนาคตอันใกล้"
+  pebrine_map_country_tt: "[THIS.GetCountry.GetName] ได้รับผลกระทบจาก #b $je_silkworm_diseases$#!"
+  pebrine_map_silk_tt: "[THIS.GetState.GetName] เป็นรัฐที่ผลิต [GetGoods('silk').GetName]"
+  pebrine_map_epidemic_tt: "[THIS.GetState.GetName] กำลังเผชิญกับ #b $modifier_pebrine_state_modifier$#!"
+  pebrine_map_decree_tt: "มีการบังคับใช้กฤษฎีกา #b $decree_encourage_agricultural_industry$#! อยู่ใน [concept_state] นี้"
 
-  modifier_pebrine_state_modifier: "การระบาดของโรคเพบริน"
+  modifier_pebrine_state_modifier: "การระบาดของโรคเปบริน (Pébrine)"
   modifier_pebrine_research_funds: "การให้ทุนวิจัยโรคไหม"
   modifier_art_silk_research_funds: "การวิจัยไหมสังเคราะห์"
   modifier_art_silk_research: "นักอุตสาหกรรมให้การอุปถัมภ์"
@@ -617,9 +625,8 @@
 
   modifier_pioneered_pebrine_cure: "บุกเบิกการบรรเทาโรคเพบริน"
 
-  notification_pebrine_spread_notification_name: "การระบาดของโรคเพบรินแพร่กระจายไปยัง [SCOPE.sCountry('pebrine_country_scope').GetName]"
+  notification_pebrine_spread_notification_name: "โรคระบาดเปบรินแพร่กระจายไปยัง [SCOPE.sCountry('pebrine_country_scope').GetName]"
   notification_pebrine_spread_notification_desc: "ฟาร์มไหมใน [SCOPE.sCountry('pebrine_country_scope').GetName] เริ่มได้รับผลกระทบจากการระบาดของโรคเพบริน"
-  notification_pebrine_spread_notification_tooltip: "ฟาร์มไหมใน [SCOPE.sCountry('pebrine_country_scope').GetName] เริ่มได้รับความเดือดร้อนจากการระบาดของโรคเพบริน"
 
   silkworm_diseases.1.t: "การระบาดของโรคเพบริน"
   silkworm_diseases.1.d: "[SCOPE.sBuilding('pebrine_building').GetName] ใน [SCOPE.sState('pebrine_state').GetName] เริ่มประสบปัญหาการระบาดของโรคเปบริน ซึ่งเป็นโรคไหมที่ร้ายแรง เนื่องด้วยโรคนี้ได้ทำลายฟาร์มเลี้ยงไหมจนราบคาบ การปะทุของโรคในครั้งนี้จึงทำให้ภาคอุตสาหกรรมไหมของ [ROOT.GetCountry.GetAdjective] ทั้งหมดตกอยู่ในความเสี่ยง"
@@ -652,21 +659,21 @@
 
   silkworm_diseases.6.t: "ความช่วยเหลือสำหรับเกษตรกรผู้เลี้ยงไหม"
   silkworm_diseases.6.d: "[GetPopType('laborers').GetName] ของ [SCOPE.sBuilding('pebrine_building').GetName] ใน [SCOPE.sState('pebrine_state').GetName] ได้รับผลกระทบอย่างรุนแรงจากการสูญเสียหนอนไหมไปกับโรคเปบริน พวกเขาได้ยื่นคำร้องต่อรัฐบาลเพื่อขอรับความช่วยเหลือทางการเงินมาชดเชยค่าจ้างที่สูญเสียไป"
-  silkworm_diseases.6.f: ""มนุษย์จะยิ่งใหญ่ได้ก็ต่อเมื่อเขาทำงานเพื่อสวัสดิภาพของเพื่อนมนุษย์"" #- Mahatma Gandhi
+  silkworm_diseases.6.f: ""มนุษย์จะยิ่งใหญ่ได้ก็ต่อเมื่อเขาทำงานเพื่อสวัสดิภาพของเพื่อนมนุษย์""
   silkworm_diseases.6.a: "เราเป็นใครที่จะปฏิเสธความช่วยเหลือแก่พวกเขา?"
   silkworm_diseases.6.b: "พวกเขาสามารถหางานอื่นทำได้ในไม่ช้า"
 
   silkworm_diseases.7.t: "รากของปัญหา"
   silkworm_diseases.7.d: "หลังจากการวิจัยเกี่ยวกับธรรมชาติของโรคเพบริน เราประสบความสำเร็จในการค้นพบทั้งเชื้อราที่เป็นสาเหตุของโรคและวิธีการป้องกันไม่ให้แพร่กระจายในฟาร์มหนอนไหม ตอนนี้เราสามารถใช้วิธีการที่ค้นพบเพื่อกำจัดการติดเชื้อในฟาร์มของเราได้แล้ว"
-  silkworm_diseases.7.f: ""...มันถูกสร้างขึ้นที่นั่นอีกครั้งโดยเมล็ดพันธุ์ที่ไม่ดีที่เตรียมไว้ที่นั่นหรือนำเข้ามาที่นั่น และวันที่เราเลี้ยงในท้องถิ่นที่มีวัฒนธรรมที่ยิ่งใหญ่ มีเพียงเมล็ดพันธุ์ที่ปราศจากคอร์ปัสเคิล เกือบทุกรุ่นจะได้รับการรับประกันว่าจะไม่เป็นโรคเพบริน และจะกลายเป็น... ไม่ต้องพูดถึงว่าโรคนี้ชัดเจนที่จะแพร่พันธุ์"" #- Pasteur
+  silkworm_diseases.7.f: ""...มันถูกสร้างขึ้นที่นั่นอีกครั้งโดยเมล็ดพันธุ์ที่ไม่ดีที่เตรียมไว้ที่นั่นหรือนำเข้ามาที่นั่น และวันที่เราเลี้ยงในท้องถิ่นที่มีวัฒนธรรมที่ยิ่งใหญ่ มีเพียงเมล็ดพันธุ์ที่ปราศจากคอร์ปัสเคิล เกือบทุกรุ่นจะได้รับการรับประกันว่าจะไม่เป็นโรคเพบริน และจะกลายเป็น... ไม่ต้องพูดถึงว่าโรคนี้ชัดเจนที่จะแพร่พันธุ์""
   silkworm_diseases.7.a: "เรากลับมาอยู่แถวหน้าของวิทยาศาสตร์โลกอีกครั้ง"
   silkworm_diseases.7.b: "แบ่งปันวิธีการรักษากับประเทศอื่นที่ได้รับผลกระทบ"
 
-  pebrine_foreign_aid_tt: "ทุกชาติที่ได้รับผลกระทบจาก #bold โรคเพบริน#! จะได้รับวิธีการแก้ไขการระบาด เพื่อแลกกับ [concept_relations] ที่เพิ่มขึ้นและความเป็นไปได้ที่จะเป็นหนี้ [Concept('concept_obligation', '$concept_obligations$')]"
+  pebrine_foreign_aid_tt: "ทุกประเทศที่ได้รับผลกระทบจาก #bold โรคเปบริน (pébrine)#! จะได้รับหนทางในการแก้ไขปัญหาโรคระบาด เพื่อแลกกับ [concept_relations] ที่เพิ่มขึ้นและความเป็นไปได้ที่จะติดค้าง [Concept('concept_obligation', '$concept_obligations|q$')]"
 
   silkworm_diseases.8.t: "[SCOPE.sCountry('cure_sponsor_scope').GetName] แบ่งปันวิธีแก้ปัญหาโรคเพบริน"
   silkworm_diseases.8.d: "หลังจากค้นพบวิธีการแยกไข่หนอนไหมที่ติดเชื้อเพบรินได้อย่างน่าเชื่อถือ [SCOPE.sCountry('cure_sponsor_scope').GetName] ได้เผยแพร่กระบวนการนี้ในระดับนานาชาติ โดยทำตามขั้นตอนที่ระบุไว้ในเอกสารที่เผยแพร่ ตอนนี้เราสามารถจำลองความสำเร็จของ [SCOPE.sCountry('cure_sponsor_scope').GetAdjectiveNoFormatting] ในสาขานี้ได้แล้ว"
-  silkworm_diseases.8.f: ""ตั้งแต่เวลา 16.00 น. ถึง 18.00 น. คู่ทั้งหมดจะถูกจัดเรียงแยกกันบนผ้าผืนเล็กๆ จากนั้นทันทีหลังจากนั้นก็จะทิ้งตัวผู้โดยไม่ต้องกังวลกับสภาพคอร์ปัสเคิลของพวกมันมากนัก หลังจากที่ตัวเมียวางไข่แล้ว พวกมันแต่ละตัวจะถูกขังไว้ที่มุมหนึ่งของผ้าลินินด้วยความช่วยเหลือของหมุด โดยควรจะสอดผ่านปีกเพื่อไม่ให้ผีเสื้อกลางคืนเดินทางได้"" #- Pasteur
+  silkworm_diseases.8.f: ""ตั้งแต่เวลา 16.00 น. ถึง 18.00 น. คู่ทั้งหมดจะถูกจัดเรียงแยกกันบนผ้าผืนเล็กๆ จากนั้นทันทีหลังจากนั้นก็จะทิ้งตัวผู้โดยไม่ต้องกังวลกับสภาพคอร์ปัสเคิลของพวกมันมากนัก หลังจากที่ตัวเมียวางไข่แล้ว พวกมันแต่ละตัวจะถูกขังไว้ที่มุมหนึ่งของผ้าลินินด้วยความช่วยเหลือของหมุด โดยควรจะสอดผ่านปีกเพื่อไม่ให้ผีเสื้อกลางคืนเดินทางได้""
   silkworm_diseases.8.a: "ส่งคำขอบคุณของเราไปยังนักวิทยาศาสตร์ของพวกเขา"
   silkworm_diseases.8.b: "เราจะไม่ตกเป็นหนี้บุญคุณพวกเขา"
 
@@ -709,7 +716,7 @@
 
   exiles_events.2.t: "ร้านกาแฟชื่อดัง"
   exiles_events.2.d: "หลังจากการพบกันโดยบังเอิญในร้านกาแฟและการสนทนาที่ลึกซึ้ง [SCOPE.sCharacter('friend_scope').GetFullName] ได้แนะนำให้ [SCOPE.sCharacter('exile_scope').GetFullName] ซึ่งปัจจุบันพำนักอยู่ใน [ROOT.GetCountry.GetName] ได้รับสถานะผู้พำนักถาวร"
-  exiles_events.2.f: ""หากท่านต้องการที่พัก ข้าก็ไม่อาจละเลยที่จะเชิญท่านได้ มันคงน่าละอายสำหรับข้าที่จะไม่ติดตามความสามารถของท่านต่อไป หลังจากการติดต่อสื่อสารที่ยอดเยี่ยมเช่นนี้""
+  exiles_events.2.f: ""หากท่านต้องการที่พัก ข้าก็ไม่อาจละเลยที่จะเชิญท่านได้ มันคงน่าละอายสำหรับข้าที่จะไม่ติดตามความสามารถของท่านต่อไป หลังจากการติดต่อสื่อสารที่ยอดเยี่ยมเช่นนี้"" 
   exiles_events.2.a: "เราแทบจะไม่สามารถขอการรับรองที่น่านับถือกว่านี้ได้อีกแล้ว"
   exiles_events.2.b: "การตัดสินใจของ [SCOPE.sCharacter('friend_scope').GetFullName] น่าสงสัยอย่างชัดเจน"
 
@@ -732,7 +739,7 @@
   exiles_events.5.b: "เราจะแน่ใจได้อย่างไรว่า [SCOPE.sCharacter('exile_scope').GetSheHe] มีเจตนาดี?"
 
   exiles_events.6.t: "การย้ายถิ่นทางการเมือง"
-  exiles_events.6.d: "สภาพแวดล้อมทางการเมืองที่เข้มข้นและไม่มั่นคงใน [ROOT.GetCountry.GetName] ได้พิสูจน์แล้วว่าน่าดึงดูดใจสำหรับผู้ลี้ภัยทางการเมืองและคนไร้สัญชาติ ซึ่งได้เริ่มมารวมตัวกันในร้านกาแฟของ [SCOPE.sState('capital_scope').GetStateRegion.GetCityHubName]"
+  exiles_events.6.d: "บรรยากาศทางการเมืองอันเข้มข้นและไร้เสถียรภาพใน [ROOT.GetCountry.GetName] ได้ดึงดูดผู้ลี้ภัยทางการเมืองและคนไร้รัฐ ซึ่งเริ่มมาชุมนุมกันตามร้านกาแฟใน [SCOPE.sState('capital_scope').GetStateRegion.GetCityHubName] และ [SCOPE.sCharacter('exile_scope').GetFullName] ก็ได้ข้ามพรมแดนมาเพื่อแสวงหาสังคมเช่นนี้ด้วยเช่นกัน"
   exiles_events.6.f: "โอ้ [SCOPE.sState('capital_scope').GetStateRegion.GetCityHubName] อัญมณีที่บกพร่องแต่ร้อนแรง... จะมีที่ไหนอีกเล่าที่สามารถเห็นการประท้วงที่แตกต่างกันสามครั้งในระยะเดินห้านาที?"
   exiles_events.6.a: "ยินดีต้อนรับพวกเขามาร่วมในทะเลแห่งเสียง"
   exiles_events.6.b: "คนเหล่านี้ทำให้ [ROOT.GetCountry.GetName] เป็นตัวตลก"
@@ -836,7 +843,7 @@
   agitators_election_events.1.a: "[SCOPE.sCharacter('agitator_scope').GetSheHe|U] ได้รับคำขอบคุณจากเราอย่างแน่นอน"
   agitators_election_events.1.b: "การรับรองนี้ควรจะเฉพาะเจาะจงมากกว่านี้"
 
-  agitators_election_events.2.t: "การโต้วาทีที่ไม่ได้วางแผน"
+  agitators_election_events.2.t: "การโต้วาทีที่ไม่ได้วางแผน" 
   agitators_election_events.2.d: "ในระหว่างดำเนินงานเพื่อสนับสนุน [SCOPE.sParty('agitator_party_scope').GetName] ใน [SCOPE.sState('debate_state').GetName] ทาง [SCOPE.sCharacter('agitator_scope').GetFullName] ได้เผชิญหน้ากับ [SCOPE.sCharacter('agitator_scope_2').GetFullName] ซึ่งเป็นตัวแทนของ [SCOPE.sParty('agitator_2_party_scope').GetName] การโต้เถียงอันดุเดือดเผ็ดร้อนได้ปะทุขึ้นระหว่างพวกเขาทั้งสอง"
   agitators_election_events.2.f: "[SCOPE.sCharacter('agitator_scope').GetSheHe] จัดชายเสื้อคลุมอันน่าประทับใจของ [SCOPE.sCharacter('agitator_scope').GetHerHis] ให้เข้าที่ แล้วก้าวไปข้างหน้า มองคู่ต่อสู้คนใหม่ของ [SCOPE.sCharacter('agitator_scope').GetHerHis] ด้วยสายตาที่เคารพอย่างไม่เต็มใจ\n\n"ข้าจะบอกให้ท่านรู้ว่า...""
   agitators_election_events.2.a: "[SCOPE.sCharacter('agitator_scope').GetFullName] น่าเชื่อถือกว่ามาก"
@@ -895,7 +902,7 @@
 
   agitators_election_events.11.t: "บัตรเลือกตั้งหรือกระสุนปืน"
   agitators_election_events.11.d: "การปลุกระดมที่มีประสิทธิภาพเป็นพิเศษที่ [SCOPE.sCharacter('agitator_scope').GetFullName] ได้ดำเนินการใน [SCOPE.sState('communist_agitation_state').GetName] ได้ทำให้เกิดคำถามเกี่ยวกับเป้าหมายสูงสุดของ [SCOPE.sParty('agitator_party_scope').GetName] ในรอบการเลือกตั้งนี้"
-  agitators_election_events.11.f: ""เป็นภารกิจสำคัญที่สุดของพรรคคอมมิวนิสต์ในการผลักดันชนชั้นกรรมาชีพไปสู่การต่อสู้ปฏิวัติเพื่ออำนาจ ในการกำหนดแนวทางยุทธวิธี จะต้องคำนึงถึงสถานการณ์ที่เป็นรูปธรรมทั้งภายในและภายนอก ความสัมพันธ์ของกองกำลังชนชั้น ระดับความมั่นคงและความแข็งแกร่งของชนชั้นกระฎุมพี ระดับความพร้อมของชนชั้นกรรมาชีพ จุดยืนของชนชั้นกลางต่างๆ ฯลฯ ในประเทศของตน พรรคกำหนดคำขวัญและวิธีการต่อสู้ตามสถานการณ์เหล่านี้ โดยมีจุดมุ่งหมายเพื่อจัดระเบียบและระดมมวลชนในวงกว้างที่สุดเท่าที่จะเป็นไปได้และในระดับสูงสุดของการต่อสู้นี้"" #- Programme of the Communist International, 1929
+  agitators_election_events.11.f: ""เป็นภารกิจสำคัญที่สุดของพรรคคอมมิวนิสต์ในการผลักดันชนชั้นกรรมาชีพไปสู่การต่อสู้ปฏิวัติเพื่ออำนาจ ในการกำหนดแนวทางยุทธวิธี จะต้องคำนึงถึงสถานการณ์ที่เป็นรูปธรรมทั้งภายในและภายนอก ความสัมพันธ์ของกองกำลังชนชั้น ระดับความมั่นคงและความแข็งแกร่งของชนชั้นกระฎุมพี ระดับความพร้อมของชนชั้นกรรมาชีพ จุดยืนของชนชั้นกลางต่างๆ ฯลฯ ในประเทศของตน พรรคกำหนดคำขวัญและวิธีการต่อสู้ตามสถานการณ์เหล่านี้ โดยมีจุดมุ่งหมายเพื่อจัดระเบียบและระดมมวลชนในวงกว้างที่สุดเท่าที่จะเป็นไปได้และในระดับสูงสุดของการต่อสู้นี้""
   agitators_election_events.11.a: "การเลือกตั้งของ [SCOPE.sParty('agitator_party_scope').GetName] เป็นการนำไปสู่การปฏิวัติ"
   agitators_election_events.11.b: "อำนาจของคนงานจะเกิดขึ้นได้ผ่านรัฐสภาของ [SCOPE.sParty('agitator_party_scope').GetName]"
   agitators_election_events.11.c: "[SCOPE.sParty('agitator_party_scope').GetName] ไม่ได้เป็นตัวแทนของชนชั้นกรรมาชีพ"
@@ -935,7 +942,7 @@
 
   agitators_election_events.17.t: "ความร่วมมือและทุน"
   agitators_election_events.17.d: "เพื่อรักษาการสนับสนุนเพิ่มเติมสำหรับ [SCOPE.sParty('agitator_party_scope').GetName] [SCOPE.sCharacter('agitator_scope').GetFullName] และสมาชิกระดับสูงของพรรคหลายคนได้เข้าหา [SCOPE.gsInterestGroup('industrialists_scope').GetName] เพื่อส่งเสริมนโยบายที่ออกแบบมาเพื่อรับประกันความร่วมมือระหว่างทุนและรัฐบาลของ [SCOPE.sParty('agitator_party_scope').GetName]"
-  agitators_election_events.17.f: ""ฟาสซิสต์ควรถูกเรียกว่าบรรษัทนิยมอย่างถูกต้องมากกว่า เพราะมันคือการหลอมรวมอำนาจของรัฐและบรรษัท"" #- Benito Mussolini
+  agitators_election_events.17.f: ""ฟาสซิสต์ควรถูกเรียกว่าบรรษัทนิยมอย่างถูกต้องมากกว่า เพราะมันคือการหลอมรวมอำนาจของรัฐและบรรษัท""
   agitators_election_events.17.a: "[SCOPE.sParty('agitator_party_scope').GetName] จะพิสูจน์ให้เห็นว่าเป็นพันธมิตรที่ยอดเยี่ยม"
   agitators_election_events.17.b: "[SCOPE.gsInterestGroup('industrialists_scope').GetName] ไม่ต้องการการรับประกันของพวกเขา"
 
@@ -1182,6 +1189,7 @@
   modifier_fast_party_work: "การทำงานของพรรคที่รวดเร็ว"
   modifier_mass_party_work: "การทำงานของพรรคที่กว้างขวาง"
   modifier_parties_supporting_sps: "การสนับสนุนจากพรรคอย่างกว้างขวาง"
+  modifier_single_party_consolidation: "การรวมศูนย์อำนาจของพรรค"
   modifier_model_ig_in_system: "ผู้สนับสนุนต้นแบบ"
   modifier_fascist_repressed: "ฟาสซิสต์ถูกปราบปราม"
   modifier_modernization_of_regime: "การทำให้ระบอบการปกครองทันสมัย"
@@ -1189,7 +1197,7 @@
   single_party_state.1.t: "พรรคแห่ง [ROOT.GetCountry.GetNameNoFormatting]"
   single_party_state.1.d: "เพื่อเป็นการแสดงการสนับสนุนและความสามัคคีของชาติ [SCOPE.gsInterestGroup('party_switch_ig').GetName] ได้ออกมาสนับสนุนรายชื่อผู้สมัครของ [SCOPE.sParty('ruling_party').GetName] สำหรับการเลือกตั้งที่จะมาถึงทั้งหมด แทนที่จะเป็นพรรคของตนเอง"
   single_party_state.1.f: ""ในยามวิกฤตที่ปรากฏอยู่เสมอเช่นนี้ ไม่มีใครที่ข้าอยากจะยืนหยัดเคียงข้างมากไปกว่า [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] และไม่มีพรรคใดที่ข้าจะสนับสนุนได้มากไปกว่า [SCOPE.sParty('ruling_party').GetNameNoFormatting] เราทุกคนเห็นพ้องต้องกัน""
-  single_party_state.1.a: "ในที่สุดพวกเขาทุกคนจะมายืนหยัดเคียงข้างเรา"
+  single_party_state.1.a: "ในที่สุดพวกเขาทุกคนจะมายืนหยัดเคียงข้างเรา" 
   single_party_state.1.b: "ยกย่อง [SCOPE.gsInterestGroup('party_switch_ig').GetName] ให้เป็นแบบอย่างแก่เราทุกคน"
 
   single_party_state.2.t: "ประชาชนและพรรค"
@@ -1229,6 +1237,23 @@
   single_party_state.7.a: "มีเพียง [SCOPE.sParty('fascist_party_scope').GetName] เท่านั้นที่สามารถช่วย [ROOT.GetCountry.GetName] ได้!"
   single_party_state.7.b: "ช่างหัวผลที่จะตามมา นี่ไม่ใช่ประชาธิปไตย!"
 
+  single_party_state.8.t: "รัฐพรรคเดียว"
+  single_party_state.8.d: "กระบวนการเปลี่ยนแปลง [ROOT.GetCountry.GetName] ให้เป็น [GetLawType('law_single_party_state').GetName] ได้เริ่มต้นขึ้นแล้ว กลุ่มใดที่ยังเหลืออยู่ใน [SCOPE.GetRootScope.GetCountry.GetCustom('country_legislature_name')] จะได้รับเลือกให้เป็นพรรคการเมืองเดียวที่ชอบด้วยกฎหมาย?"
+  single_party_state.8.f: "เจ้าหน้าที่ผู้นั้นรู้สึกปวดร้าวที่ข้อมือขณะกวาดสายตามองเอกสารตรงหน้า ทุกอย่างเรียบร้อยดี—ทุกถ้อยคำได้รับการรับรองจาก [SCOPE.GetRootScope.GetCountry.GetCustom('country_legislature_name')] แล้ว และบัดนี้สิ่งที่เขาต้องทำมีเพียงลงนามและทำเครื่องหมายลงในช่องที่ถูกต้อง\n\nทว่าเขากลับแทบลืมชื่อของตนเองไปเสียสนิท ทุกหน้ากระดาษเลือนหายไปจากความทรงจำทันทีที่พลิกผ่าน เขาได้กรอกชื่อและหมายเลขประจำตัวในหน้าที่สามถูกต้องหรือไม่? เขาได้มองข้ามรายละเอียดทางเทคนิคใดที่จะทำให้ลายเซ็นของเขาเองกลายเป็นสิ่งผิดกฎหมายหรือเปล่า?\n\nเขาสูดลมหายใจเข้าลึก แล้วบังคับตนเองไม่ให้คิดสิ่งใด ก่อนจะตวัดปากกาขีดลงในช่องนั้น"
+  single_party_state.8.a: "[SCOPE.sParty('sps_agrarian_party').GetName]"
+  single_party_state.8.b: "[SCOPE.sParty('sps_anarchist_party').GetName]"
+  single_party_state.8.c: "[SCOPE.sParty('sps_communist_party').GetName]"
+  single_party_state.8.e: "[SCOPE.sParty('sps_conservative_party').GetName]"
+  single_party_state.8.g: "[SCOPE.sParty('sps_fascist_party').GetName]"
+  single_party_state.8.h: "[SCOPE.sParty('sps_free_trade_party').GetName]"
+  single_party_state.8.i: "[SCOPE.sParty('sps_liberal_party').GetName]"
+  single_party_state.8.j: "[SCOPE.sParty('sps_military_party').GetName]"
+  single_party_state.8.k: "[SCOPE.sParty('sps_radical_party').GetName]"
+  single_party_state.8.l: "[SCOPE.sParty('sps_religious_party').GetName]"
+  single_party_state.8.m: "[SCOPE.sParty('sps_socialist_party').GetName]"
+
+  set_government_party_as_only_legal_party_tt: "[concept_party] ที่ได้รับเลือกซึ่งอยู่ [concept_in_government] จะกลายเป็น $concept_party$ เดียวที่ชอบด้วยกฎหมายใน [ROOT.GetCountry.GetNameNoFlag]"
+
   #Historical Agitators
 
   modifier_lenin_in_exile: "เลนินในต่างแดน"
@@ -1256,7 +1281,7 @@
   modifier_passionate_academic_ig: "ความคิดแบบโซเรล"
   modifier_fired_boulanger: "บูลังเยถูกไล่ออก"
   modifier_man_of_the_people: "ชายของประชาชน"
-  modifier_agent_of_the_sovereign_ig: "อิทธิพลของลาสซาลล์"
+  modifier_agent_of_the_sovereign_ig: "อิทธิพลแบบลาสซาล"
   modifier_abolitionist_advocacy: "การสนับสนุนการเลิกทาส"
 
   historical_agitators.1.t: "กลับจากไซบีเรีย"
@@ -1312,9 +1337,8 @@
   historical_agitators.8.a:1 "เขาไม่สมควรได้รับการปฏิบัติเป็นพิเศษใดๆ"
   historical_agitators.8.b: "บางทีเขาอาจจะเรียนรู้บทเรียนของเขาแล้ว"
   historical_agitators.8.c: "และแล้วผู้บงการก็เปิดเผยตัวเอง"
-  notification_napoleon_iii_leaves_country_name: "นโปเลียนที่ 3 เดินทางออกจาก [ROOT.GetCountry.GetName]"
+  notification_napoleon_iii_leaves_country_name: "นโปเลียนที่ 3 เสด็จออกจาก [ROOT.GetCountry.GetName]"
   notification_napoleon_iii_leaves_country_desc: "เพื่อช่วยเหลืออุดมการณ์ของกลุ่มราชวงศ์ฝรั่งเศส นโปเลียนที่ 3 ผู้ประกาศตนเองได้เดินทางออกจาก [ROOT.GetCountry.GetName] ไปยังทุ่งหญ้าที่เขียวกว่า"
-  notification_napoleon_iii_leaves_country_tooltip: "#header $notification_opium_wars_british_response_passive_name$#!\n$TOOLTIP_DELIMITER$\n$notification_opium_wars_british_response_passive_desc$"
 
   historical_agitators.9.t: "ผู้ที่อยากจะเป็นกษัตริย์"
   historical_agitators.9.d: "ผู้อยู่อาศัยในภูมิภาค [SCOPE.sState('california_scope').GetName] [SCOPE.sCharacter('historic_agitator_scope').GetFullName] ได้ประกาศตนเป็นจักรพรรดิ เขาได้เริ่มออกกฤษฎีกาของตนเอง และผู้คนได้พิมพ์สกุลเงินที่มีรูปของเขา"
@@ -1328,6 +1352,7 @@
   historical_agitators.10.a: "ส่งเขาไปไซบีเรียพร้อมกับคนอื่นๆ"
   historical_agitators.10.b: "เจ้าชายที่ล้มเหลวจะทำอะไรได้?"
   historical_agitators.10.c: "เขาควรอยู่ให้ห่างจากเมือง"
+  historic_agitator_to_siberia_10_tt: "[SCOPE.sCharacter('historic_agitator_scope').GetFullName] จะถูกตัดสินให้รับโทษ [concept_siberian_exile] เป็นเวลา #v 10 ปี#!"
 
   historical_agitators.11.t: "บากูนินในเบอร์ลิน"
   historical_agitators.11.d: "[SCOPE.sCharacter('historic_agitator_scope').GetFullName] ได้ออกจากกองทัพอย่างไม่สมหวัง และได้ขอลาไปศึกษาต่อที่เบอร์ลิน"
@@ -1347,6 +1372,8 @@
   historical_agitators.13.a: "หาเขาให้เจอ ก่อนที่เขาจะแพร่กระจายการทรยศของเขา"
   historical_agitators.13.b: "ให้ความกว้างใหญ่ของรัสเซียกลืนกินเขาไป"
   historical_agitators.13.c: "ตอนนี้เขาเป็นปัญหาของโปแลนด์แล้ว"
+  jaroslaw_in_prison_tt: "[SCOPE.sCharacter('historic_agitator_scope').GetFullName] จะถูกส่งกลับไปยังเรือนจำที่โหดร้ายยิ่งกว่าเดิมเป็นการถาวร"
+  dabrowski_to_poland_tt: "[SCOPE.sCharacter('historic_agitator_scope').GetFullName] ปรากฏตัวใน $POL$"
 
   historical_agitators.14.t: "เรื่องเล่าของดิกเคนส์"
   historical_agitators.14.d: "[SCOPE.sCharacter('historic_agitator_scope').GetFullName] เริ่มเบื่อหน่ายกับการดำเนินงานหนังสือพิมพ์เดลินิวส์ของ [SCOPE.sState('capital_scope').GetCityHubName] มากขึ้นเรื่อยๆ และได้เลือกที่จะใช้เวลาในต่างประเทศ"
@@ -1416,13 +1443,11 @@
   historical_agitators.23.a: "สตรีกับค้อน! เธอพังเข้าไปในโกดังที่ถูกล็อกเพื่อเข้าถึงยาเพื่อรักษาผู้บาดเจ็บ"
   historical_agitators.23.b: "ข้อเสนอของเธอกำลังได้รับแรงผลักดันใน [ROOT.GetCountry.GetName]"
 
- jaroslaw_in_prison_tt: "[SCOPE.sCharacter('historic_agitator_scope').GetFullName] จะถูกส่งกลับไปยังเรือนจำที่โหดร้ายกว่ามาก"
-
   #The Paris Commune
 
   paris_commune.1.t: "ปารีสคอมมูน"
   paris_commune.1.d: "ความไม่พอใจที่สั่งสมมาเป็นเวลานานต่อนโยบายของรัฐบาลที่มีต่อ [SCOPE.gsInterestGroup('national_guard_scope').GetName] ใน [SCOPE.sState('paris_scope').GetStateRegion.GetCityHubName] ได้บานปลายจนกลายเป็นการกบฏอย่างเปิดเผยภายในเมือง นักปฏิวัติได้ประหารชีวิตนายทหารกองทัพบกหลายนายและประกาศจัดตั้งรัฐบาลคู่แข่งภายใต้ชื่อ [SCOPE.sCountry('paris_commune_scope').GetName]"
-  paris_commune.1.f: ""ชนชั้นกรรมาชีพแห่งปารีส ท่ามกลางความล้มเหลวและการทรยศของชนชั้นปกครอง ได้เข้าใจแล้วว่าถึงเวลาที่พวกเขาจะต้องกอบกู้สถานการณ์ด้วยการเข้าควบคุมทิศทางของกิจการสาธารณะด้วยมือของตนเอง พวกเขาเข้าใจแล้วว่าเป็นหน้าที่อันจำเป็นและเป็นสิทธิอันเด็ดขาดของพวกเขาที่จะต้องเป็นนายแห่งโชคชะตาของตนเอง โดยการยึดอำนาจรัฐ"" #- Karl Marx
+  paris_commune.1.f: ""ชนชั้นกรรมาชีพแห่งปารีส ท่ามกลางความล้มเหลวและการทรยศของชนชั้นปกครอง ได้เข้าใจแล้วว่าถึงเวลาที่พวกเขาจะต้องกอบกู้สถานการณ์ด้วยการเข้าควบคุมทิศทางของกิจการสาธารณะด้วยมือของตนเอง พวกเขาเข้าใจแล้วว่าเป็นหน้าที่อันจำเป็นและเป็นสิทธิอันเด็ดขาดของพวกเขาที่จะต้องเป็นนายแห่งโชคชะตาของตนเอง โดยการยึดอำนาจรัฐ""
   paris_commune.1.a: "ความบ้าคลั่งนี้ต้องจบลง!"
   paris_commune.1.b: "ปารีสติดอาวุธคือการปฏิวัติติดอาวุธ!"
   commune_progress_start_at_40: "เราจะเข้าข้างรัฐบาล [SCOPE.sCharacter('ruler_scope').GetLastName]\n#bold ปารีสคอมมูน#! จะเริ่มต้นด้วยการเสียเปรียบเล็กน้อย"
@@ -1431,13 +1456,13 @@
 
   paris_commune.2.t: "สัปดาห์เลือด"
   paris_commune.2.d: "กองกำลังที่ภักดีต่อรัฐบาล [ROOT.GetCountry.GetRuler.GetLastName] ได้เดินทัพเข้าสู่ปารีส และเอาชนะกองกำลังของ [SCOPE.sCountry('paris_commune_scope').GetName] อย่างเด็ดขาดในการต่อสู้ที่ยาวนานหนึ่งสัปดาห์ภายในเขตเมือง มีรายงานการประหารชีวิตหมู่ทหารกองกำลังพิทักษ์ชาติที่ถูกจับกุมซึ่งภักดีต่อคอมมูนแล้ว"
-  paris_commune.2.f: ""คอมมูนซึ่งถูกล้อมรอบจากทุกทิศทาง มีเพียงความตายอยู่เบื้องหน้า มันทำได้เพียงกล้าหาญ และมันก็เป็นเช่นนั้น และในการตายนั้น มันได้เปิดประตูสู่อนาคตอย่างกว้างขวาง นั่นคือชะตากรรมของมัน"" #- Louise Michel
+  paris_commune.2.f: ""คอมมูนซึ่งถูกล้อมรอบจากทุกทิศทาง มีเพียงความตายอยู่เบื้องหน้า มันทำได้เพียงกล้าหาญ และมันก็เป็นเช่นนั้น และในการตายนั้น มันได้เปิดประตูสู่อนาคตอย่างกว้างขวาง นั่นคือชะตากรรมของมัน""
   paris_commune.2.a: "จะไม่มีความเมตตาใดๆ สำหรับคอมมูนของฆาตกร"
   paris_commune.2.b: "เราต้องปฏิบัติตนอย่างระมัดระวัง เกรงว่าปารีสจะไม่ให้อภัยเรา"
 
   paris_commune.3.t: "การเดินทัพสู่แวร์ซายส์"
   paris_commune.3.d: "กองกำลังทหารพิทักษ์ชาติหลายพันคนที่ภักดีต่อ [SCOPE.sCountry('paris_commune_scope').GetName] ได้เดินทัพไปยังพระราชวังแวร์ซายส์ จับกุมรัฐมนตรีของรัฐบาล [ROOT.GetCountry.GetRuler.GetLastName] ธงของคอมมูนได้ถูกชักขึ้นเหนือป้อมปราการหลักของฝ่ายอนุรักษนิยม"
-  paris_commune.3.f: ""การปฏิวัติคอมมูน ซึ่งเริ่มต้นโดยความคิดริเริ่มของประชาชน เริ่มต้นยุคใหม่ของการเมืองเชิงทดลอง เชิงบวก และเชิงวิทยาศาสตร์\n\nมันคือจุดจบของโลกรัฐบาลและศาสนจักรเก่า ของการทหารและระบบราชการ ของการขูดรีด การเก็งกำไร การผูกขาด และสิทธิพิเศษที่ทำให้ชนชั้นกรรมาชีพต้องตกเป็นทาสและมาตุภูมิต้องประสบกับความโชคร้ายและหายนะ"" #- Manifesto of the Paris Commune
+  paris_commune.3.f: ""การปฏิวัติคอมมูน ซึ่งเริ่มต้นโดยความคิดริเริ่มของประชาชน เริ่มต้นยุคใหม่ของการเมืองเชิงทดลอง เชิงบวก และเชิงวิทยาศาสตร์\n\nมันคือจุดจบของโลกรัฐบาลและศาสนจักรเก่า ของการทหารและระบบราชการ ของการขูดรีด การเก็งกำไร การผูกขาด และสิทธิพิเศษที่ทำให้ชนชั้นกรรมาชีพต้องตกเป็นทาสและมาตุภูมิต้องประสบกับความโชคร้ายและหายนะ""
   paris_commune.3.a: "รัฐบาลแวร์ซายส์จะถูกพิจารณาคดีในฐานะอาชญากร"
   paris_commune.3.b: "เราต้องเฉลิมฉลองชัยชนะของเรา และปรองดองกัน"
 
@@ -1445,7 +1470,7 @@
 
   paris_commune.4.t: "การปฏิวัติของคอมมูนาร์ด"
   paris_commune.4.d: "ความตึงเครียดที่ยาวนานระหว่างประชาชน [ROOT.GetCountry.GetAdjective] กับรัฐบาล [ROOT.GetCountry.GetRuler.GetLastName] ได้ถึงจุดเดือด นักปฏิวัติทั่วประเทศได้ประกาศความภักดีต่อ [SCOPE.sCountry('paris_commune_scope').GetName] และเดินทัพต่อต้านรัฐบาลกลางที่กำลังถูกโจมตี"
-  paris_commune.4.f: ""เปิดทางให้ประชาชน สำหรับนักสู้มือเปล่า! ชั่วโมงแห่งสงครามปฏิวัติได้ดังขึ้นแล้ว! จับอาวุธเถิด พลเมือง! จับอาวุธ!"" #- Louis Delescluze
+  paris_commune.4.f: ""เปิดทางให้ประชาชน สำหรับนักสู้มือเปล่า! ชั่วโมงแห่งสงครามปฏิวัติได้ดังขึ้นแล้ว! จับอาวุธเถิด พลเมือง! จับอาวุธ!""
   paris_commune.4.a: "ความตายจงมีแด่คนทรยศ!"
   paris_commune.4.b: "คอมมูนจงเจริญ!"
 
@@ -1465,13 +1490,21 @@
   reactionary_revolution_ongoing_tt: "ขณะนี้กำลังมีการ [concept_revolution] แบบ #bold ปฏิกิริยา#! ในประเทศนี้"
   je_the_paris_commune_france_spawned: "เมือง #bold ปารีส#! ได้ลุกขึ้นต่อต้านการปกครองของเรา"
 
-  je_the_paris_commune_france: "ปารีสคอมมูน"
-  je_the_paris_commune_france_reason: "กลุ่มนักปฏิวัติสังคมนิยม อนาธิปไตย และสาธารณรัฐนิยมหัวรุนแรงได้ยึดครองเมืองปารีส และประกาศจัดตั้งรัฐบาลคู่แข่งเหนือ [SCOPE.sCountry('france_scope').GetName]\n\nตราบใดที่ [SCOPE.sCountry('commune_scope').GetName] ยังคงดำรงอยู่ มันก็เป็นภัยคุกคามอย่างร้ายแรงต่อรัฐบาลของเรา หากความคืบหน้าของคอมมูนถึง #bold 0#! กองกำลังของเราจะสามารถปราบปรามได้ แต่หากความคืบหน้าถึง #bold 100#! เหล่านักปฏิวัติจะเดินขบวนไปยังแวร์ซายส์และโค่นล้มรัฐบาลของเราโดยสิ้นเชิง หากเกิด [concept_revolution] ขึ้นในขณะที่รัฐบาลคู่แข่งนี้ดำรงอยู่ มันจะสวามิภักดิ์ต่อ [SCOPE.sCountry('commune_scope').GetName]\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! กำลังเปลี่ยนแปลงไป #tooltippable;tooltip:[Country.GetTooltipTag],je_paris_commune_drift_special_tooltip [GetGlobalVariable( 'paris_commune_drift_final_var' ).GetValue]#! ทุกเดือน\n\n#italic ผลของบันทึกเหตุการณ์นี้จะดูด @money! #variable [Country.MakeScope.Var('PRC_money_transfer').GetValue|-D]#! จากคลังของเราทุกสัปดาห์#! "
+  je_paris_commune: "คอมมูนปารีส"
+  je_paris_commune_reason: "กลุ่มนักปฏิวัติสังคมนิยม อนาธิปไตย และสาธารณรัฐนิยมหัวรุนแรงได้เข้ายึดครองกรุงปารีส และประกาศจัดตั้งรัฐบาลคู่แข่งเหนือ [SCOPE.sCountry('france_scope').GetName]\n\nตราบใดที่ [SCOPE.sCountry('commune_scope').GetName] ยังคงดำรงอยู่ ย่อมถือเป็นภัยคุกคามร้ายแรงต่อรัฐบาล ณ แวร์ซาย หากความคืบหน้าของคอมมูนลดลงถึง #v 0#! กองกำลังของ [SCOPE.sCountry('france_scope').GetAdjectiveNoFlag] จะสามารถปราบปรามลงได้ แต่หากความคืบหน้าเพิ่มขึ้นถึง #v 100#! เหล่านักปฏิวัติจะเดินขบวนบุกแวร์ซาย และโค่นล้มรัฐบาล [SCOPE.sCountry('france_scope').GetAdjectiveNoFlag] ลงโดยสิ้นเชิง หากเกิด [concept_revolution] ขึ้นในขณะที่รัฐบาลคู่แข่งนี้ยังคงอยู่ รัฐบาลปฏิวัตินั้นจะประกาศสวามิภักดิ์ต่อ [SCOPE.sCountry('commune_scope').GetNameNoFlag]\n\n@information! ผลของบันทึกเหตุการณ์นี้จะโอนย้าย @money! #variable [SCOPE.sCountry('france_scope').MakeScope.Var('PRC_money_transfer').GetValue|-D]#! จากคลังของ [SCOPE.sCountry('france_scope').GetAdjectiveNoFlag] ไปยัง [SCOPE.sCountry('commune_scope').GetName] ทุกสัปดาห์"
 
-  je_the_paris_commune_communards: "ปารีสคอมมูน"
-  je_the_paris_commune_communards_reason: "ชนชั้นกรรมาชีพแห่งปารีสได้ลุกขึ้นและยึดครองเมืองหลวง ประกาศจัดตั้งรัฐบาลคู่แข่งเหนือ [SCOPE.sCountry('france_scope').GetName]\n\nตราบใดที่ [SCOPE.sCountry('commune_scope').GetName] ของเรายังคงดำรงอยู่ มันก็เป็นภัยคุกคามอย่างร้ายแรงต่อรัฐบาลกระฎุมพีในแวร์ซายส์ หากความคืบหน้าของคอมมูนถึง #bold 100#! กองกำลังของเราจะสามารถเดินทัพไปยังแวร์ซายส์และโค่นล้มรัฐบาลคู่แข่งของเราโดยสิ้นเชิง แต่หากความคืบหน้าถึง #bold 0#! รัฐบาลแวร์ซายส์จะบุกปารีสและโค่นล้มรัฐบาลของเราโดยสิ้นเชิง\n\n#italic ผลของบันทึกเหตุการณ์นี้จะสนับสนุน @money! #variable [Country.MakeScope.Var('PRC_money_transfer').GetValue|+D]#! ให้กับคลังของเราทุกสัปดาห์#! "
+  je_paris_commune_government_victory: "เพื่อบรรลุชัยชนะของ #b ฝ่ายแวร์ซาย#!:\n"
+  je_paris_commune_government_victory_conclusion_desc: "$concept_journal_entry$ สิ้นสุดลงด้วยชัยชนะของ #b ฝ่ายแวร์ซาย#!"
+  je_paris_commune_on_government_victory: "เมื่อ #b ฝ่ายแวร์ซาย#! ได้รับชัยชนะ:\n$EFFECT$"
+  je_paris_commune_commune_victory: "เพื่อบรรลุชัยชนะของ #b ฝ่ายคอมมูน#!:\n"
+  je_paris_commune_commune_victory_conclusion_desc: "$concept_journal_entry$ สิ้นสุดลงด้วยชัยชนะของ #b ฝ่ายคอมมูน#!"
+  je_paris_commune_on_commune_victory: "เมื่อ #b ฝ่ายคอมมูน#! ได้รับชัยชนะ:\n$EFFECT$"
 
-  je_paris_commune_drift_special_tooltip: "อัตรานี้กำหนดโดยสิ่งต่อไปนี้:\n#variable [Country.MakeScope.Var('PRC_recognition_level').GetValue]#! จากการยอมรับจากต่างชาติของ #bold ปารีสคอมมูน#!\n#variable [GetGlobalVariable('paris_commune_progress_drift').GetValue]#! จากเหตุการณ์และผลกระทบอื่นๆ"
+  je_paris_commune_progress_bar: "คอมมูนปารีส"
+  je_paris_commune_progress_bar_desc: "[SCOPE.sCountry('commune_scope').GetFlagTextIcon] #b ปารีส#!: [JournalEntry.MakeScope.Var('commune_paris_progress').GetValue|v1]"
+  je_paris_commune_progress_bar_second_desc: "[SCOPE.sCountry('france_scope').GetFlagTextIcon] #b แวร์ซาย#!: [JournalEntry.MakeScope.Var('commune_versailles_progress').GetValue|v1]"
+  paris_commune_drift_recognition: "การรับรองจากต่างชาติต่อ #bold คอมมูนปารีส#!"
+  paris_commune_drift_events: "$EVENTS_AND_OTHER_EFFECTS$"
 
   je_the_paris_commune_france_complete: "ความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ลดลงเหลือ #bold 0#! ทำให้สามารถปราบปรามการลุกฮือได้"
   je_the_paris_commune_communard_complete: "ความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ถึง #bold 100#! ทำให้การเดินทัพของ [SCOPE.sCountry('commune_scope').GetAdjective] ไปยัง #bold แวร์ซายส์#! ประสบความสำเร็จ"
@@ -1548,7 +1581,7 @@
 
   luddite_law_events.5.t: "เจ้าพวกคนโง่!"
   luddite_law_events.5.d: "ฝ่ายตรงข้ามกฎหมาย [SCOPE.sLaw('current_law_scope').GetName] ที่เสนอซึ่งมีความสัมพันธ์กับ [SCOPE.gsInterestGroup('intelligentsia_ig').GetName] ได้ทำให้ผู้คนที่พวกเขาพยายามจะมีอิทธิพลด้วยโกรธเคือง หลายคนกำลังเรียกร้องให้มีการตอบโต้อย่างรุนแรงต่อการรบกวนนี้"
-  luddite_law_events.5.f: ""เราจะก้าวหน้าไปได้อย่างไร หากประเทศของเราถูกรุมเร้าด้วยคนโง่กระหายเลือด?"\n\n"คนโง่? ใช่ ฉันเป็นคนโง่! คุณเป็นคนโง่หรือเปล่า? เราจะสร้างเมืองแล้วตั้งชื่อว่าเมืองคนโง่ เพราะถึงตอนนั้นไอ้พวกฉลาดที่ไล่เราออกจากงาน พวกมันจะตายกันหมด!""
+  luddite_law_events.5.f: ""เราจะก้าวหน้าไปได้อย่างไร หากประเทศของเราถูกรุมเร้าด้วยคนโง่กระหายเลือด?"\n\n"คนโง่? ใช่ ฉันเป็นคนโง่! คุณเป็นคนโง่หรือเปล่า? เราจะสร้างเมืองแล้วตั้งชื่อว่าเมืองคนโง่ เพราะถึงตอนนั้นไอ้พวกฉลาดที่ไล่เราออกจากงาน พวกมันจะตายกันหมด!"" #- Modified quote from A Canticle for Liebowitz
   luddite_law_events.5.a: "ถ้าพวกเขาฉลาดนัก ก็ให้เรียนรู้ที่จะอยู่โดยไม่มีเครื่องจักร"
   luddite_law_events.5.b: "บางทีเราอาจจะฟังสิ่งที่ [SCOPE.sCharacter('intelligentsia_leader').GetFullName] ต้องพูด"
 
@@ -1687,7 +1720,7 @@
 
   revolution_pulse_events.2.t: "ความหวาดกลัวแบบสุ่ม"
   revolution_pulse_events.2.d: "สืบเนื่องจากเหตุลอบวางระเบิดเมื่อไม่นานมานี้ซึ่งกระทำโดยผู้สนับสนุนหัวรุนแรงของ [SCOPE.gsInterestGroup('blatant_fedposting_ig').GetName] ใน [SCOPE.sState('blatant_fedposting_state').GetName] สำเนางานเขียนของ [SCOPE.sCharacter('fedposting_agitator').GetFullName] ได้ถูกค้นพบในการครอบครองของกลุ่มผู้รับผิดชอบการก่อการดังกล่าว"
-  revolution_pulse_events.2.f: ""...และหากชั่วโมงแห่งโศกนาฏกรรมมาถึง และเราต้องยอมจำนนต่อมัน จิตสำนึกนี้จะสนับสนุนและเสริมสร้างความแข็งแกร่งให้แก่เรา เราไม่เพียงแต่พูดว่า "ไม่" แต่จากส่วนลึกของหัวใจเรา เราประกาศตนพร้อมที่จะเสียสละทุกสิ่ง"" #- Jean Jaurès
+  revolution_pulse_events.2.f: ""...และหากชั่วโมงแห่งโศกนาฏกรรมมาถึง และเราต้องยอมจำนนต่อมัน จิตสำนึกนี้จะสนับสนุนและเสริมสร้างความแข็งแกร่งให้แก่เรา เราไม่เพียงแต่พูดว่า "ไม่" แต่จากส่วนลึกของหัวใจเรา เราประกาศตนพร้อมที่จะเสียสละทุกสิ่ง""
   revolution_pulse_events.2.a: "[SCOPE.gsInterestGroup('blatant_fedposting_ig').GetName] เป็นภัยคุกคามต่อประชาสังคม"
   revolution_pulse_events.2.b: "เผยแพร่เหตุการณ์นี้ว่า [SCOPE.sCharacter('fedposting_agitator').GetFullName] เรียกร้องให้มีการก่อการร้ายต่อผู้บริสุทธิ์"
 
@@ -1707,7 +1740,7 @@
 
   revolution_pulse_events.5.t: "การจัดการตนเอง"
   revolution_pulse_events.5.d: "บุคคลผู้ฝักใฝ่การปฏิวัติในหมู่ [SCOPE.gsInterestGroup('rural_folk_ig').GetName] ใน [SCOPE.sState('self_organization_state').GetName] ได้เริ่มจัดตั้งสภาชาวนาขึ้นเพื่อต่อต้านอำนาจของ [SCOPE.gsInterestGroup('landowners_ig').GetName] ในภูมิภาคนี้"
-  revolution_pulse_events.5.f: ""ข้าต้องการที่จะสร้างภาระให้กับมโนธรรมของผู้มั่งคั่งด้วยความทุกข์ทรมานทั้งหมดและน้ำตาที่ขมขื่นที่ซ่อนอยู่ทั้งหมด"" #- Rosa Luxemburg
+  revolution_pulse_events.5.f: ""ข้าต้องการที่จะสร้างภาระให้กับมโนธรรมของผู้มั่งคั่งด้วยความทุกข์ทรมานทั้งหมดและน้ำตาที่ขมขื่นที่ซ่อนอยู่ทั้งหมด""
   revolution_pulse_events.5.a: "[SCOPE.gsInterestGroup('rural_folk_ig').GetName] ต้องเรียนรู้ที่จะอยู่ในที่ของตนเอง"
   revolution_pulse_events.5.b: "[SCOPE.gsInterestGroup('landowners_ig').GetName] ต้องยอมอ่อนข้อเพื่อรักษาสันติภาพ"
 
@@ -1740,20 +1773,20 @@
 
   revolution_pulse_events.10.t: "การปฏิรูปใต้ปากกระบอกปืน"
   revolution_pulse_events.10.d: "ด้วยความรู้สึกปฏิวัติที่เดือดพล่านทั่วประเทศ ที่ปรึกษาของ [SCOPE.sCharacter('reforms_at_gunpoint_ruler').GetPrimaryRoleTitle] [SCOPE.sCharacter('reforms_at_gunpoint_ruler').GetFullName] ใน [SCOPE.gsInterestGroup('reforms_at_gunpoint_ig').GetName] ได้แนะนำชุดการปฏิรูปเพื่อปลอบโยนนักปฏิวัติ"
-  revolution_pulse_events.10.f: ""สถานการณ์ร้ายแรง เมืองหลวงอยู่ในสภาพอนาธิปไตย รัฐบาลเป็นอัมพาต บริการขนส่งและการจัดหาอาหารและเชื้อเพลิงหยุดชะงักอย่างสิ้นเชิง ความไม่พอใจทั่วไปกำลังเพิ่มขึ้น ... ต้องไม่มีการล่าช้า การผัดวันประกันพรุ่งใดๆ ก็เท่ากับความตาย"" #- Mikhail Rodzianko
+  revolution_pulse_events.10.f: ""สถานการณ์ร้ายแรง เมืองหลวงอยู่ในสภาพอนาธิปไตย รัฐบาลเป็นอัมพาต บริการขนส่งและการจัดหาอาหารและเชื้อเพลิงหยุดชะงักอย่างสิ้นเชิง ความไม่พอใจทั่วไปกำลังเพิ่มขึ้น ... ต้องไม่มีการล่าช้า การผัดวันประกันพรุ่งใดๆ ก็เท่ากับความตาย""
   revolution_pulse_events.10.a: "ข้อเสนอนี้จะช่วย [ROOT.GetCountry.GetNameNoFormatting] ให้รอดพ้นจากการปล้นสะดมของพวกหัวรุนแรง"
   revolution_pulse_events.10.b: "[SCOPE.gsInterestGroup('reforms_at_gunpoint_ig').GetName] จะทำหน้าที่เป็นผู้พิทักษ์ที่ยิ่งใหญ่ที่สุดของเราในการต่อต้านการปฏิวัติ"
   revolution_pulse_events.10.c: "นักปฏิวัติไม่สามารถทำให้พอใจได้ - พวกเขาต้องถูกบดขยี้"
 
   revolution_pulse_events.11.t: "ระบอบสนามเพลาะ"
   revolution_pulse_events.11.d: "สมาชิกที่ท้อแท้ของ [SCOPE.gsInterestGroup('armed_forces_ig').GetName] ได้เริ่มเขียนบทกวีและเรื่องราวเพื่อเป็นเกียรติแก่มิตรภาพที่ได้รับในสงครามล่าสุดกับ [SCOPE.sCountry('most_recent_opponent_scope').GetName] พวกเขาสนับสนุนจิตวิญญาณการต่อสู้ร่วมกันนี้ว่าเป็นทางออกสำหรับความวุ่นวายทางสังคมในปัจจุบัน"
-  revolution_pulse_events.11.f: ""การฝึกงานที่โหดร้ายและนองเลือดของสนามเพลาะจะมีความหมาย มันจะหมายถึงความกล้าหาญที่มากขึ้น ศรัทธาที่มากขึ้น ความดื้อรั้นที่มากขึ้น"" #- Benito Mussolini
+  revolution_pulse_events.11.f: ""การฝึกงานที่โหดร้ายและนองเลือดของสนามเพลาะจะมีความหมาย มันจะหมายถึงความกล้าหาญที่มากขึ้น ศรัทธาที่มากขึ้น ความดื้อรั้นที่มากขึ้น""
   revolution_pulse_events.11.a: "นี่คือจิตวิญญาณที่เราต้องการเพื่อเผชิญหน้ากับศัตรูของเรา"
   revolution_pulse_events.11.b: "ไม่มีอะไรนอกจากคำเพ้อเจ้อของคนที่บ้าคลั่งเพราะสงคราม"
 
   revolution_pulse_events.12.t: "องค์การสากลสีเหลือง"
   revolution_pulse_events.12.d: "แม้จะมีการปลุกระดมปฏิวัติของ [SCOPE.sCharacter('communist_agitator_scope').GetFullName] [SCOPE.gsInterestGroup('trade_union_ig').GetName] ก็ยังมีผู้นำบางคนที่มีความเห็นอกเห็นใจต่อนักปฏิรูปอย่างยิ่ง การช่วยให้พวกเขาควบคุม [SCOPE.gsInterestGroup('trade_union_ig').GetName] จะช่วยต่อสู้กับนักปฏิวัติได้"
-  revolution_pulse_events.12.f: ""ไม่มีชนชั้นกรรมาชีพที่พัฒนาสูงคนใดยอมรับเผด็จการ ไม่ว่าสีของมันจะเป็นชนชั้นกรรมาชีพเพียงใด ในฐานะเครื่องมือแห่งการปลดปล่อย"" #- Karl 'Renegade' Kautsky
+  revolution_pulse_events.12.f: ""ไม่มีชนชั้นกรรมาชีพที่พัฒนาสูงคนใดยอมรับเผด็จการ ไม่ว่าสีของมันจะเป็นชนชั้นกรรมาชีพเพียงใด ในฐานะเครื่องมือแห่งการปลดปล่อย""
   revolution_pulse_events.12.a: "เป็นการดีกว่าที่ศัตรูของเราจะแสวงหาการปฏิรูปมากกว่าการปฏิวัติ"
   revolution_pulse_events.12.a1: "ผู้นำ [SCOPE.gsInterestGroup('trade_union_ig').GetLeader.GetIdeology.GetName] จะมาเป็นหัวหน้า [SCOPE.gsInterestGroup('trade_union_ig').GetName]"
   revolution_pulse_events.12.b: "นักสังคมนิยมก็คือนักสังคมนิยม ไม่ว่าพวกเขาจะพยายามทำตัวเป็นมิตรแค่ไหนก็ตาม"
@@ -1779,7 +1812,7 @@
 
   revolution_pulse_events.16.t: "นวัตกรรมและความภักดี"
   revolution_pulse_events.16.d: "ในบรรดาฝ่ายตรงข้ามของนักปฏิวัติ กระแสความคิดที่แตกต่างกันได้ปรากฏขึ้นเกี่ยวกับอนาคตของขบวนการของพวกเขา องค์ประกอบหัวรุนแรงของ [SCOPE.gsInterestGroup('reactionary_agitator_ig').GetName] ได้เริ่มเรียกร้องให้มีการจัดตั้งรัฐบาลชาตินิยมเผด็จการใหม่เพื่อป้องกันภัยคุกคามจากคอมมิวนิสต์"
-  revolution_pulse_events.16.f: ""ในสองสัปดาห์ มวลชนที่เหมือนแกะของประเทศใดๆ ก็ตามสามารถถูกปลุกปั่นโดยหนังสือพิมพ์จนถึงขั้นโกรธแค้นอย่างตื่นเต้น จนผู้คนพร้อมที่จะสวมเครื่องแบบและฆ่าและถูกฆ่า เพื่อเห็นแก่จุดประสงค์อันสกปรกของกลุ่มผู้มีส่วนได้ส่วนเสียเพียงไม่กี่คน"" #- Albert Einstein
+  revolution_pulse_events.16.f: ""ในสองสัปดาห์ มวลชนที่เหมือนแกะของประเทศใดๆ ก็ตามสามารถถูกปลุกปั่นโดยหนังสือพิมพ์จนถึงขั้นโกรธแค้นอย่างตื่นเต้น จนผู้คนพร้อมที่จะสวมเครื่องแบบและฆ่าและถูกฆ่า เพื่อเห็นแก่จุดประสงค์อันสกปรกของกลุ่มผู้มีส่วนได้ส่วนเสียเพียงไม่กี่คน""
   revolution_pulse_events.16.a: "ผู้พิทักษ์ของชาติต้องมีรูปแบบที่ใหม่กว่า"
   revolution_pulse_events.16.b: "ความคิดเหล่านี้เป็นเพียงความผิดปกติแบบสมัยใหม่อีกอย่างหนึ่ง"
 
@@ -1791,7 +1824,7 @@
 
   revolution_pulse_events.18.t: "อาวุธของศัตรู"
   revolution_pulse_events.18.d: "ในขณะที่ขบวนการชาตินิยมของ [SCOPE.sCharacter('fascist_agitator').GetFullName] ได้รับความนิยมมากขึ้น อดีตนักสังคมนิยมที่ท้อแท้กับแนวโน้ม "ต่อต้านชาติ" ของ [SCOPE.gsInterestGroup('internationalist_ig').GetName] ได้เริ่มแปรพักตร์ไปอยู่กับฝ่ายชาตินิยม ค่านิยมของฟาสซิสต์ได้แข็งแกร่งขึ้นในหมู่ผู้ต่อต้านการปฏิวัติใน [ROOT.GetCountry.GetName]"
-  revolution_pulse_events.18.f: ""สิทธิของรัฐในฐานะที่แสดงออกถึงแก่นแท้ของปัจเจกบุคคล และหากเสรีภาพจะเป็นคุณลักษณะของมนุษย์ที่มีชีวิต ไม่ใช่ของหุ่นจำลองนามธรรมที่คิดค้นโดยลัทธิเสรีนิยมปัจเจกนิยมแล้ว ฟาสซิสต์ก็ยืนหยัดเพื่อเสรีภาพ และเพื่อเสรีภาพเพียงหนึ่งเดียวที่ควรค่าแก่การมี นั่นคือเสรีภาพของรัฐและของปัจเจกบุคคลภายในรัฐ แนวคิดฟาสซิสต์เกี่ยวกับรัฐนั้นครอบคลุมทุกสิ่งทุกอย่าง นอกเหนือจากนั้นไม่มีคุณค่าของมนุษย์หรือจิตวิญญาณใดๆ ที่สามารถดำรงอยู่ได้ นับประสาอะไรกับการมีคุณค่า"" #- Benito Mussolini
+  revolution_pulse_events.18.f: ""สิทธิของรัฐในฐานะที่แสดงออกถึงแก่นแท้ของปัจเจกบุคคล และหากเสรีภาพจะเป็นคุณลักษณะของมนุษย์ที่มีชีวิต ไม่ใช่ของหุ่นจำลองนามธรรมที่คิดค้นโดยลัทธิเสรีนิยมปัจเจกนิยมแล้ว ฟาสซิสต์ก็ยืนหยัดเพื่อเสรีภาพ และเพื่อเสรีภาพเพียงหนึ่งเดียวที่ควรค่าแก่การมี นั่นคือเสรีภาพของรัฐและของปัจเจกบุคคลภายในรัฐ แนวคิดฟาสซิสต์เกี่ยวกับรัฐนั้นครอบคลุมทุกสิ่งทุกอย่าง นอกเหนือจากนั้นไม่มีคุณค่าของมนุษย์หรือจิตวิญญาณใดๆ ที่สามารถดำรงอยู่ได้ นับประสาอะไรกับการมีคุณค่า""
   revolution_pulse_events.18.a: "ฟาสซิสต์สามารถควบคุมได้ แต่สังคมนิยมควบคุมไม่ได้"
   revolution_pulse_events.18.b: "ฟาสซิสต์คืออนาคตของ [ROOT.GetCountry.GetName]"
 
@@ -1836,7 +1869,7 @@
 
   revolution_pulse_events.25.t: "หายไปในพริบตา"
   revolution_pulse_events.25.d: "ขณะที่ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetFullName] กำลังทรงรถม้าอยู่ระหว่าง [SCOPE.sState('capital_scope').GetCityHubName] กับที่ดินชนบทแห่งหนึ่งของ [ROOT.GetCountry.GetRuler.GetHerHis] นักปฏิวัติได้พุ่งตัวเข้าไปใต้รถม้าพร้อมระเบิดมือที่ทำงานอยู่ สังหารทั้ง [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] และตัวเขาเอง"
-  revolution_pulse_events.25.f: "จากนั้น ราวกับอยู่ในความฝัน ในสายหมอก ดูเหมือนว่าชายหนุ่มคนหนึ่ง รูปร่างเล็ก กำลังรีบลงจากทางเท้าไปยังถนนไปยังรถม้าของพระองค์ และพุ่งตัวเข้าหามัน หลังจากนั้นก็เกิดเสียงระเบิดดังสนั่น ทันทีที่เสียงดังขึ้น พระองค์ เจ้าหน้าที่ที่ล้อมรอบพระองค์ และผู้สังเกตการณ์บนทางเท้าใกล้เคียง - พวกเขาทั้งหมดก็ล้มลง และกลุ่มควันสีขาวก็บดบังพวกเขาทั้งหมด" #- Edited testimony of Vasily Gorokhov
+  revolution_pulse_events.25.f: "จากนั้น ราวกับอยู่ในความฝัน ในสายหมอก ดูเหมือนว่าชายหนุ่มคนหนึ่ง รูปร่างเล็ก กำลังรีบลงจากทางเท้าไปยังถนนไปยังรถม้าของพระองค์ และพุ่งตัวเข้าหามัน หลังจากนั้นก็เกิดเสียงระเบิดดังสนั่น ทันทีที่เสียงดังขึ้น พระองค์ เจ้าหน้าที่ที่ล้อมรอบพระองค์ และผู้สังเกตการณ์บนทางเท้าใกล้เคียง - พวกเขาทั้งหมดก็ล้มลง และกลุ่มควันสีขาวก็บดบังพวกเขาทั้งหมด"
   revolution_pulse_events.25.a: "โปรยเถ้ากระดูกของฆาตกรลงในแม่น้ำ และไว้ทุกข์ให้ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] อันเป็นที่รักของเรา"
   revolution_pulse_events.25.b: "[SCOPE.sCharacter('heir_scope').GetFullName] จะล้างแค้นให้ฆาตกรของ [SCOPE.sCharacter('heir_scope').GetHerHis] [SCOPE.GetRootScope.GetCountry.GetCustom('mother_father')]"
   custom_father: "พระบิดา"
@@ -2056,14 +2089,14 @@
   je_government_petition_status: "[SCOPE.gsInterestGroup('government_petition_ig').GetName] กำลังยื่นคำร้องให้มีการผ่านกฎหมาย [SCOPE.sLaw('government_petition_law').GetName]"
   je_government_petition_reason: "ในฐานะองค์ประกอบที่ภักดีของรัฐบาลของ [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [SCOPE.gsInterestGroup('government_petition_ig').GetName] กำลังยื่นคำร้องให้มีการผ่านกฎหมาย [SCOPE.sLaw('government_petition_law').GetName]\n\nหากกฎหมาย [SCOPE.sLaw('government_petition_law').GetName] ผ่านความเห็นชอบได้สำเร็จ [SCOPE.gsInterestGroup('government_petition_ig').GetName] จะพึงพอใจอย่างยิ่ง แต่หากคำร้องนี้ถูกเพิกเฉย ประเทศจะต้องเผชิญกับบทลงโทษ ซึ่งอาจถึงขั้นที่ [SCOPE.gsInterestGroup('government_petition_ig').GetName] จะลาออกจากรัฐบาล"
   modifier_failed_to_meet_petition: "คำร้องที่ล้มเหลว"
+  modifier_successfully_met_petition: "ฎีกาประสบความสำเร็จ"
   modifier_successfully_met_petition_legitimacy: "ธรรมาภิบาลที่ตอบสนอง"
   modifier_expelled_from_government_petition: "ถูกขับออกจากรัฐบาล"
   modifier_failed_to_meet_petition_legitimacy: "ธรรมาภิบาลที่ไม่ตอบสนอง"
   modifier_refused_petition_legitimacy: "ธรรมาภิบาลที่ไม่ยุติธรรม"
 
-  notification_government_petition_start_name: "[SCOPE.gsInterestGroup('government_petition_ig').GetName] ยื่นคำร้องต่อรัฐบาล"
+  notification_government_petition_start_name: "[SCOPE.gsInterestGroup('government_petition_ig').GetName] ยื่นฎีกาต่อรัฐบาล"
   notification_government_petition_start_desc: "[SCOPE.gsInterestGroup('government_petition_ig').GetName] ได้ยื่นคำร้องต่อรัฐบาลให้ผ่านกฎหมาย [SCOPE.sLaw('government_petition_law').GetName]"
-  notification_government_petition_start_tooltip: "#header $notification_government_petition_start_name$#!\n$TOOLTIP_DELIMITER$\n$notification_government_petition_start_desc$"
   government_petition_tt: "[SCOPE.gsInterestGroup('government_petition_ig').GetName] จะคาดหวังให้รัฐบาลผ่านกฎหมาย [SCOPE.sLaw('government_petition_law').GetName] ภายในห้าปีข้างหน้า"
   government_petition_2_tt: "[SCOPE.gsInterestGroup('government_petition_ig').GetName] จะคาดหวังให้รัฐบาลผ่านกฎหมาย [SCOPE.sLaw('government_petition_law_2').GetName] ภายในห้าปีข้างหน้า"
 
@@ -2096,7 +2129,7 @@
   already_asked_for_extension_tt: "ยังไม่ได้ขอขยายเวลา"
 
   modifier_active_government_petition: "กฎหมายหลักที่เป็นเอกลักษณ์"
-  government_petition_active_warning_tt: "@warning! ในขณะที่ [concept_journal_entry] นี้ยังดำเนินอยู่ เราจะไม่สามารถ [Concept('concept_government_reform','$concept_government_reform_short$')] [concept_government] ของเราได้"
+  government_petition_active_warning_tt: "@warning! ในขณะที่ [concept_journal_entry] นี้ยังดำเนินอยู่ เราจะไม่สามารถ [Concept('concept_government_reform','$concept_government_reform_short|q$')] [concept_government] ของเราได้"
 
   political_operator_trait_tt: "ผู้มีประสิทธิภาพเสมอ"
   charismatic_trait_tt: "ผู้มีเสน่ห์"
@@ -2150,7 +2183,7 @@
 
   french_pretenders_pulse.13.t: "[SCOPE.sCharacter('partisan_character').GetFullName] รับรองอุดมการณ์ [SCOPE.sCharacter('partisan_character').GetIdeology.GetName]"
   french_pretenders_pulse.13.d: "[SCOPE.sCharacter('partisan_character').GetFullName] ได้ให้คำมั่นสัญญาว่าจะสนับสนุน [SCOPE.sCharacter('partisan_character').GetInterestGroup.GetName] อย่างเต็มที่ต่ออุดมการณ์ [SCOPE.sCharacter('partisan_character').GetIdeology.GetName] แม้จะมีความทะเยอทะยาน แต่คำแถลงของ [SCOPE.sCharacter('partisan_character').GetHerHis] ก็ได้ก่อให้เกิดความขัดแย้งทั้งภายในและภายนอก [SCOPE.sCharacter('partisan_character').GetInterestGroup.GetNameNoFormatting]"
-  french_pretenders_pulse.13.f: "#bold [SCOPE.sCharacter('partisan_character').GetFullNameNoFormatting]: "หัวใจของข้าเพื่อราชวงศ์ [SCOPE.sCharacter('partisan_character').GetCustom('french_dynasty_name')]!"#!\n\nวันอันเป็นมงคลมาถึงสำหรับราชวงศ์ [SCOPE.sCharacter('partisan_character').GetCustom('french_dynasty_name')] นักราชวงศ์นิยมผู้มีผลงานมากมายและนักวิจารณ์ฝีปากกล้าของ [SCOPE.sCharacter('partisan_character').GetInterestGroup.GetNameNoFormatting] [SCOPE.sCharacter('partisan_character').GetFullNameNoFormatting] ได้แสดงการสนับสนุนการขึ้นครองราชบัลลังก์ของชาร์เลอมาญของราชวงศ์ ประชาชนใน [SCOPE.sState('capital_scope').GetCityHubName] รีบตะโกนทั้งสนับสนุนและใส่ร้ายป้ายสีต่อการประกาศของ [SCOPE.sCharacter('partisan_character').GetLastNameNoFormatting] ในเช้าวันนี้ (ต่อหน้า 2)"
+  french_pretenders_pulse.13.f: "#bold [SCOPE.sCharacter('partisan_character').GetFullNameNoFormatting]: "หัวใจของข้าเพื่อราชวงศ์ [SCOPE.sCharacter('partisan_character').GetCustom('french_dynasty_name')]!"#!\n\n An auspicious day arrives for House [SCOPE.sCharacter('partisan_character').GetCustom('french_dynasty_name')]. Prolific Royalist and outspoken pundit for the [SCOPE.sCharacter('partisan_character').GetInterestGroup.GetNameNoFormatting], [SCOPE.sCharacter('partisan_character').GetFullNameNoFormatting] voices support for the house's ascent to Charlemagne's throne. The people of [SCOPE.sState('capital_scope').GetCityHubName] were quick to shout both support and slander for [SCOPE.sCharacter('partisan_character').GetLastNameNoFormatting]'s announcement this morning. (cont'd pg. 2)"
   french_pretenders_pulse.13.a: "[SCOPE.sCharacter('partisan_character').GetSheHe|U] ควรจะรักษามารยาทให้ดีที่สุด"
   french_pretenders_pulse.13.b: "ชื่อเสียงจะมีประโยชน์อะไร หากไม่สามารถใช้มันได้?"
 
@@ -2208,225 +2241,176 @@
   pretenders_7_fourth_way_tt: "เราจะทิ้งราชวงศ์เก่าไว้เบื้องหลัง และมอบราชบัลลังก์แห่ง [SCOPE.sCountry('reflexive_reference_france').GetName] ให้กับ [SCOPE.sCharacter('prospective_monarch_scope').GetPrimaryRoleTitle] [SCOPE.sCharacter('prospective_monarch_scope').GetFullName]"
 
   # Paris Commune rework
-  notification_paris_commune_automation_pulse_1_a_name: "คอมมูนาร์ดปิดโบสถ์ในปารีส"
+  notification_paris_commune_automation_pulse_1_a_name: "สมาชิกคอมมูนสั่งปิดโบสถ์ในกรุงปารีส"
   notification_paris_commune_automation_pulse_1_a_desc: "[SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้ยึดและบังคับปิดโบสถ์จำนวนมาก กระตุ้นให้เกิดความรู้สึกแบบ [SCOPE.sReligion('atheist_scope').GetName] เพิ่มขึ้นทั่วปารีส\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold เพิ่มขึ้น#! #variable 10#!."
-  notification_paris_commune_automation_pulse_1_a_tooltip: "#header $notification_paris_commune_automation_pulse_1_a_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_1_a_desc$"
 
-  notification_paris_commune_automation_pulse_1_b_name: "คอมมูนาร์ดปล้นโบสถ์ในปารีส"
+  notification_paris_commune_automation_pulse_1_b_name: "สมาชิกคอมมูนปล้นสะดมโบสถ์ในกรุงปารีส"
   notification_paris_commune_automation_pulse_1_b_desc: "[SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้ยึดและชำระบัญชีโบราณวัตถุของโบสถ์ปารีสจำนวนมาก ทำให้ได้รับทรัพยากรเพิ่มขึ้นในระยะสั้น\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold เพิ่มขึ้น#! #variable 10#!."
-  notification_paris_commune_automation_pulse_1_b_tooltip: "#header $notification_paris_commune_automation_pulse_1_b_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_1_b_desc$"
 
-  notification_paris_commune_automation_pulse_1_c_name: "คอมมูนาร์ดมอบโบสถ์ให้ [SCOPE.gsInterestGroup('seize_church_ig').GetName]"
+  notification_paris_commune_automation_pulse_1_c_name: "สมาชิกคอมมูนส่งมอบโบสถ์ให้แก่ [SCOPE.gsInterestGroup('seize_church_ig').GetName]"
   notification_paris_commune_automation_pulse_1_c_desc: "[SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้มอบโบสถ์ปารีสเดิมหลายแห่งให้แก่ [SCOPE.gsInterestGroup('seize_church_ig').GetName] เพื่อจัดการประชุมทางการเมือง\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold เพิ่มขึ้น#! #variable 5#!."
-  notification_paris_commune_automation_pulse_1_c_tooltip: "#header $notification_paris_commune_automation_pulse_1_c_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_1_c_desc$"
 
-  notification_paris_commune_automation_pulse_2_a_name: "คอมมูนาร์ดประหารชีวิต [SCOPE.sCharacter('executed_general_scope').GetRankName] [SCOPE.sCharacter('executed_general_scope').GetFullName]"
+  notification_paris_commune_automation_pulse_2_a_name: "สมาชิกคอมมูนประหารชีวิต [SCOPE.sCharacter('executed_general_scope').GetRankName] [SCOPE.sCharacter('executed_general_scope').GetFullName]"
   notification_paris_commune_automation_pulse_2_a_desc: "ทหารพิทักษ์ชาติ [SCOPE.sCountry('paris_commune_nation_scope').GetAdjective] ได้จับกุมและประหารชีวิต [SCOPE.sCharacter('executed_general_scope').GetRankName] [SCOPE.sCharacter('executed_general_scope').GetFullName] นอกกรุงปารีสด้วยการยิงเป้า\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold เพิ่มขึ้น#! #variable 10#!."
-  notification_paris_commune_automation_pulse_2_a_tooltip: "#header $notification_paris_commune_automation_pulse_2_a_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_2_a_desc$"
 
-  notification_paris_commune_automation_pulse_2_b_name: "คอมมูนาร์ดจำคุก [SCOPE.sCharacter('executed_general_scope').GetRankName] [SCOPE.sCharacter('executed_general_scope').GetFullName]"
+  notification_paris_commune_automation_pulse_2_b_name: "สมาชิกคอมมูนคุมขัง [SCOPE.sCharacter('executed_general_scope').GetRankName] [SCOPE.sCharacter('executed_general_scope').GetFullName]"
   notification_paris_commune_automation_pulse_2_b_desc: "ทหารพิทักษ์ชาติ [SCOPE.sCountry('paris_commune_nation_scope').GetAdjective] ได้จับกุม [SCOPE.sCharacter('executed_general_scope').GetRankName] [SCOPE.sCharacter('executed_general_scope').GetFullName] นอกกรุงปารีส เขาถูกย้ายไปยังเรือนจำภายในเมือง\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold เพิ่มขึ้น#! #variable 5#!."
-  notification_paris_commune_automation_pulse_2_b_tooltip: "#header $notification_paris_commune_automation_pulse_2_b_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_2_b_desc$"
 
-  notification_paris_commune_automation_pulse_2_c_name: "คอมมูนาร์ดประหารชีวิต [SCOPE.sCharacter('executed_general_scope').GetRankName] [SCOPE.sCharacter('executed_general_scope').GetFullName]"
+  notification_paris_commune_automation_pulse_2_c_name: "สมาชิกคอมมูนประหารชีวิต [SCOPE.sCharacter('executed_general_scope').GetRankName] [SCOPE.sCharacter('executed_general_scope').GetFullName]"
   notification_paris_commune_automation_pulse_2_c_desc: "[SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้ยกย่องหน่วยทหารพิทักษ์ชาติที่จับกุมและประหารชีวิต [SCOPE.sCharacter('executed_general_scope').GetRankName] [SCOPE.sCharacter('executed_general_scope').GetFullName] นอกกรุงปารีสด้วยการยิงเป้าอย่างเป็นทางการ\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold ลดลง#! #variable 5#!."
-  notification_paris_commune_automation_pulse_2_c_tooltip: "#header $notification_paris_commune_automation_pulse_2_c_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_2_c_desc$"
 
-  notification_paris_commune_automation_pulse_3_a_name: "คอมมูนาร์ดมอบแผนการป้องกันเมือง"
+  notification_paris_commune_automation_pulse_3_a_name: "สมาชิกคอมมูนกระจายอำนาจแผนการสร้างป้อมปราการ"
   notification_paris_commune_automation_pulse_3_a_desc: "[SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้มอบการควบคุมการป้องกันปารีสให้กับคนในท้องถิ่นของแต่ละย่าน วิธีการประชานิยมนี้ได้เสริมสร้างขวัญกำลังใจของผู้พิทักษ์\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold เพิ่มขึ้น#! #variable 10#!."
-  notification_paris_commune_automation_pulse_3_a_tooltip: "#header $notification_paris_commune_automation_pulse_3_a_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_3_a_desc$"
 
-  notification_paris_commune_automation_pulse_3_b_name: "คอมมูนาร์ดรวมศูนย์การป้องกันปารีส"
+  notification_paris_commune_automation_pulse_3_b_name: "สมาชิกคอมมูนรวมศูนย์การป้องกันกรุงปารีส"
   notification_paris_commune_automation_pulse_3_b_desc: "[SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้รวมศูนย์การป้องกันปารีสภายใต้คณะกรรมการกลาง โดยจัดตั้ง [GetLawType('law_professional_army').GetName] ขึ้นจากกองกำลังพิทักษ์ชาติโดยต้องเสียทรัพยากรที่ถูกนำไปใช้ใหม่และทำให้กลุ่มประชานิยมแปลกแยก\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold ลดลง#! #variable 10#!."
-  notification_paris_commune_automation_pulse_3_b_tooltip: "#header $notification_paris_commune_automation_pulse_3_b_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_3_b_desc$"
 
-  notification_paris_commune_automation_pulse_3_c_name: "คอมมูนาร์ดสร้างป้อมปราการชานเมืองปารีส"
+  notification_paris_commune_automation_pulse_3_c_name: "สมาชิกคอมมูนเสริมป้อมปราการชานกรุงปารีส"
   notification_paris_commune_automation_pulse_3_c_desc: "[SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้สร้างวงแหวนป้องกันที่ดูแลโดยกองกำลังพิทักษ์ชาติรอบนอกกรุงปารีส เสริมสร้างตำแหน่งของพวกเขาอย่างแข็งแกร่งโดยต้องแลกกับการสนับสนุนของคนในท้องถิ่น\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold เพิ่มขึ้น#! #variable 5#!."
-  notification_paris_commune_automation_pulse_3_c_tooltip: "#header $notification_paris_commune_automation_pulse_3_c_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_3_c_desc$"
 
-  notification_paris_commune_automation_pulse_4_a_name: "คอมมูนาร์ดทำการลอบวางเพลิง"
+  notification_paris_commune_automation_pulse_4_a_name: "สมาชิกคอมมูนก่อเหตุวางเพลิง"
   notification_paris_commune_automation_pulse_4_a_desc: "ผู้สนับสนุน [SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้ทำการลอบวางเพลิงหลายครั้งบริเวณชายขอบกรุงปารีส โดยเผาอาคารที่อาจใช้เป็นตำแหน่งที่ได้เปรียบในการรบ\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold เพิ่มขึ้น#! #variable 10#!."
-  notification_paris_commune_automation_pulse_4_a_tooltip: "#header $notification_paris_commune_automation_pulse_4_a_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_4_a_desc$"
 
-  notification_paris_commune_automation_pulse_4_b_name: "คอมมูนาร์ดทำการลอบวางเพลิงครั้งใหญ่"
+  notification_paris_commune_automation_pulse_4_b_name: "สมาชิกคอมมูนก่อเหตุวางเพลิงครั้งใหญ่"
   notification_paris_commune_automation_pulse_4_b_desc: "ผู้สนับสนุน [SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้ทำการลอบวางเพลิงหลายครั้งในกรุงปารีส โดยมุ่งเป้าไปที่อาคารที่เกี่ยวข้องกับคริสตจักรและสถาบันอนุรักษนิยม ไฟลุกโชนไปทั่วท้องถนน\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold ลดลง#! #variable 10#!."
-  notification_paris_commune_automation_pulse_4_b_tooltip: "#header $notification_paris_commune_automation_pulse_4_b_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_4_b_desc$"
 
-  notification_paris_commune_automation_pulse_4_c_name: "สตรีคอมมูนาร์ดทำการลอบวางเพลิง"
+  notification_paris_commune_automation_pulse_4_c_name: "สตรีฝ่ายคอมมูนก่อเหตุวางเพลิง"
   notification_paris_commune_automation_pulse_4_c_desc: "ผู้สนับสนุนหญิงของ [SCOPE.sCountry('paris_commune_nation_scope').GetName] ถูกกล่าวหาว่าทำการลอบวางเพลิงหลายครั้งบริเวณชายขอบกรุงปารีส โดยมุ่งเป้าไปที่อาคารที่เกี่ยวข้องกับคริสตจักร กองทัพ และสถาบันอนุรักษนิยมอื่นๆ\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold ลดลง#! #variable 5#!."
-  notification_paris_commune_automation_pulse_4_c_tooltip: "#header $notification_paris_commune_automation_pulse_4_c_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_4_c_desc$"
 
-  notification_paris_commune_automation_pulse_5_a_name: "รัฐบาลแวร์ซายส์สั่งใช้กำลังถึงชีวิต"
+  notification_paris_commune_automation_pulse_5_a_name: "ฝ่ายแวร์ซายสั่งใช้กำลังถึงแก่ชีวิต"
   notification_paris_commune_automation_pulse_5_a_desc: "รัฐบาลแวร์ซายส์ได้อนุมัติให้มีการพิจารณาคดี การตัดสินโทษ และการประหารชีวิตคอมมูนาร์ดที่ถูกจับกุมโดยศาลทหาร กลุ่มติดอาวุธและนักสังคมนิยมภายใน [SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้รับการกระตุ้นจากกฤษฎีกาเหล่านี้\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold ลดลง#! #variable 5#!."
-  notification_paris_commune_automation_pulse_5_a_tooltip: "#header $notification_paris_commune_automation_pulse_5_a_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_5_a_desc$"
 
-  notification_paris_commune_automation_pulse_5_b_name: "รัฐบาลแวร์ซายส์สั่งประหารชีวิตนักโทษ"
+  notification_paris_commune_automation_pulse_5_b_name: "ฝ่ายแวร์ซายสั่งประหารชีวิตนักโทษ"
   notification_paris_commune_automation_pulse_5_b_desc: "รัฐบาลแวร์ซายส์ได้อนุมัติให้มีการพิจารณาคดี การตัดสินโทษ และการประหารชีวิตคอมมูนาร์ดที่ถูกจับกุมโดยศาลทหาร นำไปสู่การประหารชีวิตผู้ต้องสงสัยว่าเห็นใจคอมมูนเป็นจำนวนมาก กลุ่มติดอาวุธและนักสังคมนิยมภายใน [SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้รับการกระตุ้นอย่างมากจากความโหดร้ายเหล่านี้\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold ลดลง#! #variable 10#!."
-  notification_paris_commune_automation_pulse_5_b_tooltip: "#header $notification_paris_commune_automation_pulse_5_b_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_5_b_desc$"
 
-  notification_paris_commune_automation_pulse_5_c_name: "รัฐบาลแวร์ซายส์ทำการจับกุม"
+  notification_paris_commune_automation_pulse_5_c_name: "ฝ่ายแวร์ซายดำเนินการจับกุม"
   notification_paris_commune_automation_pulse_5_c_desc: "รัฐบาลแวร์ซายส์ได้เริ่มการพิจารณาคดีและตัดสินโทษผู้ต้องสงสัยว่าเป็นคอมมูนาร์ด โดยสัญญาว่าจะจำคุกเป็นเวลานานแต่ไม่ใช้โทษประหารชีวิต คำทำนายที่นองเลือดของกลุ่มติดอาวุธและนักสังคมนิยมภายใน [SCOPE.sCountry('paris_commune_nation_scope').GetName] ยังไม่เป็นจริงในขณะนี้\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold เพิ่มขึ้น#! #variable 5#!."
-  notification_paris_commune_automation_pulse_5_c_tooltip: "#header $notification_paris_commune_automation_pulse_5_c_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_5_c_desc$"
 
-  notification_paris_commune_automation_pulse_6_a_name: "คอมมูนาร์ดจับกุมนักบวชปารีส"
+  notification_paris_commune_automation_pulse_6_a_name: "สมาชิกคอมมูนกักขังนักบวชในกรุงปารีส"
   notification_paris_commune_automation_pulse_6_a_desc: "[SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้จับกุมนักบวชของคริสตจักรคาทอลิกภายในเขตเมืองปารีส และจับเป็นตัวประกัน ความรู้สึกต่อต้านศาสนากำลังแพร่กระจายไปทั่วเมือง\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold เพิ่มขึ้น#! #variable 5#!."
-  notification_paris_commune_automation_pulse_6_a_tooltip: "#header $notification_paris_commune_automation_pulse_6_a_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_6_a_desc$"
 
-  notification_paris_commune_automation_pulse_6_b_name: "คอมมูนาร์ดเนรเทศนักบวชปารีส"
+  notification_paris_commune_automation_pulse_6_b_name: "สมาชิกคอมมูนเนรเทศนักบวชในกรุงปารีส"
   notification_paris_commune_automation_pulse_6_b_desc: "[SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้ควบคุมตัวนักบวชของคริสตจักรคาทอลิกในกรุงปารีส และอนุญาตให้พวกเขาออกจากเมืองพร้อมกระเป๋าหนึ่งใบ ผู้ลี้ภัยที่เกี่ยวข้องกับคริสตจักรได้หลั่งไหลเข้าสู่ถนนบริเวณรอบนอกของคอมมูน\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold ลดลง#! #variable 5#!."
-  notification_paris_commune_automation_pulse_6_b_tooltip: "#header $notification_paris_commune_automation_pulse_6_b_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_6_b_desc$"
 
-  notification_paris_commune_automation_pulse_6_c_name: "คอมมูนาร์ดประหารชีวิตนักบวชปารีส"
+  notification_paris_commune_automation_pulse_6_c_name: "สมาชิกคอมมูนประหารชีวิตนักบวชในกรุงปารีส"
   notification_paris_commune_automation_pulse_6_c_desc: "[SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้ดำเนินการประหารชีวิตนักบวชคาทอลิกจำนวนมากภายในเขตเมืองปารีส นโยบายต่อต้านศาสนาที่รุนแรงเหล่านี้ได้นำไปสู่การกระตุ้นกลุ่มคอมมูนาร์ดหัวรุนแรงที่สนับสนุน [GetLawType('law_state_atheism').GetName]\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold เพิ่มขึ้น#! #variable 10#!."
-  notification_paris_commune_automation_pulse_6_c_tooltip: "#header $notification_paris_commune_automation_pulse_6_c_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_6_c_desc$"
 
-  notification_paris_commune_automation_pulse_7_a_name: "รัฐบาลแวร์ซายส์จับกุมกองกำลังพิทักษ์ชาติ"
+  notification_paris_commune_automation_pulse_7_a_name: "ฝ่ายแวร์ซายจับกุมกองกำลังพิทักษ์ชาติ"
   notification_paris_commune_automation_pulse_7_a_desc: "รัฐบาลแวร์ซายส์ได้จับกุมกองกำลังพิทักษ์ชาติที่ภักดีต่อ [SCOPE.sCountry('paris_commune_nation_scope').GetName] บริเวณชานเมืองปารีส ผู้ถูกจับกุมได้ถูกนำตัวขึ้นศาลและจำคุก รอการพิจารณาคดีจากศาลทหาร\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold ลดลง#! #variable 5#!."
-  notification_paris_commune_automation_pulse_7_a_tooltip: "#header $notification_paris_commune_automation_pulse_7_a_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_7_a_desc$"
 
-  notification_paris_commune_automation_pulse_7_b_name: "รัฐบาลแวร์ซายส์ประหารชีวิตกองกำลังพิทักษ์ชาติที่ถูกจับกุม"
+  notification_paris_commune_automation_pulse_7_b_name: "ฝ่ายแวร์ซายประหารชีวิตกองกำลังพิทักษ์ชาติที่ถูกจับกุม"
   notification_paris_commune_automation_pulse_7_b_desc: "รัฐบาลแวร์ซายส์ได้จับกุมและประหารชีวิตกองกำลังพิทักษ์ชาติที่ภักดีต่อ [SCOPE.sCountry('paris_commune_nation_scope').GetName] การสังหารหมู่นักโทษได้จุดประกายความโกรธแค้นและกระตุ้นการสนับสนุนกลุ่มติดอาวุธที่สุดของคอมมูน\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold เพิ่มขึ้น#! #variable 10#!."
-  notification_paris_commune_automation_pulse_7_b_tooltip: "#header $notification_paris_commune_automation_pulse_7_b_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_7_b_desc$"
 
-  notification_paris_commune_automation_pulse_8_a1_name: "รัฐบาลแวร์ซายส์ยึดคลังปืนใหญ่"
+  notification_paris_commune_automation_pulse_8_a1_name: "ฝ่ายแวร์ซายยึดคลังปืนใหญ่"
   notification_paris_commune_automation_pulse_8_a1_desc: "ขณะถอนกำลังออกจากปารีส ทหารที่ภักดีต่อรัฐบาลแวร์ซายส์ได้ยึดหรือทำลายคลังปืนใหญ่ของ [SCOPE.sCountry('paris_commune_nation_scope').GetName] เป็นจำนวนมาก\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold ลดลง#! #variable 5#!."
-  notification_paris_commune_automation_pulse_8_a1_tooltip: "#header $notification_paris_commune_automation_pulse_8_a1_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_8_a1_desc$"
 
-  notification_paris_commune_automation_pulse_8_a2_name: "รัฐบาลแวร์ซายส์ล้มเหลวในการยึดคลังปืนใหญ่"
+  notification_paris_commune_automation_pulse_8_a2_name: "ฝ่ายแวร์ซายล้มเหลวในการยึดคลังปืนใหญ่"
   notification_paris_commune_automation_pulse_8_a2_desc: "ขณะถอนกำลังออกจากปารีส ทหารที่ภักดีต่อรัฐบาลแวร์ซายส์ได้พยายามยึดคลังปืนใหญ่ของ [SCOPE.sCountry('paris_commune_nation_scope').GetName] การบุกค้นถูกกองกำลังพิทักษ์ชาติขับไล่ ทำให้เกิดการแปรพักตร์ไปอยู่กับกองกำลังของคอมมูน\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold เพิ่มขึ้น#! #variable 10#!."
-  notification_paris_commune_automation_pulse_8_a2_tooltip: "#header $notification_paris_commune_automation_pulse_8_a2_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_8_a2_desc$"
 
-	notification_paris_commune_event_8_a1_name: "การยึดคลังปืนใหญ่สำเร็จ"
+	notification_paris_commune_event_8_a1_name: "การยึดคลังปืนใหญ่ประสบความสำเร็จ"
 	notification_paris_commune_event_8_a1_desc: "ขณะถอนกำลังออกจากปารีส ทหารที่ภักดีต่อรัฐบาลของเราได้ยึดหรือทำลายคลังปืนใหญ่ของ [SCOPE.sCountry('paris_commune_nation_scope').GetName] เป็นจำนวนมาก"
 	notification_paris_commune_event_8_a1_tooltip: "#header $notification_paris_commune_event_8_a1_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_event_8_a1_desc$"
 
-	notification_paris_commune_event_8_a2_name: "การบุกค้นคลังปืนใหญ่ล้มเหลว"
+	notification_paris_commune_event_8_a2_name: "การบุกยึดคลังปืนใหญ่ล้มเหลว"
 	notification_paris_commune_event_8_a2_desc: "ขณะถอนกำลังออกจากปารีส ทหารที่ภักดีต่อรัฐบาลของเราได้พยายามยึดคลังปืนใหญ่ของ [SCOPE.sCountry('paris_commune_nation_scope').GetName] การบุกค้นถูกกองกำลังพิทักษ์ชาติขับไล่ ทำให้เกิดการแปรพักตร์ไปอยู่กับกองกำลังของศัตรู"
 	notification_paris_commune_event_8_a2_tooltip: "#header $notification_paris_commune_event_8_a2_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_event_8_a2_desc$"
 
-  notification_paris_commune_automation_pulse_8_b_name: "รัฐบาลแวร์ซายส์ถอนกำลังออกจากปารีส"
+  notification_paris_commune_automation_pulse_8_b_name: "ฝ่ายแวร์ซายถอนกำลังออกจากกรุงปารีส"
   notification_paris_commune_automation_pulse_8_b_desc: "เมื่อรู้สึกว่าอยู่ในตำแหน่งที่ป้องกันไม่ได้ รัฐบาลแวร์ซายส์ได้ถอนกำลังทั้งหมดออกจากพรมแดนของ [SCOPE.sCountry('paris_commune_nation_scope').GetName] การถอยทัพของกองกำลังรัฐบาลในขณะนี้ได้รับการยกย่องว่าเป็นชัยชนะที่ยิ่งใหญ่สำหรับกองกำลังพิทักษ์ชาติ\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold เพิ่มขึ้น#! #variable 5#!."
-  notification_paris_commune_automation_pulse_8_b_tooltip: "#header $notification_paris_commune_automation_pulse_8_b_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_8_b_desc$"
 
-  notification_paris_commune_automation_pulse_8_c_name: "รัฐบาลแวร์ซายส์ระดมปืนใหญ่สมัยใหม่"
+  notification_paris_commune_automation_pulse_8_c_name: "ฝ่ายแวร์ซายระดมปืนใหญ่สมัยใหม่"
   notification_paris_commune_automation_pulse_8_c_desc: "รัฐบาลแวร์ซายส์ได้ถอนทหารออกจากพรมแดนของ [SCOPE.sCountry('paris_commune_nation_scope').GetName] และเคลื่อนย้ายปืนใหญ่บรรจุท้ายสมัยใหม่ไปยังตำแหน่งรอบๆ เขตเมืองปารีส\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold ลดลง#! #variable 5#!."
-  notification_paris_commune_automation_pulse_8_c_tooltip: "#header $notification_paris_commune_automation_pulse_8_c_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_8_c_desc$"
 
-  notification_paris_commune_automation_pulse_9_a1_name: "สหภาพสตรีคอมมูนาร์ดสั่งห้ามซ่องโสเภณี"
+  notification_paris_commune_automation_pulse_9_a1_name: "สหภาพสตรีแห่งคอมมูนสั่งห้ามซ่องโสเภณี"
   notification_paris_commune_automation_pulse_9_a1_desc: "สหภาพสตรี [SCOPE.sCountry('paris_commune_nation_scope').GetAdjective] ได้สนับสนุนให้มีการห้ามซ่องโสเภณีในปารีสสำเร็จ โดยอ้างถึงการล่วงละเมิดสตรีบ่อยครั้งในสถาบันเหล่านี้ ความสำเร็จของสหภาพสตรีได้สร้างแรงบันดาลใจให้เกิดการปลุกระดมสตรีนิยมเพิ่มขึ้นแม้นอกคอมมูน\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold เพิ่มขึ้น#! #variable 5#!."
-  notification_paris_commune_automation_pulse_9_a1_tooltip: "#header $notification_paris_commune_automation_pulse_9_a1_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_9_a1_desc$"
   
-  notification_paris_commune_automation_pulse_9_a2_name: "สหภาพสตรีคอมมูนาร์ดสั่งห้ามซ่องโสเภณี"
+  notification_paris_commune_automation_pulse_9_a2_name: "สหภาพสตรีแห่งคอมมูนสั่งห้ามซ่องโสเภณี"
   notification_paris_commune_automation_pulse_9_a2_desc: "สหภาพสตรี [SCOPE.sCountry('paris_commune_nation_scope').GetAdjective] ได้สนับสนุนให้มีการห้ามซ่องโสเภณีในปารีสสำเร็จ โดยอ้างถึงการล่วงละเมิดสตรีบ่อยครั้งในสถาบันเหล่านี้\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold เพิ่มขึ้น#! #variable 5#!."
-  notification_paris_commune_automation_pulse_9_a2_tooltip: "#header $notification_paris_commune_automation_pulse_9_a2_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_9_a2_desc$"
 
-  notification_paris_commune_automation_pulse_9_b_name: "คอมมูนาร์ดปฏิเสธคำขอของสหภาพสตรี"
+  notification_paris_commune_automation_pulse_9_b_name: "สมาชิกคอมมูนปฏิเสธข้อเรียกร้องของสหภาพสตรี"
   notification_paris_commune_automation_pulse_9_b_desc: "คณะกรรมการกลางของ [SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้ปฏิเสธคำร้องของสหภาพสตรีที่จะปิดซ่องโสเภณีในปารีส ผู้สนับสนุนสิทธิสตรีที่มากขึ้นในปารีสรู้สึกท้อแท้ใจอย่างมากกับการตัดสินใจนี้\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold ลดลง#! #variable 5#!."
-  notification_paris_commune_automation_pulse_9_b_tooltip: "#header $notification_paris_commune_automation_pulse_9_b_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_9_b_desc$"
 
-  notification_paris_commune_automation_pulse_9_c_name: "คอมมูนาร์ดดำเนินคดีกับโสเภณีปารีส"
+  notification_paris_commune_automation_pulse_9_c_name: "สมาชิกคอมมูนดำเนินคดีโสเภณีในกรุงปารีส"
   notification_paris_commune_automation_pulse_9_c_desc: "คณะกรรมการกลางของ [SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้สั่งปิดซ่องโสเภณีในปารีส และดำเนินคดีกับพนักงานของพวกเขา\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold ลดลง#! #variable 5#!."
-  notification_paris_commune_automation_pulse_9_c_tooltip: "#header $notification_paris_commune_automation_pulse_9_c_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_9_c_desc$"
 
-  notification_paris_commune_automation_pulse_10_a1_name: "ยึดป้อมปราการคืนจากรัฐบาลแวร์ซายส์"
+  notification_paris_commune_automation_pulse_10_a1_name: "ยึดป้อมปราการคืนจากฝ่ายแวร์ซายได้สำเร็จ"
   notification_paris_commune_automation_pulse_10_a1_desc: "หลังจากการถอนตัวของหน่วยทหารพิทักษ์ชาติจากตำแหน่งที่มั่นและถูกรัฐบาลแวร์ซายส์ยึดครอง กองกำลังเสริม [SCOPE.sCountry('paris_commune_nation_scope').GetAdjective] สามารถยึดตำแหน่งคืนได้ ชัยชนะครั้งนี้ได้กระตุ้นกลุ่มเหยี่ยวภายในคอมมูน\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold เพิ่มขึ้น#! #variable 10#!."
-  notification_paris_commune_automation_pulse_10_a1_tooltip: "#header $notification_paris_commune_automation_pulse_10_a1_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_10_a1_desc$"
 
-	notification_paris_commune_event_10_a1_name: "กองกำลังเสริมคอมมูนาร์ดยึดป้อมปราการคืน"
+	notification_paris_commune_event_10_a1_name: "กำลังเสริมฝ่ายคอมมูนยึดป้อมปราการคืน"
 	notification_paris_commune_event_10_a1_desc: "หลังจากการถอนกำลังของกองกำลัง [SCOPE.sCountry('paris_commune_nation_scope').GetAdjective] ที่ถูกล้อมออกจากตำแหน่งที่มั่น กองกำลังเสริม [SCOPE.sCountry('paris_commune_nation_scope').GetAdjectiveNoFormatting] สามารถยึดตำแหน่งคืนจากกองทหารของเราได้"
 	notification_paris_commune_event_10_a1_tooltip: "#header $notification_paris_commune_event_10_a1_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_event_10_a1_desc$"
 
-	notification_paris_commune_event_10_a2_name: "กองกำลังผู้ภักดียึดป้อมปราการ"
+	notification_paris_commune_event_10_a2_name: "กองกำลังฝ่ายภักดีต่อรัฐบาลยึดป้อมปราการ"
 	notification_paris_commune_event_10_a2_desc: "หลังจากการถอนกำลังของกองกำลัง [SCOPE.sCountry('paris_commune_nation_scope').GetAdjective] ที่ถูกล้อมออกจากตำแหน่งที่มั่น กองกำลังของเราสามารถรักษาพื้นที่อีกแห่งหนึ่งบนชายแดนปารีสได้"
 	notification_paris_commune_event_10_a2_tooltip: "#header $notification_paris_commune_event_10_a2_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_event_10_a2_desc$"
 
-  notification_paris_commune_automation_pulse_10_a2_name: "รัฐบาลแวร์ซายส์อนุญาตให้ถอยทัพจากป้อมปราการ"
+  notification_paris_commune_automation_pulse_10_a2_name: "ฝ่ายแวร์ซายอนุญาตให้ถอนกำลังจากป้อมปราการ"
   notification_paris_commune_automation_pulse_10_a2_desc: "การปะทะกันรอบๆ ตำแหน่งที่มั่นซึ่งยึดครองโดยกองกำลัง [SCOPE.sCountry('paris_commune_nation_scope').GetAdjective] ได้นำไปสู่การถอนกำลังของกองกำลังพิทักษ์ชาติเพื่อต่อสู้อีกครั้งในวันหน้า สิ่งนี้ถูกตีความว่าเป็นกิ่งมะกอกจากแวร์ซายส์โดยกลุ่มนักปฏิรูปภายในคอมมูน\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold เพิ่มขึ้น#! #variable 5#!."
-  notification_paris_commune_automation_pulse_10_a2_tooltip: "#header $notification_paris_commune_automation_pulse_10_a2_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_10_a2_desc$"
 
-  notification_paris_commune_automation_pulse_10_b_name: "รัฐบาลแวร์ซายส์ยึดกองทหารรักษาการณ์"
+  notification_paris_commune_automation_pulse_10_b_name: "ฝ่ายแวร์ซายยึดกองรักษาการณ์"
   notification_paris_commune_automation_pulse_10_b_desc: "ตำแหน่งที่มั่นซึ่งยึดครองโดยกองกำลังพิทักษ์ชาติ [SCOPE.sCountry('paris_commune_nation_scope').GetAdjective] ถูกกองกำลังของรัฐบาลแวร์ซายส์ล้อมและบุกโจมตี รายงานการประหารชีวิตหมู่กองกำลังพิทักษ์ชาติที่ถูกล้อมได้เริ่มเข้าสู่ปารีสแล้ว\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold ลดลง#! #variable 10#!."
-  notification_paris_commune_automation_pulse_10_b_tooltip: "#header $notification_paris_commune_automation_pulse_10_b_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_10_b_desc$"
 
-  notification_paris_commune_automation_pulse_11_a_name: "คอมมูนาร์ดส่งเสริมการเป็นเจ้าของโดยคนงาน"
+  notification_paris_commune_automation_pulse_11_a_name: "สมาชิกคอมมูนส่งเสริมการถือครองกิจการโดยคนงาน"
   notification_paris_commune_automation_pulse_11_a_desc: "คณะกรรมการกลางของ [SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้ออกกฤษฎีกาให้พนักงานสามารถร่วมกันเป็นเจ้าของที่ทำงานของตนได้ในกรณีที่เจ้าของไม่อยู่\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold เพิ่มขึ้น#! #variable 5#!."
-  notification_paris_commune_automation_pulse_11_a_tooltip: "#header $notification_paris_commune_automation_pulse_11_a_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_11_a_desc$"
 
-  notification_paris_commune_automation_pulse_11_b_name: "คอมมูนาร์ดยึดธุรกิจในปารีส"
+  notification_paris_commune_automation_pulse_11_b_name: "สมาชิกคอมมูนยึดกิจการในกรุงปารีส"
   notification_paris_commune_automation_pulse_11_b_desc: "คณะกรรมการกลางของ [SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้ออกกฤษฎีกาให้พนักงานสามารถร่วมกันเป็นเจ้าของที่ทำงานของตนได้ กระตุ้นความกลัวของชนชั้นกลางเกี่ยวกับสิทธิในทรัพย์สินและกระตุ้นกลุ่มสังคมนิยมภายในคอมมูน\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold ลดลง#! #variable 5#!."
-  notification_paris_commune_automation_pulse_11_b_tooltip: "#header $notification_paris_commune_automation_pulse_11_b_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_11_b_desc$"
 
-  notification_paris_commune_automation_pulse_12_a_name: "คอมมูนาร์ดสั่งห้ามแรงงานเด็ก"
+  notification_paris_commune_automation_pulse_12_a_name: "สมาชิกคอมมูนสั่งห้ามการใช้แรงงานเด็ก"
   notification_paris_commune_automation_pulse_12_a_desc: "[SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้สั่งห้ามแรงงานเด็กทั่วปารีส ส่งเสริมการศึกษาสำหรับเด็กทุกคนและเสริมสร้างอำนาจให้กับกลุ่มนักปฏิรูปในคอมมูน"
-  notification_paris_commune_automation_pulse_12_a_tooltip: "#header $notification_paris_commune_automation_pulse_12_a_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_12_a_desc$"
 
-  notification_paris_commune_automation_pulse_12_b_name: "คอมมูนาร์ดระดมทหารเด็ก"
+  notification_paris_commune_automation_pulse_12_b_name: "สมาชิกคอมมูนระดมทหารเด็ก"
   notification_paris_commune_automation_pulse_12_b_desc: "[SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้สั่งห้ามแรงงานเด็กทั่วปารีส และขยายขอบเขตการเกณฑ์ทหารสำหรับกองกำลังพิทักษ์ชาติ การใช้เด็กในกองทัพนี้ได้กระตุ้นกลุ่มทหาร [SCOPE.sCountry('france_scope').GetAdjective] ที่สนับสนุนการบดขยี้คอมมูนทันที\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold เพิ่มขึ้น#! #variable 5#!."
-  notification_paris_commune_automation_pulse_12_b_tooltip: "#header $notification_paris_commune_automation_pulse_12_b_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_12_b_desc$"
 
-  notification_paris_commune_automation_pulse_12_c1_name: "นโยบายการศึกษาของคอมมูนาร์ดกระตุ้นการปลุกระดม"
+  notification_paris_commune_automation_pulse_12_c1_name: "นโยบายการศึกษาของฝ่ายคอมมูนก่อให้เกิดความไม่สงบ"
   notification_paris_commune_automation_pulse_12_c1_desc: "[SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้ออกกฤษฎีกาสั่งห้ามแรงงานเด็กและจัดตั้ง [GetLawType('law_compulsory_primary_school').GetName] สำหรับเด็กทุกคนในปารีส นโยบายนี้ได้กระตุ้นให้เกิดการปลุกระดมเพื่อการปฏิรูปสังคมทั่ว [SCOPE.sCountry('france_scope').GetName] แม้ว่าสถานการณ์คอมมูนจะยังไม่ได้รับการแก้ไขก็ตาม"
-  notification_paris_commune_automation_pulse_12_c1_tooltip: "#header $notification_paris_commune_automation_pulse_12_c1_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_12_c1_desc$"
 
-  notification_paris_commune_automation_pulse_12_c2_name: "คอมมูนาร์ดบังคับให้มีการศึกษาของรัฐ"
+  notification_paris_commune_automation_pulse_12_c2_name: "สมาชิกคอมมูนบังคับใช้การศึกษาภาคบังคับ"
   notification_paris_commune_automation_pulse_12_c2_desc: "[SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้ออกกฤษฎีกาสั่งห้ามแรงงานเด็กและจัดตั้ง [GetLawType('law_compulsory_primary_school').GetName] สำหรับเด็กทุกคนในปารีส นโยบายนี้ได้ทำหน้าที่เป็นแรงบันดาลใจสำหรับนักปฏิรูปสังคมหัวรุนแรงของคอมมูน"
-  notification_paris_commune_automation_pulse_12_c2_tooltip: "#header $notification_paris_commune_automation_pulse_12_c2_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_12_c2_desc$"
 
-  notification_paris_commune_automation_pulse_13_a_name: "คอมมูนาร์ดจับนักบวชเป็นตัวประกัน"
+  notification_paris_commune_automation_pulse_13_a_name: "สมาชิกคอมมูนจับนักบวชเป็นตัวประกัน"
   notification_paris_commune_automation_pulse_13_a_desc: "กองกำลังที่ติดอาวุธและเผด็จการที่สุดของ [SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้บุกโบสถ์ตามเขตการปกครองขนาดใหญ่ จับนักโทษได้หลายร้อยคน"
-  notification_paris_commune_automation_pulse_13_a_tooltip: "#header $notification_paris_commune_automation_pulse_13_a_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_13_a_desc$"
 
-  notification_paris_commune_automation_pulse_13_b_name: "คอมมูนาร์ดผ่อนปรนให้นักบวช"
+  notification_paris_commune_automation_pulse_13_b_name: "สมาชิกคอมมูนผ่อนปรนโทษแก่นักบวช"
   notification_paris_commune_automation_pulse_13_b_desc: "[SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้สั่งให้นักบวชปารีสถูกกักบริเวณในบ้าน ซึ่งเป็นโชคดีอย่างยิ่งของกลุ่มที่ไม่หัวรุนแรงในคอมมูน"
-  notification_paris_commune_automation_pulse_13_b_tooltip: "#header $notification_paris_commune_automation_pulse_13_b_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_13_b_desc$"
 
-  notification_paris_commune_automation_pulse_13_c_name: "คอมมูนาร์ดประหารชีวิตนักบวชที่เป็นตัวประกัน"
+  notification_paris_commune_automation_pulse_13_c_name: "สมาชิกคอมมูนประหารชีวิตตัวประกันฝ่ายนักบวช"
   notification_paris_commune_automation_pulse_13_c_desc: "เสียงปืนดังสนั่นทั่วปารีส ขณะที่ [GetPopType('clergymen').GetName] หลายสิบคนถูกสั่งประหารชีวิตใน [SCOPE.sCountry('paris_commune_nation_scope').GetName] กลุ่มของคอมมูนที่ต่อต้านคริสตจักรอย่างรุนแรงที่สุดได้เริ่มการล่าด้วยอาวุธของตนเอง"
-  notification_paris_commune_automation_pulse_13_c_tooltip: "#header $notification_paris_commune_automation_pulse_13_c_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_13_c_desc$"
 
-  notification_paris_commune_automation_pulse_14_a_name: "คอมมูนาร์ดปฏิรูปกองกำลังพิทักษ์ชาติ"
+  notification_paris_commune_automation_pulse_14_a_name: "สมาชิกคอมมูนปฏิรูปกองกำลังพิทักษ์ชาติ"
   notification_paris_commune_automation_pulse_14_a_desc: "[SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้จัดตั้งโครงสร้างการบังคับบัญชาที่เข้มงวดขึ้นสำหรับกองกำลังพิทักษ์ชาติ โดยมี [GetPopType('officers').GetName] ที่มีประสบการณ์ทางทหารเป็นผู้บังคับบัญชา"
-  notification_paris_commune_automation_pulse_14_a_tooltip: "#header $notification_paris_commune_automation_pulse_14_a_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_14_a_desc$"
 
-  notification_paris_commune_automation_pulse_14_b_name: "คอมมูนาร์ดระดมกองกำลังติดอาวุธของคนงาน"
+  notification_paris_commune_automation_pulse_14_b_name: "ฝ่ายคอมมูนระดมกองกำลังอาสาสมัครแรงงาน"
   notification_paris_commune_automation_pulse_14_b_desc: "การปฏิรูปอย่างกว้างขวางทั่ว [SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้นำกองกำลังติดอาวุธของคนงานเข้ามาในเขตการปกครองของปารีส"
-  notification_paris_commune_automation_pulse_14_b_tooltip: "#header $notification_paris_commune_automation_pulse_14_b_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_14_b_desc$"
 
-  notification_paris_commune_automation_pulse_14_c_name: "คอมมูนาร์ดขยายกองกำลังพิทักษ์ชาติ"
+  notification_paris_commune_automation_pulse_14_c_name: "ฝ่ายคอมมูนขยายกองกำลังพิทักษ์ชาติ"
   notification_paris_commune_automation_pulse_14_c_desc: "การเกณฑ์ทหารครั้งใหม่ใน [SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้กระตุ้นกลุ่มสายกลางในคณะกรรมการกลาง"
-  notification_paris_commune_automation_pulse_14_c_tooltip: "#header $notification_paris_commune_automation_pulse_14_c_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_14_c_desc$"
 
-  notification_paris_commune_automation_pulse_15_a_name: "คอมมูนาร์ดถอดถอนสมาชิกสมัชชาแห่งชาติ"
+  notification_paris_commune_automation_pulse_15_a_name: "ฝ่ายคอมมูนตัดสิทธิสมาชิกสภาแห่งชาติ"
   notification_paris_commune_automation_pulse_15_a_desc: "ท่ามกลางการอ้างว่ามีผลประโยชน์ทับซ้อน สมาชิกสมัชชาแห่งชาติได้ถูกถอดถอนอย่างเป็นทางการจากตำแหน่งในคณะกรรมการกลางของ [SCOPE.sCountry('paris_commune_nation_scope').GetName] ตอนนี้มันกลายเป็นเผด็จการชนชั้นกรรมาชีพที่แท้จริง\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold ลดลง#! #variable 5#!."
-  notification_paris_commune_automation_pulse_15_a_tooltip: "#header $notification_paris_commune_automation_pulse_15_a_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_15_a_desc$"
 
-  notification_paris_commune_automation_pulse_15_b_name: "คอมมูนาร์ดแต่งตั้งสมาชิกสมัชชาแห่งชาติ"
+  notification_paris_commune_automation_pulse_15_b_name: "ฝ่ายคอมมูนรับรองสมาชิกสภาแห่งชาติเข้าสู่ตำแหน่ง"
   notification_paris_commune_automation_pulse_15_b_desc: "แม้จะมีการอ้างว่ามีผลประโยชน์ทับซ้อน สมาชิกสมัชชาแห่งชาติก็ได้รับการยอมรับเข้าสู่คณะกรรมการกลางของ [SCOPE.sCountry('paris_commune_nation_scope').GetName] \n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold เพิ่มขึ้น#! #variable 5#!."
-  notification_paris_commune_automation_pulse_15_b_tooltip: "#header $notification_paris_commune_automation_pulse_15_b_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_15_b_desc$"
 
-  notification_paris_commune_automation_pulse_16_a_name: "คอมมูนาร์ดจัดตั้งกองหนุนทหารหญิง"
+  notification_paris_commune_automation_pulse_16_a_name: "ฝ่ายคอมมูนจัดตั้งกองหนุนทหารหญิง"
   notification_paris_commune_automation_pulse_16_a_desc: "สตรีใน [SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้รับอนุญาตให้ปฏิบัติหน้าที่ที่ไม่ใช่การรบกับกองกำลังพิทักษ์ชาติ\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold เพิ่มขึ้น#! #variable 5#!."
-  notification_paris_commune_automation_pulse_16_a_tooltip: "#header $notification_paris_commune_automation_pulse_16_a_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_16_a_desc$"
 
-  notification_paris_commune_automation_pulse_16_b_name: "คอมมูนาร์ดห้ามสตรีรับราชการทหาร"
+  notification_paris_commune_automation_pulse_16_b_name: "ฝ่ายคอมมูนห้ามสตรีเข้ารับราชการทหาร"
   notification_paris_commune_automation_pulse_16_b_desc: "รายงานจาก [SCOPE.sCountry('paris_commune_nation_scope').GetName] ระบุว่ากองกำลังพิทักษ์ชาติได้ห้ามมิให้สตรีรับราชการทหารทุกประเภท กระตุ้นความไม่พอใจในหมู่นักสตรีนิยมปารีส"
-  notification_paris_commune_automation_pulse_16_b_tooltip: "#header $notification_paris_commune_automation_pulse_16_b_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_16_b_desc$"
 
-  notification_paris_commune_automation_pulse_16_c_name: "คอมมูนาร์ดอนุญาตให้สตรีเป็นทหาร"
+  notification_paris_commune_automation_pulse_16_c_name: "ฝ่ายคอมมูนอนุญาตให้มีทหารหญิง"
   notification_paris_commune_automation_pulse_16_c_desc: "กฤษฎีกาใหม่ใน [SCOPE.sCountry('paris_commune_nation_scope').GetName] ได้อนุญาตให้สตรีปฏิบัติหน้าที่รบกับทหาร มีรายงานว่ากองร้อยทั้งกองได้ก่อตั้งขึ้นในชั่วข้ามคืน\n\nความคืบหน้าของ #bold ปารีสคอมมูน#! ได้ #bold เพิ่มขึ้น#! #variable 10#!."
-  notification_paris_commune_automation_pulse_16_c_tooltip: "#header $notification_paris_commune_automation_pulse_16_c_name$#!\n$TOOLTIP_DELIMITER$\n$notification_paris_commune_automation_pulse_16_c_desc$"
 
   fra_paris_commune_drain: "ถูกแทงที่หัวใจ"
 
   paris_commune.5.t: "วิกฤตในปารีส"
   paris_commune.5.d: "ความไม่พอใจใน [SCOPE.sCountry('france_scope').GetName] ได้นำไปสู่การยึดครองเมืองปารีสโดยนักปฏิวัติ ตอนนี้ฝรั่งเศสถูกแบ่งออกเป็นสองรัฐบาลคู่แข่ง - รัฐบาลแห่งปารีส และรัฐบาลแห่งแวร์ซายส์"
-  paris_commune.5.f: "บัดนี้เป็นเวลาเที่ยงวันแล้ว และเรื่องราวทั้งหมดดูแปลกประหลาดและเข้าใจยากสำหรับผู้ที่ไม่เคยชินกับการสร้างสิ่งกีดขวาง แทนที่จะเป็นรัฐบาลที่ปิดกั้นทุกถนนเหมือนตอนเช้า ตอนนี้ปืนใหญ่ของศัตรูกำลังเล็งลงมาทุกถนน" #- Times of London correspondent in Paris
+  paris_commune.5.f: "บัดนี้เป็นเวลาเที่ยงวันแล้ว และเรื่องราวทั้งหมดดูแปลกประหลาดและเข้าใจยากสำหรับผู้ที่ไม่เคยชินกับการสร้างสิ่งกีดขวาง แทนที่จะเป็นรัฐบาลที่ปิดกั้นทุกถนนเหมือนตอนเช้า ตอนนี้ปืนใหญ่ของศัตรูกำลังเล็งลงมาทุกถนน"
   paris_commune.5.a: " "รัฐบาล" ปารีสไม่มีที่ยืน"
   paris_commune.5.b: "[SCOPE.sCountry('france_scope').GetNameNoFormatting] น่าจะมีการเปลี่ยนแปลงรัฐบาลได้"
   paris_commune.5.c: "เราไม่สนใจเรื่องนี้"
 
   will_improve_commune_progress_tt: "#bold ปารีสคอมมูน#! จะได้เปรียบในการต่อสู้กับ [SCOPE.sCountry('france_scope').GetName]"
 
-  notification_foreign_country_supports_commune_name: "[SCOPE.sCountry('recogniser_scope').GetName] รับรองปารีสคอมมูน"
+  notification_foreign_country_supports_commune_name: "[SCOPE.sCountry('recogniser_scope').GetName] รับรองคอมมูนปารีส"
   notification_foreign_country_supports_commune_desc: "รัฐบาลของ [SCOPE.sCountry('recogniser_scope').GetName] ได้รับรองรัฐบาลของ [SCOPE.sCountry('paris_commune_scope').GetName] ว่าเป็นรัฐบาลที่ชอบธรรมของฝรั่งเศสทั้งหมด โดยอ้างถึงความล้มเหลวที่ถูกกล่าวหาของรัฐบาลแวร์ซายส์ในการรับใช้ประชาชนอย่างเหมาะสม"
-  notification_foreign_country_supports_commune_tooltip: "#header $notification_foreign_country_supports_commune_name$#!\n$TOOLTIP_DELIMITER$\n$notification_foreign_country_supports_commune_desc$"

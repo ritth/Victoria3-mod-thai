@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  je_sakoku: "ประเทศที่ปิดตาย"
  je_sakoku_reason: "นับตั้งแต่ยุคคันเอย์และยุคแรกเริ่มแห่งอำนาจของตระกูลโทกูงาวะ $JAP$ เป็นประเทศที่ปิดกั้นตนเองจากคนภายนอกมาโดยตลอด มีเพียงการค้าขายอันน้อยนิดกับประเทศที่เลือกสรรเพียงไม่กี่ประเทศ ณ ท่าเรือที่กำหนดไว้เท่านั้นที่ได้รับอนุญาต แม้ว่าระบบนี้จะยืนยงมากว่าสองศตวรรษ แต่โลกก็เริ่มแปรเปลี่ยนไปในทางที่ทำให้การปิดประเทศเช่นนี้ทำได้ยากยิ่งขึ้น แม้ว่ากลุ่มผลประโยชน์ภายใน $JAP$ จะปรารถนาให้สิ่งต่าง ๆ คงเดิมอยู่ตลอดกาลก็ตาม หากไม่อาจยับยั้งความพยายามของต่างชาติในการเปิดดินแดนของเราได้ เราก็มีความจำเป็นต้องนำเข้าทั้งแนวคิดและสินค้าของพวกเขา"
  je_sakoku_meiji_restoration: "#b จักรพรรดิ#! ได้รับการฟื้นฟูพระราชอำนาจ และ #b โชกุน#! ถูกโค่นล้ม"
@@ -6,7 +6,6 @@
  je_sakoku_stop_being_closed_button_desc: "สถานการณ์ที่ทวีความรุนแรงและแรงกดดันที่เพิ่มขึ้นจากต่างประเทศทำให้การยุติ [GetLawType('law_sakoku').GetName] กลายเป็นเรื่องฉุกเฉินอย่างยิ่ง ภายใต้สถานการณ์เช่นนี้ เราอาจสามารถบังคับยุติระบบสันโดษแบบเก่าได้ ทว่าสิ่งนี้จะสร้างความโกรธเคืองให้แก่ทุกคนที่ยังคงสนับสนุนกฎหมายเก่าอยู่"
  notification_morrison_incident_has_incidented_name: "เรือพาณิชย์ถูกระดมยิงโดย $JAP$"
  notification_morrison_incident_has_incidented_desc: "พ่อค้าผู้รักการผจญภัยจากดินแดนของเราพยายามละเมิดข้อจำกัดของ $JAP_ADJ$ เกี่ยวกับเรือสินค้าต่างชาติ และถูกป้อมปืนชายฝั่งระดมยิงใส่ ส่งผลให้ความสัมพันธ์ระหว่างประเทศของเราย่ำแย่ลง"
- notification_morrison_incident_has_incidented_tooltip: "#header $notification_morrison_incident_has_incidented_name$#!\n$TOOLTIP_DELIMITER$\n$notification_morrison_incident_has_incidented_desc$"
  light_hand_with_foreigners: "การผ่อนปรนกับชาวต่างชาติ"
  caved_to_foreign_pressure_opposition: "ยอมสยบต่อแรงกดดันต่างชาติ"
  caved_to_foreign_pressure_government: "ยอมสยบต่อแรงกดดันต่างชาติ"
@@ -49,8 +48,7 @@
  je_end_edo_system_button_name: "ยุติระบบฐานันดรเอโดะ"
  je_end_edo_system_button_desc: "In this age of reform and renewal, the caste system of old holds us back. Every citizen can be a valuable part of the state, no matter their station in life."
  edo_system_not_support_enforcement_tt: "ไม่สนับสนุนการประกาศใช้ [GetLawType('law_intermediate_edo_system').GetName] หรือ [GetLawType('law_strict_edo_system').GetName]"
- edo_system_ends_tt: "[ROOT.GetCountry.GetNameNoFlag] ยกเลิก [Concept('concept_social_hierarchy','$edo_system$')] โดยสิ้นเชิง"
- notification_edo_system_disappears_name: "ระบบเอโดะล่มสลาย"
+ edo_system_ends_tt: "[ROOT.GetCountry.GetNameNoFlag] ยกเลิก [Concept('concept_social_hierarchy','$edo_system|q$')] ทั้งหมด"
+ notification_edo_system_disappears_name: "ระบอบเอโดะล่มสลาย"
  notification_edo_system_disappears_desc: "เนื่องด้วยความเปลี่ยนแปลงทางวัฒนธรรมและสังคมเมื่อไม่นานมานี้ ระบบเอโดะจึงไม่ได้รับการยอมรับว่าเป็น [concept_social_hierarchy] ใน [SCOPE.sCountry('relevant_country_scope').GetName] อีกต่อไป"
- notification_edo_system_disappears_tooltip: "#header $notification_edo_system_disappears_name$#!\n$TOOLTIP_DELIMITER$\n$notification_edo_system_disappears_desc$"
  je_meiji_army_barracks_condition: "[GetBuildingType('building_barrack').GetName] ของ [ROOT.GetCountry.GetAdjectiveNoFlag] ทุกแห่ง:\n$EFFECT_LIST_BULLET$ ต้อง #bold ไม่#! เปิดใช้งาน #yellow $pm_no_organization$#! และ #yellow $pm_samurai_training$#!"

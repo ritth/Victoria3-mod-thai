@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  SETTING_ANIMATED_PORTRAITS: "ตัวละครเคลื่อนไหว"
  SETTING_ANIMATED_PORTRAITS_TOOLTIP: "#T $SETTING_ANIMATED_PORTRAITS$\n#!กำหนดว่าตัวละครที่โดดเด่นควรจะเคลื่อนไหวหรือไม่\n\nการปิดใช้งานอาจช่วยเพิ่มประสิทธิภาพได้"
  SETTING_PORTRAITS_SSAO: "SSAO ของตัวละคร"

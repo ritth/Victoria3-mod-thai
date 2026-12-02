@@ -1,11 +1,11 @@
-﻿l_english: 
+﻿l_english:
  law_state_atheism: "รัฐอเทวนิยม"
  law_state_atheism_desc: "ศาสนาถูกห้ามจากชีวิตสาธารณะ และรัฐสนับสนุนนโยบายต่อต้านศาสนา ทุกศาสนาต้องเผชิญกับการเลือกปฏิบัติ และนักบวชได้รับอนุญาตให้มีบทบาทในสังคมเพียงเล็กน้อยหรือไม่มีเลย"
  atheist: "ผู้ไม่เชื่อในพระเจ้า"
  pm_no_urban_clergy: "รัฐอเทวนิยม"
  state_atheism.1.t: "ฝิ่นของมวลชน"
  state_atheism.1.d: "ขณะที่เราผ่านกฎหมาย [SCOPE.sLaw('current_law_scope').GetName] ก็มีความกลัวว่าหากปราศจากศรัทธาใน [ROOT.GetCountry.GetStateReligion.GetName] ที่จะให้ความสมบูรณ์ทางจิตวิญญาณ มวลชนที่เบียดเสียดกันอาจตกสู่ความสิ้นหวัง"
- state_atheism.1.f: "ศาสนาคือเสียงถอนหายใจของสิ่งมีชีวิตที่ถูกกดขี่ เป็นหัวใจของโลกที่ไร้หัวใจ และเป็นจิตวิญญาณของสภาวะไร้วิญญาณ มันคือฝิ่นของประชาชน"
+ state_atheism.1.f: "ศาสนาคือเสียงถอนหายใจของสิ่งมีชีวิตที่ถูกกดขี่ เป็นหัวใจของโลกที่ไร้หัวใจ และเป็นจิตวิญญาณของสภาวะไร้วิญญาณ มันคือฝิ่นของประชาชน" # Karl Marx
  state_atheism.1.a: "พระเจ้าตายแล้ว"
  state_atheism.1.b: "เราจะหล่อเลี้ยงท้องของพวกเขา ไม่ใช่จิตวิญญาณของพวกเขา"
  state_atheism.1.c: "ฝิ่นคือฝิ่นของมวลชน"
@@ -27,7 +27,7 @@
  godless_ig_leader: "[SCOPE.sCharacter('godless_leader').GetFullName] แห่ง [SCOPE.gsInterestGroup('godless_ig').GetName] ถูกแทนที่ด้วยผู้นำผู้ไม่เชื่อในพระเจ้า"
  society_of_the_godless_mod: "สมาคมแห่งผู้ไร้พระเจ้า"
  antireligious_policies: "นโยบายต่อต้านศาสนา"
- state_atheism_conversion_tt: "10% ของ [Concept('concept_pop', '$concept_pops$')] ใน [Concept('concept_incorporated_state', '$concept_incorporated_states$')] ของคุณกลายเป็นผู้ไม่เชื่อในพระเจ้า"
+ state_atheism_conversion_tt: "10% ของ [Concept('concept_pop', '$concept_pops|q$')] ใน [Concept('concept_incorporated_state', '$concept_incorporated_states|q$')] ของท่านจะกลายเป็นอเทวนิยม"
  unpopular_attacks_on_charities: "การโจมตีองค์กรการกุศลที่ไม่เป็นที่นิยม"
  state_welfare_disparaged: "สวัสดิการของรัฐถูกดูแคลน"
  state_welfare_promoted: "สวัสดิการของรัฐได้รับการส่งเสริม"

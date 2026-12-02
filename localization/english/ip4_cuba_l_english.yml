@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
 #JE panel text
 
@@ -7,13 +7,14 @@ je_cuba_espanol_reason: "คิวบายังคงจงรักภัก�
 je_cuba_espanol_tracker: "[concept_liberty_desire] คือ #v [ROOT.GetCountry.GetLibertyDesireRaw|0]#! #tooltippable;tooltip:[ROOT.GetCountry.GetTooltipTag],liberty_desire_factors_tt (#v #blue [ROOT.GetCountry.GetWeeklyLibertyDesireChange|2]#!#!#! ต่อสัปดาห์)"
 
 je_cuba_espanol_completion_header: "คิวบาอาจรวมเข้ากับสเปนหาก:\n"
+je_cuba_espanol_completion_conclusion_desc: "$concept_journal_entry$ สิ้นสุดลงด้วยการที่คิวบารวมเข้ากับสเปน"
 liberty_desire_factors_tt: "[Country.GetWeeklyLibertyDesireChangeDesc]"
 
 je_cuba_espanol_completion_header_victory_header: "#title หากคิวบารวมเข้ากับสเปน:#!\n$EFFECT$"
 has_investment_rights_with_overlord: "[ROOT.GetCountry.GetName] ได้รับการอนุมัติ [concept_foreign_investment_rights] จาก [ROOT.GetCountry.GetOverlord.GetName] แล้ว"
 join_with_spain_choice_tt: "[ROOT.GetCountry.GetName] อาจเข้าร่วมกับ [ROOT.GetCountry.GetOverlord.GetName] เป็นประเทศเดียวกัน"
 join_with_spain_no_independence_tt: "[concept_journal_entry] #v $je_cuba_independencia$#! จะล้มเหลว"
-CUB_espana_total_country_exports_greater_than_tt: "[ROOT.GetCountry.GetName] ส่งออก [Concept('concept_good', '$concept_goods$')] มากกว่า #v [GetPlayer.MakeScope.ScriptValue('je_cuba_es_espana_export_target')|0]#! ชิ้น ไปยัง [concept_world_market]"
+CUB_espana_total_country_exports_greater_than_tt: "[ROOT.GetCountry.GetName] ส่งออก [Concept('concept_good', '$concept_goods|q$')] มากกว่า #v [GetPlayer.MakeScope.ScriptValue('je_cuba_es_espana_export_target')|0]#! ไปยัง [concept_world_market]"
 
 
 je_cuba_la_vida_dulce: "La Vida Dulce"
@@ -25,7 +26,7 @@ cuba_success_without_slavery_tt: "[GetStaticModifier('cuba_success_without_slave
 cuba_dominate_market: "เส้นทางการค้าที่มั่นคง"
 reformists_gone_pro_cuba: "Viva Cuba"
 cuba_dont_hurt_business: "การผ่อนปรนของฝ่ายปฏิรูป"
-CUB_total_country_exports_greater_than_tt: "[ROOT.GetCountry.GetName] ส่งออก [Concept('concept_good', '$concept_goods$')] มากกว่า #v [GetPlayer.MakeScope.ScriptValue('je_cuba_la_vida_dulce_export_target')|0]#! ชิ้น ไปยัง [concept_world_market]"
+CUB_total_country_exports_greater_than_tt: "[ROOT.GetCountry.GetName] ส่งออก [Concept('concept_good', '$concept_goods|q$')] มากกว่า #v [GetPlayer.MakeScope.ScriptValue('je_cuba_la_vida_dulce_export_target')|0]#! ไปยัง [concept_world_market]"
 je_cuba_independencia: "Independencia"
 je_cuba_independencia_reason: "ความปรารถนาในอิสรภาพของคิวบานั้นแตกแยกออกเป็นสองฝ่าย\n\nบางกลุ่มมองหาพันธมิตรข้ามอ่าวเม็กซิโก โดยหวังว่าจะซื้ออิสรภาพของเกาะด้วยเงินตราของอเมริกา แทนที่จะใช้เลือดเนื้อของชาวคิวบา ในขณะที่ตามพื้นของโรงงานผลิตซิการ์ เหล่าบุรุษต่างกระซิบกระซาบเกี่ยวกับคิวบาที่เป็นเสรี ซึ่งไม่ผูกมัดกับมหาอำนาจใดๆ เว้นแต่ความหลงใหลและเจตจำนงของประชาชน\n\n#v เส้นทางสู่อิสรภาพสายใด?#!\nประการแรก ประเทศจะต้องได้รับ [concept_liberty_desire] ให้มากพอ มิฉะนั้นแล้วเสรีภาพจาก [ROOT.GetCountry.GetOverlord.GetName] ก็จะเป็นได้เพียงแค่ความฝัน จากนั้น ปัจจัย #tooltippable;tooltip:[GetPlayer.GetTooltipTag],total_factors_tt ต่างๆ#! จะนำพาผู้แสวงหาอิสรภาพให้เลือกระหว่างความต้องการถูกซื้อโดย [SelectLocalization(SCOPE.sCountry('csa').Exists, SCOPE.sCountry('csa').GetNameNoFormatting, SCOPE.sCountry('usa').GetDefinition.GetName)] หรือแสวงหาเอกราชที่แท้จริง"
 je_cuba_custom_status_desc: "[ROOT.GetCountry.GetCustom('GetJoinUSALine')]"
@@ -34,6 +35,7 @@ je_cuba_neutral_status_desc: "เส้นทางสู่อิสรภา�
 je_cuba_Pro_USA_status_desc: "ผู้แสวงหาอิสรภาพต้องการเข้าร่วมกับสหรัฐอเมริกา"
 je_cuba_independencia_status_desc: "ผู้แสวงหาอิสรภาพต้องการเอกราช"
 je_cuba_independencia_completion_header: "อนาคตของประเทศเราจะถูกตัดสินเมื่อ:\n"
+je_cuba_independencia_completion_conclusion_desc: "$concept_journal_entry$ สิ้นสุดลงด้วยเอกราชของคิวบา"
 je_cuba_has_joined_usa: "การปลดปล่อยคิวบาได้รับการซื้อโดย [SelectLocalization(SCOPE.sCountry('usa').Exists, SCOPE.sCountry('usa').GetName, 'US')]"
 je_cuba_has_joined_csa: "การปลดปล่อยคิวบาได้รับการซื้อโดย [SelectLocalization(SCOPE.sCountry('usa').Exists, SCOPE.sCountry('usa').GetName, 'US')] หรือ [SCOPE.sCountry('csa').GetName]"
 je_cuba_has_gained_independence: "คิวบาได้รับเอกราชจาก [SelectLocalization(SCOPE.sCountry('spain').IsValid, SCOPE.sCountry('spain').GetName, 'SPA')] และไม่ได้เป็นประเทศราชของประเทศอื่นใด"
@@ -61,7 +63,7 @@ join_usa_free_slave_law_tt: "ทั้งคิวบาและ [SelectLocaliz
 join_usa_different_slave_law_tt: "[SelectLocalization(SCOPE.sCountry('csa').Exists, 'the CSA', 'the USA')] มี [concept_law] เกี่ยวกับ [concept_slavery] ที่ไม่สอดคล้องกัน"
 join_usa_economic_dependence_with_USA_tt: "[concept_economic_dependence] ร่วมกับ [SelectLocalization(SCOPE.sCountry('csa').Exists, 'the CSA', 'the USA')]"
 usa_does_not_exist_tt: "ชาวอเมริกันไม่สามารถช่วยเหลือเราได้"
-join_usa_same_powerbloc_compared_to_spain_tt: "[concept_power_bloc_leverage] ของสหรัฐอเมริกา เปรียบเทียบกับ [Concept('concept_power_bloc','$concept_power_blocs$')] ของ $SPA$"
+join_usa_same_powerbloc_compared_to_spain_tt: "[concept_power_bloc_leverage] ของสหรัฐอเมริกา เทียบกับ [Concept('concept_power_bloc','$concept_power_blocs|q$')] ของ $SPA$"
 join_usa_usa_powerbloc_tt: "[concept_power_bloc_leverage] ของ [concept_power_bloc] ของ [SelectLocalization(SCOPE.sCountry('csa').Exists, 'the CSA', 'the USA')]"
 join_usa_no_powerblocs_tt: "[SelectLocalization(SCOPE.sCountry('csa').Exists, 'the CSA', 'the USA')] ยังไม่ได้จัดตั้ง [concept_power_bloc]"
 join_usa_sol_spa_tt: "เปรียบเทียบ [concept_sol] ใน [SelectLocalization(SCOPE.sCountry('csa').Exists, 'the CSA', 'the USA')] กับคิวบา"
@@ -103,7 +105,7 @@ je_cuba_promise_freedom_bar_above_50: "กระแสความรู้ส�
 afro_caribeno_fervor_factor_increase_tt: "[concept_fervor] ของวัฒนธรรม [GetCulture('afro_caribeno').GetName] จะผลักดันเราให้ห่างไกลจากการเข้าร่วมกับ [SelectLocalization(SCOPE.sCountry('csa').Exists, 'the CSA', 'the USA')] ยิ่งขึ้น และมุ่งไปสู่เอกราชที่แท้จริง"
 je_cuba_promise_equality_button: "ให้คำมั่นสัญญาถึงความเท่าเทียมแก่ [GetCulture('afro_caribeno').GetCustom('getPluralDemonym')]"
 je_cuba_promise_equality_button_desc: "พวกเราให้สัตย์ปฏิญาณว่าจะมอบสถานะที่เท่าเทียมกันให้แก่ชนทุกกลุ่มใน [ROOT.GetCountry.GetNameNoFormatting] ที่เป็นเอกราช ซึ่งจะช่วยโน้มน้าวใจกลุ่มหัวรุนแรงของวัฒนธรรม [GetCulture('afro_caribeno').GetName] จำนวนมากยิ่งขึ้นให้มาร่วมอุดมการณ์กับเรา"
-afro_caribeno_future_equality: "[GetCulture('afro_caribeno').GetName] จะกลายเป็น [Concept('concept_primary_cultures','$concept_primary_culture$')] ของ [ROOT.GetCountry.GetNameNoFlag] เมื่อชัยชนะตกเป็นของเรา"
+afro_caribeno_future_equality: "[GetCulture('afro_caribeno').GetName] จะกลายเป็น [Concept('concept_primary_cultures','$concept_primary_culture|q$')] ของ [ROOT.GetCountry.GetNameNoFlag] เมื่อชัยชนะเป็นของเรา"
 je_cuba_ask_usa_to_buy: "เจรจาการซื้อคิวบา"
 je_cuba_ask_usa_to_buy_desc: ""การซื้อและผนวกดินแดนลุยเซียนาได้นำไปสู่บทสรุปที่หลีกเลี่ยงไม่ได้ต่อฟลอริดา และทั้งสองสิ่งนี้ชี้ให้เห็นอย่างแม่นยำและแน่นอนถึงการเข้าครอบครองคิวบา" \n–จอห์น สไลเดลล์, วุฒิสมาชิกสหรัฐอเมริกา"
 #Hugh Thomas, Cuba a History, pg 138
@@ -120,7 +122,7 @@ je_cuba_independence_war_desc: "ถึงเวลาแล้วที่จะ
 #Startup event
 cuba_independencia.1.t: "El Futuro de Cuba"
 cuba_independencia.1.d: "อนาคตของคิวบายังคงต้องรอการตัดสิน เกาะแห่งนี้จะคงอยู่กับสเปน เข้าร่วมกับสหรัฐอเมริกาเฉกเช่นฟลอริดา ประกาศเอกราช หรือเปลี่ยนแปลงตนเองผ่านการปฏิวัติอันดุเดือดของทาสหรือไม่?"
-cuba_independencia.1.f: ""อนาคตอันใกล้จะแสดงให้เห็นว่าเงื่อนไขอันจำเป็นยิ่งของสันติภาพที่เที่ยงธรรมสำหรับทั้งชาวคิวบาและชาวสเปน... มีแนวโน้มที่จะบรรลุผลสำเร็จหรือไม่ หากไม่เป็นเช่นนั้น สหรัฐอเมริกาก็มีความจำเป็นอย่างยิ่งที่จะต้องดำเนินการเพิ่มเติมในขั้นต่อไป และเมื่อเวลานั้นมาถึง การดำเนินการดังกล่าวจะถูกกำหนดขึ้นตามแนวทางแห่งสิทธิและหน้าที่อันไม่อาจปฏิเสธได้" \n\n–วิลเลียม แมกคินลีย์, ประธานาธิบดีคนที่ 25 แห่งสหรัฐอเมริกา"
+cuba_independencia.1.f: ""อนาคตอันใกล้จะแสดงให้เห็นว่าเงื่อนไขอันจำเป็นยิ่งของสันติภาพที่เที่ยงธรรมสำหรับทั้งชาวคิวบาและชาวสเปน... มีแนวโน้มที่จะบรรลุผลสำเร็จหรือไม่ หากไม่เป็นเช่นนั้น สหรัฐอเมริกาก็มีความจำเป็นอย่างยิ่งที่จะต้องดำเนินการเพิ่มเติมในขั้นต่อไป และเมื่อเวลานั้นมาถึง การดำเนินการดังกล่าวจะถูกกำหนดขึ้นตามแนวทางแห่งสิทธิและหน้าที่อันไม่อาจปฏิเสธได้" \n\n–วิลเลียม แมกคินลีย์, ประธานาธิบดีคนที่ 25 แห่งสหรัฐอเมริกา" #pg 205, Cuba, a History, by Hugh Thomas
 cuba_independencia.1.a: "คิวบาจะได้รับความสุขสวัสดิ์ ไม่ว่าอนาคตจะเป็นเช่นไรก็ตาม"
 
 cuba_independencia.2.t: "เปิดฉากการเจรจา"

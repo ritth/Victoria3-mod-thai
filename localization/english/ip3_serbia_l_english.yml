@@ -1,39 +1,39 @@
-﻿l_english: 
+﻿l_english:
 
  ##### SERBIA #####
 
  # Journal entry
  je_serbian_throne: "บัลลังก์หนาม"
  je_serbian_throne_reason: "[ROOT.GetCountry.GetCustom('serbia_throne_of_thorns_house_loc')]\n\nหาก [concept_dynastic_loyalty] ถึง #v 0%#! [concept_ruler] ของเราและราชวงศ์ของพวกเขาจะถูกโค่นล้มและแทนที่ด้วยสมาชิกของ [ROOT.GetCountry.GetCustom('serbia_rival_dynasty')]"
- je_serbian_throne_invalidation_tt: "ไม่มีตัวละครใดจากราชวงศ์ [Concept('concept_house_of_obrenovic','$concept_house_of_obrenovic_short$')] หรือ [Concept('concept_house_of_karadjordjevic','$concept_house_of_karadjordjevic_short$')] ที่ยังมีชีวิตอยู่"
- je_serbian_throne_status_loc_karadordevic_dominance: "[Concept('concept_house_of_karadjordjevic','$concept_house_of_karadjordjevic_short$')] ได้รับความภักดีอย่างกว้างขวาง"
- je_serbian_throne_status_loc_karadordevic_leaning: "ผู้คนกำลังโน้มเอียงไปทาง [Concept('concept_house_of_karadjordjevic','$concept_house_of_karadjordjevic_short$')]"
- je_serbian_throne_status_loc_neutral: "ผู้คนแตกแยกระหว่าง [Concept('concept_house_of_obrenovic','$concept_house_of_obrenovic_short$')] และ [Concept('concept_house_of_karadjordjevic','$concept_house_of_karadjordjevic_short$')]"
- je_serbian_throne_status_loc_obrenovic_leaning:1 "ผู้คนกำลังโน้มเอียงไปทาง [Concept('concept_house_of_obrenovic','$concept_house_of_obrenovic_short$')]"
- je_serbian_throne_status_loc_obrenovic_dominance:1 "[Concept('concept_house_of_obrenovic','$concept_house_of_obrenovic_short$')] ได้รับความภักดีอย่างกว้างขวาง"
+ je_serbian_throne_invalidation_tt: "ไม่มีบุคคลใดจากราชวงศ์[Glossary('glossary_house_of_obrenovic','$glossary_house_of_obrenovic_short|q$')]หรือ[Glossary('glossary_house_of_karadjordjevic','$glossary_house_of_karadjordjevic_short|q$')]ยังมีชีวิตอยู่"
+ je_serbian_throne_status_loc_karadordevic_dominance: "[Glossary('glossary_house_of_karadjordjevic','$glossary_house_of_karadjordjevic_short|q$')]ได้รับความจงรักภักดีอย่างกว้างขวาง"
+ je_serbian_throne_status_loc_karadordevic_leaning: "ราษฎรเอนเอียงไปทาง[Glossary('glossary_house_of_karadjordjevic','$glossary_house_of_karadjordjevic_short|q$')]"
+ je_serbian_throne_status_loc_neutral: "ราษฎรแบ่งฝักแบ่งฝ่ายระหว่าง[Glossary('glossary_house_of_obrenovic','$glossary_house_of_obrenovic_short|q$')]และ[Glossary('glossary_house_of_karadjordjevic','$glossary_house_of_karadjordjevic_short|q$')]"
+ je_serbian_throne_status_loc_obrenovic_leaning: "ราษฎรเอนเอียงไปทาง[Glossary('glossary_house_of_obrenovic','$glossary_house_of_obrenovic_short|q$')]"
+ je_serbian_throne_status_loc_obrenovic_dominance: "[Glossary('glossary_house_of_obrenovic','$glossary_house_of_obrenovic_short|q$')]ได้รับความจงรักภักดีอย่างกว้างขวาง"
 
- je_serbian_throne_obrenovic_desc: "ตามข้อมูลจากสายข่าวของเรา [concept_house_of_karadjordjevic] ตระกูลที่ผู้ก่อตั้งเคยเป็นที่รู้จักในฐานะวีรบุรุษของชาวเซอร์เบีย กำลังวางแผนที่จะโค่นล้มบัลลังก์ของ [concept_house_of_obrenovic] $concept_house_of_karadjordjevic_short$ ได้ปลดปล่อยจังหวัดต่าง ๆ ของเซอร์เบียจากการปกครองอันโหดร้ายของพวกเยนีเชรีนอกรีต และจุดประกายแสงแห่งเสรีภาพเมื่อรุ่งอรุณแห่งศตวรรษ\n\nทว่า ก็เป็นเขาเช่นกันที่หลบหนีจากสมรภูมิรบเมื่อสถานการณ์เลวร้าย $concept_house_of_obrenovic$ ได้ก้าวขึ้นมาถือธงนำตั้งแต่นั้น เมื่อเวลาผ่านไป เหล่าผู้วางแผนจะพยายามปลุกระดมมวลชนอย่างแน่นอน เพื่อให้บรรลุเป้าหมายอันชั่วร้ายของพวกเขา และโค่นล้มบัลลังก์ของ $concept_house_of_obrenovic_short$"
- je_serbian_throne_karadjordjevic_desc: "[concept_house_of_karadjordjevic] ได้โค่นล้มคู่แข่งของตนใน [concept_house_of_obrenovic] ได้สำเร็จ เป็นการไถ่เกียรติให้กับ Karađorđe ผู้ยิ่งใหญ่ในสายตาของประชาชาติ อีกครั้งหนึ่งที่ [ROOT.GetCountry.GetName] ถูกปกครองโดยราชวงศ์ที่เคยยืนอยู่แถวหน้าของการลุกฮือครั้งแรกอันกล้าหาญต่อต้านพวกเติร์ก\n\nทว่า เหล่าผู้วางแผนของ $concept_house_of_obrenovic_short$ ยังคงวนเวียนอยู่ เพื่อหาทางฟื้นฟูการปกครองของตน และนำพา $SER$ กลับเข้าสู่ขอบเขตอิทธิพลของ $AUS_ADJ$ หากราชวงศ์แสดงท่าทีอ่อนแอแม้เพียงเล็กน้อย พวกเขาจะโจมตี และพยายามส่ง $concept_house_of_karadjordjevic_short$ กลับไปสู่การเนรเทศอันน่าอดสู"
+ je_serbian_throne_obrenovic_desc: "ตามรายงานจากสายข่าวของเรา [glossary_house_of_karadjordjevic] ซึ่งเป็นตระกูลที่ผู้ก่อตั้งเคยได้รับการยกย่องว่าเป็นวีรบุรุษของชาวเซอร์เบีย กำลังวางแผนโค่นล้ม[glossary_house_of_obrenovic] $glossary_house_of_karadjordjevic_short$ เป็นผู้ปลดปล่อยมณฑลเซอร์เบียจากการกดขี่ของพวกทหารแจนนิสซารีนอกคอก และจุดประกายแสงแห่งเสรีภาพขึ้นเมื่อรุ่งอรุณแห่งศตวรรษ\n\nทว่าเขาผู้นั้นเองที่หลบหนีออกจากสมรภูมิเมื่อสถานการณ์เข้าขั้นวิกฤต นับแต่นั้นมา $glossary_house_of_obrenovic$ จึงก้าวขึ้นมาชูธงนำแทน เมื่อเวลาผ่านไป เหล่าผู้สมคบคิดย่อมพยายามปลุกปั่นราษฎรเพื่อบรรลุเป้าหมายอันชั่วร้ายและโค่นล้ม $glossary_house_of_obrenovic_short$ อย่างแน่นอน"
+ je_serbian_throne_karadjordjevic_desc: "[glossary_house_of_karadjordjevic] ประสบความสำเร็จในการโค่นล้มคู่แข่งอย่าง[glossary_house_of_obrenovic] และกอบกู้เกียรติยศของคาราจอร์เจผู้ยิ่งใหญ่ในสายตาของชาติ อีกครั้งหนึ่งที่ [ROOT.GetCountry.GetName] อยู่ภายใต้การปกครองของราชวงศ์ซึ่งยืนหยัดอยู่แนวหน้าของการลุกฮือครั้งที่หนึ่งอันหาญกล้าเพื่อต่อต้านพวกเติร์ก\n\nกระนั้น เหล่าผู้สมคบคิดฝ่าย $glossary_house_of_obrenovic_short$ ยังคงเฝ้ารอโอกาสเพื่อฟื้นฟูการปกครองของตนและนำ $SER$ กลับคืนสู่เขตอิทธิพลของ$AUS_ADJ$ หากราชวงศ์แสดงความอ่อนแอออกมาแม้แต่น้อย พวกเขาย่อมลงมือโจมตีและพยายามผลักไส $glossary_house_of_karadjordjevic_short$ ให้กลับไปสู่การเนรเทศอันอัปยศอีกครั้ง"
 
  # Scripted Buttons
  je_tot_slander_button: "ใส่ร้ายราชวงศ์คู่แข่ง"
  je_tot_slander_button_desc: "เรามีพลังของจินตภาพ เหตุใดจึงไม่ใช้มันเพื่อประโยชน์ของเราเองเล่า?"
- je_tot_slander_button_custom_tt: "เพิ่ม [Concept('concept_dynastic_loyalty','$concept_dynastic_loyalty$')] โดยขึ้นอยู่กับ [concept_literacy] ด้วยค่าใช้จ่าย #bold หนึ่ง#! อย่างจากต่อไปนี้:"
+ je_tot_slander_button_custom_tt: "เพิ่ม[Concept('concept_dynastic_loyalty','$concept_dynastic_loyalty|q$')]ตาม[concept_literacy]ด้วยค่าใช้จ่าย#bold อย่างใดอย่างหนึ่ง#!ต่อไปนี้:"
  je_tot_slander_button_cooldown_tt: "ยังไม่ได้ใช้การตัดสินใจนี้ในช่วง #bold สี่ปี#! ที่ผ่านมา"
 
  je_tot_campaign_button: "เริ่มการรณรงค์"
- je_tot_campaign_button_desc: "รวบรวมขบวนเสด็จเพื่อจัดการเดินทางเยือนทั่วประเทศ โดยการบังคับใช้ [concept_authority] หรือใช้ [concept_money] เป้าหมายคือการเยือน [Concept('concept_state','$concept_states$')] ทั้งหมด สนทนากับสามัญชน มอบโครงการความก้าวหน้าที่จับต้องได้ให้แก่พวกเขา เพื่อแลกกับ [Concept('concept_dynastic_loyalty','$concept_dynastic_loyalty$')] อันล้ำค่าของพวกเขา นอกจากนี้ยังจะเพิ่ม [concept_popularity] ของเรา และทำลายชื่อเสียงคู่แข่งของเราด้วย"
+ je_tot_campaign_button_desc: "จัดขบวนเสด็จพระราชดำเนินทั่วราชอาณาจักรโดยใช้อำนาจ[concept_authority]หรือใช้จ่าย[concept_money] โดยมีเป้าหมายเพื่อเสด็จเยือนทุก[Concept('concept_state','$concept_states|q$')] ทรงมีพระราชปฏิสันถารกับราษฎรสามัญ และทรงมอบโครงการพัฒนาที่จับต้องได้เพื่อแลกกับ[Concept('concept_dynastic_loyalty','$concept_dynastic_loyalty|q$')]อันล้ำค่าของพวกเขา ทั้งยังเป็นการเพิ่ม[concept_popularity]ของเราและทำลายชื่อเสียงของคู่แข่งอีกด้วย"
  je_tot_campaign_button_tt: "การเตรียมการเริ่มต้นขึ้น และในไม่ช้าเราจะถูกขอให้ล้มเลิกแนวคิดนี้ไปตลอดกาล หรือเลือกระหว่างค่าใช้จ่าย #bold หนึ่ง#! อย่างจากต่อไปนี้จนกว่าการรณรงค์จะสิ้นสุด:"
- je_tot_campaign_button_tt_2: "ระดับค่าใช้จ่ายที่เลือกจะกำหนดประสิทธิภาพของการลงทุนไปยัง [Concept('concept_state','$concept_states$')] ที่ไปเยือน และ [concept_popularity] ของเราในอีกหลายปีข้างหน้า"
+ je_tot_campaign_button_tt_2: "ระดับค่าใช้จ่ายที่เลือกจะกำหนดประสิทธิผลของการลงทุนใน[Concept('concept_state','$concept_states|q$')]ที่ได้เสด็จเยือนและ[concept_popularity]ของเราไปอีกหลายปีข้างหน้า"
 
  je_serbian_throne_fail_header: "#title จะโค่นล้มราชวงศ์ที่อยู่ในอำนาจหาก:#!\n"
  je_serbian_throne_on_fail_header: "#title หาก [concept_dynastic_loyalty] หมดสิ้น:#!\n$EFFECT$"
 
- obrenovic_concept_short: "[Concept('concept_house_of_obrenovic','$concept_house_of_obrenovic_short$')]"
- karadjordjevic_concept_short: "[Concept('concept_house_of_karadjordjevic','$concept_house_of_karadjordjevic_short$')]"
- obrenovic_concept: "[concept_house_of_obrenovic]"
- karadjordjevic_concept: "[concept_house_of_karadjordjevic]"
- 
+ obrenovic_glossary_short: "[Glossary('glossary_house_of_obrenovic','$glossary_house_of_obrenovic_short|q$')]"
+ karadjordjevic_glossary_short: "[Glossary('glossary_house_of_karadjordjevic','$glossary_house_of_karadjordjevic_short|q$')]"
+ obrenovic_glossary: "[glossary_house_of_obrenovic]"
+ karadjordjevic_glossary: "[glossary_house_of_karadjordjevic]"
+
  # Progress bar
  serbian_dethrone_progress_bar: "ความภักดี"
  serbian_dethrone_progress_bar_desc: "[concept_dynastic_loyalty]: [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|v1%] ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|1]/500)"
@@ -41,13 +41,13 @@
  # Initial event
  serbia.1.t: "บัลลังก์หนาม"
  serbia.1.d: "ดุลแห่งอำนาจเปลี่ยนแปลงไประหว่างตระกูล [SCOPE.sCharacter('rival_dynasty_contender_scope').GetLastName] และตระกูล [ROOT.GetCountry.GetRuler.GetLastName] ผู้ปกครอง ความจงรักภักดีถูกสัญญาไปทั่วโดยไม่ได้ไตร่ตรองมากนัก ใครคือผู้ปกครองโดยชอบธรรมของ [ROOT.GetCountry.GetName] กันแน่?"
- serbia.1.f:1 "“เป็นที่แน่แท้อยู่แล้ว ท่าน [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ของข้า การสนับสนุนของเรามีไว้เพื่อท่าน ดังที่เราผูกพันด้วยสุนทรพจน์อันศักดิ์สิทธิ์ของท่านใต้ต้นโอ๊กเพื่อการปฏิวัติ เราจะขอยืนหยัดเคียงข้างท่านอีกครั้งเพื่อเกียรติภูมิแห่งเซอร์เบีย”\n\nแม้ว่าเขาจะเป็นพวกประจบสอพลอ แต่ความมั่นใจของเขานั้นช่างดูง่ายดาย ท่าน [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ทรงสงสัยว่าเขาจัดการมันได้อย่างไร ธรรมชาติที่ไว้ใจไม่ได้ของเขาเป็นที่รับรู้กันทั่วไปมาระยะหนึ่งแล้ว - ดูเหมือนว่าเขากจะเป็นคนเดียวในห้องที่เชื่อในความน่าเชื่อถือของตนเอง"
+ serbia.1.f: "“เป็นที่แน่แท้อยู่แล้ว ท่าน [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ของข้า การสนับสนุนของเรามีไว้เพื่อท่าน ดังที่เราผูกพันด้วยสุนทรพจน์อันศักดิ์สิทธิ์ของท่านใต้ต้นโอ๊กเพื่อการปฏิวัติ เราจะขอยืนหยัดเคียงข้างท่านอีกครั้งเพื่อเกียรติภูมิแห่งเซอร์เบีย”\n\nแม้ว่าเขาจะเป็นพวกประจบสอพลอ แต่ความมั่นใจของเขานั้นช่างดูง่ายดาย ท่าน [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] ทรงสงสัยว่าเขาจัดการมันได้อย่างไร ธรรมชาติที่ไว้ใจไม่ได้ของเขาเป็นที่รับรู้กันทั่วไปมาระยะหนึ่งแล้ว - ดูเหมือนว่าเขากจะเป็นคนเดียวในห้องที่เชื่อในความน่าเชื่อถือของตนเอง"
  serbia.1.a: "ราคาของความภักดีเปลี่ยนแปลงอยู่เสมอ"
 
  # Custom event to crown Mihailo Obrenovic
  serbia.2.t: "การสืบทอดของมิไฮโล"
  serbia.2.d: "[ROOT.GetCountry.GetRuler.GetFullName] โอรสองค์ที่สองของนักปฏิวัติ ได้รับการสวมมงกุฎเป็นเจ้าชายองค์ใหม่แห่ง [ROOT.GetCountry.GetName] มวลชนคิดว่าเขามีอะไรดีมากกว่าพี่ชายของเขา"
- serbia.2.f:1 "“...และการต่อสู้ของเราขยายไปไกลกว่าเรื่องทางโลก ขณะที่เรากุมสิทธิอันศักดิ์สิทธิ์ในการปกครองและไม่ถูกปกครองไว้ในมือ” เจ้าชายองค์ใหม่เหลือบมองเพื่อประเมินปฏิกิริยา “ข้าจะถือคบเพลิงต่อจากผู้ที่มาก่อนข้า จนกว่าแสงอันลุกโชนแห่งจิตวิญญาณของข้าจะละจากร่างอันสูญสลายนี้”\n\n“เวลาและสิทธิ์อันชอบธรรมของข้า!”"
+ serbia.2.f: "“...และการต่อสู้ของเราขยายไปไกลกว่าเรื่องทางโลก ขณะที่เรากุมสิทธิอันศักดิ์สิทธิ์ในการปกครองและไม่ถูกปกครองไว้ในมือ” เจ้าชายองค์ใหม่เหลือบมองเพื่อประเมินปฏิกิริยา “ข้าจะถือคบเพลิงต่อจากผู้ที่มาก่อนข้า จนกว่าแสงอันลุกโชนแห่งจิตวิญญาณของข้าจะละจากร่างอันสูญสลายนี้”\n\n“เวลาและสิทธิ์อันชอบธรรมของข้า!”"
  serbia.2.a: "ขอให้รัชสมัยของพระองค์เป็นที่น่าจดจำ"
 
  # Random events
@@ -62,7 +62,7 @@
  #2 RE
  serbian_throne.2.t: "แผ่นพับใส่ร้าย"
  serbian_throne.2.d: "เราได้รับโอกาสในการผลิตแผ่นพับเพื่อทำลายชื่อเสียงของ [ROOT.GetCountry.GetCustom('serbia_rival_dynasty')]"
- serbian_throne.2.f:1 "มีเส้นบาง ๆ คั่นระหว่างโฆษณาชวนเชื่อกับการใส่ร้าย และแน่นอนว่าอย่างแรกมีศักยภาพที่จะเป็นอาวุธที่อันตรายที่สุดของนักการเมือง ตัวอย่างแผ่นพับที่จัดทำโดยศิลปินและนักประดิษฐ์อักษรชื่อดังถูกนำเสนอต่อเจ้าชายในเช้าวันนั้น\n\nเมื่อถือกระดาษ พระองค์สังเกตเห็นว่าภายใต้ 'ข้อเท็จจริง' อันชั่วร้ายมากมายที่เขียนไว้ด้านบน มีภาพผู้นำตระกูล [ROOT.GetCountry.GetCustom('serbia_rival_dynasty')] กำลังสี่ขา เคี้ยวเนื้อต้นขาที่มีคำบรรยายว่า 'ชาวนาเซอร์เบีย' ในภาษาท้องถิ่น ขณะที่ถูกเยาะเย้ยและสั่งการโดยปาชาออตโตมัน"
+ serbian_throne.2.f: "มีเส้นบาง ๆ คั่นระหว่างโฆษณาชวนเชื่อกับการใส่ร้าย และแน่นอนว่าอย่างแรกมีศักยภาพที่จะเป็นอาวุธที่อันตรายที่สุดของนักการเมือง ตัวอย่างแผ่นพับที่จัดทำโดยศิลปินและนักประดิษฐ์อักษรชื่อดังถูกนำเสนอต่อเจ้าชายในเช้าวันนั้น\n\nเมื่อถือกระดาษ พระองค์สังเกตเห็นว่าภายใต้ 'ข้อเท็จจริง' อันชั่วร้ายมากมายที่เขียนไว้ด้านบน มีภาพผู้นำตระกูล [ROOT.GetCountry.GetCustom('serbia_rival_dynasty')] กำลังสี่ขา เคี้ยวเนื้อต้นขาที่มีคำบรรยายว่า 'ชาวนาเซอร์เบีย' ในภาษาท้องถิ่น ขณะที่ถูกเยาะเย้ยและสั่งการโดยปาชาออตโตมัน"
  serbian_throne.2.a: "หลักแหลมยิ่งนัก"
  serbian_throne.2.b: "เริ่มการผลิต เดี๋ยวนี้!"
 
@@ -98,15 +98,15 @@
 
  # Complete event
  serbian_throne.9.t: "อยู่ที่นี่อย่างมั่นคง"
- serbian_throne.9.d:1 "ทีละคน เหล่าลูกสมุนของ [ROOT.GetCountry.GetCustom('serbia_rival_dynasty')] ได้ทรยศต่อพวกเขาบนเส้นทางสู่ชะตากรรมอันเลวร้าย ทุกคนได้เห็นสิ่งที่ไม่อาจโต้แย้งได้ [ROOT.GetCountry.GetName] เป็นของ [ROOT.GetCountry.GetCustom('serbia_ruling_dynasty')]!"
- serbian_throne.9.f:1 "“นี่คือวิธีที่พวกเจ้าปฏิบัติต่อผู้กอบกู้ของพวกเจ้ารึ?” ความตื่นตระหนกและความสิ้นหวังดังก้องไปทั่วห้องโถง “พ่อของข้านำประเทศนี้ไปสู่อิสรภาพในขณะที่พวกเจ้าทุกคนกำลังกอบโกยความมั่งคั่ง พวกเจ้าจะไม่มีวันเข้าใจว่าการสืบสายเลือดของวีรบุรุษหมายความว่าอย่างไร!”\n\nเหล่าสุนัขรับใช้ผู้ภักดีกำลังรอการตัดสิน\n\n“ไม่มีวัน!”"
+ serbian_throne.9.d: "ทีละคน เหล่าลูกสมุนของ [ROOT.GetCountry.GetCustom('serbia_rival_dynasty')] ได้ทรยศต่อพวกเขาบนเส้นทางสู่ชะตากรรมอันเลวร้าย ทุกคนได้เห็นสิ่งที่ไม่อาจโต้แย้งได้ [ROOT.GetCountry.GetName] เป็นของ [ROOT.GetCountry.GetCustom('serbia_ruling_dynasty')]!"
+ serbian_throne.9.f: "“นี่คือวิธีที่พวกเจ้าปฏิบัติต่อผู้กอบกู้ของพวกเจ้ารึ?” ความตื่นตระหนกและความสิ้นหวังดังก้องไปทั่วห้องโถง “พ่อของข้านำประเทศนี้ไปสู่อิสรภาพในขณะที่พวกเจ้าทุกคนกำลังกอบโกยความมั่งคั่ง พวกเจ้าจะไม่มีวันเข้าใจว่าการสืบสายเลือดของวีรบุรุษหมายความว่าอย่างไร!”\n\nเหล่าสุนัขรับใช้ผู้ภักดีกำลังรอการตัดสิน\n\n“ไม่มีวัน!”"
  serbian_throne.9.a: "เจ้าจะต้องเผชิญชะตากรรมเดียวกับพ่อของเจ้า"
  serbian_throne.9.b: "อย่าได้เหยียบย่างเข้ามาในดินแดนเซอร์เบียอีก"
  serbian_throne.9.c: "ความเมตตาเป็นของขวัญที่มอบให้แก่ผู้นำที่แท้จริงเท่านั้น"
 
  # Fail event
  serbian_throne.10.t: "การชำระแค้น"
- serbian_throne.10.d:1 "เช่นเดียวกับที่บิดาของพวกเขาได้ปลดปล่อยพวกเขาจากปากเหวแห่งการทำลายล้าง [ROOT.GetCountry.GetCustom('serbia_rival_dynasty')] ได้ขึ้นครองอำนาจสูงสุดเหนือการปกครองแบบทรราชของ [ROOT.GetCountry.GetCustom('serbia_ruling_dynasty_short')] บัลลังก์แห่ง [ROOT.GetCountry.GetName] เป็นของพวกเขาแล้วในตอนนี้"
+ serbian_throne.10.d: "เช่นเดียวกับที่บิดาของพวกเขาได้ปลดปล่อยพวกเขาจากปากเหวแห่งการทำลายล้าง [ROOT.GetCountry.GetCustom('serbia_rival_dynasty')] ได้ขึ้นครองอำนาจสูงสุดเหนือการปกครองแบบทรราชของ [ROOT.GetCountry.GetCustom('serbia_ruling_dynasty_short')] บัลลังก์แห่ง [ROOT.GetCountry.GetName] เป็นของพวกเขาแล้วในตอนนี้"
  serbian_throne.10.f: "“สหายทั้งหลาย! เหล่ามารดาผู้ศักดิ์สิทธิ์! บัดนี้เราเป็นอิสระจากเงื้อมมือของเหล่านักการเมืองที่สร้างรัง ที่ไม่ทำอะไรเพื่อประโยชน์ของบ้านเกิดเมืองนอนของเราเลย...” [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] องค์ใหม่แห่ง [ROOT.GetCountry.GetNameNoFormatting] กล่าวประกาศ\n\nเมื่อระลึกถึงการแสวงหาเสรีภาพอย่างกล้าหาญของบิดา ฝูงชนยังคงโห่ร้องยินดี กระตือรือร้นที่จะรับฟังคำตัดสินสุดท้าย\n\n“...และพวกท่านจะว่าอย่างไรสำหรับชะตากรรมของผู้ทรยศ?” เจ้าชายหยุดชั่วครู่ มั่นใจว่าไม่ว่าอะไรจะออกมาจากปากของเขาต่อไป พวกเขาก็จะปฏิบัติตามโดยไม่มีข้อกังขา"
  serbian_throne.10.a: "“...เราจะส่งพวกเขาไปพบพระเจ้าดีหรือไม่?”"
  serbian_throne.10.b: "“...เราจะเลี้ยงดูพวกเขาต่อไปหรือ?”"
@@ -114,7 +114,7 @@
 
  # Invalidation event
  serbian_throne.11.t: "ไม่มีเหตุผลที่จะต่อสู้"
- serbian_throne.11.d:1 "ตัวเอกของความบาดหมางอันฉาวโฉ่ระหว่างราชวงศ์ $concept_house_of_obrenovic_short$ และ $concept_house_of_karadjordjevic_short$ ไม่ได้เป็นภัยคุกคามต่อกันอีกต่อไป ถึงเวลาแล้วที่จะก้าวต่อไปในฐานะชาติที่เป็นหนึ่งเดียวโดยปราศจากการทะเลาะวิวาทเล็ก ๆ น้อย ๆ"
+ serbian_throne.11.d: "ตัวละครหลักแห่งความบาดหมางทางสายเลือดอันอื้อฉาวระหว่างราชวงศ์ $glossary_house_of_obrenovic_short$ และ $glossary_house_of_karadjordjevic_short$ มิได้เป็นภัยคุกคามต่อกันและกันอีกต่อไปแล้ว บัดนี้ถึงเวลาที่จะก้าวไปข้างหน้าในฐานะชาติที่ปรองดองปราศจากการทะเลาะเบาะแว้งอันไร้สาระ"
  serbian_throne.11.f: "“เป็นการไม่ฉลาดที่จะแบ่งแยกดินแดนเพื่อเห็นแก่ความขัดแย้งชั่วแล่นของตระกูล นั่นคือเหตุผลที่ความสามัคคีเป็นแก่นแท้ของความก้าวหน้า ดังที่เป็นที่ทราบกันดีว่าสิ่งที่ทำให้ไขว้เขวได้นำพาผู้คนให้ออกนอกลู่นอกทางมาโดยตลอด\n\นอกจากนี้ การต่อสู้กันเองมักจะก่อให้เกิดความทุกข์ทรมานแก่ผู้ที่มีหน้าที่เพียงแค่จ่ายภาษี\n\nท่านสุภาพบุรุษทั้งหลาย เรามีชาติที่ต้องสร้าง!”"
  serbian_throne.11.a: "เซอร์เบียจงเจริญ!"
 
@@ -168,38 +168,38 @@
  serbian_dethrone_negative_authority_tt: "[concept_authority] ที่ติดลบ"
  serbian_dethrone_negative_influence_tt: "[concept_influence] ที่ติดลบ"
  serbian_dethrone_sol_tt: "[concept_sol]"
- serbian_dethrone_low_ig_approval_tt: "การไม่ยอมรับจาก [Concept('concept_interest_group','$concept_interest_groups$')] ที่ไม่ใช่ [concept_marginalized] และ [concept_in_opposition]"
- serbian_dethrone_ig_approval_getting_better_tt: "การยอมรับจาก [Concept('concept_interest_group','$concept_interest_groups$')] ที่ไม่ใช่ [concept_marginalized] และ [concept_in_opposition]"
- serbian_dethrone_radical_fraction_tt: "[Concept('concept_radical','$concept_radicals$')]"
- serbian_dethrone_loyalist_fraction_tt: "[Concept('concept_loyalist','$concept_loyalists$')]"
+ serbian_dethrone_low_ig_approval_tt: "ความไม่พอใจของ[Concept('concept_interest_group','$concept_interest_groups|q$')][concept_in_opposition]ที่มิได้ถูก[concept_marginalized]"
+ serbian_dethrone_ig_approval_getting_better_tt: "ความพึงพอใจของ[Concept('concept_interest_group','$concept_interest_groups|q$')][concept_in_opposition]ที่มิได้ถูก[concept_marginalized]"
+ serbian_dethrone_radical_fraction_tt: "[Concept('concept_pop','$concept_pops|q$')][concept_radical]"
+ serbian_dethrone_loyalist_fraction_tt: "[Concept('concept_pop','$concept_pops|q$')][concept_loyalist]"
  serbian_dethrone_stopped_hajduks_tt: "การหยุดยั้งการปล้นสะดมของไฮดุก"
  serbian_dethrone_independence_tt: "การไม่เป็น [concept_subject]"
  serbian_dethrone_censorship_or_outlawed_tt: "การบังคับใช้ [GetLawType('law_censorship').GetName] หรือ [GetLawType('law_outlawed_dissent').GetName]"
  serbian_dethrone_pamphlet_tt: "แผ่นพับที่ปรับตามอัตราการรู้หนังสือ"
- serbian_dethrone_loyalty_progress_increase_tt: "สิ่งนี้จะเร่งความคืบหน้า [Concept('concept_dynastic_loyalty','$concept_dynastic_loyalty$')] ของเรา"
- serbian_dethrone_loyalty_progress_greatly_increase_tt: "สิ่งนี้จะเร่งความคืบหน้า [Concept('concept_dynastic_loyalty','$concept_dynastic_loyalty$')] ของเรา #bold อย่างมาก#!"
- serbian_dethrone_loyalty_progress_decrease_tt: "สิ่งนี้จะชะลอความคืบหน้า [Concept('concept_dynastic_loyalty','$concept_dynastic_loyalty$')] ของเรา"
- serbian_dethrone_loyalty_progress_increase_literacy_tt: "สิ่งนี้จะเร่งความคืบหน้า [Concept('concept_dynastic_loyalty','$concept_dynastic_loyalty$')] ของเรา โดยขึ้นอยู่กับอัตราการรู้หนังสือ"
+ serbian_dethrone_loyalty_progress_increase_tt: "การนี้จะเร่งความคืบหน้าของ[Concept('concept_dynastic_loyalty','$concept_dynastic_loyalty|q$')]ของเราให้เร็วขึ้น"
+ serbian_dethrone_loyalty_progress_greatly_increase_tt: "การนี้จะเร่งความคืบหน้าของ[Concept('concept_dynastic_loyalty','$concept_dynastic_loyalty|q$')]ของเราให้เร็วขึ้น#bold อย่างมาก#!"
+ serbian_dethrone_loyalty_progress_decrease_tt: "การนี้จะทำให้ความคืบหน้าของ[Concept('concept_dynastic_loyalty','$concept_dynastic_loyalty|q$')]ของเราล่าช้าลง"
+ serbian_dethrone_loyalty_progress_increase_literacy_tt: "การนี้จะเร่งความคืบหน้าของ[Concept('concept_dynastic_loyalty','$concept_dynastic_loyalty|q$')]ของเราตามอัตราการรู้หนังสือ"
  serbian_dethrone_loyalty_progress_increase_unwilling_armed_forces_tt: "[SCOPE.gsInterestGroup('serb_armed_forces').GetName] จะไม่ชอบสิ่งนี้ เนื่องจากความสัมพันธ์ของพวกเขากับ [SCOPE.sCharacter('rival_dynasty_contender_scope').GetFullName]"
  serbian_dethrone_exposing_hypocrite_mod_tt: "การมีนักการเมืองหน้าไหว้หลังหลอกน้อยลงหนึ่งคน"
  serbian_dethrone_exposing_hypocrite_fail_mod_tt: "ความพยายามลอบสังหารล้มเหลว"
  serbian_dethrone_exposing_hypocrite_forcing_to_work_mod_tt: "นักการเมืองที่ถูกบีบบังคับ"
- serbia_exposing_hypocrite_mod_tt: "เพิ่มตัวปรับค่าเชิงบวกให้กับแถบความคืบหน้า [Concept('concept_dynastic_loyalty','$concept_dynastic_loyalty$')]"
+ serbia_exposing_hypocrite_mod_tt: "เพิ่มตัวปรับค่าเชิงบวกให้แก่แถบความคืบหน้าของ[Concept('concept_dynastic_loyalty','$concept_dynastic_loyalty|q$')]"
  serbia_clerical_publicity_tt: "ความพยายามในการประชาสัมพันธ์ของนักบวช"
  serbia_quashed_urban_rebels_tt: "การปราบปรามกบฏ"
  serbia_aided_magyarized_serbs_tt: "การช่วยเหลือชาวเซิร์บที่ถูกกลืนชาติเป็นแมกยาร์"
  serbia_greatly_aided_magyarized_serbs_tt: "การอพยพชาวเซิร์บที่ถูกกลืนชาติเป็นแมกยาร์"
- serbian_dethrone_greatpower_supports_independence_tt: "[Concept('concept_major_power','$concept_major_powers$')] หรือ [Concept('concept_great_power','$concept_great_powers$')] สนับสนุนเอกราชของเรา"
+ serbian_dethrone_greatpower_supports_independence_tt: "[Concept('concept_major_power','$concept_major_powers|q$')]หรือ[Concept('concept_great_power','$concept_great_powers|q$')]ที่สนับสนุนเอกราชของเรา"
  serbian_dethrone_overlord_relations_tt: "ความสัมพันธ์กับ [concept_overlord]"
 
 
  # Complete condition
- je_serbian_throne_complete_timer_tt: "[Concept('concept_dynastic_loyalty','$concept_dynastic_loyalty$')] ถึง #v 100%#!"
+ je_serbian_throne_complete_timer_tt: "[Concept('concept_dynastic_loyalty','$concept_dynastic_loyalty|q$')]บรรลุ #v 100%#! แล้ว"
  je_serbian_throne_dynasty_cement_tt: "[ROOT.GetCountry.GetCustom('serbia_ruling_dynasty_concept')] รักษาบัลลังก์ไว้ได้ และยุคแห่งเสถียรภาพก็เริ่มต้นขึ้น"
  je_serbian_throne_cull_opponent_tt: "ชะตากรรมของ [ROOT.GetCountry.GetCustom('serbia_rival_dynasty_short_concept')] จะถูกตัดสิน"
 
  # Fail condition
- je_serbian_throne_fail_timer_tt: "[Concept('concept_dynastic_loyalty','$concept_dynastic_loyalty$')] ถึง #v 0%#!"
+ je_serbian_throne_fail_timer_tt: "[Concept('concept_dynastic_loyalty','$concept_dynastic_loyalty|q$')]ลดลงเหลือ #v 0%#! แล้ว"
  je_serbian_throne_dynasty_change_tt: "[ROOT.GetCountry.GetCustom('serbia_rival_dynasty_concept')] อ้างสิทธิ์ในบัลลังก์ และช่วงแห่งความโกลาหลก็บังเกิด"
  je_serbian_throne_cull_ruler_tt: "ชะตากรรมของ [ROOT.GetCountry.GetCustom('serbia_ruling_dynasty_short_concept')] จะถูกตัดสิน"
 
@@ -214,8 +214,8 @@
  serbia_clerical_publicity_mod: "การประชาสัมพันธ์ของนักบวช"
  serbia_funded_clerical_publicity_mod: "การประชาสัมพันธ์ของนักบวชที่ได้รับทุน"
  serbia_forced_clerical_publicity_mod: "การประชาสัมพันธ์ของนักบวชที่ถูกบังคับ"
- serbia_urban_rebels_killed_by_armed_forces_mod:1 "โหดร้ายแต่จำเป็น"
- serbia_urban_rebels_killed_by_loyalists_mod:2 "บดขยี้กบฏ"
+ serbia_urban_rebels_killed_by_armed_forces_mod: "โหดร้ายแต่จำเป็น"
+ serbia_urban_rebels_killed_by_loyalists_mod: "บดขยี้กบฏ"
  serbia_urban_rebels_bribed_mod: "กบฏในเมืองที่ถูกติดสินบน"
  serbia_aided_magyarized_serbs_mod: "ช่วยเหลือชาวเซิร์บที่ถูกกลืนชาติเป็นแมกยาร์"
  serbia_greatly_aided_magyarized_serbs_mod: "อพยพชาวเซิร์บที่ถูกกลืนชาติเป็นแมกยาร์"
@@ -263,7 +263,7 @@
 
   je_spoils_of_war_timed_out_tt: "#b การสำเร็จ#! จะถูกประเมินเมื่อ #v $je_spoils_of_war$#! [concept_journal_entry] #b หมดเวลา#!"
 
-  notification_new_balkan_league_members_name: "สมาชิกสันนิบาตบอลข่านใหม่"
+  notification_new_balkan_league_members_name: "สมาชิกใหม่แห่งสันนิบาตบอลข่าน"
   notification_new_balkan_league_members_desc: "เหล่ารัฐในอารักขาของ $dyn_c_ottoman_empire$ ได้รับการเสนอโอกาสให้เข้าร่วมอุดมการณ์ของเรา"
 
   # Scripted buttons
@@ -294,10 +294,10 @@
   je_the_balkan_wars_resign_button_tt: "กระตุ้นเหตุการณ์พิเศษที่ทำให้บันทึกข้อเท็จจริงล้มเหลว"
   je_the_balkan_wars_resign_button_tt2: "เพิ่มความสัมพันธ์กับ [SCOPE.sCountry('ottoman_empire_scope').GetName] และลดความสัมพันธ์กับประเทศต่อไปนี้:"
   je_the_balkan_wars_resign_button_tt2_bl_members_list: "[THIS.GetCountry.GetName]"
-  je_the_balkan_wars_resign_button_tt3: "เราอาจเลือกที่จะเป็น [Concept('concept_protectorate', '$concept_protectorate$')] ของ [SCOPE.sCountry('ottoman_empire_scope').GetName]"
+  je_the_balkan_wars_resign_button_tt3: "เราอาจเลือกที่จะกลายเป็น[Concept('concept_protectorate', '$concept_protectorate|q$')]ของ [SCOPE.sCountry('ottoman_empire_scope').GetName]"
 
   je_the_balkan_league_start_war: "เริ่มสงคราม"
-  je_the_balkan_league_start_war_desc: "เริ่ม [concept_diplomatic_play] #b พิเศษ#! ต่อต้านเดอะไฮพอร์ต สมาชิก #bold สันนิบาตบอลข่าน#! ทุกคนจะเข้าร่วมฝ่ายเรา ขณะนี้ [SCOPE.sCountry('ottoman_empire_scope').GetName] และพันธมิตรของพวกเขามี [concept_army_power_projection] #variable [ROOT.GetCountry.MakeScope.ScriptValue('ottoman_power_projection')|D] #! ในขณะที่ #bold สันนิบาตบอลข่าน#! และพันธมิตรมีรวมกัน #variable [ROOT.GetCountry.MakeScope.ScriptValue('balkan_league_power_projection')|D] #!\n\nด้วยการชนะ [SCOPE.sCountry('ottoman_empire_scope').GetName] โดยใช้ [concept_diplomatic_play] #v สงครามบอลข่าน#! พวกเขาจะสูญเสียกรรมสิทธิ์ใน [Concept('concept_state', '$concept_states$')] ใด ๆ ที่เป็นเจ้าของใน [SCOPE.sStrategicRegion('balkans_scope').GetName] การชนะ [concept_war] นี้โดยปราศจากการแทรกแซงของ [concept_great_power] ในฝ่ายเราจะทำให้เราได้รับรางวัลเพิ่มเติม"
+  je_the_balkan_league_start_war_desc: "เริ่มต้น[concept_diplomatic_play]#b พิเศษ#!ต่อต้านราชสำนักออตโตมัน สมาชิก#bold สันนิบาตบอลข่าน#!ทั้งหมดจะเข้าร่วมฝ่ายเรา ณ เวลานี้ [SCOPE.sCountry('ottoman_empire_scope').GetName] และพันธมิตรมี[concept_army_power_projection]อยู่ที่ #variable [ROOT.GetCountry.MakeScope.ScriptValue('ottoman_power_projection')|D] #! ในขณะที่#bold สันนิบาตบอลข่าน#!และพันธมิตรมีรวมทั้งสิ้น #variable [ROOT.GetCountry.MakeScope.ScriptValue('balkan_league_power_projection')|D]#!\n\nหากได้รับชัยชนะเหนือ [SCOPE.sCountry('ottoman_empire_scope').GetName] โดยใช้[concept_diplomatic_play] #v สงครามบอลข่าน#! พวกเขาจะสูญเสียกรรมสิทธิ์ใน[Concept('concept_state', '$concept_states|q$')]ทั้งหมดที่ครอบครองอยู่ใน[SCOPE.sStrategicRegion('balkans_scope').GetName] การชนะ[concept_war]นี้โดยปราศจากการแทรกแซงของ[concept_great_power]ฝ่ายเราจะมอบรางวัลเพิ่มเติมให้แก่เรา"
   balkan_league_members_start_the_war_header_tt: "สมาชิก #bold สันนิบาตบอลข่าน#! ต่อไปนี้จะเข้าร่วม [concept_diplomatic_play] ของเรา:"
   balkan_league_members_start_the_war_tt: "[THIS.GetCountry.GetName]"
   balkan_war_pp_comparison: "[concept_army_power_projection] โดยรวมของ #bold สันนิบาตบอลข่าน#! และพันธมิตร (#variable [ROOT.GetCountry.MakeScope.ScriptValue('balkan_league_power_projection')|D]#!) มีอย่างน้อยครึ่งหนึ่งของ [SCOPE.sCountry('ottoman_empire_scope').GetName] และพันธมิตร (#variable [ROOT.GetCountry.MakeScope.ScriptValue('ottoman_power_projection')|D]#!)"
@@ -339,7 +339,7 @@
   balkan_wars.5.f: "ความรู้สึกของการขัดขืนลอยอยู่ในอากาศเมื่อ [ROOT.GetCountry.GetRuler.GetFullNameNoFormatting] เป็นผู้ประกาศโดยตรง มันวนเวียนอยู่กับแนวคิดที่ว่า บางที การอยู่อย่างพอใจและไม่ทำการตัดสินใจที่รุนแรงใด ๆ อาจจะฉลาดกว่า เพื่อป้องกันหายนะที่ใหญ่หลวงกว่าจากการไล่ตามความทะเยอทะยานที่ลวงตา\n\nผู้ชมดูเหมือนจะถูกโน้มน้าวมากขึ้นเรื่อย ๆ เมื่อสุนทรพจน์ใกล้ถึงจุดสูงสุด"
   balkan_wars.5.a: "เราจะไม่มีส่วนร่วมในเรื่องนี้"
   balkan_wars.5.b: "ถ้าเราเอาชนะพวกเขาไม่ได้ เราก็ต้องเข้าร่วมกับพวกเขา"
-  balkan_wars_5.b_protectorate_tt: "[ROOT.GetCountry.GetName] กลายเป็น [Concept('concept_protectorate', '$concept_protectorate$')] ของ [SCOPE.sCountry('ottoman_empire_scope').GetName] "
+  balkan_wars_5.b_protectorate_tt: "[ROOT.GetCountry.GetName] กลายเป็น[Concept('concept_protectorate', '$concept_protectorate|q$')]ของ [SCOPE.sCountry('ottoman_empire_scope').GetName] "
 
   # Failed Ambitions event
   balkan_wars.6.t: "ความทะเยอทะยานที่ล้มเหลว"
@@ -367,16 +367,16 @@
   balkan_wars.9.d: "[SCOPE.gsInterestGroup('armed_forces_scope').GetName] ซึ่งได้รับความช่วยเหลือจากคนในท้องถิ่น ได้ขับไล่ผู้คน [SCOPE.sCulture('turkish_pop_scope').GetName] ออกจากบ้านของพวกเขาใน [SCOPE.sState('caught_root_state_scope').GetName] เรื่องนี้อาจกลายเป็นการนองเลือดได้ง่าย ๆ หากไม่ถูกตรวจสอบ"
   balkan_wars.9.f: "เพื่อนบ้านเก่าแก่กำลังมองหาโอกาสอย่างแข็งขันที่จะมุ่งเป้าไปที่ชาวเติร์กที่ไม่มีการป้องกันในทุก ๆ ทาง ในยามที่ไม่มีกองกำลังของ [SCOPE.sCountry('ottoman_empire_scope').GetRuler.GetPrimaryRoleTitle] ชุมชนที่เปราะบางกำลังอดทนต่อการคุกคามและความเป็นปรปักษ์รายวัน  \n\nความตึงเครียดที่ทวีความรุนแรงขึ้นได้นำไปสู่การหายตัวไปอย่างน่าตกใจของสมาชิกในครอบครัวหลายคนในบางหมู่บ้าน โดยที่ทางการแสดงความเฉยเมยอย่างโจ่งแจ้ง คาดเดาได้เลยว่า เจ้าหน้าที่บางคนถึงกับมีส่วนรู้เห็นในการจู่โจมเหล่านี้ด้วยซ้ำ"
   balkan_wars.9.a: "สร้างเส้นทางอพยพ"
-  balkan_wars.9.a_move_pops_tt: "[Concept('concept_pop', '$concept_pops$')] [SCOPE.sCulture('turkish_pop_scope').GetName] ทั้งหมดใน [SCOPE.sState('caught_root_state_scope').GetName] จะอพยพอย่างปลอดภัยไปยัง [SCOPE.sState('caught_ottoman_state_scope').GetName]"
+  balkan_wars.9.a_move_pops_tt: "[Concept('concept_pop', '$concept_pops|q$')]ชาว[SCOPE.sCulture('turkish_pop_scope').GetName]ทั้งหมดใน [SCOPE.sState('caught_root_state_scope').GetName] จะอพยพไปยัง [SCOPE.sState('caught_ottoman_state_scope').GetName] อย่างปลอดภัย"
   balkan_wars.9.b: "ปล่อยให้ทหารและชาวบ้านจัดการกันเอง"
-  balkan_wars.9.b_move_pops_tt: "75% ของ [Concept('concept_pop', '$concept_pops$')] [SCOPE.sCulture('turkish_pop_scope').GetName] ใน [SCOPE.sState('caught_root_state_scope').GetName] จะหลบหนีไปยัง [SCOPE.sState('caught_ottoman_state_scope').GetName]"
-  balkan_wars.9.b_kill_pops_tt: "25% ของ [Concept('concept_pop', '$concept_pops$')] [SCOPE.sCulture('turkish_pop_scope').GetName] ใน [SCOPE.sState('caught_root_state_scope').GetName] จะถูกสังหาร"
+  balkan_wars.9.b_move_pops_tt: "[Concept('concept_pop', '$concept_pops|q$')]ชาว[SCOPE.sCulture('turkish_pop_scope').GetName] ร้อยละ 75 ใน [SCOPE.sState('caught_root_state_scope').GetName] จะหลบหนีไปยัง [SCOPE.sState('caught_ottoman_state_scope').GetName]"
+  balkan_wars.9.b_kill_pops_tt: "[Concept('concept_pop', '$concept_pops|q$')]ชาว[SCOPE.sCulture('turkish_pop_scope').GetName] ร้อยละ 25 ใน [SCOPE.sState('caught_root_state_scope').GetName] จะถูกสังหาร"
   balkan_wars.9.c: "ให้กำลังใจทหาร"
-  balkan_wars.9.c_move_pops_tt: "ครึ่งหนึ่งของ [Concept('concept_pop', '$concept_pops$')] [SCOPE.sCulture('turkish_pop_scope').GetName] ใน [SCOPE.sState('caught_root_state_scope').GetName] จะหลบหนีไปยัง [SCOPE.sState('cruelty_ottoman_state_scope').GetName]"
-  balkan_wars.9.c_kill_pops_tt: "ครึ่งหนึ่งของ [Concept('concept_pop', '$concept_pops$')] [SCOPE.sCulture('turkish_pop_scope').GetName] ใน [SCOPE.sState('caught_root_state_scope').GetName] จะถูกสังหาร"
+  balkan_wars.9.c_move_pops_tt: "[Concept('concept_pop', '$concept_pops|q$')]ชาว[SCOPE.sCulture('turkish_pop_scope').GetName]ครึ่งหนึ่งใน [SCOPE.sState('caught_root_state_scope').GetName] จะหลบหนีไปยัง [SCOPE.sState('cruelty_ottoman_state_scope').GetName]"
+  balkan_wars.9.c_kill_pops_tt: "[Concept('concept_pop', '$concept_pops|q$')]ชาว[SCOPE.sCulture('turkish_pop_scope').GetName]ครึ่งหนึ่งใน [SCOPE.sState('caught_root_state_scope').GetName] จะถูกสังหาร"
   balkan_wars.9.c_cruel_trait_tt: "ตัวเลือกนี้มีให้ใช้เนื่องจากผู้ปกครอง #bold โหดร้าย#!."
   balkan_wars.9.e: "พวกเขาอยู่ที่นี่มาหลายศตวรรษ นี่มันไม่ถูกต้อง"
-  balkan_wars.9.e_kill_pops_tt: "5% ของ [Concept('concept_pop', '$concept_pops$')] [SCOPE.sCulture('turkish_pop_scope').GetName] ใน [SCOPE.sState('caught_root_state_scope').GetName] จะถูกสังหาร"
+  balkan_wars.9.e_kill_pops_tt: "[Concept('concept_pop', '$concept_pops|q$')] ชาว [SCOPE.sCulture('turkish_pop_scope').GetName] 5% ใน [SCOPE.sState('caught_root_state_scope').GetName] จะถูกสังหาร"
 
   # Surplus Management random event
   balkan_wars.10.t: "การจัดการส่วนเกิน"
@@ -422,15 +422,17 @@
   # Custom tt
   balkan_wars_league_fail_by_losing_the_war_tt: "[ROOT.GetCountry.GetName] แพ้ #bold สงครามบอลข่าน#!"
   support_for_balkan_league: "จากการเป็นสมาชิกสันนิบาต"
+  power_bloc_integrity: "จากการปกป้องบูรณภาพของกลุ่มอำนาจ"
+  balkan_war: "สงครามบอลข่าน"
   dp_balkan_war: "สงครามบอลข่าน"
   the_cataclysm_partitioning: "ดินแดนบอลข่านจะถูกแบ่งสรรในหมู่ชาติ และชาติใหม่ ๆ อาจถือกำเนิดขึ้น"
-  homeland_states_spoils_of_war_header_tt: "[Concept('concept_state', '$concept_states$')] ต่อไปนี้ถือเป็น [Concept('concept_homeland', '$concept_homelands$')] ของเรา: #indent_newline:3 "
+  homeland_states_spoils_of_war_header_tt: "[Concept('concept_state', '$concept_states|q$')] ต่อไปนี้ถือเป็น [Concept('concept_homeland', '$concept_homelands|q$')] ของเรา: #indent_newline:3 "
   homeland_states_spoils_of_war_tt: "[THIS.GetStateRegion.GetName]"
-  balkan_wars_league_fail_by_becoming_subject_tt: "[ROOT.GetCountry.GetName] เป็น [Concept('concept_subject', '$concept_subject$')] ของชาติอื่น"
+  balkan_wars_league_fail_by_becoming_subject_tt: "[ROOT.GetCountry.GetName] เป็น [Concept('concept_subject', '$concept_subject|q$')] ของชาติอื่น"
   balkan_wars_league_fail_timeout_tt: "#v หน้าต่างแห่งโอกาส#! ของเราปิดลง"
   balkan_wars_league_fail_by_rejecting_immediately_tt: "[ROOT.GetCountry.GetName] ปฏิเสธที่จะเข้าร่วม #bold สันนิบาตบอลข่าน#!"
-  aggresive_diplomatic_plays_permitted_tt: "[ROOT.GetCountry.GetName] ไม่ใช่ [Concept('concept_subject', '$concept_subject$')] หรือข้อตกลงเมืองขึ้นอนุญาตให้พวกเขาเริ่ม [Concept('concept_diplomatic_play', '$concept_diplomatic_plays$')]"
-  je_the_balkan_league_complete_header_tt: "[Concept('concept_state', '$concept_states$')] ใน [GetStrategicRegion('region_balkans').GetName] จะถูกแบ่งสรรเมื่อ #v $dyn_c_ottoman_empire$#! ถูกกำจัดออกจากภูมิภาคโดยสมบูรณ์ และปัจจุบันพวกเขาเป็นเจ้าของ:"
+  aggresive_diplomatic_plays_permitted_tt: "[ROOT.GetCountry.GetName] ไม่ได้เป็น [Concept('concept_subject', '$concept_subject|q$')] หรือข้อตกลงรัฐในอาณัติอนุญาตให้เริ่ม [Concept('concept_diplomatic_play', '$concept_diplomatic_plays|q$')] ได้"
+  je_the_balkan_league_complete_header_tt: "[Concept('concept_state', '$concept_states|q$')] ใน [GetStrategicRegion('region_balkans').GetName] จะถูกแบ่งสรรเมื่อ #v $dyn_c_ottoman_empire$#! ถูกขับไล่ออกจากภูมิภาคนี้โดยสิ้นเชิง และปัจจุบันพวกเขายังครอบครอง:"
   je_the_balkan_league_complete_tt: "[THIS.GetStateRegion.GetName]"
 
  ##### THE GRAND COLLAPSE #####
@@ -462,10 +464,10 @@
   the_grand_collapse.2.d: "รัฐในอารักขา [SCOPE.sCountry('marketless_country_scope').GetName] ของเรากำลังเสนอความภักดีเพื่อแลกกับเครื่องบรรณาการในช่วงเวลาที่เลวร้ายเช่นนี้"
   the_grand_collapse.2.f: "เอกสารทางการทูตที่นำเสนอโดย ฮาริจีเย เนซาเรตี (ก.ต่างประเทศ) แสดงถึงความเย่อหยิ่งอย่างเห็นได้ชัดซึ่งปลอมแปลงมาภายใต้การยอมรับของราชวงศ์ เช่นเดียวกับไฮยีน่าที่ล้อมรอบสิงโตที่บาดเจ็บสาหัส เหล่ารัฐในอารักขาของเราพยายามที่จะเคี้ยวทุกอย่างที่ทำได้ในขณะที่โอกาสมาถึง\n\nเมื่อทอดพระเนตรเอกสาร [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetFullNameNoFormatting] หลับพระเนตรลงและพึมพำคำอธิษฐานก่อนที่จะตัดสินพระทัยครั้งสุดท้าย"
   the_grand_collapse.2.a: "มอบเอกราชทางเศรษฐกิจให้พวกเขา"
-  the_grand_collapse_2.a_tt: "[SCOPE.sCountry('marketless_country_scope').GetName] ได้รับสิทธิ์เข้าถึง [Concept('concept_market', '$concept_market$')] ของตนเอง"
+  the_grand_collapse_2.a_tt: "[SCOPE.sCountry('marketless_country_scope').GetName] ได้รับสิทธิ์เข้าถึง [Concept('concept_market', '$concept_market|q$')] ของตนเอง"
   the_grand_collapse.2.b: "วาดพรมแดนของพวกเขาใหม่"
   the_grand_collapse.2.c: "ให้เอกราชแก่พวกเขามากขึ้น"
-  the_grand_collapse_2.c_tt: "[SCOPE.sCountry('marketless_country_scope').GetName] ได้รับสิทธิ์เข้าถึง [Concept('concept_market', '$concept_market$')] ของตนเอง"
+  the_grand_collapse_2.c_tt: "[SCOPE.sCountry('marketless_country_scope').GetName] ได้รับสิทธิ์เข้าถึง [Concept('concept_market', '$concept_market|q$')] ของตนเอง"
   the_grand_collapse.2.e: "พวกฉวยโอกาสไม่สมควรได้รับความสนใจจากเรา"
 
   # Lobby Notables button event
@@ -490,7 +492,7 @@
   the_grand_collapse.5.a: "มันได้ถูกกำหนดไว้แก่เราแล้ว ก็ให้มันเป็นไป"
 
   # Custom tt
-  grand_collapse_loyalist_req_tt: "[Concept('concept_loyalist','$concept_loyalists$')] มีจำนวนมากกว่า [Concept('concept_radical','$concept_radicals$')]"
+  grand_collapse_loyalist_req_tt: "[Concept('concept_loyalist','$concept_loyalists|q$')] มีจำนวนมากกว่า [Concept('concept_radical','$concept_radicals|q$')]"
   the_grand_collapse_recently_lobbied_ig_tt: "ยังไม่ได้ใช้การตัดสินใจนี้ในช่วง #bold สองปี#! ที่ผ่านมา"
   the_grand_collapse_timeout_tt: "เราถูกลดขนาดลงเหลือเพียงใจกลางอานาโตเลียและสูญเสียอำนาจการปกครองทั้งหมดเหนือชาติอื่น ๆ"
   the_grand_collapse_not_succeeded_tanzimat_tt: "ยังไม่สำเร็จ #v $je_sick_man_main$#! [concept_journal_entry]"
@@ -541,5 +543,5 @@
   balkan_wars.14_clarification_increase_tt: "ความสัมพันธ์จะเพิ่มขึ้นกับประชาชาติสันนิบาตบอลข่าน:"
   balkan_wars.14_clarification_decrease_tt: "ความสัมพันธ์จะลดลงกับประชาชาติสันนิบาตบอลข่าน:"
 
-  notification_tur_warned_balkan_league_notification_name: "สันนิบาตบอลข่านก่อตัว"
+  notification_tur_warned_balkan_league_notification_name: "สันนิบาตบอลข่านก่อตั้งขึ้นแล้ว"
   notification_tur_warned_balkan_league_notification_desc: "สายลับ [SCOPE.sCountry('subject_nation_scope').GetAdjectiveNoFormatting] ได้เตือนเราถึงพันธมิตรที่กำลังก่อตัวต่อต้านเราใน [SCOPE.sStrategicRegion('balkans_scope').GetName]"

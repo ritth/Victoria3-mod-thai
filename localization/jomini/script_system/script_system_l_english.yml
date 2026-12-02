@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  JOMINI_GREATER_THAN: "มากกว่า"
  JOMINI_GREATER_EQ_THAN: "มากกว่าหรือเท่ากับ"
  JOMINI_LESS_THAN: "น้อยกว่า"
@@ -42,6 +42,10 @@
  JOMINI_ANY_TRIGGER_COUNT_CURRENT: "(ปัจจุบันคือ $CURRENT|V$)"
  JOMINI_ANY_TRIGGER_PERCENT_CURRENT: "(ปัจจุบันคือ $CURRENT|%V$)"
  JOMINI_ANY_TRIGGER_COUNT_PROGRESS_ALL: "ปัจจุบัน มี $CURRENT|V$ จาก $TARGET|V$ ที่ตรงตามข้อกำหนดนี้"
+ JOMINI_ANY_TRIGGER_SCOPE_LIST_TOOLTIP: "#tooltippable #tooltip:[GetRawTextTooltipTag('$BREAKDOWN|q$')] $TEXT$#!#!"
+ JOMINI_ANY_TRIGGER_SCOPE_LIST_MORE: "#tooltippable #tooltip:[GetRawTextTooltipTag('$BREAKDOWN|q$')] ... และอีก $COUNT$ รายการ#!#!"
+ JOMINI_ANY_TRIGGER_SCOPE_LIST_ENTRY_TOOLTIP: "#tooltippable #tooltip:[GetRawTextTooltipTag('$BREAKDOWN|q$')] $TEXT$#!#!"
+ JOMINI_ANY_TRIGGER_SCOPE_LIST_HEADER: "รัฐที่ได้รับผลกระทบ"
  JOMINI_COLOR: "$EXAMPLE$ (แดง: $RED|2$, เขียว: $GREEN|2$, น้ำเงิน: $BLUE|2$, อัลฟา: $ALPHA|2$)"
  JOMINI_COLOR_EXAMPLE: "สี"
  JOMINI_COLOR_TRIGGER: "สีคือ $NAME$ $EXAMPLE$"
@@ -57,4 +61,4 @@
  EFFECT_LIST_BULLET: "• "
  TRIGGER_AND: "ทั้งหมดนี้:"
  TRIGGER_OR: "อย่างน้อยหนึ่งอย่างจากนี้:"
- SUPPRESS: ""
+ SUPPRESS: "" # empty
